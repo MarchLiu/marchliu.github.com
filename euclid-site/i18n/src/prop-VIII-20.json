@@ -1,0 +1,11 @@
+{
+ "id": "prop VIII.20",
+ "slug": "prop-VIII-20",
+ "book": "VIII",
+ "num": 20,
+ "title": "If one mean proportional number fall between two numbers, the numbers will be similar plane numbers.",
+ "body_md": "If one mean proportional number fall between two numbers, the numbers will be similar plane numbers.\n\nFor let one mean proportional number $C$ fall between the two numbers $A, B$ ; \nI say that $A, B$ are similar plane numbers. \nLet $D, E$ , the least numbers of those which have the same ratio with $A, C$ , be taken; [VII. 33] \ntherefore $D$ measures $A$ the same number of times that $E$ measures $C$ . [VII. 20] \nNow, as many times as $D$ measures $A$ , so many units let there be in $F$ ; \ntherefore $F$ by multiplying $D$ has made $A$ , \nso that $A$ is plane, and $D, F$ are its sides.\n\nAgain, since $D, E$ are the least of the numbers which have the same ratio with $C, B$ , therefore $D$ measures $C$ the same number of times that $E$ measures $B$ . [VII. 20] \nAs many times, then, as $E$ measures $B$ , so many units let there be in $G$ ; \ntherefore $E$ measures $B$ according to the units in $G$ ; therefore $G$ by multiplying $E$ has made $B$ . \nTherefore $B$ is plane, and $E, G$ are its sides. \nTherefore $A, B$ are plane numbers. \nI say next that they are also similar. \nFor, $\\dagger$ since $F$ by multiplying $D$ has made $A$ , and by multiplying $E$ has made $C$ , \ntherefore, as $D$ is to $E$ , so is $A$ to $C$ , that is, $C$ to $B$ . [VII. 17] \nAgain, $\\dagger$ since $E$ by multiplying $F, G$ has made $C, B$ respectively, \ntherefore, as $F$ is to $G$ , so is $C$ to $B$ . [VII. 17] \nBut, as $C$ is to $B$ , so is $D$ to $E$ ; therefore also, as $D$ is to $E$ , so is $F$ to $G$ . \nAnd alternately, as $D$ is to $F$ , so is $E$ to $G$ . [VII. 13] \nTherefore $A, B$ are similar plane numbers; for their sides are proportional.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

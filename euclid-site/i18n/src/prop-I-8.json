@@ -1,0 +1,11 @@
+{
+ "id": "prop I.8",
+ "slug": "prop-I-8",
+ "book": "I",
+ "num": 8,
+ "title": "If two triangles have the two sides equal to two sides respectively, and have also the base equal to the base, they will also have the angles equal which are contained by the equal straight lines.",
+ "body_md": "If two triangles have the two sides equal to two sides respectively, and have also the base equal to the base, they will also have the angles equal which are contained by the equal straight lines.\n\nLet ABC, DEF be two triangles having the two sides \nAB, AC equal to the two sides DE, DF respectively, namely AB to DE, and AC to DF; and let them have the base BC equal to the base EF; \nI say that the angle BAC is also equal to the angle EDF. \nFor, if the triangle ABC be applied to the triangle DEF, and if the point B be placed on the point E and the straight line BC on EF, the point C will also coincide with F, because BC is equal to EF.\n\nThen, $BC$ coinciding with $EF$ , \n$BA$ , $AC$ will also coincide with $ED$ , $DF$ ; \nfor, if the base $BC$ coincides with the base $EF$ , and the sides $BA$ , $AC$ do not coincide with $ED$ , $DF$ but fall beside them as $EG$ , $GF$ , \nthen, given two straight lines constructed on a straight line (from its extremities) and meeting in a point, there will have been constructed on the same straight line (from its extremities), and on the same side of it, two other straight lines meeting in another point and equal to the former two respectively, namely each to that, which has the same extremity with it. \nBut they cannot be so constructed. \nTherefore it is not possible that, if the base $BC$ be applied to the base $EF$ , the sides $BA$ , $AC$ should not coincide with $ED$ , $DF$ ; \nthey will therefore coincide, \nso that the angle $BAC$ will also coincide with the angle $EDF$ , and will be equal to it. \nIf therefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

@@ -1,0 +1,11 @@
+{
+ "id": "prop VII.25",
+ "slug": "prop-VII-25",
+ "book": "VII",
+ "num": 25,
+ "title": "If two numbers be prime to one another, the product of one of them into itself will be prime to the remaining one.",
+ "body_md": "If two numbers be prime to one another, the product of one of them into itself will be prime to the remaining one.\n\nLet $A$ , $B$ be two numbers prime to one another, and let $A$ by multiplying itself make $C$ ; \nI say that $B$ , $C$ are prime to one another. \nFor let $D$ be made equal to $A$ . \nSince $A$ , $B$ are prime to one another, and $A$ is equal to $D$ , \ntherefore $D$ , $B$ are also prime to one another. \nTherefore each of the two numbers $D$ , $A$ is prime to $B$ ; \ntherefore the product of $D$ , $A$ will also be prime to $B$ . [VII. 24]\n\nBut the number which is the product of $D$ , $\\mathcal{A}$ is $C$ . \nTherefore $C$ , $B$ are prime to one another.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

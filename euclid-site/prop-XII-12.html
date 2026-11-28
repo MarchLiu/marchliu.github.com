@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>prop XII.12 | Euclid’s Elements (Heath)</title>
+<style>
+  :root {
+    --paper: #fbfaf7; --ink: #182230; --muted: #5f6b7a; --line: #d8d0c0;
+    --accent: #76520f; --accent-soft: #f1e4c3; --link: #174ea6; --panel: #fffdf8;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--paper); color: var(--ink); }
+  body {
+    margin: 0; font-family: ui-serif, Georgia, "Times New Roman", serif;
+    line-height: 1.62; font-size: 17px;
+  }
+  a { color: var(--link); text-underline-offset: 0.16em; }
+  a:hover { color: #0b3d91; }
+  :where(a, button):focus-visible { outline: 3px solid #b7791f; outline-offset: 3px; }
+  .site-header {
+    position: sticky; top: 0; z-index: 5; background: rgba(251,250,247,.96);
+    border-bottom: 1px solid var(--line); backdrop-filter: blur(4px);
+  }
+  .nav-inner {
+    max-width: 1040px; margin: 0 auto; padding: .75rem 1rem;
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  }
+  .home-link { font-weight: 700; text-decoration: none; }
+  .home-link:hover { text-decoration: underline; }
+  .book-chip {
+    color: var(--muted); font-size: .88rem; white-space: nowrap;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main { max-width: 1040px; margin: 0 auto; padding: 2rem 1rem 3rem; }
+  article > header {
+    border-bottom: 2px solid var(--line); margin-bottom: 1.4rem; padding-bottom: 1rem;
+  }
+  .kicker {
+    margin: 0 0 .3rem; color: var(--accent); font-size: .86rem; letter-spacing: .08em;
+    text-transform: uppercase; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  h1 { margin: 0 0 .65rem; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.12; }
+  h2 { margin: 1.7rem 0 .65rem; font-size: 1.35rem; line-height: 1.25; }
+  .enunciation {
+    margin: 0; font-size: clamp(1.1rem, 2vw, 1.35rem); line-height: 1.48; color: #263446;
+  }
+  .figure-card {
+    margin: 1.5rem 0 1.8rem; border: 1px solid var(--line); border-radius: 12px;
+    overflow: hidden; background: #fff; box-shadow: 0 2px 12px rgba(40,32,15,.06);
+  }
+  .figure-canvas {
+    background: #f8f5ee; display: grid; place-items: center; padding: .8rem;
+  }
+  .figure-canvas img, .figure-canvas svg {
+    display: block; max-width: 100%; height: auto; object-fit: contain;
+  }
+  .figure-canvas img { max-height: 520px; }
+  figcaption {
+    padding: .7rem .95rem; color: var(--muted); font-size: .88rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    border-top: 1px solid var(--line);
+  }
+  .prose {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+    padding: clamp(1rem, 2.5vw, 1.6rem);
+  }
+  .prose p { margin: 0 0 1rem; }
+  .prose p:last-child { margin-bottom: 0; }
+  .math { font-family: Georgia, "Times New Roman", serif; font-style: italic; white-space: nowrap; }
+  .qed { text-align: right; font-weight: 700; letter-spacing: .08em; }
+  .missing { color: #8a3b12; }
+  .link-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem;
+  }
+  .link-card {
+    border: 1px solid var(--line); border-radius: 12px; background: var(--panel); padding: 1rem;
+  }
+  .link-card h2 { margin-top: 0; font-size: 1.12rem; }
+  .link-card ul { margin: 0; padding-left: 1.25rem; columns: 2; column-gap: 1.8rem; }
+  .link-card li { break-inside: avoid; margin: .18rem 0; }
+  .empty-note, .caveat, .source-note {
+    color: var(--muted); font-size: .92rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .source-note {
+    margin: 0 0 1rem; padding: .75rem .9rem; border: 1px solid #dfc98f;
+    border-radius: 8px; background: #fff8df;
+  }
+  .caveat {
+    margin-top: 1.5rem; padding: .85rem 1rem; background: #f6f1e5;
+    border-left: 4px solid var(--accent-soft); border-radius: 6px;
+  }
+  footer {
+    max-width: 1040px; margin: 0 auto; padding: 0 1rem 2rem; color: var(--muted);
+    font-size: .86rem; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .bottom-nav { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+  @media (max-width: 720px) {
+    .link-grid { grid-template-columns: 1fr; }
+    .link-card ul { columns: 1; }
+    main { padding-top: 1.25rem; }
+  }
+
+  .lang-toggle {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: .82rem; font-weight: 700; padding: .28rem .7rem; cursor: pointer;
+    border: 1.5px solid var(--accent); border-radius: 999px; background: #fffdf5;
+    color: var(--accent); white-space: nowrap; min-width: 3.2rem;
+  }
+  .lang-toggle:hover { background: var(--accent-soft); }
+  .nav-right { display: flex; align-items: center; gap: .8rem; }
+  .zh-fallback-sep { border: none; border-top: 1px dashed var(--line); margin: 1rem 0; }
+  .translation-credit {
+    color: var(--muted); font-size: .85rem; margin-top: 1.2rem !important;
+    border-top: 1px solid var(--line); padding-top: .6rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  [data-lang-el][hidden] { display: none !important; }
+  div.prose[data-lang-el] { margin-top: 0; }
+  div.prose[data-lang-el="zh"] { background: #fdfbf4; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav-inner" aria-label="Primary">
+    <a class="home-link" href="index.html"><span data-lang-el="en">← Back to dependency graph</span><span data-lang-el="zh" hidden>← 返回依赖关系图</span></a>
+    <span class="nav-right">
+      <span class="book-chip"><span data-lang-el="en">Book XII · Proposition 12</span><span data-lang-el="zh" hidden>卷 XII · 命题 12</span></span>
+      <button class="lang-toggle" type="button" aria-pressed="false">中文</button>
+    </span>
+  </nav>
+</header>
+<main>
+  <article>
+    <header>
+      <p class="kicker"><span data-lang-el="en">Euclid’s Elements · Heath edition data</span><span data-lang-el="zh" hidden>欧几里得《几何原本》· Heath 版本数据</span></p>
+      <h1>prop XII.12</h1>
+      <p class="enunciation"><span data-lang-el="en">Similar cones and cylinders are to one another in the triplicate ratio of the diameters in their bases.</span><span data-lang-el="zh" hidden>相似圆锥与相似圆柱彼此之比为其底面直径的三倍比。</span></p>
+    </header>
+
+    <figure class="figure-card">
+      <div class="figure-canvas"><img src="figures/Euclid.XII.12.fig.png" alt="Companion geometric diagram for prop XII.12" width="3100" height="1525"></div>
+      <figcaption><span data-lang-el="en">Companion diagram extracted from the local <code>euclid-fitzpatrick</code> archive and matched by book/number. It is not a scan of Heath’s printed figure, and lettering/edition details may differ.</span><span data-lang-el="zh" hidden>本配图提取自本地 <code>euclid-fitzpatrick</code> 档案，按卷号/命题号匹配。它并非 Heath 印刷版原图的扫描件，字母标注与版本细节可能有差异。</span></figcaption>
+    </figure>
+
+    <section aria-labelledby="full-text-heading">
+      <h2 id="full-text-heading"><span data-lang-el="en">Full text</span><span data-lang-el="zh" hidden>全文</span></h2>
+      <p class="source-note" data-lang-el="en"><strong>Text provenance:</strong> the local Heath shelf row for this proposition contains scraper-agent working notes and truncated/OCR-contaminated fragments. To avoid presenting those notes as Euclid, the full text below uses the complete companion Fitzpatrick English translation from the local shelf; wording is therefore not Heath’s.</p><p class="source-note" data-lang-el="zh" hidden><strong>文本出处：</strong>本条命题的本地 Heath 知识架条目混有抓取代理的工作笔记以及截断/OCR 污染的片段。为避免把这些笔记当作欧几里得原文呈现，下面的全文采用本地知识架中完整的配套 Fitzpatrick 英译本；因此措辞并非 Heath 的译文。</p>
+      <div class="prose" data-lang-el="en">
+<p>Similar cones and cylinders are to one another in the cubed ratio of the diameters of their bases.</p>
+<p>Let there be similar cones and cylinders of which the bases (are) the circles <span class="math">ABCD</span> and <span class="math">EFGH</span>, the diameters of the bases (are) <span class="math">BD</span> and <span class="math">FH</span>, and the axes of the cones and cylinders (are) <span class="math">KL</span> and <span class="math">MN</span> (respectively). I say that the cone whose base [is] circle <span class="math">ABCD</span>, and apex the point <span class="math">L</span>, has to the cone whose base [is] circle <span class="math">EFGH</span>, and apex the point <span class="math">N</span>, the cubed ratio that <span class="math">BD</span> (has) to <span class="math">FH</span>.</p>
+<p>For if cone <span class="math">ABCDL</span> does not have to cone <span class="math">EFGHN</span> the cubed ratio that <span class="math">BD</span> (has) to <span class="math">FH</span> then cone <span class="math">ABCDL</span> will have the cubed ratio to some solid either less than, or greater than, cone <span class="math">EFGHN</span>. Let it, first of all, have (such a ratio) to (some) lesser (solid), <span class="math">O</span>. And let the square <span class="math">EFGH</span> be inscribed in circle <span class="math">EFGH</span> [Prop. 4.6]. Thus, square <span class="math">EFGH</span> is greater than half of circle <span class="math">EFGH</span> [Prop. 12.2]. And let a pyramid having the same apex as the cone be set up on square <span class="math">EFGH</span>. Thus, the pyramid set up is greater than the half part of the cone [Prop. 12.10]. So, let the circumferences <span class="math">EF</span>, <span class="math">FG</span>, <span class="math">GH</span>, and <span class="math">HE</span> be cut in half at points <span class="math">P</span>, <span class="math">Q</span>, <span class="math">R</span>, and <span class="math">S</span> (respectively). And let <span class="math">EP</span>, <span class="math">PF</span>, <span class="math">FQ</span>, <span class="math">QG</span>, <span class="math">GR</span>, <span class="math">RH</span>, <span class="math">HS</span>, and <span class="math">SE</span> be joined. And, thus, each of the triangles <span class="math">EPF</span>, <span class="math">FQG</span>, <span class="math">GRH</span>, and <span class="math">HSE</span> is greater than the half part of the segment of circle <span class="math">EFGH</span> about it [Prop. 12.2]. And let a pyramid having the same apex as the cone be set up on each of the triangles <span class="math">EPF</span>, <span class="math">FQG</span>, <span class="math">GRH</span>, and <span class="math">HSE</span>. And thus each of the pyramids set up is greater than the half part of the segment of the cone about it [Prop. 12.10]. So, (if) the the remaining circumferences are cut in half, and straight-lines are joined, and pyramids having the same apex as the cone are set up on each of the triangles, and this is done continually, then we will (eventually) leave some segments of the cone whose (sum) is less than the excess by which cone <span class="math">EFGHN</span> exceeds solid <span class="math">O</span> [Prop. 10.1]. Let them be left, and let them be the (segments) on <span class="math">EP</span>, <span class="math">PF</span>, <span class="math">FQ</span>, <span class="math">QG</span>, <span class="math">GR</span>, <span class="math">RH</span>, <span class="math">HS</span>, and <span class="math">SE</span>. Thus, the remaining pyramid whose base is polygon <span class="math">EPFQGRHS</span>, and apex the point <span class="math">N</span>, is greater than solid <span class="math">O</span>. And let the polygon <span class="math">ATBUCVDW</span>, similar, and similarly laid out, to polygon <span class="math">EPFQGRHS</span>, be inscribed in circle <span class="math">ABCD</span> [Prop. 6.18]. And let a pyramid having the same apex as the cone be set up on polygon <span class="math">ATBUCVDW</span>. And let <span class="math">LBT</span> be one of the triangles containing the pyramid whose base is polygon <span class="math">ATBUCVDW</span>, and apex the point <span class="math">L</span>. And let <span class="math">NFP</span> be one of the triangles containing the pyramid whose base is triangle <span class="math">EPFQGRHS</span>, and apex the point <span class="math">N</span>. And let <span class="math">KT</span> and <span class="math">MP</span> be joined. And since cone <span class="math">ABCDL</span> is similar to cone <span class="math">EFGHN</span>, thus as <span class="math">BD</span> is to <span class="math">FH</span>, so axis <span class="math">KL</span> (is) to axis <span class="math">MN</span> [Def. 11.24]. And as <span class="math">BD</span> (is) to <span class="math">FH</span>, so <span class="math">BK</span> (is) to <span class="math">FM</span>. And, thus, as <span class="math">BK</span> (is) to <span class="math">FM</span>, so <span class="math">KL</span> (is) to <span class="math">MN</span>. And, alternately, as <span class="math">BK</span> (is) to <span class="math">KL</span>, so <span class="math">FM</span> (is) to <span class="math">MN</span> [Prop. 5.16]. And the sides around the equal angles <span class="math">BKL</span> and <span class="math">FMN</span> are proportional. Thus, triangle <span class="math">BKL</span> is similar to triangle <span class="math">FMN</span> [Prop. 6.6]. Again, since as <span class="math">BK</span> (is) to <span class="math">KT</span>, so <span class="math">FM</span> (is) to <span class="math">MP</span>, and (they are) about the equal angles <span class="math">BKT</span> and <span class="math">FMP</span>, inasmuch as whatever part angle <span class="math">BKT</span> is of the four right-angles at the center <span class="math">K</span>, angle <span class="math">FMP</span> is also the same part of the four right-angles at the center <span class="math">M</span>. Therefore, since the sides about equal angles are proportional, triangle <span class="math">BKT</span> is thus similar to traingle <span class="math">FMP</span> [Prop. 6.6]. Again, since it was shown that as <span class="math">BK</span> (is) to <span class="math">KL</span>, so <span class="math">FM</span> (is) to <span class="math">MN</span>, and <span class="math">BK</span> (is) equal to <span class="math">KT</span>, and <span class="math">FM</span> to <span class="math">PM</span>, thus as <span class="math">TK</span> (is) to <span class="math">KL</span>, so <span class="math">PM</span> (is) to <span class="math">MN</span>. And the sides about the equal angles <span class="math">TKL</span> and <span class="math">PMN</span>—for (they are both) right-angles—are proportional. Thus, triangle <span class="math">LKT</span> (is) similar to triangle <span class="math">NMP</span> [Prop. 6.6]. And since, on account of the similarity of triangles <span class="math">LKB</span> and <span class="math">NMF</span>, as <span class="math">LB</span> (is) to <span class="math">BK</span>, so <span class="math">NF</span> (is) to <span class="math">FM</span>, and, on account of the similarity of triangles <span class="math">BKT</span> and <span class="math">FMP</span>, as <span class="math">KB</span> (is) to <span class="math">BT</span>, so <span class="math">MF</span> (is) to <span class="math">FP</span> [Def. 6.1], thus, via equality, as <span class="math">LB</span> (is) to <span class="math">BT</span>, so <span class="math">NF</span> (is) to <span class="math">FP</span> [Prop. 5.22]. Again, since, on account of the similarity of triangles <span class="math">LTK</span> and <span class="math">NPM</span>, as <span class="math">LT</span> (is) to <span class="math">TK</span>, so <span class="math">NP</span> (is) to <span class="math">PM</span>, and, on account of the similarity of triangles <span class="math">TKB</span> and <span class="math">PMF</span>, as <span class="math">KT</span> (is) to <span class="math">TB</span>, so <span class="math">MP</span> (is) to <span class="math">PF</span>, thus, via equality, as <span class="math">LT</span> (is) to <span class="math">TB</span>, so <span class="math">NP</span> (is) to <span class="math">PF</span> [Prop. 5.22]. And it was shown that as <span class="math">TB</span> (is) to <span class="math">BL</span>, so <span class="math">PF</span> (is) to <span class="math">FN</span>. Thus, via equality, as <span class="math">TL</span> (is) to <span class="math">LB</span>, so <span class="math">PN</span> (is) to <span class="math">NF</span> [Prop. 5.22]. Thus, the sides of triangles <span class="math">LTB</span> and <span class="math">NPF</span> are proportional. Thus, triangles <span class="math">LTB</span> and <span class="math">NPF</span> are equiangular [Prop. 6.5]. And, hence, (they are) similar [Def. 6.1]. And, thus, the pyramid whose base is triangle <span class="math">BKT</span>, and apex the point <span class="math">L</span>, is similar to the pyramid whose base is triangle <span class="math">FMP</span>, and apex the point <span class="math">N</span>. For they are contained by equal numbers of similar planes [Def. 11.9]. And similar pyramids which also have triangular bases are in the cubed ratio of corresponding sides [Prop. 12.8]. Thus, pyramid <span class="math">BKTL</span> has to pyramid <span class="math">FMPN</span> the cubed ratio that <span class="math">BK</span> (has) to <span class="math">FM</span>. So, similarly, joining straight-lines from (points) <span class="math">A</span>, <span class="math">W</span>, <span class="math">D</span>, <span class="math">V</span>, <span class="math">C</span>, and <span class="math">U</span> to (center) <span class="math">K</span>, and from (points) <span class="math">E</span>, <span class="math">S</span>, <span class="math">H</span>, <span class="math">R</span>, <span class="math">G</span>, and <span class="math">Q</span> to (center) <span class="math">M</span>, and setting up pyramids having the same apexes as the cones on each of the triangles (so formed), we can also show that each of the pyramids (on base <span class="math">ABCD</span> taken) in order will have to each of the pyramids (on base <span class="math">EFGH</span> taken) in order the cubed ratio that the corresponding side <span class="math">BK</span> (has) to the corresponding side <span class="math">FM</span>—that is to say, that <span class="math">BD</span> (has) to <span class="math">FH</span>. And (for two sets of proportional magnitudes) as one of the leading (magnitudes is) to one of the following, so (the sum of) all of the leading (magnitudes is) to (the sum of) all of the following (magnitudes) [Prop. 5.12]. And, thus, as pyramid <span class="math">BKTL</span> (is) to pyramid <span class="math">FMPN</span>, so the whole pyramid whose base is polygon <span class="math">ATBUCVDW</span>, and apex the point <span class="math">L</span>, (is) to the whole pyramid whose base is polygon <span class="math">EPFQGRHS</span>, and apex the point <span class="math">N</span>. And, hence, the pyramid whose base is polygon <span class="math">ATBUCVDW</span>, and apex the point <span class="math">L</span>, has to the pyramid whose base is polygon <span class="math">EPFQGRHS</span>, and apex the point <span class="math">N</span>, the cubed ratio that <span class="math">BD</span> (has) to <span class="math">FH</span>. And it was also assumed that the cone whose base is circle <span class="math">ABCD</span>, and apex the point <span class="math">L</span>, has to solid <span class="math">O</span> the cubed ratio that <span class="math">BD</span> (has) to <span class="math">FH</span>. Thus, as the cone whose base is circle <span class="math">ABCD</span>, and apex the point <span class="math">L</span>, is to solid <span class="math">O</span>, so the pyramid whose base (is) [polygon] <span class="math">ATBUCVDW</span>, and apex the point <span class="math">L</span>, (is) to the pyramid whose base is polygon <span class="math">EPFQGRHS</span>, and apex the point <span class="math">N</span>. Thus, alternately, as the cone whose base (is) circle <span class="math">ABCD</span>, and apex the point <span class="math">L</span>, (is) to the pyramid within it whose base (is) the polygon <span class="math">ATBUCVDW</span>, and apex the point <span class="math">L</span>, so the [solid] <span class="math">O</span> (is) to the pyramid whose base is polygon <span class="math">EPFQGRHS</span>, and apex the point <span class="math">N</span> [Prop. 5.16]. And the aforementioned cone (is) greater than the pyramid within it. For it encompasses it. Thus, solid <span class="math">O</span> (is) also greater than the pyramid whose base is polygon <span class="math">EPFQGRHS</span>, and apex the point <span class="math">N</span>. But, (it is) also less. The very thing is impossible. Thus, the cone whose base (is) circle <span class="math">ABCD</span>, and apex the [point] <span class="math">L</span>, does not have to some solid less than the cone whose base (is) circle <span class="math">EFGH</span>, and apex the point <span class="math">N</span>, the cubed ratio that <span class="math">BD</span> (has) to <span class="math">EH</span>. So, similarly, we can show that neither does cone <span class="math">EFGHN</span> have to some solid less than cone <span class="math">ABCDL</span> the cubed ratio that <span class="math">FH</span> (has) to <span class="math">BD</span>.</p>
+<p>So, I say that neither does cone <span class="math">ABCDL</span> have to some solid greater than cone <span class="math">EFGHN</span> the cubed ratio that <span class="math">BD</span> (has) to <span class="math">FH</span>.</p>
+<p>For, if possible, let it have (such a ratio) to a greater (solid), <span class="math">O</span>. Thus, inversely, solid <span class="math">O</span> has to cone <span class="math">ABCDL</span> the cubed ratio that <span class="math">FH</span> (has) to <span class="math">BD</span> [Prop. 5.7~corr.]. And as solid <span class="math">O</span> (is) to cone <span class="math">ABCDL</span>, so cone <span class="math">EFGHN</span> (is) to some solid less than cone <span class="math">ABCDL</span> [12.2 lem.]. Thus, cone <span class="math">EFGHN</span> also has to some solid less than cone <span class="math">ABCDL</span> the cubed ratio that <span class="math">FH</span> (has) to <span class="math">BD</span>. The very thing was shown (to be) impossible. Thus, cone <span class="math">ABCDL</span> does not have to some solid greater than cone <span class="math">EFGHN</span> the cubed ratio than <span class="math">BD</span> (has) to <span class="math">FH</span>. And it was shown that neither (does it have such a ratio) to a lesser (solid). Thus, cone <span class="math">ABCDL</span> has to cone <span class="math">EFGHN</span> the cubed ratio that <span class="math">BD</span> (has) to <span class="math">FG</span>.</p>
+<p>And as the cone (is) to the cone, so the cylinder (is) to the cylinder. For a cylinder is three times a cone on the same base as the cone, and of the same height as it [Prop. 12.10]. Thus, the cylinder also has to the cylinder the cubed ratio that <span class="math">BD</span> (has) to <span class="math">FH</span>.</p>
+<p>Thus, similar cones and cylinders are in the cubed ratio of the diameters of their bases. (Which is) the very thing it was required to show.</p>
+      </div>
+      <div class="prose" data-lang-el="zh" hidden>
+<p>相似圆锥与相似圆柱彼此之比为其底面直径的三倍比。</p>
+<p>设有相似圆锥与相似圆柱，圆 <span class="math">ABCD</span>、<span class="math">EFGH</span> 为它们的底，<span class="math">BD</span>、<span class="math">FH</span> 为底的直径，<span class="math">KL</span>、<span class="math">MN</span> 分别为圆锥与圆柱的轴。我说，以圆 <span class="math">ABCD</span> 为底、以点 <span class="math">L</span> 为顶点的圆锥，比以圆 <span class="math">EFGH</span> 为底、以点 <span class="math">N</span> 为顶点的圆锥，如同 <span class="math">BD</span> 比 <span class="math">FH</span> 的三倍比。</p>
+<p>因为，若圆锥 <span class="math">ABCDL</span> 比圆锥 <span class="math">EFGHN</span> 不是 <span class="math">BD</span> 比 <span class="math">FH</span> 的三倍比，则圆锥 <span class="math">ABCDL</span> 比某个小于或大于圆锥 <span class="math">EFGHN</span> 的立体为此三倍比。首先，设它比一个较小的立体 <span class="math">O</span> 为此比。并设正方形 <span class="math">EFGH</span> 内接于圆 <span class="math">EFGH</span>；[IV. 6] 于是正方形 <span class="math">EFGH</span> 大于圆 <span class="math">EFGH</span> 的一半；[XII. 2] 并设在正方形 <span class="math">EFGH</span> 上立起与圆锥同顶点的棱锥。于是所立起的棱锥大于圆锥的一半；[XII. 10] 于是，设圆周 <span class="math">EF</span>、<span class="math">FG</span>、<span class="math">GH</span>、<span class="math">HE</span> 分别在点 <span class="math">P</span>、<span class="math">Q</span>、<span class="math">R</span>、<span class="math">S</span> 处被二等分， 并连接 <span class="math">EP</span>、<span class="math">PF</span>、<span class="math">FQ</span>、<span class="math">QG</span>、<span class="math">GR</span>、<span class="math">RH</span>、<span class="math">HS</span>、<span class="math">SE</span>。 于是，三角形 <span class="math">EPF</span>、<span class="math">FQG</span>、<span class="math">GRH</span>、<span class="math">HSE</span> 中的每一个都大于圆 <span class="math">EFGH</span> 中围绕着它的那个弓形的一半；[XII. 2] 并设在三角形 <span class="math">EPF</span>、<span class="math">FQG</span>、<span class="math">GRH</span>、<span class="math">HSE</span> 的每一个上立起与圆锥同顶点的棱锥。于是所立起的每个棱锥也大于圆锥中围绕着它的那个弓形部分的一半。[XII. 10] 于是，若把余下的圆周不断二等分，连接直线，并在每个三角形上立起与圆锥同顶点的棱锥，如此不断进行，则最后必留下圆锥的若干弓形部分，其（和）小于圆锥 <span class="math">EFGHN</span> 超出立体 <span class="math">O</span> 的部分。[X. 1] 设已经留下，且它们就是在 <span class="math">EP</span>、<span class="math">PF</span>、<span class="math">FQ</span>、<span class="math">QG</span>、<span class="math">GR</span>、<span class="math">RH</span>、<span class="math">HS</span>、<span class="math">SE</span> 上的（弓形部分）。于是余下的、以多边形 <span class="math">EPFQGRHS</span> 为底、以点 <span class="math">N</span> 为顶点的棱锥大于立体 <span class="math">O</span>。又设与多边形 <span class="math">EPFQGRHS</span> 相似且位置相似的多边形 <span class="math">ATBUCVDW</span> 内接于圆 <span class="math">ABCD</span>；[VI. 18] 并设在多边形 <span class="math">ATBUCVDW</span> 上立起与圆锥同顶点的棱锥。设 <span class="math">LBT</span> 为围成以多边形 <span class="math">ATBUCVDW</span> 为底、以点 <span class="math">L</span> 为顶点的棱锥的三角形之一；又设 <span class="math">NFP</span> 为围成以多边形 <span class="math">EPFQGRHS</span> 为底、以点 <span class="math">N</span> 为顶点的棱锥的三角形之一。并连接 <span class="math">KT</span>、<span class="math">MP</span>。由于圆锥 <span class="math">ABCDL</span> 与圆锥 <span class="math">EFGHN</span> 相似， 所以 <span class="math">BD</span> 比 <span class="math">FH</span> 如同轴 <span class="math">KL</span> 比轴 <span class="math">MN</span>；[XI. 定义 24] 而 <span class="math">BD</span> 比 <span class="math">FH</span> 如同 <span class="math">BK</span> 比 <span class="math">FM</span>。 于是，<span class="math">BK</span> 比 <span class="math">FM</span> 如同 <span class="math">KL</span> 比 <span class="math">MN</span>。更比地（alternando），<span class="math">BK</span> 比 <span class="math">KL</span> 如同 <span class="math">FM</span> 比 <span class="math">MN</span>；[V. 16] 且夹等角 <span class="math">BKL</span>、<span class="math">FMN</span> 的边成比例。于是三角形 <span class="math">BKL</span> 与三角形 <span class="math">FMN</span> 相似。[VI. 6] 再者，由于 <span class="math">BK</span> 比 <span class="math">KT</span> 如同 <span class="math">FM</span> 比 <span class="math">MP</span>，且它们夹着等角 <span class="math">BKT</span>、<span class="math">FMP</span>——因为角 <span class="math">BKT</span> 是圆心 <span class="math">K</span> 处四直角的无论怎样的一部分，角 <span class="math">FMP</span> 也是圆心 <span class="math">M</span> 处四直角的同样的一部分—— 所以，由于夹等角的边成比例，三角形 <span class="math">BKT</span> 与三角形 <span class="math">FMP</span> 相似。[VI. 6] 再者，由于已证 <span class="math">BK</span> 比 <span class="math">KL</span> 如同 <span class="math">FM</span> 比 <span class="math">MN</span>，而 <span class="math">BK</span> 等于 <span class="math">KT</span>，<span class="math">FM</span> 等于 <span class="math">PM</span>， 所以 <span class="math">TK</span> 比 <span class="math">KL</span> 如同 <span class="math">PM</span> 比 <span class="math">MN</span>。且夹等角 <span class="math">TKL</span>、<span class="math">PMN</span>——因为它们都是直角——的边成比例。于是三角形 <span class="math">LKT</span> 与三角形 <span class="math">NMP</span> 相似。[VI. 6] 又由于，凭借三角形 <span class="math">LKB</span> 与 <span class="math">NMF</span> 的相似，<span class="math">LB</span> 比 <span class="math">BK</span> 如同 <span class="math">NF</span> 比 <span class="math">FM</span>，而凭借三角形 <span class="math">BKT</span> 与 <span class="math">FMP</span> 的相似，<span class="math">KB</span> 比 <span class="math">BT</span> 如同 <span class="math">MF</span> 比 <span class="math">FP</span>，[VI. 定义 1] 所以，取首末比，<span class="math">LB</span> 比 <span class="math">BT</span> 如同 <span class="math">NF</span> 比 <span class="math">FP</span>。[V. 22] 再者，由于，凭借三角形 <span class="math">LTK</span> 与 <span class="math">NPM</span> 的相似，<span class="math">LT</span> 比 <span class="math">TK</span> 如同 <span class="math">NP</span> 比 <span class="math">PM</span>，而凭借三角形 <span class="math">TKB</span> 与 <span class="math">PMF</span> 的相似，<span class="math">KT</span> 比 <span class="math">TB</span> 如同 <span class="math">MP</span> 比 <span class="math">PF</span>， 所以，取首末比，<span class="math">LT</span> 比 <span class="math">TB</span> 如同 <span class="math">NP</span> 比 <span class="math">PF</span>。[V. 22] 且已证 <span class="math">TB</span> 比 <span class="math">BL</span> 如同 <span class="math">PF</span> 比 <span class="math">FN</span>。 所以，取首末比，<span class="math">TL</span> 比 <span class="math">LB</span> 如同 <span class="math">PN</span> 比 <span class="math">NF</span>。[V. 22] 于是三角形 <span class="math">LTB</span> 与 <span class="math">NPF</span> 的各边成比例。于是三角形 <span class="math">LTB</span> 与 <span class="math">NPF</span> 等角，[VI. 5] 因此也相似。[VI. 定义 1] 于是，以三角形 <span class="math">BKT</span> 为底、以点 <span class="math">L</span> 为顶点的棱锥，与以三角形 <span class="math">FMP</span> 为底、以点 <span class="math">N</span> 为顶点的棱锥相似。因为它们由同样多个数的相似平面围成。[XI. 定义 9] 而底为三角形的相似棱锥之比等于对应边的三倍比；[XII. 8] 所以棱锥 <span class="math">BKTL</span> 比棱锥 <span class="math">FMPN</span> 为 <span class="math">BK</span> 比 <span class="math">FM</span> 的三倍比。于是，同样地，从点 <span class="math">A</span>、<span class="math">W</span>、<span class="math">D</span>、<span class="math">V</span>、<span class="math">C</span>、<span class="math">U</span> 向（圆心）<span class="math">K</span> 连接直线，从点 <span class="math">E</span>、<span class="math">S</span>、<span class="math">H</span>、<span class="math">R</span>、<span class="math">G</span>、<span class="math">Q</span> 向（圆心）<span class="math">M</span> 连接直线，并在如此形成的每个三角形上立起与圆锥同顶点的棱锥，同样可以证明，（底 <span class="math">ABCD</span> 上）依次的每个棱锥比（底 <span class="math">EFGH</span> 上）依次的每个棱锥，等于对应边 <span class="math">BK</span> 比对应边 <span class="math">FM</span> 的三倍比——也就是 <span class="math">BD</span> 比 <span class="math">FH</span> 的三倍比。而（对两组成比例的量）前项之一比后项之一，如同（全体）前项之和比（全体）后项之和；[V. 12] 于是，棱锥 <span class="math">BKTL</span> 比棱锥 <span class="math">FMPN</span>，如同以多边形 <span class="math">ATBUCVDW</span> 为底、以点 <span class="math">L</span> 为顶点的整个棱锥，比以多边形 <span class="math">EPFQGRHS</span> 为底、以点 <span class="math">N</span> 为顶点的整个棱锥。因此，以多边形 <span class="math">ATBUCVDW</span> 为底、以点 <span class="math">L</span> 为顶点的棱锥，比以多边形 <span class="math">EPFQGRHS</span> 为底、以点 <span class="math">N</span> 为顶点的棱锥，为 <span class="math">BD</span> 比 <span class="math">FH</span> 的三倍比。而又曾假设以圆 <span class="math">ABCD</span> 为底、以点 <span class="math">L</span> 为顶点的圆锥比立体 <span class="math">O</span> 为 <span class="math">BD</span> 比 <span class="math">FH</span> 的三倍比。 于是，以圆 <span class="math">ABCD</span> 为底、以点 <span class="math">L</span> 为顶点的圆锥比立体 <span class="math">O</span>，如同以多边形 <span class="math">ATBUCVDW</span> 为底、以点 <span class="math">L</span> 为顶点的棱锥比以多边形 <span class="math">EPFQGRHS</span> 为底、以点 <span class="math">N</span> 为顶点的棱锥。于是，更比地，以圆 <span class="math">ABCD</span> 为底、以点 <span class="math">L</span> 为顶点的圆锥比它内部以多边形 <span class="math">ATBUCVDW</span> 为底、以点 <span class="math">L</span> 为顶点的棱锥，如同立体 <span class="math">O</span> 比以多边形 <span class="math">EPFQGRHS</span> 为底、以点 <span class="math">N</span> 为顶点的棱锥。[V. 16] 而上述圆锥大于它内部的棱锥，因为它包含着它。于是立体 <span class="math">O</span> 也大于以多边形 <span class="math">EPFQGRHS</span> 为底、以点 <span class="math">N</span> 为顶点的棱锥。但它又小于它。这是不可能的。于是，以圆 <span class="math">ABCD</span> 为底、以点 <span class="math">L</span> 为顶点的圆锥，比某个小于以圆 <span class="math">EFGH</span> 为底、以点 <span class="math">N</span> 为顶点的圆锥的立体，不为 <span class="math">BD</span> 比 <span class="math">FH</span> 的三倍比。同样地， 可以证明，圆锥 <span class="math">EFGHN</span> 比某个小于圆锥 <span class="math">ABCDL</span> 的立体也不为 <span class="math">FH</span> 比 <span class="math">BD</span> 的三倍比。</p>
+<p>于是我说，圆锥 <span class="math">ABCDL</span> 比某个大于圆锥 <span class="math">EFGHN</span> 的立体也不为 <span class="math">BD</span> 比 <span class="math">FH</span> 的三倍比。</p>
+<p>因为如果可能，设它比一个较大的立体 <span class="math">O</span> 为此比。于是，反比地，立体 <span class="math">O</span> 比圆锥 <span class="math">ABCDL</span> 为 <span class="math">FH</span> 比 <span class="math">BD</span> 的三倍比；[V. 7, 推论] 而立体 <span class="math">O</span> 比圆锥 <span class="math">ABCDL</span>，如同圆锥 <span class="math">EFGHN</span> 比某个小于圆锥 <span class="math">ABCDL</span> 的立体。[XII. 2, 引理] 于是圆锥 <span class="math">EFGHN</span> 比某个小于圆锥 <span class="math">ABCDL</span> 的立体也为 <span class="math">FH</span> 比 <span class="math">BD</span> 的三倍比。这已证为不可能。于是圆锥 <span class="math">ABCDL</span> 比某个大于圆锥 <span class="math">EFGHN</span> 的立体不为 <span class="math">BD</span> 比 <span class="math">FH</span> 的三倍比。且已证比某个较小的（立体）也不为此比。于是圆锥 <span class="math">ABCDL</span> 比圆锥 <span class="math">EFGHN</span> 为 <span class="math">BD</span> 比 <span class="math">FH</span> 的三倍比。</p>
+<p>而圆锥比圆锥如同圆柱比圆柱。因为与圆锥同底同高的圆柱是圆锥的三倍。[XII. 10] 于是圆柱比圆柱也为 <span class="math">BD</span> 比 <span class="math">FH</span> 的三倍比。</p>
+<p>于是，相似圆锥与相似圆柱之比为其底面直径的三倍比。（这就是）所求证（的）。</p>
+<p class="translation-credit">中文译文为 AI 辅助翻译（依据 Heath/Fitzpatrick 英文文本），术语遵循全站统一术语表（i18n/glossary.md）。如有疑义请以英文原文为准。</p>
+      </div>
+    </section>
+
+    <div class="link-grid">
+      <section class="link-card" aria-labelledby="uses-heading">
+        <h2 id="uses-heading"><span data-lang-el="en">Uses / depends on</span><span data-lang-el="zh" hidden>使用 / 依赖于</span> (10)</h2>
+        <ul><li><a href="prop-IV-6.html">prop IV.6</a></li><li><a href="prop-V-6.html">prop V.6</a></li><li><a href="prop-V-12.html">prop V.12</a></li><li><a href="prop-V-16.html">prop V.16</a></li><li><a href="prop-V-22.html">prop V.22</a></li><li><a href="prop-VI-5.html">prop VI.5</a></li><li><a href="prop-VI-6.html">prop VI.6</a></li><li><a href="prop-X-1.html">prop X.1</a></li><li><a href="prop-XII-8.html">prop XII.8</a></li><li><a href="prop-XII-10.html">prop XII.10</a></li></ul>
+      </section>
+      <section class="link-card" aria-labelledby="usedby-heading">
+        <h2 id="usedby-heading"><span data-lang-el="en">Cited by</span><span data-lang-el="zh" hidden>被引用</span> (0)</h2>
+        <p class="empty-note"><span data-lang-el="en">None recorded in the extracted dependency graph.</span><span data-lang-el="zh" hidden>在已提取的依赖关系图中没有记录。</span></p>
+      </section>
+    </div>
+
+    <p class="caveat"><span data-lang-el="en">Static page generated from local hypatia shelf data; body source on this page: <strong>companion Fitzpatrick translation</strong>. Known Heath-source imperfections are otherwise preserved, including the Book III numbering anomaly and the fact that X.60 is a lemma in the source entry.</span><span data-lang-el="zh" hidden>本静态页面由本地 hypatia 知识架数据生成；本页正文来源：<strong>配套 Fitzpatrick 英译本</strong>。已知的 Heath 源数据瑕疵均按原样保留，包括卷三编号错位问题，以及 X.60 在源数据中实为一条引理。</span></p>
+    <nav class="bottom-nav" aria-label="Secondary">
+      <a href="index.html"><span data-lang-el="en">← Back to dependency graph home</span><span data-lang-el="zh" hidden>← 返回依赖关系图首页</span></a>
+    </nav>
+  </article>
+</main>
+<footer>
+  <span data-lang-el="en">Figure type on this page: extracted companion figure. All links are relative and the site is intended to work directly from <code>file://</code>.</span><span data-lang-el="zh" hidden>本页附图类型：提取的配套插图。所有链接均为相对链接，本站设计为直接通过 <code>file://</code> 使用。</span>
+</footer>
+<script>
+(function () {
+  var KEY = 'euclid-lang';
+  function current() {
+    try { return localStorage.getItem(KEY) || 'en'; } catch (e) { return 'en'; }
+  }
+  function apply(lang) {
+    document.documentElement.setAttribute('data-lang', lang);
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    document.querySelectorAll('[data-lang-el]').forEach(function (el) {
+      el.hidden = el.getAttribute('data-lang-el') !== lang;
+    });
+    document.querySelectorAll('.lang-toggle').forEach(function (btn) {
+      btn.textContent = lang === 'zh' ? 'EN' : '中文';
+      btn.setAttribute('aria-pressed', lang === 'zh' ? 'true' : 'false');
+      btn.setAttribute('title', lang === 'zh' ? 'Switch to English' : '切换到中文');
+    });
+  }
+  window.euclidSetLang = function (lang) {
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+    apply(lang);
+  };
+  document.addEventListener('click', function (ev) {
+    var btn = ev.target.closest && ev.target.closest('.lang-toggle');
+    if (!btn) return;
+    ev.preventDefault();
+    window.euclidSetLang(current() === 'zh' ? 'en' : 'zh');
+  });
+  apply(current());
+})();
+</script>
+</body>
+</html>

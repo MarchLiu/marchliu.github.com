@@ -1,0 +1,8 @@
+{
+ "slug": "prop-I-10",
+ "title_zh": "平分一条已知的有限直线。",
+ "body_zh_md": "平分一条已知的有限直线。\n\n设 $AB$ 为已知的有限直线。\n于是要求平分有限直线 $AB$。\n在其上作等边三角形 $ABC$，[I. 1]\n并用直线 $CD$ 平分角 $ACB$；[I. 9]\n我说，直线 $AB$ 已在点 $D$ 被平分。\n因为，由于 $AC$ 等于 $CB$，且 $CD$ 公用，\n两边 $AC$、$CD$ 分别等于两边 $BC$、$CD$；\n且角 $ACD$ 等于角 $BCD$；\n所以底边 $AD$ 等于底边 $BD$。[I. 4]\n\n所以，已知的有限直线 $AB$ 已在 $D$ 被平分。\n\n作毕",
+ "translator": "agent-round2-batch-B01",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

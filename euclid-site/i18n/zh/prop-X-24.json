@@ -1,0 +1,8 @@
+{
+ "slug": "prop-X-24",
+ "title_zh": "由长度可公度的中项线所夹的矩形是中项面。",
+ "body_zh_md": "由长度可公度的中项线所夹的矩形是中项面。\n\n因为，设矩形 AC 由长度可公度的中项线 AB、BC 所夹；我说，AC 是中项面。\n\n因为，在 AB 上作正方形 AD；所以 AD 是中项面。\n\n又，由于 AB 与 BC 长度可公度，而 AB 等于 BD，所以 DB 也与 BC 长度可公度；于是 DA 也与 AC 可公度。[VI. 1, X. 11]但 DA 是中项面；所以 AC 也是中项面。[X. 23 推论]\n\n证毕",
+ "translator": "agent-29-batch-B07",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

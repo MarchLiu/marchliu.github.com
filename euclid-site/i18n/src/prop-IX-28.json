@@ -1,0 +1,11 @@
+{
+ "id": "prop IX.28",
+ "slug": "prop-IX-28",
+ "book": "IX",
+ "num": 28,
+ "title": "If an odd number by multiplying an even number make some number, the product will be even.",
+ "body_md": "If an odd number by multiplying an even number make some number, the product will be even.\n\nFor let the odd number $A$ by multiplying the even number $B$ make $C$ ; \nI say that $C$ is even. \nFor, since $A$ by multiplying $B$ has made $C$ , \ntherefore $C$ is made up of as many numbers equal to $B$ as there are units in $A$ . [VII. Def. 15] \nAnd $B$ is even; \ntherefore $C$ is made up of even numbers. \nBut, if as many even numbers as we please be added together, the whole is even. [IX. 21] \nTherefore $C$ is even.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

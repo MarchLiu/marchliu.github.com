@@ -1,0 +1,11 @@
+{
+ "id": "prop VII.18",
+ "slug": "prop-VII-18",
+ "book": "VII",
+ "num": 18,
+ "title": "If two numbers by multiplying any number make certain numbers, the numbers so produced will have the same ratio as the multipliers.",
+ "body_md": "If two numbers by multiplying any number make certain numbers, the numbers so produced will have the same ratio as the multipliers.\n\nFor let two numbers $A$ , $B$ by multiplying any number $C$ make $D$ , $E$ ; \nI say that, as $A$ is to $B$ , so is $D$ to $E$ . \nFor, since $A$ by multiplying $C$ has made $D$ , \ntherefore also $C$ by multiplying $A$ has made $D$ . \nFor the same reason also \n$C$ by multiplying $B$ has made $E$ . \nTherefore the number $C$ by multiplying the two numbers $A$ , $B$ has made $D$ , $E$ . \nTherefore, as $A$ is to $B$ , so is $D$ to $E$ . \n[VII. 17] \nIt is here proved that $a:b = ac:bc$ . \nThe argument is as follows. \n[VII. 16] \nSimilarly \n[VII. 17] \nAnd \ntherefore \n$ac = ca$ . \n$bc = cb$ . \n$a:b = ca:cb$ ; \n$a:b = ac:bc$ .",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

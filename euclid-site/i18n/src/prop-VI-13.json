@@ -1,0 +1,11 @@
+{
+ "id": "prop VI.13",
+ "slug": "prop-VI-13",
+ "book": "VI",
+ "num": 13,
+ "title": "To find a mean proportional to two given straight lines.",
+ "body_md": "Euclid's Elements, Book VI, Proposition 13\n\n\n- \n\n\n\n\n\n\n\n\nProposition 13\n\nTo find a mean proportional to two given straight lines.\n\nLet *AB* and *BC* be the two given straight lines.\n\n\n\n\n\nIt is required to find a mean proportional to *AB* and *BC.*\n\nI.11\n\nPlace them in a straight line, and describe the semicircle *ADC* on *AC.* Draw *BD* from the point *B* at right angles to the straight line *AC,* and join *AD* and *DC.*\n\nIII.31\n\nSince the angle *ADC* is an angle in a semicircle, it is right.\n\nVI.8,Cor\n\nAnd, since, in the right-angled triangle *ADC, BD* has been drawn from the right angle perpendicular to the base, therefore *BD* is a mean proportional between the segments of the base, *AB* and *BC.*\n\n\nTherefore a mean proportional *BD* has been found to the two given straight lines *AB* and *BC.*\n\nQ.E.F.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

@@ -1,0 +1,11 @@
+{
+ "id": "prop VIII.14",
+ "slug": "prop-VIII-14",
+ "book": "VIII",
+ "num": 14,
+ "title": "If a square measure a square, the side will also measure the side; and, if the side measure the side, the square will also measure the square.",
+ "body_md": "If a square measure a square, the side will also measure the side; and, if the side measure the side, the square will also measure the square.\n\nLet $A, B$ be square numbers, let $C, D$ be their sides, and let $A$ measure $B$ ; \nI say that $C$ also measures $D$ . \nFor let $C$ by multiplying $D$ make $E$ ; therefore $A, E, B$ are continuously proportional in the ratio of $C$ to $D$ . [VIII. 11] \nAnd, since $A, E, B$ are continuously proportional, and $A$ measures $B$ , therefore $A$ also measures $E$ .\n\nAnd, as $A$ is to $E$ , so is $C$ to $D$ ; therefore also $C$ measures $D$ . \n[VII. Def. 20] \nAgain, let $C$ measure $D$ ; I say that $A$ also measures $B$ . \nFor, with the same construction, we can in a similar manner prove that $A$ , $E$ , $B$ are continuously proportional in the ratio of $C$ to $D$ . \nAnd since, as $C$ is to $D$ , so is $A$ to $E$ , and $C$ measures $D$ , \ntherefore $A$ also measures $E$ . \n[VII. Def. 20] \nAnd $A$ , $E$ , $B$ are continuously proportional; therefore $A$ also measures $B$ . \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

@@ -1,0 +1,9 @@
+{
+ "slug": "prop-IX-26",
+ "title_zh": "若从奇数中减去奇数，则其余数是偶数。",
+ "body_zh_md": "若从奇数中减去奇数，则其余数是偶数。\n\n因为，设从奇数 $AB$ 中减去奇数 $BC$；\n我说，余数 $CA$ 是偶数。\n因为，由于 $AB$ 是奇数，设从中减去单位 $BD$；\n所以余数 $AD$ 是偶数。[VII. 定义 7]\n同理 $CD$ 也是偶数；\n因此余数 $CA$ 也是偶数。[IX. 24]\n\n证毕",
+ "translator": "agent-round-2-batch-B06",
+ "source": "heath-shelf",
+ "glossary_version": 2,
+ "notes": "原文末尾三条引用集中句末，译文按论证步骤分别归位。"
+}

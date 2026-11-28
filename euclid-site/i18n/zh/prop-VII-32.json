@@ -1,0 +1,8 @@
+{
+ "slug": "prop-VII-32",
+ "title_zh": "任何数或者是素数，或者被某素数量尽。",
+ "body_zh_md": "任何数或者是素数，或者被某素数量尽。\n\n设 $A$ 为一个数；\n我说，$A$ 或者是素数，或者被某素数量尽。\n现在，如果 $A$ 是素数，所求作的已经完成了。\n但如果它是合数，就会有某素数量尽它。[VII. 31]\n所以任何数或者是素数，或者被某素数量尽。\n\n证毕",
+ "translator": "agent-round-1-batch-B05",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

@@ -1,0 +1,11 @@
+{
+ "id": "prop III.34",
+ "slug": "prop-III-34",
+ "book": "III",
+ "num": 34,
+ "title": "From a given circle to cut off a segment admitting an angle equal to a given rectilinear angle.",
+ "body_md": "From a given circle to cut off a segment admitting an angle equal to a given rectilinear angle.\n\nLet $ABC$ be the given circle, and the angle at $D$ the given rectilinear angle; thus it is required to cut off from the circle $ABC$ a segment admitting an angle equal to the given rectilinear angle, the angle at $D$ . \nLet $EF$ be drawn touching $ABC$ at the point $B$ , and on the straight line $FB$ , and at the point $B$ on it, let the angle $FBC$ be constructed equal to the angle at $D$ . [I. 23] \nThen, since a straight line $EF$ touches the circle $ABC$ ,\n\nand $BC$ has been drawn across from the point of contact at $B$ , the angle $FBC$ is equal to the angle constructed in the alternate segment $BAC$. [III. 32] \nBut the angle $FBC$ is equal to the angle at $D$ ; \ntherefore the angle in the segment $BAC$ is equal to the angle at $D$ . \nTherefore from the given circle $ABC$ the segment $BAC$ has been cut off admitting an angle equal to the given rectilinear angle, the angle at $D$ .\n\nQ. E. F.",
+ "source": "heath-shelf",
+ "book3_numbering_note": true,
+ "x60_lemma": false
+}

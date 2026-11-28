@@ -1,0 +1,9 @@
+{
+ "slug": "prop-III-17",
+ "title_zh": "从已知一点作直线与已知圆相切。",
+ "body_zh_md": "从已知一点作直线与已知圆相切。\n\n设 $A$ 为已知的点，$BCD$ 为已知的圆；\n于是要求从点 $A$ 作一条直线与圆 $BCD$ 相切。\n因为取圆的圆心 $E$；[III. 1]\n连接 $AE$，\n以 $E$ 为圆心、$EA$ 为距离作圆 $AFG$；\n从 $D$ 作 $DF$ 垂直于 $EA$，\n连接 $EF$、$AB$；\n我说，已从点 $A$ 作出了与圆 $BCD$ 相切的直线 $AB$。\n因为，由于 $E$ 是圆 $BCD$、$AFG$ 的圆心，\n$EA$ 等于 $EF$，$ED$ 等于 $EB$；\n所以两边 $AE$、$EB$ 等于两边 $FE$、$ED$；\n而它们夹着公共角，即 $E$ 处的角；\n所以底边 $DF$ 等于底边 $AB$，\n三角形 $DEF$ 等于三角形 $BEA$，\n其余的角也等于其余的角；[I. 4]\n所以角 $EDF$ 等于角 $EBA$。\n但角 $EDF$ 是直角；\n所以角 $EBA$ 也是直角。\n现在 $EB$ 是半径；\n而从圆的直径端点所作的与它成直角的直线与圆相切；[III. 16，推论]\n所以 $AB$ 与圆 $BCD$ 相切。\n所以从已知点 $A$ 已作出了与圆 $BCD$ 相切的直线 $AB$。（这就是）所求作的。\n\n作毕",
+ "translator": "agent-round2-batch-B02",
+ "source": "heath-shelf",
+ "glossary_version": 2,
+ "notes": "英文源引注 [III. I] 为 [III. 1] 的 OCR 体式，已校正。"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "prop V.18",
+ "slug": "prop-V-18",
+ "book": "V",
+ "num": 18,
+ "title": "If magnitudes be proportional separando, they will also be proportional componendo.",
+ "body_md": "If magnitudes be proportional separando, they will also be proportional componendo.\n\nLet $A E$ , $E B$ , $C F$ , $F D$ be magnitudes proportional separando, so that, as $A E$ is \nto $E B$ , so is $C F$ to $F D$ ; I say that they will also be proportional componendo, that is, as $A B$ is to $B E$ , so is $C D$ to $F D$ . \nFor, if $C D$ be not to $D F$ as $A B$ to $B E$ , \nthen, as $A B$ is to $B E$ , so will $C D$ be either to some magnitude less than $D F$ or to a greater. \nFirst, let it be in that ratio to a less magnitude $D G$ . \nThen, since, as $A B$ is to $B E$ , so is $C D$ to $D G$ , \nthey are magnitudes proportional componendo; \nso that they will also be proportional separando. [v. 17] \nTherefore, as $A E$ is to $E B$ , so is $C G$ to $G D$ . \nBut also, by hypothesis, \nas $A E$ is to $E B$ , so is $C F$ to $F D$ . \nTherefore also, as $C G$ is to $G D$ , so is $C F$ to $F D$ . [v. 11] \nBut the first $C G$ is greater than the third $C F$ ; \ntherefore the second $G D$ is also greater than the fourth $F D$ . [v. 14] \nBut it is also less: which is impossible. \nTherefore, as $A B$ is to $B E$ , so is not $C D$ to a less magnitude than $F D$ .\n\nSimilarly we can prove that neither is it in that ratio to a greater; \nit is therefore in that ratio to FD itself. \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

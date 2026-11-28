@@ -1,0 +1,11 @@
+{
+ "id": "prop X.23",
+ "slug": "prop-X-23",
+ "book": "X",
+ "num": 23,
+ "title": "A straight line commensurable with a medial straight line is medial.",
+ "body_md": "A (straight-line) commensurable with\na medial (straight-line) is medial.\n\nLet $A$ be a medial (straight-line), and let $B$ be commensurable with $A$.\nI say that $B$ is also a medial (staight-line).\n\nLet the rational (straight-line) $CD$ be set out, and let the rectangular\narea $CE$, equal to the (square) on $A$, be applied to $CD$,\nproducing $ED$ as width. $ED$ is thus rational, and incommensurable\nin length with $CD$ [Prop.~10.22]. And\nlet the rectangular area $CF$, equal to the (square) on $B$, be\napplied to $CD$, producing $DF$ as width.\nTherefore, since $A$ is commensurable with $B$, the (square) on $A$\nis also commensurable with the (square) on $B$.  But, $EC$ is equal\nto the (square) on $A$, and $CF$ is equal to the (square) on $B$. Thus,\n$EC$ is commensurable with $CF$. And as $EC$ is to $CF$, so $ED$ (is)\nto $DF$ [Prop.~6.1]. Thus, $ED$ is commensurable\nin  length with $DF$ [Prop.~10.11]. And $ED$\nis rational, and incommensurable in length with $CD$.  $DF$ is thus\n also rational [Def.~10.3], and incommensurable in length with $DC$  [Prop.~10.13]. Thus,\n $CD$ and $DF$ are rational, and commensurable in square only.\n And the square-root of a (rectangle contained) by rational (straight-lines which are)\n commensurable in square only is medial [Prop.~10.21]. Thus, the square-root of the\n (rectangle contained) by $CD$ and $DF$ is medial.\n And the square on $B$ is equal to\n the (rectangle contained) by $CD$ and $DF$. Thus, $B$ is a medial (straight-line).\n\n~\n\nCorollary\n \n \n And (it is) clear, from this, that an (area) commensurable with a medial \n area is medial.",
+ "source": "fitzpatrick",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

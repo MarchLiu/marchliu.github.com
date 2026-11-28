@@ -1,0 +1,11 @@
+{
+ "id": "prop V.13",
+ "slug": "prop-V-13",
+ "book": "V",
+ "num": 13,
+ "title": "If a first magnitude have to a second the same ratio as a third to a fourth, and the third have to the fourth a greater ratio than a fifth has to a sixth, the first will also have to the second a greater ratio than the fifth to the sixth.",
+ "body_md": "If a first magnitude have to a second the same ratio as a third to a fourth, and the third have to the fourth a greater ratio than a fifth has to a sixth, the first will also have to the second a greater ratio than the fifth to the sixth.\n\nFor let a first magnitude $A$ have to a second $B$ the same ratio as a third $C$ has to a fourth $D$ , \nand let the third $C$ have to the fourth $D$ a greater ratio than a fifth $E$ has to a sixth $F$ ; \nI say that the first $A$ will also have to the second $B$ a greater ratio than the fifth $E$ to the sixth $F$ . \nFor, since there are some equimultiples of $C, E$ , and of $D, F$ other, chance, equimultiples, such that the multiple of $C$ is in excess of the multiple of $D$ ,\n\nwhile the multiple of $E$ is not in excess of the multiple of $F$ , [v. Def. 7] \nlet them be taken, \nand let $G$ , $H$ be equimultiples of $C$ , $E$ , \nand $K$ , $L$ other, chance, equimultiples of $D$ , $F$ , \nso that $G$ is in excess of $K$ , but $H$ is not in excess of $L$ ; \nand, whatever multiple $G$ is of $C$ , let $M$ be also that multiple of $A$ , \nand, whatever multiple $K$ is of $D$ , let $N$ be also that multiple of $B$ . \nNow, since, as $A$ is to $B$ , so is $C$ to $D$ , \nand of $A$ , $C$ equimultiples $M$ , $G$ have been taken, \nand of $B$ , $D$ other, chance, equimultiples $N$ , $K$ , \ntherefore, if $M$ is in excess of $N$ , $G$ is also in excess of $K$ , \nif equal, equal, \nand if less, less. \n[v. Def. 5] \nBut $G$ is in excess of $K$ ; \ntherefore $M$ is also in excess of $N$ . \nBut $H$ is not in excess of $L$ ; \nand $M$ , $H$ are equimultiples of $A$ , $E$ , \nand $N$ , $L$ other, chance, equimultiples of $B$ , $F$ ; \ntherefore $A$ has to $B$ a greater ratio than $E$ has to $F$ . \n[v. Def. 7] \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

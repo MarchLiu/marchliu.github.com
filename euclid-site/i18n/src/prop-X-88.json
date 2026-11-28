@@ -1,0 +1,11 @@
+{
+ "id": "prop X.88",
+ "slug": "prop-X-88",
+ "book": "X",
+ "num": 88,
+ "title": "Let a rational straight line $A$ be set out, and $B G$ commensurable in length with it; therefore $B G$ is also rational.",
+ "body_md": "Let a rational straight line $A$ be set out, and $B G$ commensurable in length with it; therefore $B G$ is also rational.\n\nLet two numbers $D F, F E$ be set out such that the whole $D E$ has not to either of the numbers $D F, E F$ the ratio which a square number has to a square number.\nLet it be contrived that, as $D E$ is to $E F$, so is the square on $B G$ to the square on $G C$;\n[x. 6, Por. $]$ therefore the square on $B G$ is commensurable with the square on $G C$.\ntherefore $G C$ is rational.\n\nNow, since $D E$ has not to $E F$ the ratio which a square number has to a square number, therefore neither has the square on $B G$ to the square on $G C$ the ratio which a square number has to a square number; therefore $B G$ is incommensurable in length with $G C$. [x. 9] And both are rational;\ntherefore $B G, G C$ are rational straight lines commensurable in square only;\ntherefore $B C$ is an apotome.\nSince then, as $D E$ is to $E F$, so is the square on $B G$ to the square on $G C$,\ntherefore also, convertendo, as $E D$ is to $D F$, so is the square on $G B$ to the square on $H$.\nBut $E D$ has not to $D F$ the ratio which a square number has to a square number;\ntherefore neither has the square on $G B$ to the square on $H$ the ratio which a square number has to a square number; therefore $B G$ is incommensurable in length with $H$.\nTherefore $B C$ is a fourth apotome. [x. Def. III.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

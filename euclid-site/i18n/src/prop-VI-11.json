@@ -1,0 +1,11 @@
+{
+ "id": "prop VI.11",
+ "slug": "prop-VI-11",
+ "book": "VI",
+ "num": 11,
+ "title": "To find a third proportional to two given straight lines.",
+ "body_md": "Euclid's Elements, Book VI, Proposition 11\n\n\n- \n\n\n\n\n\n\n\n\nProposition 11\n\nTo find a third proportional to two given straight lines.\n\nLet *AB* and *AC* be the two given straight lines, and let them be placed so as to contain any angle.\n\n\n\n\n\nIt is required to find a third proportional to *AB* and *AC.*\n\nI.3\n\nI.31\n\nProduce them to the points *D* and *E,* and make *BD* equal to *AC.* Join *BC,* and draw *DE* through *D* parallel to it.\n\nVI.2\n\nThen since *BC* is parallel to a side *DE* of the triangle *ADE,* therefore, proportionally, *AB* is to *BD* as *AC* is to *CE.*\n\nV.7\n\nBut *BD* equals *AC,* therefore *AB* is to *AC* as *AC* is to *CE.*\n\n\nTherefore a third proportional *CE* has been found to two given straight lines *AB* and *AC.*\n\nQ.E.F.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

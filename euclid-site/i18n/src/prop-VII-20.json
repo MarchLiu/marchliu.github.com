@@ -1,0 +1,11 @@
+{
+ "id": "prop VII.20",
+ "slug": "prop-VII-20",
+ "book": "VII",
+ "num": 20,
+ "title": "The least numbers of those which have the same ratio with them measure those which have the same ratio the same number of times, the greater the greater and the less the less.",
+ "body_md": "The least numbers of those which have the same ratio with them measure those which have the same ratio the same number of times, the greater the greater and the less the less.\n\nFor let CD, EF be the least numbers of those which have the same ratio with A, B; \nI say that CD measures A the same number of times that EF measures B. \nNow CD is not parts of A. \nFor, if possible, let it be so; \ntherefore EF is also the same parts of B that CD is of A. [VII. 13 and Def. 20] \nTherefore, as many parts of A as there are in CD, so many parts of B are there also in EF. \nLet CD be divided into the parts of A, namely CG, GD, and EF into the parts of B, namely EH, HF; \nthus the multitude of CG, GD will be equal to the multitude of EH, HF.\n\nNow, since the numbers $CG, GD$ are equal to one another, and the numbers $EH, HF$ are also equal to one another, while the multitude of $CG, GD$ is equal to the multitude of $EH, HF,$ \ntherefore, as $CG$ is to $EH$ , so is $GD$ to $HF$ . \nTherefore also, as one of the antecedents is to one of the consequents, so will all the antecedents be to all the consequents. [VII. 12] \nTherefore, as $CG$ is to $EH$ , so is $CD$ to $EF$ . \nTherefore $CG, EH$ are in the same ratio with $CD, EF$ , being less than they: \nwhich is impossible, for by hypothesis $CD, EF$ are the least numbers of those which have the same ratio with them. \nTherefore $CD$ is not parts of $\\mathcal{A}$ ; therefore it is a part of it. \n[VII. 4] \nAnd $EF$ is the same part of $B$ that $CD$ is of $\\mathcal{A}$ ; \ntherefore $CD$ measures $\\mathcal{A}$ the same number of times that $EF$ measures $B$ .\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

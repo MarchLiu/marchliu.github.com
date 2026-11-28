@@ -1,0 +1,11 @@
+{
+ "id": "prop VII.39",
+ "slug": "prop-VII-39",
+ "book": "VII",
+ "num": 39,
+ "title": "To find the number which is the least that will have given parts.",
+ "body_md": "To find the number which is the least that will have given parts.\n\nLet $A$ , $B$ , $C$ be the given parts; \nthus it is required to find the number which is the least that will have the parts $A$ , $B$ , $C$ . \nLet $D$ , $E$ , $F$ be numbers called by the same name as the parts $A$ , $B$ , $C$ , \nand let $G$ , the least number measured by $D$ , $E$ , $F$ , be taken. \n[VII. 36] \nTherefore $G$ has parts called by the same name as $D$ , $E$ , $F$ . \n[VII. 37] \nBut $A$ , $B$ , $C$ are parts called by the same name as $D$ , $E$ , $F$ ; therefore $G$ has the parts $A$ , $B$ , $C$ . \nI say next that it is also the least number that has.\n\nFor, if not, there will be some number less than $G$ which will have the parts $A, B, C$ . \nLet it be $\\bar{H}$ . \nSince $H$ has the parts $A, B, C$ , therefore $H$ will be measured by numbers called by the same name as the parts $A, B, C$ . [VII. 38] \nBut $D, E, F$ are numbers called by the same name as the parts $A, B, C$ ; \ntherefore $H$ is measured by $D, E, F$ . \nAnd it is less than $G$ : which is impossible. \nTherefore there will be no number less than $G$ that will have the parts $A, B, C$ .\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

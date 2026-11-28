@@ -1,0 +1,11 @@
+{
+ "id": "prop III.21",
+ "slug": "prop-III-21",
+ "book": "III",
+ "num": 21,
+ "title": "In a circle the angles in the same segment equal one another.",
+ "body_md": "Euclid's Elements, Book III, Proposition 21\n\n- \n\n\n\n\n\n\n\n\nProposition 21\n\nIn a circle the angles in the same segment equal one another.\n\nLet *ABCD* be a circle, and let the angles *BAD* and *BED* be angles in the same segment *BAED.*\n\n\n\n\n\nI say that the angles *BAD* and *BED* equal one another.\n\nIII.1\n\nTake the center *F* of the circle *ABCD,* and join *BF* and *FD.*\n\nIII.20\n\nNow, since the angle *BFD* is at the center, and the angle *BAD* at the circumference, and they have the same circumference *BCD* as base, therefore the angle *BFD* is double the angle *BAD.*\n\n\nFor the same reason the angle *BFD* is also double the angle *BED.* Therefore the angle *BAD* equals the angle *BED.*\n\n\nTherefore *in a circle the angles in the same segment equal one another.*\n\nQ.E.D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": true,
+ "x60_lemma": false
+}

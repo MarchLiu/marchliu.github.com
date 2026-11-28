@@ -1,0 +1,11 @@
+{
+ "id": "prop VII.16",
+ "slug": "prop-VII-16",
+ "book": "VII",
+ "num": 16,
+ "title": "If two numbers by multiplying one another make certain numbers, the numbers so produced will be equal to one another.",
+ "body_md": "If two numbers by multiplying one another make certain numbers, the numbers so produced will be equal to one another.\n\nLet $A$ , $B$ be two numbers, and let $A$ by multiplying $B$ make $C$ , and $B$ by multiplying $A$ make $D$ ; \n$A$ make $D$ ; \nI say that $C$ is equal to $D$ . \nFor, since $A$ by multiplying $B$ has made $C$ , \ntherefore $B$ measures $C$ according to the units in $A$ . \nBut the unit $E$ also measures the number $A$ according to the units in it; \ntherefore the unit $E$ measures $A$ the same number of times that $B$ measures $C$ . \nTherefore, alternately, the unit $E$ measures the number $B$ the same number of times that $A$ measures $C$ . [VII. 15] \nAgain, since $B$ by multiplying $A$ has made $D$ , therefore $A$ measures $D$ according to the units in $B$ . \nBut the unit $E$ also measures $B$ according to the units in it; \ntherefore the unit $E$ measures the number $B$ the same number of times that $A$ measures $D$ . \nBut the unit $E$ measured the number $B$ the same number of times that $A$ measures $C$ ; \ntherefore $A$ measures each of the numbers $C$ , $D$ the same number of times. \nTherefore $C$ is equal to $D$ .\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

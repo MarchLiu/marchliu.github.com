@@ -1,0 +1,9 @@
+{
+ "slug": "prop-VI-10",
+ "title_zh": "将一条已知未截的直线截得与一条已知已截的直线相似。",
+ "body_zh_md": "将一条已知未截的直线截得与一条已知已截的直线相似。\n\n设 $AB$ 为已知的未截直线，$AC$ 为在点 $D$、$E$ 处被截的直线；并设它们如此放置，\n使其夹任意角；连接 $CB$，并过 $D$、$E$ 作 $DF$、$EG$ 平行于 $BC$，又过 $D$ 作 $DHK$ 平行于 $AB$。[I. 31]\n因此图形 $FH$、$HB$ 中的每一个都是平行四边形；因此 $DH$ 等于 $FG$，$HK$ 等于 $GB$。[I. 34]\n现在，由于直线 $HE$ 平行于三角形 $DKC$ 的一边 $KC$，因此成比例地，$CE$ 比 $ED$ 如同 $KH$ 比 $HD$。[VI. 2]\n\n但 $KH$ 等于 $BG$，$HD$ 等于 $GF$；因此，$CE$ 比 $ED$ 如同 $BG$ 比 $GF$。\n再者，由于作 $FD$ 平行于三角形 $AGE$ 的一边 $GE$，因此成比例地，$ED$ 比 $DA$ 如同 $GF$ 比 $FA$。[VI. 2]\n但也已证 $CE$ 比 $ED$ 如同 $BG$ 比 $GF$；因此，$CE$ 比 $ED$ 如同 $BG$ 比 $GF$，且 $ED$ 比 $DA$ 如同 $GF$ 比 $FA$。\n因此已将已知未截直线 $AB$ 截得与已知已截直线 $AC$ 相似。\n\n作毕",
+ "translator": "agent-round1-batch-B04",
+ "source": "heath-pdf",
+ "glossary_version": 2,
+ "notes": "OCR 校正（source=heath-pdf）：① 源文 'D~C to contain any angle' 中 'D~C' 为扫描噪声碎片，按 Heath 通行本删去（原文为 'let them be so placed as to contain any angle'）；② 'each of the figures A F FH, H B is a parallelogram' 校正为 'each of the figures FH, HB is a parallelogram'（'A F' 为噪声）；③ 'DH is equal to FC' 校正为 'DH is equal to FG'（平行四边形 FH 中对边为 DH 与 FG，OCR 误 C 为 G）；④ 'GFto FA' 补空格为 'GF to FA'。校正仅限显然 OCR 错误，未改动数学内容。"
+}

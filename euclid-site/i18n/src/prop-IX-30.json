@@ -1,0 +1,11 @@
+{
+ "id": "prop IX.30",
+ "slug": "prop-IX-30",
+ "book": "IX",
+ "num": 30,
+ "title": "If an odd number measure an even number, it will also measure the half of it.",
+ "body_md": "If an odd number measure an even number, it will also measure the half of it.\n\nFor let the odd number $A$ measure the even number $B$ ; I say that it will also measure the half of it. \nFor, since $A$ measures $B$ , let it measure it according to $C$ ; I say that $C$ is not odd. \nFor, if possible, let it be so. \nThen, since $A$ measures $B$ according to $C$ , therefore $A$ by multiplying $C$ has made $B$ . \nTherefore $B$ is made up of odd numbers the multitude of which is odd. \nTherefore $B$ is odd: \nwhich is absurd, for by hypothesis it is even. \nTherefore $C$ is not odd; therefore $C$ is even. \nThus $A$ measures $B$ an even number of times. \nFor this reason then it also measures the half of it.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

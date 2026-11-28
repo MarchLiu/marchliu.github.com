@@ -1,0 +1,11 @@
+{
+ "id": "prop XIII.6",
+ "slug": "prop-XIII-6",
+ "book": "XIII",
+ "num": 6,
+ "title": "If a rational straight line be cut in extreme and mean ratio, each of the segments is the irrational straight line called apotome.",
+ "body_md": "If a rational straight line be cut in extreme and mean ratio, each of the segments is the irrational straight line called apotome. \nH. E. III.\n\nLet $AB$ be a rational straight line, let it be cut in extreme and mean ratio at $C$ , \nand let $AC$ be the greater segment; \nI say that each of the straight lines $AC$ , $CB$ is the irrational straight line called apotome. \nFor let $BA$ be produced, and let $AD$ be made half of $BA$ . \nSince then the straight line $AB$ has been cut in extreme and mean ratio, \nand to the greater segment $AC$ is added $AD$ which is half of $AB$ , \n[xiii. 1] \nfor $DA$ is rational, being half of $AB$ which is rational; \nAnd, since the square on $CD$ has not to the square on $DA$ the ratio which a square number has to a square number, therefore $CD$ is incommensurable in length with $DA$ ; [x. 9] therefore $CD$ , $DA$ are rational straight lines commensurable in square only; \ntherefore $AC$ is an apotome. \nAgain, since $AB$ has been cut in extreme and mean ratio, and $AC$ is the greater segment, \n\nAnd CA was also proved to be an apotome. Therefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

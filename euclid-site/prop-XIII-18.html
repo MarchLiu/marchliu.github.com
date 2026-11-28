@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>prop XIII.18 | Euclid’s Elements (Heath)</title>
+<style>
+  :root {
+    --paper: #fbfaf7; --ink: #182230; --muted: #5f6b7a; --line: #d8d0c0;
+    --accent: #76520f; --accent-soft: #f1e4c3; --link: #174ea6; --panel: #fffdf8;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--paper); color: var(--ink); }
+  body {
+    margin: 0; font-family: ui-serif, Georgia, "Times New Roman", serif;
+    line-height: 1.62; font-size: 17px;
+  }
+  a { color: var(--link); text-underline-offset: 0.16em; }
+  a:hover { color: #0b3d91; }
+  :where(a, button):focus-visible { outline: 3px solid #b7791f; outline-offset: 3px; }
+  .site-header {
+    position: sticky; top: 0; z-index: 5; background: rgba(251,250,247,.96);
+    border-bottom: 1px solid var(--line); backdrop-filter: blur(4px);
+  }
+  .nav-inner {
+    max-width: 1040px; margin: 0 auto; padding: .75rem 1rem;
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  }
+  .home-link { font-weight: 700; text-decoration: none; }
+  .home-link:hover { text-decoration: underline; }
+  .book-chip {
+    color: var(--muted); font-size: .88rem; white-space: nowrap;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main { max-width: 1040px; margin: 0 auto; padding: 2rem 1rem 3rem; }
+  article > header {
+    border-bottom: 2px solid var(--line); margin-bottom: 1.4rem; padding-bottom: 1rem;
+  }
+  .kicker {
+    margin: 0 0 .3rem; color: var(--accent); font-size: .86rem; letter-spacing: .08em;
+    text-transform: uppercase; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  h1 { margin: 0 0 .65rem; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.12; }
+  h2 { margin: 1.7rem 0 .65rem; font-size: 1.35rem; line-height: 1.25; }
+  .enunciation {
+    margin: 0; font-size: clamp(1.1rem, 2vw, 1.35rem); line-height: 1.48; color: #263446;
+  }
+  .figure-card {
+    margin: 1.5rem 0 1.8rem; border: 1px solid var(--line); border-radius: 12px;
+    overflow: hidden; background: #fff; box-shadow: 0 2px 12px rgba(40,32,15,.06);
+  }
+  .figure-canvas {
+    background: #f8f5ee; display: grid; place-items: center; padding: .8rem;
+  }
+  .figure-canvas img, .figure-canvas svg {
+    display: block; max-width: 100%; height: auto; object-fit: contain;
+  }
+  .figure-canvas img { max-height: 520px; }
+  figcaption {
+    padding: .7rem .95rem; color: var(--muted); font-size: .88rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    border-top: 1px solid var(--line);
+  }
+  .prose {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+    padding: clamp(1rem, 2.5vw, 1.6rem);
+  }
+  .prose p { margin: 0 0 1rem; }
+  .prose p:last-child { margin-bottom: 0; }
+  .math { font-family: Georgia, "Times New Roman", serif; font-style: italic; white-space: nowrap; }
+  .qed { text-align: right; font-weight: 700; letter-spacing: .08em; }
+  .missing { color: #8a3b12; }
+  .link-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem;
+  }
+  .link-card {
+    border: 1px solid var(--line); border-radius: 12px; background: var(--panel); padding: 1rem;
+  }
+  .link-card h2 { margin-top: 0; font-size: 1.12rem; }
+  .link-card ul { margin: 0; padding-left: 1.25rem; columns: 2; column-gap: 1.8rem; }
+  .link-card li { break-inside: avoid; margin: .18rem 0; }
+  .empty-note, .caveat, .source-note {
+    color: var(--muted); font-size: .92rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .source-note {
+    margin: 0 0 1rem; padding: .75rem .9rem; border: 1px solid #dfc98f;
+    border-radius: 8px; background: #fff8df;
+  }
+  .caveat {
+    margin-top: 1.5rem; padding: .85rem 1rem; background: #f6f1e5;
+    border-left: 4px solid var(--accent-soft); border-radius: 6px;
+  }
+  footer {
+    max-width: 1040px; margin: 0 auto; padding: 0 1rem 2rem; color: var(--muted);
+    font-size: .86rem; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .bottom-nav { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+  @media (max-width: 720px) {
+    .link-grid { grid-template-columns: 1fr; }
+    .link-card ul { columns: 1; }
+    main { padding-top: 1.25rem; }
+  }
+
+  .lang-toggle {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: .82rem; font-weight: 700; padding: .28rem .7rem; cursor: pointer;
+    border: 1.5px solid var(--accent); border-radius: 999px; background: #fffdf5;
+    color: var(--accent); white-space: nowrap; min-width: 3.2rem;
+  }
+  .lang-toggle:hover { background: var(--accent-soft); }
+  .nav-right { display: flex; align-items: center; gap: .8rem; }
+  .zh-fallback-sep { border: none; border-top: 1px dashed var(--line); margin: 1rem 0; }
+  .translation-credit {
+    color: var(--muted); font-size: .85rem; margin-top: 1.2rem !important;
+    border-top: 1px solid var(--line); padding-top: .6rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  [data-lang-el][hidden] { display: none !important; }
+  div.prose[data-lang-el] { margin-top: 0; }
+  div.prose[data-lang-el="zh"] { background: #fdfbf4; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav-inner" aria-label="Primary">
+    <a class="home-link" href="index.html"><span data-lang-el="en">← Back to dependency graph</span><span data-lang-el="zh" hidden>← 返回依赖关系图</span></a>
+    <span class="nav-right">
+      <span class="book-chip"><span data-lang-el="en">Book XIII · Proposition 18</span><span data-lang-el="zh" hidden>卷 XIII · 命题 18</span></span>
+      <button class="lang-toggle" type="button" aria-pressed="false">中文</button>
+    </span>
+  </nav>
+</header>
+<main>
+  <article>
+    <header>
+      <p class="kicker"><span data-lang-el="en">Euclid’s Elements · Heath edition data</span><span data-lang-el="zh" hidden>欧几里得《几何原本》· Heath 版本数据</span></p>
+      <h1>prop XIII.18</h1>
+      <p class="enunciation"><span data-lang-el="en">To set out the sides of the five figures and to compare them with one another.</span><span data-lang-el="zh" hidden>求作五种（正多面体）图形的边，并比较它们的大小。</span></p>
+    </header>
+
+    <figure class="figure-card">
+      <div class="figure-canvas"><img src="figures/Euclid.XIII.18.fig.png" alt="Companion geometric diagram for prop XIII.18" width="1588" height="1467"></div>
+      <figcaption><span data-lang-el="en">Companion diagram extracted from the local <code>euclid-fitzpatrick</code> archive and matched by book/number. It is not a scan of Heath’s printed figure, and lettering/edition details may differ.</span><span data-lang-el="zh" hidden>本配图提取自本地 <code>euclid-fitzpatrick</code> 档案，按卷号/命题号匹配。它并非 Heath 印刷版原图的扫描件，字母标注与版本细节可能有差异。</span></figcaption>
+    </figure>
+
+    <section aria-labelledby="full-text-heading">
+      <h2 id="full-text-heading"><span data-lang-el="en">Full text</span><span data-lang-el="zh" hidden>全文</span></h2>
+      
+      <div class="prose" data-lang-el="en">
+<p>To set out the sides of the five figures and to compare them with one another.</p>
+<p>Let <span class="math">AB</span>, the diameter of the given sphere, be set out, and let it be cut at <span class="math">C</span> so that <span class="math">AC</span> is equal to <span class="math">CB</span>, and at <span class="math">D</span> so that <span class="math">AD</span> is double of <span class="math">DB</span>; let the semicircle <span class="math">AEB</span> be described on <span class="math">AB</span>, from <span class="math">C</span>, <span class="math">D</span> let <span class="math">CE, DF</span> be drawn at right angles to <span class="math">AB</span>, and let <span class="math">AF, FB, EB</span> be joined. Then, since <span class="math">AD</span> is double of <span class="math">DB</span>, therefore <span class="math">AB</span> is triple of <span class="math">BD</span>. Convertendo, therefore, <span class="math">BA</span> is one and a half times <span class="math">AD</span>.</p>
+<p>But, as <span class="math">BA</span> is to <span class="math">AD</span>, so is the square on <span class="math">BA</span> to the square on <span class="math">AF</span>, [v. Def. 9, vi. 8] for the triangle <span class="math">AFB</span> is equiangular with the triangle <span class="math">AFD</span>; therefore the square on <span class="math">BA</span> is one and a half times the square on <span class="math">AF</span>. And <span class="math">AB</span> is the diameter of the sphere; therefore <span class="math">AF</span> is equal to the side of the pyramid. Again, since <span class="math">AD</span> is double of <span class="math">DB</span>, therefore <span class="math">AB</span> is triple of <span class="math">BD</span>. But, as <span class="math">AB</span> is to <span class="math">BD</span>, so is the square on <span class="math">AB</span> to the square on <span class="math">BF</span>; [vi. 8, v. Def. 9] And <span class="math">AB</span> is the diameter of the sphere; therefore <span class="math">BF</span> is the side of the cube. And, since <span class="math">AC</span> is equal to <span class="math">CB</span>, therefore <span class="math">AB</span> is double of <span class="math">BC</span>. But, as <span class="math">AB</span> is to <span class="math">BC</span>, so is the square on <span class="math">AB</span> to the square on <span class="math">BE</span>; And <span class="math">AB</span> is the diameter of the given sphere; therefore <span class="math">BE</span> is the side of the octahedron. Then, since <span class="math">GA</span> is double of <span class="math">AC</span>, for <span class="math">GA</span> is equal to <span class="math">AB</span>, and, as <span class="math">GA</span> is to <span class="math">AC</span>, so is <span class="math">HK</span> to <span class="math">KC</span>, therefore <span class="math">HK</span> is also double of <span class="math">KC</span>.</p>
+<p>But <span class="math">HC</span> is equal to <span class="math">CB</span>; therefore the square on <span class="math">BC</span> is five times the square on <span class="math">CK</span>. And, since <span class="math">AB</span> is double of <span class="math">CB</span>, and, in them, <span class="math">AD</span> is double of <span class="math">DB</span>, Therefore <span class="math">BC</span> is triple of <span class="math">CD</span>; Let <span class="math">CL</span> be made equal to <span class="math">CK</span>, from <span class="math">L</span> let <span class="math">LM</span> be drawn at right angles to <span class="math">AB</span>, and let <span class="math">MB</span> be joined. Now, since the square on <span class="math">BC</span> is five times the square on <span class="math">CK</span>, and <span class="math">AB</span> is double of <span class="math">BC</span>, and <span class="math">KL</span> double of <span class="math">CK</span>, And <span class="math">AB</span> is the diameter of the sphere; therefore <span class="math">KL</span> is the radius of the circle from which the icosahedron has been described; therefore <span class="math">KL</span> is a side of the hexagon in the said circle. [iv. 15, Por.] And, since the diameter of the sphere is made up of the side of the hexagon and two of the sides of the decagon inscribed in the same circle, [xiii. 16, Por.] and <span class="math">AB</span> is the diameter of the sphere, while <span class="math">KL</span> is a side of the hexagon, and <span class="math">AK</span> is equal to <span class="math">LB</span>, therefore each of the straight lines <span class="math">AK</span>, <span class="math">LB</span> is a side of the decagon inscribed in the circle from which the icosahedron has been described.</p>
+<p>And, since <span class="math">LB</span> belongs to a decagon, and <span class="math">ML</span> to a hexagon, for <span class="math">ML</span> is equal to <span class="math">KL</span>, since it is also equal to <span class="math">HK</span>, being the same distance from the centre, and each of the straight lines <span class="math">HK</span>, <span class="math">KL</span> is double of <span class="math">KC</span>, therefore <span class="math">MB</span> belongs to a pentagon. therefore <span class="math">MB</span> belongs to the icosahedron. Now, since <span class="math">FB</span> is a side of the cube, let it be cut in extreme and mean ratio at <span class="math">N</span>, and let <span class="math">NB</span> be the greater segment; therefore <span class="math">NB</span> is a side of the dodecahedron. And, since the square on the diameter of the sphere was proved to be one and a half times the square on the side <span class="math">AF</span> of the pyramid, double of the square on the side <span class="math">BE</span> of the octahedron and triple of the side <span class="math">FB</span> of the cube, therefore, of parts of which the square on the diameter of the sphere contains six, the square on the side of the pyramid contains four, the square on the side of the octahedron three, and the square on the side of the cube two. The said sides, therefore, of the three figures, I mean the pyramid, the octahedron and the cube, are to one another in rational ratios. for they are irrational, the one being minor [xiii. 16] and the other an apotome [xiii. 17]. That the side <span class="math">MB</span> of the icosahedron is greater than the side <span class="math">NB</span> of the dodecahedron we can prove thus. For, since the triangle <span class="math">FDB</span> is equiangular with the triangle <span class="math">FAB</span>, [vi. 8] proportionally, as <span class="math">DB</span> is to <span class="math">BF</span>, so is <span class="math">BF</span> to <span class="math">BA</span>. [vi. 4]</p>
+<p>And, since the three straight lines are proportional, as the first is to the third, so is the square on the first to the square on the second; [v. Def. 9, VI. 20, Por.] therefore, as <span class="math">DB</span> is to <span class="math">BA</span>, so is the square on <span class="math">DB</span> to the square on <span class="math">BF</span>; therefore, inversely, as <span class="math">AB</span> is to <span class="math">BD</span>, so is the square on <span class="math">FB</span> to the square on <span class="math">BD</span>. But <span class="math">AB</span> is triple of <span class="math">BD</span>; therefore the square on <span class="math">FB</span> is triple of the square on <span class="math">BD</span>. But the square on <span class="math">AD</span> is also quadruple of the square on <span class="math">DB</span>, for <span class="math">AD</span> is double of <span class="math">DB</span>; therefore the square on <span class="math">AD</span> is greater than the square on <span class="math">FB</span>; therefore <span class="math">AD</span> is greater than <span class="math">FB</span>; therefore <span class="math">AL</span> is by far greater than <span class="math">FB</span>. And, when <span class="math">AL</span> is cut in extreme and mean ratio, <span class="math">KL</span> is the greater segment, inasmuch as <span class="math">LK</span> belongs to a hexagon, and <span class="math">KA</span> to a decagon; [xiii. 9] and, when <span class="math">FB</span> is cut in extreme and mean ratio, <span class="math">NB</span> is the greater segment; therefore <span class="math">KL</span> is greater than <span class="math">NB</span>. But <span class="math">KL</span> is equal to <span class="math">LM</span>; therefore <span class="math">LM</span> is greater than <span class="math">NB</span>. Therefore <span class="math">MB</span>, which is a side of the icosahedron, is by far greater than <span class="math">NB</span> which is a side of the dodecahedron.</p>
+<p class="qed">Q. E. D.</p>
+      </div>
+      <div class="prose" data-lang-el="zh" hidden>
+<p>求作五种图形的边，并比较它们的大小。</p>
+<p>设已知球的直径 <span class="math">AB</span> 已给出， 在 <span class="math">C</span> 处截之使 <span class="math">AC</span> 等于 <span class="math">CB</span>，又在 <span class="math">D</span> 处截之使 <span class="math">AD</span> 为 <span class="math">DB</span> 的二倍； 在 <span class="math">AB</span> 上作半圆 <span class="math">AEB</span>， 从 <span class="math">C</span>、<span class="math">D</span> 作 <span class="math">CE, DF</span> 与 <span class="math">AB</span> 成直角， 并连接 <span class="math">AF, FB, EB</span>。 于是，由于 <span class="math">AD</span> 是 <span class="math">DB</span> 的二倍， 所以 <span class="math">AB</span> 是 <span class="math">BD</span> 的三倍。 换比（convertendo），所以 <span class="math">BA</span> 是 <span class="math">AD</span> 的一倍半。</p>
+<p>但 <span class="math">BA</span> 比 <span class="math">AD</span> 如同 <span class="math">BA</span> 上的正方形比 <span class="math">AF</span> 上的正方形，[V. 定义 9, VI. 8] 因为三角形 <span class="math">AFB</span> 与三角形 <span class="math">AFD</span> 等角； 所以 <span class="math">BA</span> 上的正方形是 <span class="math">AF</span> 上正方形的一倍半。 而 <span class="math">AB</span> 是球的直径；所以 <span class="math">AF</span> 等于（内接）棱锥（四面体）的边。 再者，由于 <span class="math">AD</span> 是 <span class="math">DB</span> 的二倍，所以 <span class="math">AB</span> 是 <span class="math">BD</span> 的三倍。 但 <span class="math">AB</span> 比 <span class="math">BD</span> 如同 <span class="math">AB</span> 上的正方形比 <span class="math">BF</span> 上的正方形；[VI. 8, V. 定义 9] 而 <span class="math">AB</span> 是球的直径；所以 <span class="math">BF</span> 是立方体的边。 又由于 <span class="math">AC</span> 等于 <span class="math">CB</span>，所以 <span class="math">AB</span> 是 <span class="math">BC</span> 的二倍。 但 <span class="math">AB</span> 比 <span class="math">BC</span> 如同 <span class="math">AB</span> 上的正方形比 <span class="math">BE</span> 上的正方形； 而 <span class="math">AB</span> 是已知球的直径；所以 <span class="math">BE</span> 是八面体的边。 其次，由于 <span class="math">GA</span> 是 <span class="math">AC</span> 的二倍——因为 <span class="math">GA</span> 等于 <span class="math">AB</span>——而 <span class="math">GA</span> 比 <span class="math">AC</span> 如同 <span class="math">HK</span> 比 <span class="math">KC</span>，所以 <span class="math">HK</span> 也是 <span class="math">KC</span> 的二倍。</p>
+<p>但 <span class="math">HC</span> 等于 <span class="math">CB</span>；所以 <span class="math">BC</span> 上的正方形是 <span class="math">CK</span> 上正方形的五倍。 又由于 <span class="math">AB</span> 是 <span class="math">CB</span> 的二倍， 且其中 <span class="math">AD</span> 是 <span class="math">DB</span> 的二倍， 所以 <span class="math">BC</span> 是 <span class="math">CD</span> 的三倍； 取 <span class="math">CL</span> 等于 <span class="math">CK</span>， 从 <span class="math">L</span> 作 <span class="math">LM</span> 与 <span class="math">AB</span> 成直角， 并连接 <span class="math">MB</span>。 现在，由于 <span class="math">BC</span> 上的正方形是 <span class="math">CK</span> 上正方形的五倍， 而 <span class="math">AB</span> 是 <span class="math">BC</span> 的二倍，<span class="math">KL</span> 是 <span class="math">CK</span> 的二倍， 而 <span class="math">AB</span> 是球的直径； 所以 <span class="math">KL</span> 是二十面体所由作成的那个圆的半径； 所以 <span class="math">KL</span> 是该圆中（内接）六边形的一边。[IV. 15, 推论] 并且，由于球的直径由同一圆中内接六边形的一边与内接十边形的两边合成，[XIII. 16, 推论] 而 <span class="math">AB</span> 是球的直径， <span class="math">KL</span> 是六边形的一边， 且 <span class="math">AK</span> 等于 <span class="math">LB</span>， 所以直线 <span class="math">AK</span>、<span class="math">LB</span> 中的每一条都是二十面体所由作成的那个圆中内接十边形的一边。</p>
+<p>又由于 <span class="math">LB</span> 属于十边形，<span class="math">ML</span> 属于六边形—— 因为 <span class="math">ML</span> 等于 <span class="math">KL</span>，它也等于 <span class="math">HK</span>，二者与圆心等距，且直线 <span class="math">HK</span>、<span class="math">KL</span> 中的每一条都是 <span class="math">KC</span> 的二倍—— 所以 <span class="math">MB</span> 属于五边形。 所以 <span class="math">MB</span> 是二十面体（的一边）。 现在，由于 <span class="math">FB</span> 是立方体的一边，在 <span class="math">N</span> 处按中外比截之，并设 <span class="math">NB</span> 为较大的一段； 所以 <span class="math">NB</span> 是十二面体的一边。 并且，由于已证球直径上的正方形是棱锥一边 <span class="math">AF</span> 上正方形的一倍半、是八面体一边 <span class="math">BE</span> 上正方形的二倍、是立方体一边 <span class="math">FB</span> 上正方形的三倍， 所以，在球直径上的正方形所包含的六个部分中，棱锥一边上的正方形包含四个部分，八面体一边上的正方形包含三个部分，立方体一边上的正方形包含两个部分。 所以上述三种图形——我指棱锥、八面体和立方体——的边彼此之比是有理比。</p>
+<p>因为二十面体与十二面体的边是无理的，其一是小线 [XIII. 16]，另一是余线 [XIII. 17]。 二十面体的边 <span class="math">MB</span> 大于十二面体的边 <span class="math">NB</span>，可证明如下。 因为，由于三角形 <span class="math">FDB</span> 与三角形 <span class="math">FAB</span> 等角，[VI. 8] 成比例地，<span class="math">DB</span> 比 <span class="math">BF</span> 如同 <span class="math">BF</span> 比 <span class="math">BA</span>。[VI. 4]</p>
+<p>又由于三条直线成比例，第一条比第三条如同第一条上的正方形比第二条上的正方形；[V. 定义 9, VI. 20, 推论] 所以，<span class="math">DB</span> 比 <span class="math">BA</span> 如同 <span class="math">DB</span> 上的正方形比 <span class="math">BF</span> 上的正方形； 所以，反比地，<span class="math">AB</span> 比 <span class="math">BD</span> 如同 <span class="math">FB</span> 上的正方形比 <span class="math">BD</span> 上的正方形。 但 <span class="math">AB</span> 是 <span class="math">BD</span> 的三倍；所以 <span class="math">FB</span> 上的正方形是 <span class="math">BD</span> 上正方形的三倍。 但 <span class="math">AD</span> 上的正方形也是 <span class="math">DB</span> 上正方形的四倍，因为 <span class="math">AD</span> 是 <span class="math">DB</span> 的二倍； 所以 <span class="math">AD</span> 上的正方形大于 <span class="math">FB</span> 上的正方形； 所以 <span class="math">AD</span> 大于 <span class="math">FB</span>； 所以 <span class="math">AL</span> 远大于 <span class="math">FB</span>。 并且，当 <span class="math">AL</span> 按中外比被截时，<span class="math">KL</span> 是较大的一段，因为 <span class="math">LK</span> 属于六边形，<span class="math">KA</span> 属于十边形；[XIII. 9] 而当 <span class="math">FB</span> 按中外比被截时，<span class="math">NB</span> 是较大的一段； 所以 <span class="math">KL</span> 大于 <span class="math">NB</span>。 但 <span class="math">KL</span> 等于 <span class="math">LM</span>；所以 <span class="math">LM</span> 大于 <span class="math">NB</span>。 所以作为二十面体一边的 <span class="math">MB</span> 远大于作为十二面体一边的 <span class="math">NB</span>。</p>
+<p class="qed">证毕</p>
+<p class="translation-credit">中文译文为 AI 辅助翻译（依据 Heath/Fitzpatrick 英文文本），术语遵循全站统一术语表（i18n/glossary.md）。如有疑义请以英文原文为准。</p>
+      </div>
+    </section>
+
+    <div class="link-grid">
+      <section class="link-card" aria-labelledby="uses-heading">
+        <h2 id="uses-heading"><span data-lang-el="en">Uses / depends on</span><span data-lang-el="zh" hidden>使用 / 依赖于</span> (10)</h2>
+        <ul><li><a href="prop-VI-4.html">prop VI.4</a></li><li><a href="prop-VI-8.html">prop VI.8</a></li><li><a href="prop-XI-21.html">prop XI.21</a></li><li><a href="prop-XIII-9.html">prop XIII.9</a></li><li><a href="prop-XIII-10.html">prop XIII.10</a></li><li><a href="prop-XIII-13.html">prop XIII.13</a></li><li><a href="prop-XIII-14.html">prop XIII.14</a></li><li><a href="prop-XIII-15.html">prop XIII.15</a></li><li><a href="prop-XIII-16.html">prop XIII.16</a></li><li><a href="prop-XIII-17.html">prop XIII.17</a></li></ul>
+      </section>
+      <section class="link-card" aria-labelledby="usedby-heading">
+        <h2 id="usedby-heading"><span data-lang-el="en">Cited by</span><span data-lang-el="zh" hidden>被引用</span> (0)</h2>
+        <p class="empty-note"><span data-lang-el="en">None recorded in the extracted dependency graph.</span><span data-lang-el="zh" hidden>在已提取的依赖关系图中没有记录。</span></p>
+      </section>
+    </div>
+
+    <p class="caveat"><span data-lang-el="en">Static page generated from local hypatia shelf data; body source on this page: <strong>Heath shelf text</strong>. Known Heath-source imperfections are otherwise preserved, including the Book III numbering anomaly and the fact that X.60 is a lemma in the source entry.</span><span data-lang-el="zh" hidden>本静态页面由本地 hypatia 知识架数据生成；本页正文来源：<strong>Heath 知识架文本</strong>。已知的 Heath 源数据瑕疵均按原样保留，包括卷三编号错位问题，以及 X.60 在源数据中实为一条引理。</span></p>
+    <nav class="bottom-nav" aria-label="Secondary">
+      <a href="index.html"><span data-lang-el="en">← Back to dependency graph home</span><span data-lang-el="zh" hidden>← 返回依赖关系图首页</span></a>
+    </nav>
+  </article>
+</main>
+<footer>
+  <span data-lang-el="en">Figure type on this page: extracted companion figure. All links are relative and the site is intended to work directly from <code>file://</code>.</span><span data-lang-el="zh" hidden>本页附图类型：提取的配套插图。所有链接均为相对链接，本站设计为直接通过 <code>file://</code> 使用。</span>
+</footer>
+<script>
+(function () {
+  var KEY = 'euclid-lang';
+  function current() {
+    try { return localStorage.getItem(KEY) || 'en'; } catch (e) { return 'en'; }
+  }
+  function apply(lang) {
+    document.documentElement.setAttribute('data-lang', lang);
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    document.querySelectorAll('[data-lang-el]').forEach(function (el) {
+      el.hidden = el.getAttribute('data-lang-el') !== lang;
+    });
+    document.querySelectorAll('.lang-toggle').forEach(function (btn) {
+      btn.textContent = lang === 'zh' ? 'EN' : '中文';
+      btn.setAttribute('aria-pressed', lang === 'zh' ? 'true' : 'false');
+      btn.setAttribute('title', lang === 'zh' ? 'Switch to English' : '切换到中文');
+    });
+  }
+  window.euclidSetLang = function (lang) {
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+    apply(lang);
+  };
+  document.addEventListener('click', function (ev) {
+    var btn = ev.target.closest && ev.target.closest('.lang-toggle');
+    if (!btn) return;
+    ev.preventDefault();
+    window.euclidSetLang(current() === 'zh' ? 'en' : 'zh');
+  });
+  apply(current());
+})();
+</script>
+</body>
+</html>

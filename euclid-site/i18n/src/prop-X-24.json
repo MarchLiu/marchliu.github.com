@@ -1,0 +1,11 @@
+{
+ "id": "prop X.24",
+ "slug": "prop-X-24",
+ "book": "X",
+ "num": 24,
+ "title": "The rectangle contained by medial straight lines commensurable in length is medial.",
+ "body_md": "The rectangle contained by medial straight lines commensurable in length is medial.\n\nFor let the rectangle $AC$ be contained by the medial straight lines $AB$, $BC$ which are commensurable in length; I say that $AC$ is medial.\n\nFor on $AB$ let the square $AD$ be described; therefore $AD$ is medial.\n\nAnd, since $AB$ is commensurable in length with $BC$, while $AB$ is equal to $BD$, therefore $DB$ is also commensurable in length with $BC$; so that $DA$ is also commensurable with $AC$. [vi. I, x. 11] But $DA$ is medial; therefore $AC$ is also medial. [x. 23, Por.]\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

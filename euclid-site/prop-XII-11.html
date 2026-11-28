@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>prop XII.11 | Euclid’s Elements (Heath)</title>
+<style>
+  :root {
+    --paper: #fbfaf7; --ink: #182230; --muted: #5f6b7a; --line: #d8d0c0;
+    --accent: #76520f; --accent-soft: #f1e4c3; --link: #174ea6; --panel: #fffdf8;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--paper); color: var(--ink); }
+  body {
+    margin: 0; font-family: ui-serif, Georgia, "Times New Roman", serif;
+    line-height: 1.62; font-size: 17px;
+  }
+  a { color: var(--link); text-underline-offset: 0.16em; }
+  a:hover { color: #0b3d91; }
+  :where(a, button):focus-visible { outline: 3px solid #b7791f; outline-offset: 3px; }
+  .site-header {
+    position: sticky; top: 0; z-index: 5; background: rgba(251,250,247,.96);
+    border-bottom: 1px solid var(--line); backdrop-filter: blur(4px);
+  }
+  .nav-inner {
+    max-width: 1040px; margin: 0 auto; padding: .75rem 1rem;
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  }
+  .home-link { font-weight: 700; text-decoration: none; }
+  .home-link:hover { text-decoration: underline; }
+  .book-chip {
+    color: var(--muted); font-size: .88rem; white-space: nowrap;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main { max-width: 1040px; margin: 0 auto; padding: 2rem 1rem 3rem; }
+  article > header {
+    border-bottom: 2px solid var(--line); margin-bottom: 1.4rem; padding-bottom: 1rem;
+  }
+  .kicker {
+    margin: 0 0 .3rem; color: var(--accent); font-size: .86rem; letter-spacing: .08em;
+    text-transform: uppercase; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  h1 { margin: 0 0 .65rem; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.12; }
+  h2 { margin: 1.7rem 0 .65rem; font-size: 1.35rem; line-height: 1.25; }
+  .enunciation {
+    margin: 0; font-size: clamp(1.1rem, 2vw, 1.35rem); line-height: 1.48; color: #263446;
+  }
+  .figure-card {
+    margin: 1.5rem 0 1.8rem; border: 1px solid var(--line); border-radius: 12px;
+    overflow: hidden; background: #fff; box-shadow: 0 2px 12px rgba(40,32,15,.06);
+  }
+  .figure-canvas {
+    background: #f8f5ee; display: grid; place-items: center; padding: .8rem;
+  }
+  .figure-canvas img, .figure-canvas svg {
+    display: block; max-width: 100%; height: auto; object-fit: contain;
+  }
+  .figure-canvas img { max-height: 520px; }
+  figcaption {
+    padding: .7rem .95rem; color: var(--muted); font-size: .88rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    border-top: 1px solid var(--line);
+  }
+  .prose {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+    padding: clamp(1rem, 2.5vw, 1.6rem);
+  }
+  .prose p { margin: 0 0 1rem; }
+  .prose p:last-child { margin-bottom: 0; }
+  .math { font-family: Georgia, "Times New Roman", serif; font-style: italic; white-space: nowrap; }
+  .qed { text-align: right; font-weight: 700; letter-spacing: .08em; }
+  .missing { color: #8a3b12; }
+  .link-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem;
+  }
+  .link-card {
+    border: 1px solid var(--line); border-radius: 12px; background: var(--panel); padding: 1rem;
+  }
+  .link-card h2 { margin-top: 0; font-size: 1.12rem; }
+  .link-card ul { margin: 0; padding-left: 1.25rem; columns: 2; column-gap: 1.8rem; }
+  .link-card li { break-inside: avoid; margin: .18rem 0; }
+  .empty-note, .caveat, .source-note {
+    color: var(--muted); font-size: .92rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .source-note {
+    margin: 0 0 1rem; padding: .75rem .9rem; border: 1px solid #dfc98f;
+    border-radius: 8px; background: #fff8df;
+  }
+  .caveat {
+    margin-top: 1.5rem; padding: .85rem 1rem; background: #f6f1e5;
+    border-left: 4px solid var(--accent-soft); border-radius: 6px;
+  }
+  footer {
+    max-width: 1040px; margin: 0 auto; padding: 0 1rem 2rem; color: var(--muted);
+    font-size: .86rem; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .bottom-nav { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+  @media (max-width: 720px) {
+    .link-grid { grid-template-columns: 1fr; }
+    .link-card ul { columns: 1; }
+    main { padding-top: 1.25rem; }
+  }
+
+  .lang-toggle {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: .82rem; font-weight: 700; padding: .28rem .7rem; cursor: pointer;
+    border: 1.5px solid var(--accent); border-radius: 999px; background: #fffdf5;
+    color: var(--accent); white-space: nowrap; min-width: 3.2rem;
+  }
+  .lang-toggle:hover { background: var(--accent-soft); }
+  .nav-right { display: flex; align-items: center; gap: .8rem; }
+  .zh-fallback-sep { border: none; border-top: 1px dashed var(--line); margin: 1rem 0; }
+  .translation-credit {
+    color: var(--muted); font-size: .85rem; margin-top: 1.2rem !important;
+    border-top: 1px solid var(--line); padding-top: .6rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  [data-lang-el][hidden] { display: none !important; }
+  div.prose[data-lang-el] { margin-top: 0; }
+  div.prose[data-lang-el="zh"] { background: #fdfbf4; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav-inner" aria-label="Primary">
+    <a class="home-link" href="index.html"><span data-lang-el="en">← Back to dependency graph</span><span data-lang-el="zh" hidden>← 返回依赖关系图</span></a>
+    <span class="nav-right">
+      <span class="book-chip"><span data-lang-el="en">Book XII · Proposition 11</span><span data-lang-el="zh" hidden>卷 XII · 命题 11</span></span>
+      <button class="lang-toggle" type="button" aria-pressed="false">中文</button>
+    </span>
+  </nav>
+</header>
+<main>
+  <article>
+    <header>
+      <p class="kicker"><span data-lang-el="en">Euclid’s Elements · Heath edition data</span><span data-lang-el="zh" hidden>欧几里得《几何原本》· Heath 版本数据</span></p>
+      <h1>prop XII.11</h1>
+      <p class="enunciation"><span data-lang-el="en">Cones and cylinders which are of the same height are to one another as their bases.</span><span data-lang-el="zh" hidden>同高的圆锥与圆柱彼此之比如同其底之比。</span></p>
+    </header>
+
+    <figure class="figure-card">
+      <div class="figure-canvas"><img src="figures/Euclid.XII.11.fig.png" alt="Companion geometric diagram for prop XII.11" width="3317" height="1279"></div>
+      <figcaption><span data-lang-el="en">Companion diagram extracted from the local <code>euclid-fitzpatrick</code> archive and matched by book/number. It is not a scan of Heath’s printed figure, and lettering/edition details may differ.</span><span data-lang-el="zh" hidden>本配图提取自本地 <code>euclid-fitzpatrick</code> 档案，按卷号/命题号匹配。它并非 Heath 印刷版原图的扫描件，字母标注与版本细节可能有差异。</span></figcaption>
+    </figure>
+
+    <section aria-labelledby="full-text-heading">
+      <h2 id="full-text-heading"><span data-lang-el="en">Full text</span><span data-lang-el="zh" hidden>全文</span></h2>
+      
+      <div class="prose" data-lang-el="en">
+<p>Cones and cylinders which are of the same height are to one another as their bases.</p>
+<p>Let there be cones and cylinders of the same height, let the circles <span class="math">ABCD</span>, <span class="math">EFGH</span> be their bases, <span class="math">KL</span>, <span class="math">MN</span> their axes and <span class="math">AC</span>, <span class="math">EG</span> the diameters of their bases; I say that, as the circle <span class="math">ABCD</span> is to the circle <span class="math">EFGH</span>, so is the cone <span class="math">AL</span> to the cone <span class="math">EN</span>. For, if not, then, as the circle <span class="math">ABCD</span> is to the circle <span class="math">EFGH</span>, so will the cone <span class="math">AL</span> be either to some solid less than the cone <span class="math">EN</span> or to a greater. Let the square <span class="math">EFGH</span> be inscribed in the circle <span class="math">EFGH</span>; therefore the square is greater than the half of the circle. Let there be set up from the square <span class="math">EFGH</span> a pyramid of equal height with the cone; inasmuch as, if we circumscribe a square about the circle, and set up from it a pyramid of equal height with the cone, the inscribed pyramid is half of the circumscribed pyramid, for they are to one another as their bases, [xii. 6] while the cone is less than the circumscribed pyramid.</p>
+<p>Let the circumferences <span class="math">EF, FG, GH, HE</span> be bisected at the points <span class="math">P, Q, R, S,</span> and let <span class="math">HP, PE, EQ, QF, FR, RG, GS, SH</span> be joined. Therefore each of the triangles <span class="math">HPE, EQF, FRG, GSH</span> is greater than the half of that segment of the circle which is about it. On each of the triangles <span class="math">HPE, EQF, FRG, GSH</span> let there be set up a pyramid of equal height with the cone; therefore, also, each of the pyramids so set up is greater than the half of that segment of the cone which is about it. Thus, bisecting the circumferences which are left, joining straight lines, setting up on each of the triangles pyramids of equal height with the cone, and doing this continually, we shall leave some segments of the cone which will be less than the solid <span class="math">X</span>. [x. 1] Let such be left, and let them be the segments on <span class="math">HPE, EQF, FRG, GSH</span>; Let there also be inscribed in the circle <span class="math">ABCD</span> the polygon <span class="math">DTAUBVCW</span> similar and similarly situated to the polygon <span class="math">HPEQFRGS</span>, and on it let a pyramid be set up of equal height with the cone <span class="math">AL</span>. Since then, as the square on <span class="math">AC</span> is to the square on <span class="math">EG</span>, so is the polygon <span class="math">DTAUBVCW</span> to the polygon <span class="math">HPEQFRGS</span>, [xii. 1] while, as the square on <span class="math">AC</span> is to the square on <span class="math">EG</span>, so is the circle <span class="math">ABCD</span> to the circle <span class="math">EFGH</span>, [xii. 2] therefore also, as the circle <span class="math">ABCD</span> is to the circle <span class="math">EFGH</span>, so is the polygon <span class="math">DTAUBVCW</span> to the polygon <span class="math">HPEQFRGS</span>. But, as the circle <span class="math">ABCD</span> is to the circle <span class="math">EFGH</span>, so is the cone <span class="math">AL</span> to the solid <span class="math">O</span>, and, as the polygon <span class="math">DTAUBVCW</span> is to the polygon <span class="math">HPEQFRGS</span>, so is the pyramid of which the polygon <span class="math">DTAUBVCW</span> is the base and the point <span class="math">L</span> the vertex to the pyramid of which the polygon <span class="math">HPEQFRGS</span> is the base and the point <span class="math">N</span> the vertex. [xii. 6]</p>
+<p>Therefore also, as the cone <span class="math">AL</span> is to the solid <span class="math">O</span>, so is the pyramid of which the polygon <span class="math">DTAUBVCW</span> is the base and the point <span class="math">L</span> the vertex to the pyramid of which the polygon <span class="math">HPEQFRGS</span> is the base and the point <span class="math">N</span> the vertex; [v. 11] therefore, alternately, as the cone <span class="math">AL</span> is to the pyramid in it, so is the solid <span class="math">O</span> to the pyramid in the cone <span class="math">EN</span>. [v. 16] But it is also less: which is absurd. Similarly we can prove that neither is the cone <span class="math">EN</span> to any solid less than the cone <span class="math">AL</span> as the circle <span class="math">EFGH</span> is to the circle <span class="math">ABCD</span>. I say next that neither is the cone <span class="math">AL</span> to any solid greater than the cone <span class="math">EN</span> as the circle <span class="math">ABCD</span> is to the circle <span class="math">EFGH</span>. For, if possible, let it be in that ratio to a greater solid <span class="math">O</span>; therefore, inversely, as the circle <span class="math">EFGH</span> is to the circle <span class="math">ABCD</span>, so is the solid <span class="math">O</span> to the cone <span class="math">AL</span>. But, as the solid <span class="math">O</span> is to the cone <span class="math">AL</span>, so is the cone <span class="math">EN</span> to some solid less than the cone <span class="math">AL</span>; therefore also, as the circle <span class="math">EFGH</span> is to the circle <span class="math">ABCD</span>, so is the cone <span class="math">EN</span> to some solid less than the cone <span class="math">AL</span>: which was proved impossible. But it was proved that neither is it in this ratio to a less solid; therefore, as the circle <span class="math">ABCD</span> is to the circle <span class="math">EFGH</span>, so is the cone <span class="math">AL</span> to the cone <span class="math">EN</span>. But, as the cone is to the cone, so is the cylinder to the cylinder, for each is triple of each;</p>
+<p>Therefore also, as the circle <span class="math">ABCD</span> is to the circle <span class="math">EFGH</span>, so are the cylinders on them which are of equal height. Therefore etc.</p>
+<p class="qed">Q. E. D.</p>
+      </div>
+      <div class="prose" data-lang-el="zh" hidden>
+<p>同高的圆锥与圆柱彼此之比如同其底之比。</p>
+<p>设有同高的圆锥与圆柱，圆 <span class="math">ABCD</span>、<span class="math">EFGH</span> 为它们的底，<span class="math">KL</span>、<span class="math">MN</span> 为它们的轴，<span class="math">AC</span>、<span class="math">EG</span> 为底的直径；我说，圆 <span class="math">ABCD</span> 比圆 <span class="math">EFGH</span> 如同圆锥 <span class="math">AL</span> 比圆锥 <span class="math">EN</span>。 因为若不是这样，则圆 <span class="math">ABCD</span> 比圆 <span class="math">EFGH</span> 将如同圆锥 <span class="math">AL</span> 比某个小于圆锥 <span class="math">EN</span> 的立体，或比某个更大的立体。 设正方形 <span class="math">EFGH</span> 内接于圆 <span class="math">EFGH</span>；所以正方形大于圆的一半。 从正方形 <span class="math">EFGH</span> 上立起与圆锥等高的棱锥； 因为，若作圆的外切正方形并从其上立起与圆锥等高的棱锥，则内接棱锥是外切棱锥的一半， 因为它们彼此之比如同其底之比，[XII. 6] 而圆锥小于外切棱锥。</p>
+<p>设圆周 <span class="math">EF, FG, GH, HE</span> 在点 <span class="math">P, Q, R, S</span> 处被二等分，连接 <span class="math">HP, PE, EQ, QF, FR, RG, GS, SH</span>。 所以三角形 <span class="math">HPE, EQF, FRG, GSH</span> 中的每一个都大于圆中其所在弓形的一半。 在三角形 <span class="math">HPE, EQF, FRG, GSH</span> 的每一个上立起与圆锥等高的棱锥；所以也有，如此立起的每个棱锥都大于圆锥中其所在弓形锥块的一半。 这样，不断二等分余下的圆周，连接直线，在每个三角形上立起与圆锥等高的棱锥， 并如此不断进行， 我们将留下圆锥的一些弓形锥块，它们小于立体 <span class="math">X</span>。[X. 1] 设留下了这样的弓形锥块，且它们在 <span class="math">HPE, EQF, FRG, GSH</span> 上； 再在圆 <span class="math">ABCD</span> 中内接与多边形 <span class="math">HPEQFRGS</span> 相似且位置相似的多边形 <span class="math">DTAUBVCW</span>， 并在其上立起与圆锥 <span class="math">AL</span> 等高的棱锥。 于是，由于 <span class="math">AC</span> 上的正方形比 <span class="math">EG</span> 上的正方形如同多边形 <span class="math">DTAUBVCW</span> 比多边形 <span class="math">HPEQFRGS</span>，[XII. 1] 而 <span class="math">AC</span> 上的正方形比 <span class="math">EG</span> 上的正方形如同圆 <span class="math">ABCD</span> 比圆 <span class="math">EFGH</span>，[XII. 2] 所以也有，圆 <span class="math">ABCD</span> 比圆 <span class="math">EFGH</span> 如同多边形 <span class="math">DTAUBVCW</span> 比多边形 <span class="math">HPEQFRGS</span>。 但，圆 <span class="math">ABCD</span> 比圆 <span class="math">EFGH</span> 如同圆锥 <span class="math">AL</span> 比立体 <span class="math">O</span>， 且，多边形 <span class="math">DTAUBVCW</span> 比多边形 <span class="math">HPEQFRGS</span> 如同以多边形 <span class="math">DTAUBVCW</span> 为底、点 <span class="math">L</span> 为顶点的棱锥比以多边形 <span class="math">HPEQFRGS</span> 为底、点 <span class="math">N</span> 为顶点的棱锥。[XII. 6]</p>
+<p>所以也有，圆锥 <span class="math">AL</span> 比立体 <span class="math">O</span> 如同以多边形 <span class="math">DTAUBVCW</span> 为底、点 <span class="math">L</span> 为顶点的棱锥比以多边形 <span class="math">HPEQFRGS</span> 为底、点 <span class="math">N</span> 为顶点的棱锥；[V. 11] 所以，更比地，圆锥 <span class="math">AL</span> 比它里面的棱锥如同立体 <span class="math">O</span> 比圆锥 <span class="math">EN</span> 里面的棱锥。[V. 16] 但它也较小：这是荒谬的。 同样可以证明，圆 <span class="math">EFGH</span> 比圆 <span class="math">ABCD</span> 也不如同圆锥 <span class="math">EN</span> 比任何小于圆锥 <span class="math">AL</span> 的立体。 其次我说，圆 <span class="math">ABCD</span> 比圆 <span class="math">EFGH</span> 也不如同圆锥 <span class="math">AL</span> 比任何大于圆锥 <span class="math">EN</span> 的立体。 因为如果可能，设它与某个较大的立体 <span class="math">O</span> 成此比；所以，反比地，圆 <span class="math">EFGH</span> 比圆 <span class="math">ABCD</span> 如同立体 <span class="math">O</span> 比圆锥 <span class="math">AL</span>。 但，立体 <span class="math">O</span> 比圆锥 <span class="math">AL</span> 如同圆锥 <span class="math">EN</span> 比某个小于圆锥 <span class="math">AL</span> 的立体； 所以也有，圆 <span class="math">EFGH</span> 比圆 <span class="math">ABCD</span> 如同圆锥 <span class="math">EN</span> 比某个小于圆锥 <span class="math">AL</span> 的立体： 而这已被证明是不可能的。 但又已证明，它也不与任何较小的立体成此比； 所以，圆 <span class="math">ABCD</span> 比圆 <span class="math">EFGH</span> 如同圆锥 <span class="math">AL</span> 比圆锥 <span class="math">EN</span>。 但，圆锥比圆锥如同圆柱比圆柱， 因为每一个都是每一个的三倍；</p>
+<p>所以也有，圆 <span class="math">ABCD</span> 比圆 <span class="math">EFGH</span> 如同其上同高的圆柱之比。 因此等等。</p>
+<p class="qed">证毕</p>
+<p class="translation-credit">中文译文为 AI 辅助翻译（依据 Heath/Fitzpatrick 英文文本），术语遵循全站统一术语表（i18n/glossary.md）。如有疑义请以英文原文为准。</p>
+      </div>
+    </section>
+
+    <div class="link-grid">
+      <section class="link-card" aria-labelledby="uses-heading">
+        <h2 id="uses-heading"><span data-lang-el="en">Uses / depends on</span><span data-lang-el="zh" hidden>使用 / 依赖于</span> (7)</h2>
+        <ul><li><a href="prop-V-11.html">prop V.11</a></li><li><a href="prop-V-16.html">prop V.16</a></li><li><a href="prop-X-1.html">prop X.1</a></li><li><a href="prop-XII-1.html">prop XII.1</a></li><li><a href="prop-XII-2.html">prop XII.2</a></li><li><a href="prop-XII-6.html">prop XII.6</a></li><li><a href="prop-XII-10.html">prop XII.10</a></li></ul>
+      </section>
+      <section class="link-card" aria-labelledby="usedby-heading">
+        <h2 id="usedby-heading"><span data-lang-el="en">Cited by</span><span data-lang-el="zh" hidden>被引用</span> (3)</h2>
+        <ul><li><a href="prop-XII-13.html">prop XII.13</a></li><li><a href="prop-XII-14.html">prop XII.14</a></li><li><a href="prop-XII-15.html">prop XII.15</a></li></ul>
+      </section>
+    </div>
+
+    <p class="caveat"><span data-lang-el="en">Static page generated from local hypatia shelf data; body source on this page: <strong>Heath shelf text</strong>. Known Heath-source imperfections are otherwise preserved, including the Book III numbering anomaly and the fact that X.60 is a lemma in the source entry.</span><span data-lang-el="zh" hidden>本静态页面由本地 hypatia 知识架数据生成；本页正文来源：<strong>Heath 知识架文本</strong>。已知的 Heath 源数据瑕疵均按原样保留，包括卷三编号错位问题，以及 X.60 在源数据中实为一条引理。</span></p>
+    <nav class="bottom-nav" aria-label="Secondary">
+      <a href="index.html"><span data-lang-el="en">← Back to dependency graph home</span><span data-lang-el="zh" hidden>← 返回依赖关系图首页</span></a>
+    </nav>
+  </article>
+</main>
+<footer>
+  <span data-lang-el="en">Figure type on this page: extracted companion figure. All links are relative and the site is intended to work directly from <code>file://</code>.</span><span data-lang-el="zh" hidden>本页附图类型：提取的配套插图。所有链接均为相对链接，本站设计为直接通过 <code>file://</code> 使用。</span>
+</footer>
+<script>
+(function () {
+  var KEY = 'euclid-lang';
+  function current() {
+    try { return localStorage.getItem(KEY) || 'en'; } catch (e) { return 'en'; }
+  }
+  function apply(lang) {
+    document.documentElement.setAttribute('data-lang', lang);
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    document.querySelectorAll('[data-lang-el]').forEach(function (el) {
+      el.hidden = el.getAttribute('data-lang-el') !== lang;
+    });
+    document.querySelectorAll('.lang-toggle').forEach(function (btn) {
+      btn.textContent = lang === 'zh' ? 'EN' : '中文';
+      btn.setAttribute('aria-pressed', lang === 'zh' ? 'true' : 'false');
+      btn.setAttribute('title', lang === 'zh' ? 'Switch to English' : '切换到中文');
+    });
+  }
+  window.euclidSetLang = function (lang) {
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+    apply(lang);
+  };
+  document.addEventListener('click', function (ev) {
+    var btn = ev.target.closest && ev.target.closest('.lang-toggle');
+    if (!btn) return;
+    ev.preventDefault();
+    window.euclidSetLang(current() === 'zh' ? 'en' : 'zh');
+  });
+  apply(current());
+})();
+</script>
+</body>
+</html>

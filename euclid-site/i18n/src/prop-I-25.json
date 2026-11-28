@@ -1,0 +1,11 @@
+{
+ "id": "prop I.25",
+ "slug": "prop-I-25",
+ "book": "I",
+ "num": 25,
+ "title": "If two triangles have the two sides equal to two sides respectively, but have the base greater than the base, they will also have the one of the angles contained by the equal straight lines greater than the other.",
+ "body_md": "If two triangles have the two sides equal to two sides respectively, but have the base greater than the base, they will also have the one of the angles contained by the equal straight lines greater than the other.\n\nLet ABC, DEF be two triangles having the two sides AB, AC equal to the two sides DE, DF respectively, namely AB to DE, and AC to DF; and let the base BC be greater than the base EF; \nI say that the angle BAC is also greater than the angle EDF. \nFor, if not, it is either equal to it or less. \nNow the angle BAC is not equal to the angle EDF; for then the base BC would also have been equal to the base EF, [1. 4] \nbut it is not; \ntherefore the angle BAC is not equal to the angle EDF. \nNeither again is the angle BAC less than the angle EDF; for then the base BC would also have been less than the base EF, [1. 24] \nbut it is not; \ntherefore the angle BAC is not less than the angle EDF. \nBut it was proved that it is not equal either; \ntherefore the angle BAC is greater than the angle EDF. \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

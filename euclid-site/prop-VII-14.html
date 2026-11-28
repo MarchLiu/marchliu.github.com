@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>prop VII.14 | Euclid’s Elements (Heath)</title>
+<style>
+  :root {
+    --paper: #fbfaf7; --ink: #182230; --muted: #5f6b7a; --line: #d8d0c0;
+    --accent: #76520f; --accent-soft: #f1e4c3; --link: #174ea6; --panel: #fffdf8;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--paper); color: var(--ink); }
+  body {
+    margin: 0; font-family: ui-serif, Georgia, "Times New Roman", serif;
+    line-height: 1.62; font-size: 17px;
+  }
+  a { color: var(--link); text-underline-offset: 0.16em; }
+  a:hover { color: #0b3d91; }
+  :where(a, button):focus-visible { outline: 3px solid #b7791f; outline-offset: 3px; }
+  .site-header {
+    position: sticky; top: 0; z-index: 5; background: rgba(251,250,247,.96);
+    border-bottom: 1px solid var(--line); backdrop-filter: blur(4px);
+  }
+  .nav-inner {
+    max-width: 1040px; margin: 0 auto; padding: .75rem 1rem;
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  }
+  .home-link { font-weight: 700; text-decoration: none; }
+  .home-link:hover { text-decoration: underline; }
+  .book-chip {
+    color: var(--muted); font-size: .88rem; white-space: nowrap;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main { max-width: 1040px; margin: 0 auto; padding: 2rem 1rem 3rem; }
+  article > header {
+    border-bottom: 2px solid var(--line); margin-bottom: 1.4rem; padding-bottom: 1rem;
+  }
+  .kicker {
+    margin: 0 0 .3rem; color: var(--accent); font-size: .86rem; letter-spacing: .08em;
+    text-transform: uppercase; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  h1 { margin: 0 0 .65rem; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.12; }
+  h2 { margin: 1.7rem 0 .65rem; font-size: 1.35rem; line-height: 1.25; }
+  .enunciation {
+    margin: 0; font-size: clamp(1.1rem, 2vw, 1.35rem); line-height: 1.48; color: #263446;
+  }
+  .figure-card {
+    margin: 1.5rem 0 1.8rem; border: 1px solid var(--line); border-radius: 12px;
+    overflow: hidden; background: #fff; box-shadow: 0 2px 12px rgba(40,32,15,.06);
+  }
+  .figure-canvas {
+    background: #f8f5ee; display: grid; place-items: center; padding: .8rem;
+  }
+  .figure-canvas img, .figure-canvas svg {
+    display: block; max-width: 100%; height: auto; object-fit: contain;
+  }
+  .figure-canvas img { max-height: 520px; }
+  figcaption {
+    padding: .7rem .95rem; color: var(--muted); font-size: .88rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    border-top: 1px solid var(--line);
+  }
+  .prose {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+    padding: clamp(1rem, 2.5vw, 1.6rem);
+  }
+  .prose p { margin: 0 0 1rem; }
+  .prose p:last-child { margin-bottom: 0; }
+  .math { font-family: Georgia, "Times New Roman", serif; font-style: italic; white-space: nowrap; }
+  .qed { text-align: right; font-weight: 700; letter-spacing: .08em; }
+  .missing { color: #8a3b12; }
+  .link-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem;
+  }
+  .link-card {
+    border: 1px solid var(--line); border-radius: 12px; background: var(--panel); padding: 1rem;
+  }
+  .link-card h2 { margin-top: 0; font-size: 1.12rem; }
+  .link-card ul { margin: 0; padding-left: 1.25rem; columns: 2; column-gap: 1.8rem; }
+  .link-card li { break-inside: avoid; margin: .18rem 0; }
+  .empty-note, .caveat, .source-note {
+    color: var(--muted); font-size: .92rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .source-note {
+    margin: 0 0 1rem; padding: .75rem .9rem; border: 1px solid #dfc98f;
+    border-radius: 8px; background: #fff8df;
+  }
+  .caveat {
+    margin-top: 1.5rem; padding: .85rem 1rem; background: #f6f1e5;
+    border-left: 4px solid var(--accent-soft); border-radius: 6px;
+  }
+  footer {
+    max-width: 1040px; margin: 0 auto; padding: 0 1rem 2rem; color: var(--muted);
+    font-size: .86rem; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .bottom-nav { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+  @media (max-width: 720px) {
+    .link-grid { grid-template-columns: 1fr; }
+    .link-card ul { columns: 1; }
+    main { padding-top: 1.25rem; }
+  }
+
+  .lang-toggle {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: .82rem; font-weight: 700; padding: .28rem .7rem; cursor: pointer;
+    border: 1.5px solid var(--accent); border-radius: 999px; background: #fffdf5;
+    color: var(--accent); white-space: nowrap; min-width: 3.2rem;
+  }
+  .lang-toggle:hover { background: var(--accent-soft); }
+  .nav-right { display: flex; align-items: center; gap: .8rem; }
+  .zh-fallback-sep { border: none; border-top: 1px dashed var(--line); margin: 1rem 0; }
+  .translation-credit {
+    color: var(--muted); font-size: .85rem; margin-top: 1.2rem !important;
+    border-top: 1px solid var(--line); padding-top: .6rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  [data-lang-el][hidden] { display: none !important; }
+  div.prose[data-lang-el] { margin-top: 0; }
+  div.prose[data-lang-el="zh"] { background: #fdfbf4; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav-inner" aria-label="Primary">
+    <a class="home-link" href="index.html"><span data-lang-el="en">← Back to dependency graph</span><span data-lang-el="zh" hidden>← 返回依赖关系图</span></a>
+    <span class="nav-right">
+      <span class="book-chip"><span data-lang-el="en">Book VII · Proposition 14</span><span data-lang-el="zh" hidden>卷 VII · 命题 14</span></span>
+      <button class="lang-toggle" type="button" aria-pressed="false">中文</button>
+    </span>
+  </nav>
+</header>
+<main>
+  <article>
+    <header>
+      <p class="kicker"><span data-lang-el="en">Euclid’s Elements · Heath edition data</span><span data-lang-el="zh" hidden>欧几里得《几何原本》· Heath 版本数据</span></p>
+      <h1>prop VII.14</h1>
+      <p class="enunciation"><span data-lang-el="en">If there be as many numbers as we please, and others equal to them in multitude, which taken two and two are in the same ratio, they will also be in the same ratio ex aequali.</span><span data-lang-el="zh" hidden>若有任意多个数，另有与它们个数相等的一些数，两两相取同比，则它们首末也同比。</span></p>
+    </header>
+
+    <figure class="figure-card">
+      <div class="figure-canvas"><img src="figures/Euclid.VII.14.fig.png" alt="Companion geometric diagram for prop VII.14" width="1833" height="379"></div>
+      <figcaption><span data-lang-el="en">Companion diagram extracted from the local <code>euclid-fitzpatrick</code> archive and matched by book/number. It is not a scan of Heath’s printed figure, and lettering/edition details may differ.</span><span data-lang-el="zh" hidden>本配图提取自本地 <code>euclid-fitzpatrick</code> 档案，按卷号/命题号匹配。它并非 Heath 印刷版原图的扫描件，字母标注与版本细节可能有差异。</span></figcaption>
+    </figure>
+
+    <section aria-labelledby="full-text-heading">
+      <h2 id="full-text-heading"><span data-lang-el="en">Full text</span><span data-lang-el="zh" hidden>全文</span></h2>
+      
+      <div class="prose" data-lang-el="en">
+<p>If there be as many numbers as we please, and others equal to them in multitude, which taken two and two are in the same ratio, they will also be in the same ratio ex aequali.</p>
+<p>Let there be as many numbers as we please <span class="math">\mathcal{A}, B, C</span>, and others equal to them in multitude <span class="math">D, E, F</span>, which taken two and two are in the same ratio, so that, and, as <span class="math">B</span> is to <span class="math">C</span>, so is <span class="math">E</span> to <span class="math">F</span>; I say that, ex aequali, I say that, ex aequali, as <span class="math">A</span> is to <span class="math">C</span>, so also is <span class="math">D</span> to <span class="math">F</span>. For, since, as <span class="math">A</span> is to <span class="math">B</span>, so is <span class="math">D</span> to <span class="math">E</span>, therefore, alternately, as <span class="math">A</span> is to <span class="math">D</span>, so is <span class="math">B</span> to <span class="math">E</span>.</p>
+<p>Again, since, as <span class="math">B</span> is to <span class="math">C</span>, so is <span class="math">E</span> to <span class="math">F</span>, therefore, alternately, as <span class="math">B</span> is to <span class="math">E</span>, so is <span class="math">C</span> to <span class="math">F</span>. But, as <span class="math">B</span> is to <span class="math">E</span>, so is <span class="math">A</span> to <span class="math">D</span>; therefore also, as <span class="math">A</span> is to <span class="math">D</span>, so is <span class="math">C</span> to <span class="math">F</span>. Therefore, alternately, as <span class="math">A</span> is to <span class="math">C</span>, so is <span class="math">D</span> to <span class="math">F</span>. [id.] If and then, ex aequali, and the same is true however many successive numbers are so related. The proof is simplicity itself. By VII. 13, alternately, <span class="math">a: d = b: c,</span> and <span class="math">b: e = c: f.</span> Therefore <span class="math">a: d = c: f,</span> and, again alternately, <span class="math">a: c = d: f.</span> Observe that this simple method cannot be used to prove the corresponding proposition for magnitudes, v. 22, although v. 22 has been preceded by the two propositions in that Book corresponding to the propositions used here, viz. v. 16 and v. 11. The reason of this is that this method would only prove v. 22 for six magnitudes all of the same kind, whereas the magnitudes in v. 22 are not subject to this limitation. Heiberg remarks in a note on VII. 19 that, while Euclid has proved several propositions of Book v. over again, by a separate proof, for numbers, he has neglected to do so in certain cases; e.g., he often uses v. 11 in these propositions of Book VII., v. 9 in VII. 19, v. 7 in the same proposition, and so on. Thus Heiberg would apparently suppose Euclid to use v. 11 in the last step of the present proof (Ratios which are the same with the same ratio are also the same with one another). I think it preferable to suppose that Euclid regarded the last step as axiomatic; since, by the definition of proportion, the first number is the same multiple or the same part or the same parts of the second that the third is of the fourth: the assumption is no more than an assumption that the numbers or proper fractions which are respectively equal to the same number or proper fraction are equal to one another. Though the proposition is only proved of six numbers, the extension to as many as we please (as expressed in the enunciation) is obvious.</p>
+      </div>
+      <div class="prose" data-lang-el="zh" hidden>
+<p>若有任意多个数，另有与它们个数相等的一些数，两两相取同比，则它们首末也同比。</p>
+<p>设有任意多个数 <span class="math">A</span>、<span class="math">B</span>、<span class="math">C</span>，另有与它们个数相等的数 <span class="math">D</span>、<span class="math">E</span>、<span class="math">F</span>，两两相取同比，即 <span class="math">A</span> 比 <span class="math">B</span> 如同 <span class="math">D</span> 比 <span class="math">E</span>， 且 <span class="math">B</span> 比 <span class="math">C</span> 如同 <span class="math">E</span> 比 <span class="math">F</span>； 我说，首末比（等比）地， <span class="math">A</span> 比 <span class="math">C</span> 也如同 <span class="math">D</span> 比 <span class="math">F</span>。 因为，由于 <span class="math">A</span> 比 <span class="math">B</span> 如同 <span class="math">D</span> 比 <span class="math">E</span>，所以更比地， <span class="math">A</span> 比 <span class="math">D</span> 如同 <span class="math">B</span> 比 <span class="math">E</span>。[VII. 13]</p>
+<p>再者，由于 <span class="math">B</span> 比 <span class="math">C</span> 如同 <span class="math">E</span> 比 <span class="math">F</span>，所以更比地， <span class="math">B</span> 比 <span class="math">E</span> 如同 <span class="math">C</span> 比 <span class="math">F</span>。[VII. 13] 但 <span class="math">B</span> 比 <span class="math">E</span> 如同 <span class="math">A</span> 比 <span class="math">D</span>；所以也有 <span class="math">A</span> 比 <span class="math">D</span> 如同 <span class="math">C</span> 比 <span class="math">F</span>。 所以，更比地， <span class="math">A</span> 比 <span class="math">C</span> 如同 <span class="math">D</span> 比 <span class="math">F</span>。[VII. 13] 若 <span class="math">a:b = d:e</span> 且 <span class="math">b:c = e:f,</span> 则首末比地 <span class="math">a:c = d:f,</span> 且无论有多少个相继的数如此关联，同理皆真。 本证明极其简洁。 由 VII. 13，更比地有 <span class="math">a:d = b:e,</span> 且 <span class="math">b:e = c:f.</span> 所以 <span class="math">a:d = c:f,</span> 再更比地，<span class="math">a:c = d:f.</span> 注意，这个简单的方法不能用来证明关于量的对应命题 V. 22，尽管在那一卷中 V. 22 之前已有与此处所用两命题对应的两个命题，即 V. 16 与 V. 11。其原因在于，这个方法只能对六个全都同类的量证明 V. 22，而 V. 22 中的量并不受这种限制。 Heiberg 在 VII. 19 的一条注中评论说，欧几里得虽然把卷五的若干命题用单独的证明对数重新证了一遍，却在某些情况下忽略了这样做；例如，他在卷七的这些命题中常用 V. 11，在 VII. 19 中用 V. 9，在同一命题中又用 V. 7，等等。于是 Heiberg 显然会认为欧几里得在本证明的最后一步用了 V. 11（同比的各比彼此也相同）。我认为更可取的是假定欧几里得把最后一步视为公理；因为按比例的定义，第一数是第二数的同样倍数、同样一部分或同样几部分，如同第三数之于第四数：这个假定不过是假定了分别等于同一个数或同一个真分数的各数或各真分数彼此相等。 虽然本命题只对六个数作了证明，但它推广到任意多个数（如命题表述所言）是显然的。</p>
+<p class="translation-credit">中文译文为 AI 辅助翻译（依据 Heath/Fitzpatrick 英文文本），术语遵循全站统一术语表（i18n/glossary.md）。如有疑义请以英文原文为准。</p>
+      </div>
+    </section>
+
+    <div class="link-grid">
+      <section class="link-card" aria-labelledby="uses-heading">
+        <h2 id="uses-heading"><span data-lang-el="en">Uses / depends on</span><span data-lang-el="zh" hidden>使用 / 依赖于</span> (1)</h2>
+        <ul><li><a href="prop-VII-13.html">prop VII.13</a></li></ul>
+      </section>
+      <section class="link-card" aria-labelledby="usedby-heading">
+        <h2 id="usedby-heading"><span data-lang-el="en">Cited by</span><span data-lang-el="zh" hidden>被引用</span> (8)</h2>
+        <ul><li><a href="prop-VIII-1.html">prop VIII.1</a></li><li><a href="prop-VIII-5.html">prop VIII.5</a></li><li><a href="prop-VIII-6.html">prop VIII.6</a></li><li><a href="prop-VIII-8.html">prop VIII.8</a></li><li><a href="prop-VIII-13.html">prop VIII.13</a></li><li><a href="prop-VIII-21.html">prop VIII.21</a></li><li><a href="prop-IX-19.html">prop IX.19</a></li><li><a href="prop-IX-36.html">prop IX.36</a></li></ul>
+      </section>
+    </div>
+
+    <p class="caveat"><span data-lang-el="en">Static page generated from local hypatia shelf data; body source on this page: <strong>Heath shelf text</strong>. Known Heath-source imperfections are otherwise preserved, including the Book III numbering anomaly and the fact that X.60 is a lemma in the source entry.</span><span data-lang-el="zh" hidden>本静态页面由本地 hypatia 知识架数据生成；本页正文来源：<strong>Heath 知识架文本</strong>。已知的 Heath 源数据瑕疵均按原样保留，包括卷三编号错位问题，以及 X.60 在源数据中实为一条引理。</span></p>
+    <nav class="bottom-nav" aria-label="Secondary">
+      <a href="index.html"><span data-lang-el="en">← Back to dependency graph home</span><span data-lang-el="zh" hidden>← 返回依赖关系图首页</span></a>
+    </nav>
+  </article>
+</main>
+<footer>
+  <span data-lang-el="en">Figure type on this page: extracted companion figure. All links are relative and the site is intended to work directly from <code>file://</code>.</span><span data-lang-el="zh" hidden>本页附图类型：提取的配套插图。所有链接均为相对链接，本站设计为直接通过 <code>file://</code> 使用。</span>
+</footer>
+<script>
+(function () {
+  var KEY = 'euclid-lang';
+  function current() {
+    try { return localStorage.getItem(KEY) || 'en'; } catch (e) { return 'en'; }
+  }
+  function apply(lang) {
+    document.documentElement.setAttribute('data-lang', lang);
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    document.querySelectorAll('[data-lang-el]').forEach(function (el) {
+      el.hidden = el.getAttribute('data-lang-el') !== lang;
+    });
+    document.querySelectorAll('.lang-toggle').forEach(function (btn) {
+      btn.textContent = lang === 'zh' ? 'EN' : '中文';
+      btn.setAttribute('aria-pressed', lang === 'zh' ? 'true' : 'false');
+      btn.setAttribute('title', lang === 'zh' ? 'Switch to English' : '切换到中文');
+    });
+  }
+  window.euclidSetLang = function (lang) {
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+    apply(lang);
+  };
+  document.addEventListener('click', function (ev) {
+    var btn = ev.target.closest && ev.target.closest('.lang-toggle');
+    if (!btn) return;
+    ev.preventDefault();
+    window.euclidSetLang(current() === 'zh' ? 'en' : 'zh');
+  });
+  apply(current());
+})();
+</script>
+</body>
+</html>

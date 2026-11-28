@@ -1,0 +1,11 @@
+{
+ "id": "prop X.15",
+ "slug": "prop-X-15",
+ "book": "X",
+ "num": 15,
+ "title": "If two commensurable magnitudes be added together, the whole will also be commensurable with each of them; and, if the whole be commensurable with one of them, the original magnitudes will also be commensurable.",
+ "body_md": "If two commensurable magnitudes be added together, the whole will also be commensurable with each of them; and, if the whole be commensurable with one of them, the original magnitudes will also be commensurable.\n\nFor let the two commensurable magnitudes $AB, BC$ be added together; \nI say that the whole $AC$ is also commensurable with each of the magnitudes $AB, BC$. \n\nFor, since $AB, BC$ are commensurable, some magnitude will measure them. \nLet it measure them, and let it be $D$. \nSince then $D$ measures $AB, BC$, it will also measure the whole $AC$. \nBut it measures $AB, BC$ also; \ntherefore $D$ measures $AB, BC, AC$; \ntherefore $AC$ is commensurable with each of the magnitudes $AB, BC$. [x. Def. 1] \n\nI say that $AB, BC$ are also commensurable. \n\nFor, since $AC, AB$ are commensurable, some magnitude will measure them. \nLet it measure them, and let it be $D$. \nSince then $D$ measures $CA, AB$, it will also measure the remainder $BC$. \nBut it measures $AB$ also; \ntherefore $D$ will measure $AB, BC$; \ntherefore $AB, BC$ are commensurable. [x. Def. 1] \n\nTherefore etc. \n\n(1) If $a, b$ be any two commensurable magnitudes, they are of the form $mc, nc$, where $c$ is a common measure of $a, b$ and $m, n$ some integers. \nIt follows that $a + b = (m + n) c$; therefore $(a + b)$, being measured by $c$, is commensurable with both $a$ and $b$. \n\n(2) If $a + b$ is commensurable with either $a$ or $b$, say $a$, we may put $a + b = mc$, $a = nc$, where $c$ is a common measure of $(a + b), a$, and $m, n$ are integers. \nSubtracting, we have $b = (m - n) c$, whence $b \\sim a$.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

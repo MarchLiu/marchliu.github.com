@@ -1,0 +1,11 @@
+{
+ "id": "prop IV.9",
+ "slug": "prop-IV-9",
+ "book": "IV",
+ "num": 9,
+ "title": "About a given square to circumscribe a circle.",
+ "body_md": "About a given square to circumscribe a circle.\n\nLet ABCD be the given square; thus it is required to circumscribe a circle about the square ABCD. \nFor let AC, BD be joined, and let them cut one another at $E$ . \nThen, since DA is equal to AB, and AC is common, \ntherefore the two sides DA, AC are equal to the two sides BA, AC; \ntherefore the angle DAC is equal to the angle BAC. \n[1. 8] \nTherefore the angle DAB is bisected by AC. \nSimilarly we can prove that each of the angles ABC, BCD, CDA is bisected by the straight lines AC, DB. \nNow, since the angle DAB is equal to the angle ABC, and the angle EAB is half the angle DAB, \nand the angle EBA half the angle ABC, \ntherefore the angle EAB is also equal to the angle EBA; so that the side EA is also equal to EB. [1. 6] \nSimilarly we can prove that each of the straight lines EA, EB is equal to each of the straight lines EC, ED. \nTherefore the four straight lines EA, EB, EC, ED are equal to one another. \nTherefore the circle described with centre E and distance one of the straight lines EA, EB, EC, ED will pass also through the remaining points; \nand it will have been circumscribed about the square ABCD. \nLet it be circumscribed, as ABCD. \nTherefore about the given square a circle has been circumscribed.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

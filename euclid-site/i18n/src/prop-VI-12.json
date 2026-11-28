@@ -1,0 +1,11 @@
+{
+ "id": "prop VI.12",
+ "slug": "prop-VI-12",
+ "book": "VI",
+ "num": 12,
+ "title": "To three given straight lines to find a fourth proportional.",
+ "body_md": "To three given straight lines to find a fourth proportional.\n\nLet $A, B, C$ be the three given straight lines; thus it is required to find a fourth proportional to $A, B, C$ . \nLet two straight lines $DE, DF$ be set out containing any angle $EDF$ ; \nlet $DG$ be made equal to $A, GE$ equal to $B$ , and further $DH$ equal to $C$ ; \nlet $GH$ be joined, and let $EF$ be drawn through $E$ parallel to it. [1. 31] \nSince, then, $GH$ has been drawn parallel to $EF$ , one of the sides of the triangle $DEF$ , \ntherefore, as $DG$ is to $GE$ , so is $DH$ to $HF$ . [v1. 2] \nBut $DG$ is equal to $A, GE$ to $B$ , and $DH$ to $C$ ; therefore, as $A$ is to $B$ , so is $C$ to $HF$ . \nTherefore to the three given straight lines $A, B, C$ a fourth proportional $HF$ has been found.\n\nQ. E. F.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

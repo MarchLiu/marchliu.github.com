@@ -1,0 +1,11 @@
+{
+ "id": "prop VI.32",
+ "slug": "prop-VI-32",
+ "book": "VI",
+ "num": 32,
+ "title": "If two triangles having two sides proportional to two sides be placed together at one angle so that their corresponding sides are also parallel, the remaining sides of the triangles will be in a straight line.",
+ "body_md": "If two triangles having two sides proportional to two sides be placed together at one angle so that their corresponding sides are also parallel, the remaining sides of the triangles will be in a straight line.\n\nLet $A B C$ , $D C E$ be two triangles having the two sides $B A,A C$ proportional to the two sides $D C,D E$ , so that, as $A B$ is to $A C$ , so is $D C$ to $D E$ , and $A B$ parallel to $D C$ , and $A C$ to $D E$ ; \nI say that $B C$ is in a straight line with $C E$ .\n\nFor, since $AB$ is parallel to $DC$, and the straight line $AC$ has fallen upon them, the alternate angles $BAC, ACD$ are equal to one another. [1. 29] \nFor the same reason \nthe angle $CDE$ is also equal to the angle $ACD$ ; so that the angle $BAC$ is equal to the angle $CDE$ . \nAnd, since $ABC, DCE$ are \ntwo triangles having one angle, the angle at $A$ , equal to one angle, the angle at $D$ , \nand the sides about the equal angles proportional, so that, as $BA$ is to $AC$ , so is $CD$ to $DE$ , \ntherefore the triangle $ABC$ is equiangular with the triangle $DCE$ ; [VI. 6] \ntherefore the angle $ABC$ is equal to the angle $DCE$ . \nBut the angle $ACD$ was also proved equal to the angle $BAC$ ; \ntherefore the whole angle $ACE$ is equal to the two angles $ABC, BAC$ . \nLet the angle $ACB$ be added to each; \ntherefore the angles $ACE, ACB$ are equal to the angles $BAC, ACB, CBA$ . \nBut the angles $BAC, ABC, ACB$ are equal to two right angles; [1. 32] \ntherefore the angles $ACE, ACB$ are also equal to two right angles. \nTherefore with a straight line $AC$ , and at the point $C$ on it, the two straight lines $BC, CE$ not lying on the same side make the adjacent angles $ACE, ACB$ equal to two right angles; \ntherefore $BC$ is in a straight line with $CE$ . \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

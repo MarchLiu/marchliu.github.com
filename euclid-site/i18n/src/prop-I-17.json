@@ -1,0 +1,11 @@
+{
+ "id": "prop I.17",
+ "slug": "prop-I-17",
+ "book": "I",
+ "num": 17,
+ "title": "In any triangle two angles taken together in any manner are less than two right angles.",
+ "body_md": "In any triangle two angles taken together in any manner are less than two right angles.\n\nLet $ABC$ be a triangle; \nI say that two angles of the triangle $ABC$ taken together in any manner are less than two right angles. \nFor let $BC$ be produced to $D$ . \nThen, since the angle $ACD$ is an exterior angle of the triangle $ABC$ , \nit is greater than the interior and opposite angle $ABC$ .\n\nLet the angle $ACB$ be added to each; therefore the angles $ACD$ , $ACB$ are greater than the angles $ABC$ , $BCA$ . \nBut the angles $ACD$ , $ACB$ are equal to two right angles. \n[1.13] \nTherefore the angles $ABC$ , $BCA$ are less than two right angles. \nSimilarly we can prove that the angles $BAC$ , $ACB$ are also less than two right angles, and so are the angles $CAB$ , $ABC$ as well. \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

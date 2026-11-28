@@ -1,0 +1,8 @@
+{
+ "slug": "prop-I-17",
+ "title_zh": "在任意三角形中，任意两角之和小于两个直角。",
+ "body_zh_md": "在任意三角形中，任意两角之和小于两个直角。\n\n设 $ABC$ 为一个三角形；\n我说，三角形 $ABC$ 的任意两角之和小于两个直角。\n因为，延长 $BC$ 至 $D$。\n那么，由于角 $ACD$ 是三角形 $ABC$ 的外角，\n它大于内对角 $ABC$。\n\n在两边各加上角 $ACB$；所以角 $ACD$、$ACB$ 大于角 $ABC$、$BCA$。\n但角 $ACD$、$ACB$ 等于两个直角。\n[I. 13]\n所以角 $ABC$、$BCA$ 小于两个直角。\n同样我们可以证明角 $BAC$、$ACB$ 也小于两个直角，角 $CAB$、$ABC$ 也是如此。\n因此等等。\n\n证毕",
+ "translator": "agent-round2-batch-B01",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

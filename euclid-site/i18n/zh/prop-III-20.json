@@ -1,0 +1,9 @@
+{
+ "slug": "prop-III-20",
+ "title_zh": "在圆内，当圆心角与圆周角以同一圆周为底时，圆心角是圆周角的二倍。",
+ "body_zh_md": "在圆内，当圆心角与圆周角以同一圆周为底时，圆心角是圆周角的二倍。\n\n设 $ABC$ 为一个圆，角 $BEC$ 为其圆心角，角 $BAC$ 为圆周角，且它们以同一圆周 $BC$ 为底。\n我说，角 $BEC$ 是角 $BAC$ 的二倍。\n连接 $AE$，并延长它到 $F$。\n那么，由于 $EA$ 等于 $EB$，角 $EAB$ 也等于角 $EBA$。[I. 5]\n所以角 $EAB$ 与 $EBA$ 之和是角 $EAB$ 的二倍。\n但角 $BEF$ 等于角 $EAB$ 与 $EBA$ 之和；[I. 32]\n所以角 $BEF$ 也是角 $EAB$ 的二倍。\n同理，角 $FEC$ 也是角 $EAC$ 的二倍。\n所以整个角 $BEC$ 是整个角 $BAC$ 的二倍。\n\n再者，设另一条直线折转，得另一个角 $BDC$；\n连接 $DE$ 并延长它到 $G$。\n于是同理可证角 $GEC$ 是角 $EDC$ 的二倍，\n其中角 $GEB$ 是角 $EDB$ 的二倍。\n所以余下的角 $BEC$ 是角 $BDC$ 的二倍。\n\n所以在圆内，当圆心角与圆周角以同一圆周为底时，圆心角是圆周角的二倍。\n\n证毕",
+ "translator": "agent-round2-batch-B02",
+ "source": "heath-shelf",
+ "glossary_version": 2,
+ "notes": "英文源虽标记 heath-shelf，实文本为 Fitzpatrick 现代英文体式（导航冗余行已略去）；\"the sum of the angles the angles EAB\" 衍文按数学上下文校读。卷三源数据存在编号偏移瑕疵（构建层处理）。"
+}

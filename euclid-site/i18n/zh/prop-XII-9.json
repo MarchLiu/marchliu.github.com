@@ -1,0 +1,9 @@
+{
+ "slug": "prop-XII-9",
+ "title_zh": "在相等的、以三角形为底的棱锥中，底与高互反成比例；底与高互反成比例的棱锥彼此相等。",
+ "body_zh_md": "在相等的、以三角形为底的棱锥中，底与高互反成比例；底与高互反成比例的棱锥彼此相等。\n\n设有相等的棱锥，三角形 ABC、DEF 为它们的底，点 $G$、$H$ 为顶点；我说，在棱锥 $ABCG$、$DEFH$ 中，底与高互反成比例，即底 $ABC$ 比底 $DEF$ 如同棱锥 $DEFH$ 的高比棱锥 $ABCG$ 的高。\n补成平行六面体 $BGML$、$EHQP$。\n现在，由于棱锥 $ABCG$ 等于棱锥 $DEFH$，且立体 $BGML$ 是棱锥 $ABCG$ 的六倍，立体 $EHQP$ 是棱锥 $DEFH$ 的六倍，所以立体 $BGML$ 等于立体 $EHQP$。\n所以，底 $BM$ 比底 $EQ$ 如同立体 $EHQP$ 的高比立体 $BGML$ 的高。\n但，底 $BM$ 比 $EQ$ 如同三角形 $ABC$ 比三角形 $DEF$。[I. 34]\n所以也有，三角形 $ABC$ 比三角形 $DEF$ 如同立体 $EHQP$ 的高比立体 $BGML$ 的高。[V. 11]\n\n所以在棱锥 $ABCG$、$DEFH$ 中，底与高互反成比例。\n其次，在棱锥 $ABCG$、$DEFH$ 中，设底与高互反成比例，即底 $ABC$ 比底 $DEF$ 如同棱锥 $DEFH$ 的高比棱锥 $ABCG$ 的高；我说，棱锥 $ABCG$ 等于棱锥 $DEFH$。\n因为，用同样的作图，由于底 $ABC$ 比底 $DEF$ 如同棱锥 $DEFH$ 的高比棱锥 $ABCG$ 的高，而底 $ABC$ 比底 $DEF$ 如同平行四边形 $BM$ 比平行四边形 $EQ$，所以也有，平行四边形 $BM$ 比平行四边形 $EQ$ 如同棱锥 $DEFH$ 的高比棱锥 $ABCG$ 的高。\n但，底与高互反成比例的平行六面体彼此相等；[XI. 34] 所以平行六面体 $BGML$ 等于平行六面体 $EHQP$。\n\n证毕",
+ "translator": "agent-batch-B11",
+ "source": "heath-shelf",
+ "glossary_version": 2,
+ "notes": "源文两处“pyramid $ABCg$”的小写 g 已按上下文校正为大写 G；小写罗马数字引用已规范为大写；末段推理在 Heath 节略本中有省略（未显式回到棱锥相等），译文照原文直译。"
+}

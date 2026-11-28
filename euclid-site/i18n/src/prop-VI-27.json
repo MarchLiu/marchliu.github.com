@@ -1,0 +1,11 @@
+{
+ "id": "prop VI.27",
+ "slug": "prop-VI-27",
+ "book": "VI",
+ "num": 27,
+ "title": "Of all the parallelograms applied to the same straight line and deficient by parallelogram figures similar and similarly situated to that described on the half of the straight line, that parallelogram is greatest which is applied to the half of the straight line and is similar to the defect.",
+ "body_md": "Of all the parallelograms applied to the same straight line and deficient by parallelogram figures similar and similarly situated to that described on the half of the straight line, that parallelogram is greatest which is applied to the half of the straight line and is similar to the defect.\n\nLet $AB$ be a straight line and let it be bisected at $C$ ; \nlet there be applied to the straight line $AB$ the parallelogram $AD$ deficient by the parallelogram figure $DB$ described on the half of $AB$ , that is, $CB$ ; \nI say that, of all the parallelograms applied to $AB$ and deficient by parallelogram figures similar and similarly situated to $DB$ , $AD$ is greatest. \nFor let there be applied to the straight line $AB$ the parallelogram $AF$ deficient by the parallelogram figure $FB$ similar and similarly situated to $DB$ ; \nI say that $AD$ is greater than $AF$ . \nFor, since the parallelogram $DB$ is similar to the parallelogram $FB$ , \nthey are about the same diameter. \n[VI. 26] \nLet their diameter $DB$ be drawn, and let the figure be described. \nThen, since $CF$ is equal to $FE$ , and $FB$ is common, \ntherefore the whole $CH$ is equal to the whole $KE$ . \nBut $CH$ is equal to $CG$ , since $AC$ is also equal to $CB$ . \n[I. 36] \nTherefore $GC$ is also equal to $EK$ . \nLet $CF$ be added to each; \ntherefore the whole $AF$ is equal to the gnomon $LMN$ ; so that the parallelogram $DB$ , that is, $AD$ , is greater than the parallelogram $AF$ . \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

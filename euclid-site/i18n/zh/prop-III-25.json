@@ -1,0 +1,9 @@
+{
+ "slug": "prop-III-25",
+ "title_zh": "已知一个弓形，求作出它所属的整个圆。",
+ "body_zh_md": "已知一个弓形，求作出它所属的整个圆。\n\n设 $ABC$ 为已知的弓形。\n要求作出弓形 $ABC$ 所属的整个圆，即它是这个圆的一个弓形。\n在 $D$ 处平分 $AC$，[I. 10]\n从点 $D$ 作 $DB$ 垂直于 $AC$，[I. 11]\n连接 $AB$。\n那么角 $ABD$ 大于、等于或小于角 $BAD$。\n先设它较大。\n在直线 $BA$ 上、在其上的点 $A$ 处作角 $BAE$ 等于角 $ABD$；[I. 23]\n延长 $DB$ 到 $E$，连接 $EC$。\n那么，由于角 $ABE$ 等于角 $BAE$，\n直线 $EB$ 也等于 $EA$。[I. 6]\n又由于 $AD$ 等于 $DC$，且 $DE$ 公用，\n两边 $AD$、$DE$ 分别等于两边 $CD$、$DE$，\n而角 $ADE$ 等于角 $CDE$，因为各为直角，\n所以底边 $AE$ 等于底边 $CE$。[I. 4]\n但已证 $AE$ 等于 $BE$；\n所以 $BE$ 也等于 $CE$。\n所以三条直线 $AE$、$EB$、$EC$ 彼此相等。\n所以以 $E$ 为圆心、以直线 $AE$、$EB$、$EC$ 之一为距离所作的圆也经过其余各点，并已被补充完整。[III. 9]\n\n所以已知一个弓形，整个圆已被作出。\n又显然弓形 $ABC$ 小于半圆，因为圆心 $E$ 恰巧在它之外。\n同理，即使角 $ABD$ 等于角 $BAD$，\n此时 $AD$ 等于 $BD$、$DC$ 中的每一个，\n三条直线 $DA$、$DB$、$DC$ 彼此相等，\n$D$ 将是补全的圆的圆心，而 $ABC$ 显然是半圆。\n但若角 $ABD$ 小于角 $BAD$，\n且我们在直线 $BA$ 上、在其上的点 $A$ 处作一个角等于角 $ABD$，[I. 23]\n则圆心将落在弓形 $ABC$ 之内的 $DB$ 上，而弓形 $ABC$ 显然大于半圆。\n\n所以已知一个弓形，整个圆已被作出。（这就是）所求作的。\n\n作毕",
+ "translator": "agent-round2-batch-B02",
+ "source": "heath-shelf",
+ "glossary_version": 2,
+ "notes": "英文源虽标记 heath-shelf，实文本为 Fitzpatrick 现代英文体式（导航冗余行已略去）；\"therefore be also equals CE\" 中 be 为 BE 之误排，已按数学上下文校正。"
+}

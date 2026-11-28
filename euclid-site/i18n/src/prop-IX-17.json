@@ -1,0 +1,11 @@
+{
+ "id": "prop IX.17",
+ "slug": "prop-IX-17",
+ "book": "IX",
+ "num": 17,
+ "title": "If there be as many numbers as we please in continued proportion, and the extremes of them be prime to one another, the last will not be to any other number as the first to the second.",
+ "body_md": "If there be as many numbers as we please in continued proportion, and the extremes of them be prime to one another, the last will not be to any other number as the first to the second.\n\nFor let there be as many numbers as we please, $A, B, C, D$ , in continued proportion, \nand let the extremes of them, $A$ , $D$ , be prime to one another; \nI say that $D$ is not to any other number as $A$ is to $B$ . \nFor, if possible, as $A$ is to $B$ , so let $D$ be to $E$ ; therefore, alternately, as $A$ is to $D$ , so is $B$ to $E$ .\n\nBut $A$ , $D$ are prime, \nprimes are also least, \n[VII. 21] \nand the least numbers measure those which have the same ratio the same number of times, the antecedent the antecedent and the consequent the consequent. [VII. 20] \nTherefore $A$ measures $B$ . \nAnd, as $A$ is to $B$ , so is $B$ to $C$ . \nTherefore $B$ also measures $C$ ; \nso that $A$ also measures $C$ . \nAnd since, as $B$ is to $C$ , so is $C$ to $D$ , \nand $B$ measures $C$ , \ntherefore $C$ also measures $D$ . \nBut $A$ measured $C$ ; \nso that $A$ also measures $D$ . \nBut it also measures itself; \ntherefore $A$ measures $A$ , $D$ which are prime to one another: which is impossible. \nTherefore $D$ will not be to any other number as $A$ is to $B$ .\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

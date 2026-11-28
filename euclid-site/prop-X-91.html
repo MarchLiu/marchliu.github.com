@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>prop X.91 | Euclid’s Elements (Heath)</title>
+<style>
+  :root {
+    --paper: #fbfaf7; --ink: #182230; --muted: #5f6b7a; --line: #d8d0c0;
+    --accent: #76520f; --accent-soft: #f1e4c3; --link: #174ea6; --panel: #fffdf8;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--paper); color: var(--ink); }
+  body {
+    margin: 0; font-family: ui-serif, Georgia, "Times New Roman", serif;
+    line-height: 1.62; font-size: 17px;
+  }
+  a { color: var(--link); text-underline-offset: 0.16em; }
+  a:hover { color: #0b3d91; }
+  :where(a, button):focus-visible { outline: 3px solid #b7791f; outline-offset: 3px; }
+  .site-header {
+    position: sticky; top: 0; z-index: 5; background: rgba(251,250,247,.96);
+    border-bottom: 1px solid var(--line); backdrop-filter: blur(4px);
+  }
+  .nav-inner {
+    max-width: 1040px; margin: 0 auto; padding: .75rem 1rem;
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  }
+  .home-link { font-weight: 700; text-decoration: none; }
+  .home-link:hover { text-decoration: underline; }
+  .book-chip {
+    color: var(--muted); font-size: .88rem; white-space: nowrap;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main { max-width: 1040px; margin: 0 auto; padding: 2rem 1rem 3rem; }
+  article > header {
+    border-bottom: 2px solid var(--line); margin-bottom: 1.4rem; padding-bottom: 1rem;
+  }
+  .kicker {
+    margin: 0 0 .3rem; color: var(--accent); font-size: .86rem; letter-spacing: .08em;
+    text-transform: uppercase; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  h1 { margin: 0 0 .65rem; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.12; }
+  h2 { margin: 1.7rem 0 .65rem; font-size: 1.35rem; line-height: 1.25; }
+  .enunciation {
+    margin: 0; font-size: clamp(1.1rem, 2vw, 1.35rem); line-height: 1.48; color: #263446;
+  }
+  .figure-card {
+    margin: 1.5rem 0 1.8rem; border: 1px solid var(--line); border-radius: 12px;
+    overflow: hidden; background: #fff; box-shadow: 0 2px 12px rgba(40,32,15,.06);
+  }
+  .figure-canvas {
+    background: #f8f5ee; display: grid; place-items: center; padding: .8rem;
+  }
+  .figure-canvas img, .figure-canvas svg {
+    display: block; max-width: 100%; height: auto; object-fit: contain;
+  }
+  .figure-canvas img { max-height: 520px; }
+  figcaption {
+    padding: .7rem .95rem; color: var(--muted); font-size: .88rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    border-top: 1px solid var(--line);
+  }
+  .prose {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+    padding: clamp(1rem, 2.5vw, 1.6rem);
+  }
+  .prose p { margin: 0 0 1rem; }
+  .prose p:last-child { margin-bottom: 0; }
+  .math { font-family: Georgia, "Times New Roman", serif; font-style: italic; white-space: nowrap; }
+  .qed { text-align: right; font-weight: 700; letter-spacing: .08em; }
+  .missing { color: #8a3b12; }
+  .link-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem;
+  }
+  .link-card {
+    border: 1px solid var(--line); border-radius: 12px; background: var(--panel); padding: 1rem;
+  }
+  .link-card h2 { margin-top: 0; font-size: 1.12rem; }
+  .link-card ul { margin: 0; padding-left: 1.25rem; columns: 2; column-gap: 1.8rem; }
+  .link-card li { break-inside: avoid; margin: .18rem 0; }
+  .empty-note, .caveat, .source-note {
+    color: var(--muted); font-size: .92rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .source-note {
+    margin: 0 0 1rem; padding: .75rem .9rem; border: 1px solid #dfc98f;
+    border-radius: 8px; background: #fff8df;
+  }
+  .caveat {
+    margin-top: 1.5rem; padding: .85rem 1rem; background: #f6f1e5;
+    border-left: 4px solid var(--accent-soft); border-radius: 6px;
+  }
+  footer {
+    max-width: 1040px; margin: 0 auto; padding: 0 1rem 2rem; color: var(--muted);
+    font-size: .86rem; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .bottom-nav { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+  @media (max-width: 720px) {
+    .link-grid { grid-template-columns: 1fr; }
+    .link-card ul { columns: 1; }
+    main { padding-top: 1.25rem; }
+  }
+
+  .lang-toggle {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: .82rem; font-weight: 700; padding: .28rem .7rem; cursor: pointer;
+    border: 1.5px solid var(--accent); border-radius: 999px; background: #fffdf5;
+    color: var(--accent); white-space: nowrap; min-width: 3.2rem;
+  }
+  .lang-toggle:hover { background: var(--accent-soft); }
+  .nav-right { display: flex; align-items: center; gap: .8rem; }
+  .zh-fallback-sep { border: none; border-top: 1px dashed var(--line); margin: 1rem 0; }
+  .translation-credit {
+    color: var(--muted); font-size: .85rem; margin-top: 1.2rem !important;
+    border-top: 1px solid var(--line); padding-top: .6rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  [data-lang-el][hidden] { display: none !important; }
+  div.prose[data-lang-el] { margin-top: 0; }
+  div.prose[data-lang-el="zh"] { background: #fdfbf4; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav-inner" aria-label="Primary">
+    <a class="home-link" href="index.html"><span data-lang-el="en">← Back to dependency graph</span><span data-lang-el="zh" hidden>← 返回依赖关系图</span></a>
+    <span class="nav-right">
+      <span class="book-chip"><span data-lang-el="en">Book X · Proposition 91</span><span data-lang-el="zh" hidden>卷 X · 命题 91</span></span>
+      <button class="lang-toggle" type="button" aria-pressed="false">中文</button>
+    </span>
+  </nav>
+</header>
+<main>
+  <article>
+    <header>
+      <p class="kicker"><span data-lang-el="en">Euclid’s Elements · Heath edition data</span><span data-lang-el="zh" hidden>欧几里得《几何原本》· Heath 版本数据</span></p>
+      <h1>prop X.91</h1>
+      <p class="enunciation"><span data-lang-el="en">If an area be contained by a rational straight line and a first apotome, the "side" of the area is an apotome.</span><span data-lang-el="zh" hidden>如果一个面由一条有理直线与一条第一余线所夹，则该面的「边」是余线。</span></p>
+    </header>
+
+    <figure class="figure-card">
+      <div class="figure-canvas"><img src="figures/Euclid.X.91.fig.png" alt="Companion geometric diagram for prop X.91" width="2329" height="942"></div>
+      <figcaption><span data-lang-el="en">Companion diagram extracted from the local <code>euclid-fitzpatrick</code> archive and matched by book/number. It is not a scan of Heath’s printed figure, and lettering/edition details may differ.</span><span data-lang-el="zh" hidden>本配图提取自本地 <code>euclid-fitzpatrick</code> 档案，按卷号/命题号匹配。它并非 Heath 印刷版原图的扫描件，字母标注与版本细节可能有差异。</span></figcaption>
+    </figure>
+
+    <section aria-labelledby="full-text-heading">
+      <h2 id="full-text-heading"><span data-lang-el="en">Full text</span><span data-lang-el="zh" hidden>全文</span></h2>
+      
+      <div class="prose" data-lang-el="en">
+<p>If an area be contained by a rational straight line and a first apotome, the "side" of the area is an apotome.</p>
+<p>For let the area <span class="math">AB</span> be contained by the rational straight line <span class="math">AC</span> and the first apotome <span class="math">AD</span>; I say that the "side" of the area <span class="math">AB</span> is an apotome.</p>
+<p>For, since <span class="math">AD</span> is a first apotome, let <span class="math">DG</span> be its annex; therefore <span class="math">AG, GD</span> are rational straight lines commensurable in square only. [x. Deff. III. I] if therefore there be applied to <span class="math">AG</span> a parallelogram equal to the fourth part of the square on <span class="math">DG</span> and deficient by a square figure, it divides it into commensurable parts. $<span class="math">\begin{array}{l} \text { A } \quad \mathrm{D} \quad \mathrm{E} \quad \mathrm{F} \quad \mathrm{G} \\ \mathrm{C} \quad \mathrm{D} \quad \mathrm{E} \quad \mathrm{E} \quad \mathrm{F} \quad \mathrm{T} \quad \mathrm{M} \end{array}</span>$</p>
+<p>Let <span class="math">DG</span> be bisected at <span class="math">E</span>, let there be applied to <span class="math">AG</span> a parallelogram equal to the square on <span class="math">EG</span> and deficient by a square figure, and let it be the rectangle <span class="math">AF, FG</span>; therefore <span class="math">AF</span> is commensurable with <span class="math">FG</span>. And through the points <span class="math">E, F, G</span> let <span class="math">EH, FI, GK</span> be drawn parallel to <span class="math">AC</span>. Now, since <span class="math">AF</span> is commensurable in length with <span class="math">FG</span>, therefore <span class="math">AG</span> is also commensurable in length with each of the straight lines <span class="math">AF, FG</span>. But <span class="math">AG</span> is commensurable with <span class="math">AC</span>; therefore each of the straight lines <span class="math">AF, FG</span> is commensurable in length with <span class="math">AC</span>. <span class="math">[x.12]</span></p>
+<p>And <span class="math">AC</span> is rational; therefore each of the straight lines <span class="math">AF, FG</span> is also rational, so that each of the rectangles <span class="math">AI, FK</span> is also rational. [x. I9] Now, since <span class="math">DE</span> is commensurable in length with <span class="math">EG</span>, therefore <span class="math">DG</span> is also commensurable in length with each of the straight lines <span class="math">DE, EG</span>. But <span class="math">DG</span> is rational and incommensurable in length with <span class="math">AC</span>; therefore each of the straight lines <span class="math">DE, EG</span> is also rational and incommensurable in length with <span class="math">AC</span>; therefore each of the rectangles <span class="math">DH, EK</span> is medial. Let <span class="math">PR</span> be their diameter, and let the figure be drawn. Since then the rectangle contained by <span class="math">AF, FG</span> is equal to the square on <span class="math">EG</span>, therefore, as <span class="math">AF</span> is to <span class="math">EG</span>, so is <span class="math">EG</span> to <span class="math">FG</span>. But, as <span class="math">AF</span> is to <span class="math">EG</span>, so is <span class="math">AI</span> to <span class="math">EK</span>, and, as <span class="math">EG</span> is to <span class="math">FG</span>, so is <span class="math">EK</span> to <span class="math">KF</span>; therefore <span class="math">EK</span> is a mean proportional between <span class="math">AI, KF</span>. But <span class="math">MN</span> is also a mean proportional between <span class="math">LM, NO</span>, as was before proved, and <span class="math">AI</span> is equal to the square <span class="math">LM</span>, and <span class="math">KF</span> to <span class="math">NO</span>; therefore <span class="math">MN</span> is also equal to <span class="math">EK</span>. But <span class="math">EK</span> is equal to <span class="math">DH</span>, and <span class="math">MN</span> to <span class="math">LO</span>; therefore <span class="math">DK</span> is equal to the gnomon <span class="math">UV W</span> and <span class="math">NO</span>. But <span class="math">AK</span> is also equal to the squares <span class="math">LM, NO</span>; But <span class="math">ST</span> is the square on <span class="math">LN</span>; therefore <span class="math">LN</span> is the "side" of <span class="math">AB</span>.</p>
+<p>I say next that <span class="math">LN</span> is an apotome. For, since each of the rectangles <span class="math">AI, FK</span> is rational, and they are equal to <span class="math">LM, NO</span>, therefore each of the squares <span class="math">LM, NO</span>, that is, the squares on <span class="math">LP, PN</span> respectively, is also rational; therefore each of the straight lines <span class="math">LP, PN</span> is also rational. Again, since <span class="math">DH</span> is medial and is equal to <span class="math">LO</span>, therefore <span class="math">LO</span> is also medial. Since then <span class="math">LO</span> is medial, while <span class="math">NO</span> is rational, therefore <span class="math">LO</span> is incommensurable with <span class="math">NO</span>. But, as <span class="math">LO</span> is to <span class="math">NO</span>, so is <span class="math">LP</span> to <span class="math">PN</span>; [vi. I] therefore <span class="math">LP</span> is incommensurable in length with <span class="math">PN</span>. [x. I I] And both are rational; therefore <span class="math">LP, PN</span> are rational straight lines commensurable in square only; therefore <span class="math">LN</span> is an apotome. [ <span class="math">\mathrm{x}.17</span> ] And it is the "side" of the area <span class="math">AB</span>; Therefore etc. This proposition corresponds to x. 54, and the problem solved in it is to find and to classify the side of a square equal to the rectangle contained by a first apotome and <span class="math">\rho</span>, or (algebraically) to find $<span class="math">\begin{array}{l} \sqrt{\rho\left(k p-k p \sqrt{1-\lambda^{2}}\right)}. \\ \text { First find } u, v \text { from the equations } \\ u+v=k p \\ u v=\frac{1}{4} k^{2} \rho^{2}\left(\mathrm{I}-\lambda^{2}\right) \quad \cdots \cdots \cdots \cdots \cdots \cdots \cdots \cdot \cdots \cdots \cdots \cdots \cdots \cdots \ldots \cdots \cdots \cdots \cdots \cdots \cdots \end{array}</span><span class="math">If</span>u, v<span class="math">represent the values so found, put</span><span class="math">\begin{array}{l} x^{2}=\rho u \\ y^{2}=\rho v \end{array}</span><span class="math">and</span>(x-y)<span class="math">shall be the square root required. To prove this Euclid argues thus. By (I),</span><span class="math">u: \frac{1}{2} k p \sqrt{1-\lambda^{2}}=\frac{1}{2} k p \sqrt{1-\lambda^{2}}: v</span><span class="math">whence</span><span class="math">p u: \frac{1}{2} k p^{2} \sqrt{1-\lambda^{2}}=\frac{1}{2} k p^{2} \sqrt{1-\lambda^{2}}</span><span class="math">or</span><span class="math">x^{2}: \frac{1}{2} k p^{2} \sqrt{1-\lambda^{3}}=\frac{1}{2} k p^{2} \sqrt{1-\lambda{ }^{3}}: y^{2}</span><span class="math">But [Lemma after x. so that</span><span class="math">x^{2}: x y=x y: y^{2}</span><span class="math"></span><span class="math">x y=\frac{1}{2} k \rho^{2} \sqrt{1-\lambda^{2}}</span>$</p>
+<p>$<span class="math">\begin{aligned} \text { Therefore } &amp; \quad(x-y)^{2}=x^{2}+y^{2}-2 x y \\ &amp; =\rho(u+v)-\bar{k} \rho^{2} \sqrt{1-\lambda^{2}} \\ &amp; =\bar{k} \rho^{2}-\bar{k} \rho^{2} \sqrt{1-\lambda^{2}}. \end{aligned}</span><span class="math">Thus</span>(x-y)<span class="math">is equal to</span>\sqrt{\rho\left(k \rho-k \rho \sqrt{\bar{r}-\lambda^{2}}\right)}<span class="math">. It has next to be proved that</span>(x-y)<span class="math">is an apotome. From (I) it follows, by</span>x, \mathbf{I} 7<span class="math">, that</span><span class="math">u \sim v</span><span class="math">thus</span>u, v<span class="math">are both commensurable with</span>(u+v)<span class="math">and therefore with</span>\rho<span class="math">Hence</span>\mathbf{z}, v<span class="math">are both rational, so that</span>\rho u, \rho v<span class="math">are rational areas; therefore, by</span>(2), x^{2}, y^{2}<span class="math">are rational and commensurable whence also</span>x, y<span class="math">are rational straight lines Next,</span>\bar{k} \rho \sqrt{\mathbf{I}-\lambda^{2}}<span class="math">is rational and</span>\cup p<span class="math">; therefore</span>\frac{1}{2} \bar{k} \rho^{2} \sqrt{\mathbf{I}-\lambda^{2}}<span class="math">is a medial area. But</span>[(5)] y^{2}<span class="math">is a rational area; therefore or</span><span class="math">\begin{array}{l} x y \vee y^{2} \\ x \vee y. \end{array}</span><span class="math">But</span>[(6)] x, y<span class="math">are both rational. Therefore</span>x, y<span class="math">are rational and</span>\sim<span class="math">; so that</span>(x-y)<span class="math">is an apotome.</span><span class="math">\begin{array}{l} u=\frac{1}{2} \bar{k} \rho(\mathbf{I}+\lambda), \\ v^{\prime}=\frac{1}{2} k \rho(\mathbf{I}-\lambda), \\ x=p \sqrt{\frac{\bar{k}}{2}(\mathbf{I}+\lambda)}, \\ y=\rho \sqrt{\frac{\bar{k}}{2}(\mathbf{I}-\lambda)}, \end{array}</span><span class="math">and</span><span class="math">x-y=\rho \sqrt{\frac{\bar{k}}{2}(\mathbf{I}+\lambda)-\rho} \sqrt{\frac{\bar{k}}{2}(\mathbf{I}-\lambda)}.</span><span class="math">As explained in the note on</span>x.54,(x-y)<span class="math">is the lesser positive root of the biquadratic equation</span><span class="math">x^{4}-2 \bar{k} \rho^{2} \cdot x^{2}+\lambda^{2} \bar{k} \rho^{4}=0.</span>$</p>
+      </div>
+      <div class="prose" data-lang-el="zh" hidden>
+<p>如果一个面由一条有理直线与一条第一余线所夹，则该面的「边」是余线。</p>
+<p>因为，设面 <span class="math">AB</span> 由有理直线 <span class="math">AC</span> 与第一余线 <span class="math">AD</span> 所夹； 我说，面 <span class="math">AB</span> 的「边」是余线。</p>
+<p>因为，由于 <span class="math">AD</span> 是第一余线，设 <span class="math">DG</span> 为它的附加线； 所以 <span class="math">AG</span>、<span class="math">GD</span> 是仅平方可公度的有理直线。[X. 73] 且全线 <span class="math">AG</span> 与所设的有理直线 <span class="math">AC</span> 可公度，且 <span class="math">AG</span> 上的正方形大于 <span class="math">DG</span> 上的正方形，其差为一条与 <span class="math">AG</span> 可公度的直线上的正方形；[X. 定义 III. 1] 所以，如果在 <span class="math">AG</span> 上贴一个等于 <span class="math">DG</span> 上正方形四分之一且亏缺一个正方形的平行四边形，它把 <span class="math">AG</span> 分成可公度的两段。[X. 17]</p>
+<p>在 <span class="math">E</span> 处平分 <span class="math">DG</span>， 在 <span class="math">AG</span> 上贴一个等于 <span class="math">EG</span> 上正方形且亏缺一个正方形的平行四边形，设它为矩形 <span class="math">AF</span>、<span class="math">FG</span>； 所以 <span class="math">AF</span> 与 <span class="math">FG</span> 可公度。 又过点 <span class="math">E</span>、<span class="math">F</span>、<span class="math">G</span> 作 <span class="math">EH</span>、<span class="math">FI</span>、<span class="math">GK</span> 平行于 <span class="math">AC</span>。</p>
+<p>那么，由于 <span class="math">AF</span> 与 <span class="math">FG</span> 长度可公度，所以 <span class="math">AG</span> 也与直线 <span class="math">AF</span>、<span class="math">FG</span> 各自长度可公度。[X. 15] 而 <span class="math">AG</span> 与 <span class="math">AC</span> 可公度； 所以直线 <span class="math">AF</span>、<span class="math">FG</span> 各自也与 <span class="math">AC</span> 长度可公度。[X. 12] 而 <span class="math">AC</span> 是有理的； 所以直线 <span class="math">AF</span>、<span class="math">FG</span> 各自也是有理的， 于是矩形 <span class="math">AI</span>、<span class="math">FK</span> 各自也是有理的。[X. 19] 又，由于 <span class="math">DE</span> 与 <span class="math">EG</span> 长度可公度，所以 <span class="math">DG</span> 也与直线 <span class="math">DE</span>、<span class="math">EG</span> 各自长度可公度。[X. 15] 而 <span class="math">DG</span> 是有理的，且与 <span class="math">AC</span> 长度不可公度； 所以直线 <span class="math">DE</span>、<span class="math">EG</span> 各自也是有理的，且与 <span class="math">AC</span> 长度不可公度；[X. 13] 所以矩形 <span class="math">DH</span>、<span class="math">EK</span> 各自是中项的。[X. 21]</p>
+<p>现在作正方形 <span class="math">LM</span> 等于 <span class="math">AI</span>，再作正方形 <span class="math">NO</span> 等于 <span class="math">FK</span>，使它们有公共角 <span class="math">LPN</span>； 设 <span class="math">PR</span> 为它们的对角线，并完成图形。 那么，由于 <span class="math">AF</span>、<span class="math">FG</span> 所夹的矩形等于 <span class="math">EG</span> 上的正方形， 所以 <span class="math">AF</span> 比 <span class="math">EG</span> 如同 <span class="math">EG</span> 比 <span class="math">FG</span>。[VI. 17] 而 <span class="math">AF</span> 比 <span class="math">EG</span> 如同 <span class="math">AI</span> 比 <span class="math">EK</span>， 且 <span class="math">EG</span> 比 <span class="math">FG</span> 如同 <span class="math">EK</span> 比 <span class="math">KF</span>；[VI. 1] 所以 <span class="math">EK</span> 是 <span class="math">AI</span>、<span class="math">KF</span> 之间的比例中项。[V. 11] 而 <span class="math">MN</span> 也是 <span class="math">LM</span>、<span class="math">NO</span> 之间的比例中项，如前所证， 且 <span class="math">AI</span> 等于正方形 <span class="math">LM</span>，<span class="math">KF</span> 等于 <span class="math">NO</span>； 所以 <span class="math">MN</span> 也等于 <span class="math">EK</span>。 而 <span class="math">EK</span> 等于 <span class="math">DH</span>，<span class="math">MN</span> 等于 <span class="math">LO</span>； 所以 <span class="math">DK</span> 等于磬折形 <span class="math">UVW</span> 与 <span class="math">NO</span> 之和。 而 <span class="math">AK</span> 也等于正方形 <span class="math">LM</span>、<span class="math">NO</span> 之和； 所以余量 <span class="math">AB</span> 等于 <span class="math">ST</span>。 而 <span class="math">ST</span> 是 <span class="math">LN</span> 上的正方形； 所以 <span class="math">LN</span> 是 <span class="math">AB</span> 的「边」。</p>
+<p>我又说，<span class="math">LN</span> 是余线。</p>
+<p>因为，由于矩形 <span class="math">AI</span>、<span class="math">FK</span> 各自是有理的，且它们等于 <span class="math">LM</span>、<span class="math">NO</span>， 所以正方形 <span class="math">LM</span>、<span class="math">NO</span> 各自（即分别在 <span class="math">LP</span>、<span class="math">PN</span> 上的正方形）也是有理的； 所以直线 <span class="math">LP</span>、<span class="math">PN</span> 各自也是有理的。 再者，由于 <span class="math">DH</span> 是中项的且等于 <span class="math">LO</span>， 所以 <span class="math">LO</span> 也是中项的。 那么，由于 <span class="math">LO</span> 是中项的而 <span class="math">NO</span> 是有理的， 所以 <span class="math">LO</span> 与 <span class="math">NO</span> 不可公度。 而 <span class="math">LO</span> 比 <span class="math">NO</span> 如同 <span class="math">LP</span> 比 <span class="math">PN</span>；[VI. 1] 所以 <span class="math">LP</span> 与 <span class="math">PN</span> 长度不可公度。[X. 11] 而两者都是有理的； 所以 <span class="math">LP</span>、<span class="math">PN</span> 是仅平方可公度的有理直线； 所以 <span class="math">LN</span> 是余线。[X. 73] 而它是面 <span class="math">AB</span> 的「边」； 所以面 <span class="math">AB</span> 的「边」是余线。</p>
+<p>因此等等。</p>
+<p class="qed">证毕</p>
+<p>【Heath 代数注记】本命题与 X.54 对应，所解的问题是求等于第一余线与 <span class="math">\rho</span> 所夹矩形的正方形之边并分类，即代数地求 <span class="math">\sqrt{\rho(k\rho-k\rho\sqrt{1-\lambda^{2}})}</span>。先由方程组 <span class="math">u+v=k\rho</span>、<span class="math">uv=\tfrac{1}{4}k^{2}\rho^{2}(1-\lambda^{2})</span> 求 <span class="math">u,v</span>，置 <span class="math">x^{2}=\rho u</span>、<span class="math">y^{2}=\rho v</span>，则 <span class="math">(x-y)</span> 为所求平方根：由比例中项关系得 <span class="math">xy=\tfrac{1}{2}k\rho^{2}\sqrt{1-\lambda^{2}}</span>，从而 <span class="math">(x-y)^{2}=x^{2}+y^{2}-2xy=k\rho^{2}-k\rho^{2}\sqrt{1-\lambda^{2}}</span>。再证 <span class="math">(x-y)</span> 为余线：由 [X. 17] 得 <span class="math">u\sim v</span>，故 <span class="math">u,v</span> 皆与 <span class="math">\rho</span> 可公度而有理，<span class="math">x^{2},y^{2}</span> 有理且可公度，<span class="math">x,y</span> 为有理直线；而中项矩形部分保证二者仅平方可公度。</p>
+<p class="translation-credit">中文译文为 AI 辅助翻译（依据 Heath/Fitzpatrick 英文文本），术语遵循全站统一术语表（i18n/glossary.md）。如有疑义请以英文原文为准。</p>
+      </div>
+    </section>
+
+    <div class="link-grid">
+      <section class="link-card" aria-labelledby="uses-heading">
+        <h2 id="uses-heading"><span data-lang-el="en">Uses / depends on</span><span data-lang-el="zh" hidden>使用 / 依赖于</span> (12)</h2>
+        <ul><li><a href="prop-V-11.html">prop V.11</a></li><li><a href="prop-VI-1.html">prop VI.1</a></li><li><a href="prop-VI-17.html">prop VI.17</a></li><li><a href="prop-VI-26.html">prop VI.26</a></li><li><a href="prop-X-11.html">prop X.11</a></li><li><a href="prop-X-12.html">prop X.12</a></li><li><a href="prop-X-13.html">prop X.13</a></li><li><a href="prop-X-15.html">prop X.15</a></li><li><a href="prop-X-17.html">prop X.17</a></li><li><a href="prop-X-19.html">prop X.19</a></li><li><a href="prop-X-21.html">prop X.21</a></li><li><a href="prop-X-73.html">prop X.73</a></li></ul>
+      </section>
+      <section class="link-card" aria-labelledby="usedby-heading">
+        <h2 id="usedby-heading"><span data-lang-el="en">Cited by</span><span data-lang-el="zh" hidden>被引用</span> (1)</h2>
+        <ul><li><a href="prop-X-108.html">prop X.108</a></li></ul>
+      </section>
+    </div>
+
+    <p class="caveat"><span data-lang-el="en">Static page generated from local hypatia shelf data; body source on this page: <strong>Heath shelf text</strong>. Known Heath-source imperfections are otherwise preserved, including the Book III numbering anomaly and the fact that X.60 is a lemma in the source entry.</span><span data-lang-el="zh" hidden>本静态页面由本地 hypatia 知识架数据生成；本页正文来源：<strong>Heath 知识架文本</strong>。已知的 Heath 源数据瑕疵均按原样保留，包括卷三编号错位问题，以及 X.60 在源数据中实为一条引理。</span></p>
+    <nav class="bottom-nav" aria-label="Secondary">
+      <a href="index.html"><span data-lang-el="en">← Back to dependency graph home</span><span data-lang-el="zh" hidden>← 返回依赖关系图首页</span></a>
+    </nav>
+  </article>
+</main>
+<footer>
+  <span data-lang-el="en">Figure type on this page: extracted companion figure. All links are relative and the site is intended to work directly from <code>file://</code>.</span><span data-lang-el="zh" hidden>本页附图类型：提取的配套插图。所有链接均为相对链接，本站设计为直接通过 <code>file://</code> 使用。</span>
+</footer>
+<script>
+(function () {
+  var KEY = 'euclid-lang';
+  function current() {
+    try { return localStorage.getItem(KEY) || 'en'; } catch (e) { return 'en'; }
+  }
+  function apply(lang) {
+    document.documentElement.setAttribute('data-lang', lang);
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    document.querySelectorAll('[data-lang-el]').forEach(function (el) {
+      el.hidden = el.getAttribute('data-lang-el') !== lang;
+    });
+    document.querySelectorAll('.lang-toggle').forEach(function (btn) {
+      btn.textContent = lang === 'zh' ? 'EN' : '中文';
+      btn.setAttribute('aria-pressed', lang === 'zh' ? 'true' : 'false');
+      btn.setAttribute('title', lang === 'zh' ? 'Switch to English' : '切换到中文');
+    });
+  }
+  window.euclidSetLang = function (lang) {
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+    apply(lang);
+  };
+  document.addEventListener('click', function (ev) {
+    var btn = ev.target.closest && ev.target.closest('.lang-toggle');
+    if (!btn) return;
+    ev.preventDefault();
+    window.euclidSetLang(current() === 'zh' ? 'en' : 'zh');
+  });
+  apply(current());
+})();
+</script>
+</body>
+</html>

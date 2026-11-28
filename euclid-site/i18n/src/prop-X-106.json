@@ -1,0 +1,11 @@
+{
+ "id": "prop X.106",
+ "slug": "prop-X-106",
+ "book": "X",
+ "num": 106,
+ "title": "A straight line commensurable with that which produces with a rational area a medial whole is a straight line which produces with a rational area a medial whole.",
+ "body_md": "A straight line commensurable with that which produces with a rational area a medial whole is a straight line which produces with a rational area a medial whole.\n\nLet $A B$ be a straight line which produces with a rational area a medial whole,\nand $C D$ commensurable with $A B$;\nI say that $C D$ is also a straight line which produces with a rational area a\nA $\\quad B \\quad E$\n$\\mathrm{C}$\nD\nF\n$\\mathrm{F}$\n$\\mathrm{A}$\nFor let $B E$ be the annex to $A B$;\ntherefore $A E, E B$ are straight lines incommensurable in square which make the sum of the squares on $A E, E B$ medial, but the rectangle contained by them rational. [x. \nLet the same construction be made.\nthe sum of the squares on $A E, E B$ is commensurable with the sum of the squares on $C F, F D$,\nso that $C F, F D$ are also straight lines incommensurable in square which make the sum of the squares on $C F, F D$ medial, but the rectangle contained by them rational.\n\nTherefore $C D$ is a straight line which produces with a rational area a medial whole.\n$$\\begin{array}{l}\n\\text {\n\nQ. E. D. } \\\\",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

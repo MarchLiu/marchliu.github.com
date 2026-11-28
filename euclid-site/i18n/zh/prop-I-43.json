@@ -1,0 +1,9 @@
+{
+ "slug": "prop-I-43",
+ "title_zh": "在任何平行四边形中，对角线两旁的平行四边形的补形彼此相等。",
+ "body_zh_md": "在任何平行四边形中，对角线两旁的平行四边形的补形彼此相等。\n\n设 $ABCD$ 为平行四边形，$AC$ 为它的对角线；在对角线 $AC$ 两旁，设 $EH$、$FG$ 为平行四边形，$BK$、$KD$ 为所谓的补形。\n\n我说，补形 $BK$ 等于补形 $KD$。\n\n由于 $ABCD$ 是平行四边形，且 $AC$ 是它的对角线，所以三角形 $ABC$ 等于三角形 $ACD$。[I. 34]\n\n再者，由于 $EH$ 是平行四边形，且 $AK$ 是它的对角线，所以三角形 $AEK$ 等于三角形 $AHK$。[I. 34]\n同理，三角形 $KFC$ 也等于 $KGC$。\n\n现在，由于三角形 $AEK$ 等于三角形 $AHK$，且 $KFC$ 等于 $KGC$，所以三角形 $AEK$ 与 $KGC$ 之和等于三角形 $AHK$ 与 $KFC$ 之和。[公理 2]\n\n而整个三角形 $ABC$ 也等于整个 $ADC$，所以余下的补形 $BK$ 等于余下的补形 $KD$。[公理 3]\n\n所以，在任何平行四边形中，对角线两旁的平行四边形的补形彼此相等。\n\n证毕",
+ "notes": "英文源为 Fitzpatrick 回退文本（现代英文、导航冗余行已略去），正文按数学内容直接翻译，引用标注并入行文。术语 complement（补形）为卷一专有用法，见 glossary-suggestions-B01。",
+ "translator": "agent-round3-batch-B01",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

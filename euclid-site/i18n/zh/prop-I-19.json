@@ -1,0 +1,8 @@
+{
+ "slug": "prop-I-19",
+ "title_zh": "在任意三角形中，大角对大边。",
+ "body_zh_md": "在任意三角形中，大角对大边。\n\n设 $ABC$ 为一个三角形，其中角 $ABC$ 大于角 $BCA$；\n我说，边 $AC$ 也大于边 $AB$。\n因为，若不然，则 $AC$ 或等于 $AB$，或小于 $AB$。\n现在 $AC$ 不等于 $AB$；\n因为那样角 $ABC$ 也就会等于角 $ACB$；\n但它并不等于；\n所以 $AC$ 不等于 $AB$。\n$AC$ 也不小于 $AB$，\n因为那样角 $ABC$ 也就会小于角 $ACB$；\n但它并不小于；\n所以 $AC$ 不小于 $AB$。\n且已证它也不等于。\n所以 $AC$ 大于 $AB$。\n因此等等。\n\n证毕",
+ "translator": "agent-round2-batch-B01",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

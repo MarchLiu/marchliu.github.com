@@ -1,0 +1,11 @@
+{
+ "id": "prop VII.24",
+ "slug": "prop-VII-24",
+ "book": "VII",
+ "num": 24,
+ "title": "If two numbers be prime to any number, their product also will be prime to the same.",
+ "body_md": "If two numbers be prime to any number, their product also will be prime to the same.\n\nFor let the two numbers $A$ , $B$ be prime to any number $C$ , and let $A$ by multiplying $B$ make $D$ ; \nI say that $C$ , $D$ are prime to one another. \nFor, if $C$ , $D$ are not prime to one another, some number will measure $C$ , $D$ . \nLet a number measure them, and let it be $E$ . \nNow, since $C$ , $A$ are prime to one another, \nand a certain number $E$ measures $C$ , \ntherefore $A$ , $E$ are prime to one another. \nAs many times, then, as $E$ measures $D$ , so many units let there be in $F$ ; \ntherefore $F$ also measures $D$ according to the units in $E$ . \n[VII. 16] \nTherefore $E$ by multiplying $F$ has made $D$ . [VII. Def. 15] \nBut, further, $A$ by multiplying $B$ has also made $D$ ; therefore the product of $E$ , $F$ is equal to the product of $A$ , $B$ . \nBut, if the product of the extremes be equal to that of the means, the four numbers are proportional; [VII. 19] therefore, as $E$ is to $A$ , so is $B$ to $F$ . \nBut $A$ , $E$ are prime to one another, \nnumbers which are prime to one another are also the least of those which have the same ratio, [VII. 21] \nand the least numbers of those which have the same ratio with them measure those which have the same ratio the same\n\nnumber of times, the greater the greater and the less the less, that is, the antecedent the antecedent and the consequent the consequent; [VII. 20] \ntherefore $E$ measures $B$ . \nBut it also measures $C$ ; therefore $E$ measures $B$ , $C$ which are prime to one another: which is impossible. [VII. Def. 12] \nTherefore no number will measure the numbers $C$ , $D$ . \nTherefore $C$ , $D$ are prime to one another.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

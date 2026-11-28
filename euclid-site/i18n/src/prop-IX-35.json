@@ -1,0 +1,11 @@
+{
+ "id": "prop IX.35",
+ "slug": "prop-IX-35",
+ "book": "IX",
+ "num": 35,
+ "title": "If as many numbers as we please be in continued proportion, and there be subtracted from the second and the last numbers equal to the first, then, as the excess of the second is to the first, so will the excess of the last be to all those before it.",
+ "body_md": "If as many numbers as we please be in continued proportion, and there be subtracted from the second and the last numbers equal to the first, then, as the excess of the second is to the first, so will the excess of the last be to all those before it.\n\nLet there be as many numbers as we please in continued proportion, $\\mathcal{A}$ , $BC$ , $D$ , $EF$ , \nbeginning from $\\mathcal{A}$ as least, and let there be subtracted from $BC$ and $EF$ the numbers $BG$ , $FH$ , each equal to $\\mathcal{A}$ ; I say that, as $GC$ is to $\\mathcal{A}$ , so is $EH$ to $\\mathcal{A}$ , $BC$ , $D$ . \nFor let $FK$ be made equal to $BC$ , and $FL$ equal to $D$ . \nThen, since $FK$ is equal to $BC$ , \nand of these the part $FH$ is equal to the part $BG$ , \ntherefore the remainder $HK$ is equal to the remainder $GC$ . \nAnd since, as $EF$ is to $D$ , so is $D$ to $BC$ , and $BC$ to $\\mathcal{A}$ , while $D$ is equal to $FL$ , $BC$ to $FK$ , and $\\mathcal{A}$ to $FH$ , therefore, as $EF$ is to $FL$ , so is $LF$ to $FK$ , and $FK$ to $FH$ . \nSeparando, as $EL$ is to $LF$ , so is $LK$ to $FK$ , and $KH$ to $FH$ . \nTherefore also, as one of the antecedents is to one of the consequents, so are all the antecedents to all the consequents; \ntherefore, as $KH$ is to $FH$ , so are $EL$ , $LK$ , $KH$ to $LF$ , $FK$ , $HF$ . \nBut $KH$ is equal to $CG$ , $FH$ to $\\mathcal{A}$ , and $LF$ , $FK$ , $HF$ to $D$ , $BC$ , $\\mathcal{A}$ ; \ntherefore, as $CG$ is to $\\mathcal{A}$ , so is $EH$ to $D$ , $BC$ , $\\mathcal{A}$ . \nTherefore, as the excess of the second is to the first, so is the excess of the last to all those before it.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

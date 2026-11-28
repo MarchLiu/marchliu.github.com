@@ -1,0 +1,8 @@
+{
+ "slug": "prop-VIII-27",
+ "title_zh": "相似立体数彼此之间的比等于一个立方数比一个立方数。",
+ "body_zh_md": "相似立体数彼此之间的比等于一个立方数比一个立方数。\n\n设 $A, B$ 是相似立体数；\n我说，$A$ 比 $B$ 等于一个立方数比一个立方数。\n因为，由于 $A, B$ 是相似立体数，所以在 $A, B$ 之间落有两个比例中项数。[VIII. 19]\n设它们为 $C, D$；\n并取与 $A, C, D, B$ 有相同比且个数相等的最小数 $E, F, G, H$；[VII. 33 或 VIII. 2]\n所以其两外项 $E, H$ 是立方数。[VIII. 2，推论]\n而 $E$ 比 $H$ 如同 $A$ 比 $B$；\n所以 $A$ 比 $B$ 也等于一个立方数比一个立方数。\n\n证毕",
+ "translator": "agent-round-2-batch-B06",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

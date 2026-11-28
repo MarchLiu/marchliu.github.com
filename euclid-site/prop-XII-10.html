@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>prop XII.10 | Euclid’s Elements (Heath)</title>
+<style>
+  :root {
+    --paper: #fbfaf7; --ink: #182230; --muted: #5f6b7a; --line: #d8d0c0;
+    --accent: #76520f; --accent-soft: #f1e4c3; --link: #174ea6; --panel: #fffdf8;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--paper); color: var(--ink); }
+  body {
+    margin: 0; font-family: ui-serif, Georgia, "Times New Roman", serif;
+    line-height: 1.62; font-size: 17px;
+  }
+  a { color: var(--link); text-underline-offset: 0.16em; }
+  a:hover { color: #0b3d91; }
+  :where(a, button):focus-visible { outline: 3px solid #b7791f; outline-offset: 3px; }
+  .site-header {
+    position: sticky; top: 0; z-index: 5; background: rgba(251,250,247,.96);
+    border-bottom: 1px solid var(--line); backdrop-filter: blur(4px);
+  }
+  .nav-inner {
+    max-width: 1040px; margin: 0 auto; padding: .75rem 1rem;
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  }
+  .home-link { font-weight: 700; text-decoration: none; }
+  .home-link:hover { text-decoration: underline; }
+  .book-chip {
+    color: var(--muted); font-size: .88rem; white-space: nowrap;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main { max-width: 1040px; margin: 0 auto; padding: 2rem 1rem 3rem; }
+  article > header {
+    border-bottom: 2px solid var(--line); margin-bottom: 1.4rem; padding-bottom: 1rem;
+  }
+  .kicker {
+    margin: 0 0 .3rem; color: var(--accent); font-size: .86rem; letter-spacing: .08em;
+    text-transform: uppercase; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  h1 { margin: 0 0 .65rem; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.12; }
+  h2 { margin: 1.7rem 0 .65rem; font-size: 1.35rem; line-height: 1.25; }
+  .enunciation {
+    margin: 0; font-size: clamp(1.1rem, 2vw, 1.35rem); line-height: 1.48; color: #263446;
+  }
+  .figure-card {
+    margin: 1.5rem 0 1.8rem; border: 1px solid var(--line); border-radius: 12px;
+    overflow: hidden; background: #fff; box-shadow: 0 2px 12px rgba(40,32,15,.06);
+  }
+  .figure-canvas {
+    background: #f8f5ee; display: grid; place-items: center; padding: .8rem;
+  }
+  .figure-canvas img, .figure-canvas svg {
+    display: block; max-width: 100%; height: auto; object-fit: contain;
+  }
+  .figure-canvas img { max-height: 520px; }
+  figcaption {
+    padding: .7rem .95rem; color: var(--muted); font-size: .88rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    border-top: 1px solid var(--line);
+  }
+  .prose {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+    padding: clamp(1rem, 2.5vw, 1.6rem);
+  }
+  .prose p { margin: 0 0 1rem; }
+  .prose p:last-child { margin-bottom: 0; }
+  .math { font-family: Georgia, "Times New Roman", serif; font-style: italic; white-space: nowrap; }
+  .qed { text-align: right; font-weight: 700; letter-spacing: .08em; }
+  .missing { color: #8a3b12; }
+  .link-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem;
+  }
+  .link-card {
+    border: 1px solid var(--line); border-radius: 12px; background: var(--panel); padding: 1rem;
+  }
+  .link-card h2 { margin-top: 0; font-size: 1.12rem; }
+  .link-card ul { margin: 0; padding-left: 1.25rem; columns: 2; column-gap: 1.8rem; }
+  .link-card li { break-inside: avoid; margin: .18rem 0; }
+  .empty-note, .caveat, .source-note {
+    color: var(--muted); font-size: .92rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .source-note {
+    margin: 0 0 1rem; padding: .75rem .9rem; border: 1px solid #dfc98f;
+    border-radius: 8px; background: #fff8df;
+  }
+  .caveat {
+    margin-top: 1.5rem; padding: .85rem 1rem; background: #f6f1e5;
+    border-left: 4px solid var(--accent-soft); border-radius: 6px;
+  }
+  footer {
+    max-width: 1040px; margin: 0 auto; padding: 0 1rem 2rem; color: var(--muted);
+    font-size: .86rem; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .bottom-nav { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+  @media (max-width: 720px) {
+    .link-grid { grid-template-columns: 1fr; }
+    .link-card ul { columns: 1; }
+    main { padding-top: 1.25rem; }
+  }
+
+  .lang-toggle {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: .82rem; font-weight: 700; padding: .28rem .7rem; cursor: pointer;
+    border: 1.5px solid var(--accent); border-radius: 999px; background: #fffdf5;
+    color: var(--accent); white-space: nowrap; min-width: 3.2rem;
+  }
+  .lang-toggle:hover { background: var(--accent-soft); }
+  .nav-right { display: flex; align-items: center; gap: .8rem; }
+  .zh-fallback-sep { border: none; border-top: 1px dashed var(--line); margin: 1rem 0; }
+  .translation-credit {
+    color: var(--muted); font-size: .85rem; margin-top: 1.2rem !important;
+    border-top: 1px solid var(--line); padding-top: .6rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  [data-lang-el][hidden] { display: none !important; }
+  div.prose[data-lang-el] { margin-top: 0; }
+  div.prose[data-lang-el="zh"] { background: #fdfbf4; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav-inner" aria-label="Primary">
+    <a class="home-link" href="index.html"><span data-lang-el="en">← Back to dependency graph</span><span data-lang-el="zh" hidden>← 返回依赖关系图</span></a>
+    <span class="nav-right">
+      <span class="book-chip"><span data-lang-el="en">Book XII · Proposition 10</span><span data-lang-el="zh" hidden>卷 XII · 命题 10</span></span>
+      <button class="lang-toggle" type="button" aria-pressed="false">中文</button>
+    </span>
+  </nav>
+</header>
+<main>
+  <article>
+    <header>
+      <p class="kicker"><span data-lang-el="en">Euclid’s Elements · Heath edition data</span><span data-lang-el="zh" hidden>欧几里得《几何原本》· Heath 版本数据</span></p>
+      <h1>prop XII.10</h1>
+      <p class="enunciation"><span data-lang-el="en">Any cone is a third part of the cylinder which has the same base with it and equal height.</span><span data-lang-el="zh" hidden>任何圆锥都是与它同底等高的圆柱的三分之一。</span></p>
+    </header>
+
+    <figure class="figure-card">
+      <div class="figure-canvas"><img src="figures/Euclid.XII.10.fig.png" alt="Companion geometric diagram for prop XII.10" width="1108" height="1113"></div>
+      <figcaption><span data-lang-el="en">Companion diagram extracted from the local <code>euclid-fitzpatrick</code> archive and matched by book/number. It is not a scan of Heath’s printed figure, and lettering/edition details may differ.</span><span data-lang-el="zh" hidden>本配图提取自本地 <code>euclid-fitzpatrick</code> 档案，按卷号/命题号匹配。它并非 Heath 印刷版原图的扫描件，字母标注与版本细节可能有差异。</span></figcaption>
+    </figure>
+
+    <section aria-labelledby="full-text-heading">
+      <h2 id="full-text-heading"><span data-lang-el="en">Full text</span><span data-lang-el="zh" hidden>全文</span></h2>
+      
+      <div class="prose" data-lang-el="en">
+<p>Any cone is a third part of the cylinder which has the same base with it and equal height.</p>
+<p>For let a cone have the same base, namely the circle <span class="math">ABCD</span>, with a cylinder and equal height; I say that the cone is a third part of the cylinder, that is, that the cylinder is triple of the cone. For if the cylinder is not triple of the cone, the cylinder will be either greater than triple or less than triple of the cone. and let the square <span class="math">ABCD</span> be inscribed in the circle <span class="math">ABCD</span>; From the square <span class="math">ABCD</span> let there be set up a prism of equal height with the cylinder.</p>
+<p>inasmuch as, if we also circumscribe a square about the circle ABCD [iv. 7], the square inscribed in the circle ABCD is half of that circumscribed about it, while parallelepipedal solids which are of the same height are to one another as their bases; [xi. 32] therefore also the prism set up on the square ABCD is half of the prism set up from the square circumscribed about the circle ABCD; [cf. xi. 28, or xii. 6 and 7, Por.] Let the circumferences AB, BC, CD, DA be bisected at the points E, F, G, H, and let AE, EB, BF, FC, CG, GD, DH, HA be joined; then each of the triangles AEB, BFC, CGD, DHA is greater than the half of that segment of the circle ABCD which is about it, as we proved before. [xii. 2] On each of the triangles AEB, BFC, CGD, DHA let prisms be set up of equal height with the cylinder; then each of the prisms so set up is greater than the half part of that segment of the cylinder which is about it, inasmuch as, if we draw through the points E, F, G, H parallels to AB, BC, CD, DA, complete the parallelograms on AB, BC, CD, DA, and set up from them parallelepipedal solids of equal height with the cylinder, the prisms on the triangles AEB, BFC, CGD, DHA are halves of the several solids set up; hence also the prisms on the triangles AEB, BFC, CGD, DHA are greater than the half of the segments of the cylinder about them. Thus, bisecting the circumferences that are left, joining</p>
+<p>straight lines, setting up on each of the triangles prisms of equal height with the cylinder, and doing this continually, we shall leave some segments of the cylinder which will be less than the excess by which the cylinder exceeds the triple of the cone. [x. 1] Let such segments be left, and let them be <span class="math">AE, EB, BF, FC, CG, GD, DH, HA</span>; But it is also less, for it is enclosed by it: which is impossible. I say next that neither is the cylinder less than triple of the cone, For, if possible, let the cylinder be less than triple of the cone; therefore, inversely, the cone is greater than a third part of the cylinder. Let the square <span class="math">ABCD</span> be inscribed in the circle <span class="math">ABCD</span>; therefore the square <span class="math">ABCD</span> is greater than the half of the circle <span class="math">ABCD</span>. seeing that, as we proved before, if we circumscribe a square</p>
+<p>about the circle, the square <span class="math">ABCD</span> will be half of the square circumscribed about the circle, and if we set up from the squares parallelepipedal solids of equal height with the cone, which are also called prisms, the solid set up from the square <span class="math">ABCD</span> will be half of that set up from the square circumscribed about the circle; for they are to one another as their bases. Hence also the thirds of them are in that ratio; therefore also the pyramid of which the square <span class="math">ABCD</span> is the base is half of the pyramid set up from the square circumscribed about the circle. for it encloses it. Let the circumferences <span class="math">AB</span>, <span class="math">BC</span>, <span class="math">CD</span>, <span class="math">DA</span> be bisected at the points <span class="math">E</span>, <span class="math">F</span>, <span class="math">G</span>, <span class="math">H</span>, and let <span class="math">AE</span>, <span class="math">EB</span>, <span class="math">BF</span>, <span class="math">FC</span>, <span class="math">CG</span>, <span class="math">GD</span>, <span class="math">DH</span>, <span class="math">HA</span> be joined; therefore also each of the triangles <span class="math">AEB</span>, <span class="math">BFC</span>, <span class="math">CGD</span>, <span class="math">DHA</span> is greater than the half part of that segment of the circle <span class="math">ABCD</span> which is about it. Now, on each of the triangles <span class="math">AEB</span>, <span class="math">BFC</span>, <span class="math">CGD</span>, <span class="math">DHA</span> let pyramids be set up which have the same vertex as the cone; therefore also each of the pyramids so set up is, in the same manner, greater than the half part of that segment of the cone which is about it. Thus, by bisecting the circumferences that are left, joining straight lines, setting up on each of the triangles a pyramid which has the same vertex as the cone, and doing this continually, we shall leave some segments of the cone which will be less than the excess by which the cone exceeds the third part of the cylinder. [x. r] Let such be left, and let them be the segments on <span class="math">AE</span>, <span class="math">EB</span>, <span class="math">BF</span>, <span class="math">FC</span>, <span class="math">CG</span>, <span class="math">GD</span>, <span class="math">DH</span>, <span class="math">HA</span>;</p>
+<p>But it is also less, for it is enclosed by it: which is impossible. But it was proved that neither is it greater than triple; therefore the cylinder is triple of the cone; hence the cone is a third part of the cylinder. Therefore etc.</p>
+<p class="qed">Q. E. D.</p>
+      </div>
+      <div class="prose" data-lang-el="zh" hidden>
+<p>任何圆锥都是与它同底等高的圆柱的三分之一。</p>
+<p>设一圆锥与一圆柱同底，即圆 <span class="math">ABCD</span>，且等高； 我说，圆锥是圆柱的三分之一，即圆柱是圆锥的三倍。 因为若圆柱不是圆锥的三倍，则圆柱或者大于圆锥的三倍，或者小于三倍。 并设正方形 <span class="math">ABCD</span> 内接于圆 <span class="math">ABCD</span>； 从正方形 <span class="math">ABCD</span> 上立起与圆柱等高的棱柱。</p>
+<p>因为，若再作圆 ABCD 的外切正方形 [IV. 7]，则圆 ABCD 的内接正方形是外切正方形的一半， 而同高的平行六面体彼此之比如同其底之比；[XI. 32] 所以也有，立于正方形 ABCD 上的棱柱是立于圆 ABCD 外切正方形上的棱柱的一半；[参 XI. 28，或 XII. 6 与 XII. 7 推论] 设圆周 AB、BC、CD、DA 在点 E、F、G、H 处被二等分， 连接 AE、EB、BF、FC、CG、GD、DH、HA； 则三角形 AEB、BFC、CGD、DHA 中的每一个都大于圆 ABCD 中其所在弓形的一半，如前所证。[XII. 2] 在三角形 AEB、BFC、CGD、DHA 的每一个上立起与圆柱等高的棱柱； 则如此立起的每个棱柱都大于圆柱中其所在弓形柱块的一半， 因为，若过点 E、F、G、H 作 AB、BC、CD、DA 的平行线，补成 AB、BC、CD、DA 上的平行四边形，并从其上立起与圆柱等高的平行六面体，则三角形 AEB、BFC、CGD、DHA 上的棱柱是各立体的一半； 因此也有，三角形 AEB、BFC、CGD、DHA 上的棱柱大于圆柱中其所在弓形柱块的一半。 这样，不断二等分余下的圆周，连接</p>
+<p>直线，在每个三角形上立起与圆柱等高的棱柱， 并如此不断进行， 我们将留下圆柱的一些弓形柱块，它们小于圆柱超出圆锥三倍的部分。[X. 1] 设留下了这样的弓形柱块，且它们在 <span class="math">AE, EB, BF, FC, CG, GD, DH, HA</span> 上； 但它也较小，因为它被它所包围：这是不可能的。 其次我说，圆柱也不小于圆锥的三倍， 因为如果可能，设圆柱小于圆锥的三倍； 所以，反过来说，圆锥大于圆柱的三分之一。 设正方形 <span class="math">ABCD</span> 内接于圆 <span class="math">ABCD</span>；所以正方形 <span class="math">ABCD</span> 大于圆 <span class="math">ABCD</span> 的一半。 因为如前所证，若作圆的外切正方形，</p>
+<p>正方形 <span class="math">ABCD</span> 将是外切正方形的一半， 且若从两正方形上立起与圆锥等高的平行六面体，也称棱柱，则从正方形 <span class="math">ABCD</span> 上立起的立体是从圆外切正方形上立起的立体的一半； 因为它们彼此之比如同其底之比。 因此它们的三分之一也成此比；所以也有，以正方形 <span class="math">ABCD</span> 为底的棱锥是从圆外切正方形上立起的棱锥的一半。 因为它包围它。 设圆周 <span class="math">AB</span>、<span class="math">BC</span>、<span class="math">CD</span>、<span class="math">DA</span> 在点 <span class="math">E</span>、<span class="math">F</span>、<span class="math">G</span>、<span class="math">H</span> 处被二等分， 连接 <span class="math">AE, EB, BF, FC, CG, GD, DH, HA</span>；所以也有，三角形 <span class="math">AEB</span>、<span class="math">BFC</span>、<span class="math">CGD</span>、<span class="math">DHA</span> 中的每一个都大于圆 <span class="math">ABCD</span> 中其所在弓形的一半。 现在，在三角形 <span class="math">AEB</span>、<span class="math">BFC</span>、<span class="math">CGD</span>、<span class="math">DHA</span> 的每一个上立起与圆锥同顶点的棱锥； 所以也有，如此立起的每个棱锥，以同样方式，大于圆锥中其所在弓形锥块的一半。 这样，不断二等分余下的圆周，连接直线，在每个三角形上立起与圆锥同顶点的棱锥， 并如此不断进行， 我们将留下圆锥的一些弓形锥块，它们小于圆锥超出圆柱三分之一的部分。[X. 1] 设留下了这样的弓形锥块，且它们在 <span class="math">AE, EB, BF, FC, CG, GD, DH, HA</span> 上；</p>
+<p>但它也较小，因为它被它所包围：这是不可能的。 但又已证明，圆柱也不大于圆锥的三倍；所以圆柱是圆锥的三倍；因此圆锥是圆柱的三分之一。 因此等等。</p>
+<p class="qed">证毕</p>
+<p class="translation-credit">中文译文为 AI 辅助翻译（依据 Heath/Fitzpatrick 英文文本），术语遵循全站统一术语表（i18n/glossary.md）。如有疑义请以英文原文为准。</p>
+      </div>
+    </section>
+
+    <div class="link-grid">
+      <section class="link-card" aria-labelledby="uses-heading">
+        <h2 id="uses-heading"><span data-lang-el="en">Uses / depends on</span><span data-lang-el="zh" hidden>使用 / 依赖于</span> (7)</h2>
+        <ul><li><a href="prop-IV-6.html">prop IV.6</a></li><li><a href="prop-IV-7.html">prop IV.7</a></li><li><a href="prop-X-1.html">prop X.1</a></li><li><a href="prop-XI-28.html">prop XI.28</a></li><li><a href="prop-XI-32.html">prop XI.32</a></li><li><a href="prop-XII-2.html">prop XII.2</a></li><li><a href="prop-XII-6.html">prop XII.6</a></li></ul>
+      </section>
+      <section class="link-card" aria-labelledby="usedby-heading">
+        <h2 id="usedby-heading"><span data-lang-el="en">Cited by</span><span data-lang-el="zh" hidden>被引用</span> (3)</h2>
+        <ul><li><a href="prop-XII-11.html">prop XII.11</a></li><li><a href="prop-XII-12.html">prop XII.12</a></li><li><a href="prop-XII-14.html">prop XII.14</a></li></ul>
+      </section>
+    </div>
+
+    <p class="caveat"><span data-lang-el="en">Static page generated from local hypatia shelf data; body source on this page: <strong>Heath shelf text</strong>. Known Heath-source imperfections are otherwise preserved, including the Book III numbering anomaly and the fact that X.60 is a lemma in the source entry.</span><span data-lang-el="zh" hidden>本静态页面由本地 hypatia 知识架数据生成；本页正文来源：<strong>Heath 知识架文本</strong>。已知的 Heath 源数据瑕疵均按原样保留，包括卷三编号错位问题，以及 X.60 在源数据中实为一条引理。</span></p>
+    <nav class="bottom-nav" aria-label="Secondary">
+      <a href="index.html"><span data-lang-el="en">← Back to dependency graph home</span><span data-lang-el="zh" hidden>← 返回依赖关系图首页</span></a>
+    </nav>
+  </article>
+</main>
+<footer>
+  <span data-lang-el="en">Figure type on this page: extracted companion figure. All links are relative and the site is intended to work directly from <code>file://</code>.</span><span data-lang-el="zh" hidden>本页附图类型：提取的配套插图。所有链接均为相对链接，本站设计为直接通过 <code>file://</code> 使用。</span>
+</footer>
+<script>
+(function () {
+  var KEY = 'euclid-lang';
+  function current() {
+    try { return localStorage.getItem(KEY) || 'en'; } catch (e) { return 'en'; }
+  }
+  function apply(lang) {
+    document.documentElement.setAttribute('data-lang', lang);
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    document.querySelectorAll('[data-lang-el]').forEach(function (el) {
+      el.hidden = el.getAttribute('data-lang-el') !== lang;
+    });
+    document.querySelectorAll('.lang-toggle').forEach(function (btn) {
+      btn.textContent = lang === 'zh' ? 'EN' : '中文';
+      btn.setAttribute('aria-pressed', lang === 'zh' ? 'true' : 'false');
+      btn.setAttribute('title', lang === 'zh' ? 'Switch to English' : '切换到中文');
+    });
+  }
+  window.euclidSetLang = function (lang) {
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+    apply(lang);
+  };
+  document.addEventListener('click', function (ev) {
+    var btn = ev.target.closest && ev.target.closest('.lang-toggle');
+    if (!btn) return;
+    ev.preventDefault();
+    window.euclidSetLang(current() === 'zh' ? 'en' : 'zh');
+  });
+  apply(current());
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+{
+ "slug": "prop-VI-13",
+ "title_zh": "求作两条已知直线的比例中项。",
+ "body_zh_md": "求作两条已知直线的比例中项。\n\n设 $AB$、$BC$ 为两条已知直线。\n\n于是要求作 $AB$、$BC$ 的比例中项。\n\n将它们置于一条直线上，并在 $AC$ 上作半圆 $ADC$。[I. 11]\n从点 $B$ 作 $BD$ 与直线 $AC$ 成直角，并连接 $AD$、$DC$。\n\n由于角 $ADC$ 是半圆内的角，所以它是直角。[III. 31]\n\n又，由于在直角三角形 $ADC$ 中，已从直角向底边作垂线 $BD$，因此 $BD$ 是底边两段 $AB$、$BC$ 的比例中项。[VI. 8 推论]\n\n因此已求出两条已知直线 $AB$、$BC$ 的比例中项 $BD$。\n\n作毕",
+ "translator": "agent-round1-batch-B04",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

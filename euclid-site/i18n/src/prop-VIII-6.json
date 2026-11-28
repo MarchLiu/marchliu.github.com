@@ -1,0 +1,11 @@
+{
+ "id": "prop VIII.6",
+ "slug": "prop-VIII-6",
+ "book": "VIII",
+ "num": 6,
+ "title": "If there be as many numbers as we please in continued proportion, and the first do not measure the second, neither will any other measure any other.",
+ "body_md": "If there be as many numbers as we please in continued proportion, and the first do not measure the second, neither will any other measure any other.\n\nLet there be as many numbers as we please, $A, B, C, D, E$ , in continued proportion, and let $A$ not measure $B$ ; I say that neither will any other measure any other. \nNow it is manifest that $A, B, C, D, E$ do not measure one another in order; for $A$ does not even measure $B$ . \nI say, then, that neither will any other measure any other. \nFor, if possible, let $A$ measure $C$ . \nAnd, however many $A, B, C$ are, let as many numbers $F, G, H$ , the least of those which have the same ratio with $A, B, C$ , be taken. [VII. 33] \nNow, since $F, G, H$ are in the same ratio with $A, B, C$ , and the multitude of the numbers $A, B, C$ is equal to the multitude of the numbers $F, G, H$ , \ntherefore, ex aequali, as $A$ is to $C$ , so is $F$ to $H$ . [VII. 14]\n\nAnd since, as $A$ is to $B$ , so is $F$ to $G$ , while $A$ does not measure $B$ , \ntherefore neither does $F$ measure $G$ ; \ntherefore $F$ is not an unit, for the unit measures any number. \nNow $F$ , $H$ are prime to one another. \nAnd, as $F$ is to $H$ , so is $A$ to $C$ ; therefore neither does $A$ measure $C$ . \nSimilarly we can prove that neither will any other measure any other.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

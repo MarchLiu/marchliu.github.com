@@ -1,0 +1,11 @@
+{
+ "id": "prop III.22",
+ "slug": "prop-III-22",
+ "book": "III",
+ "num": 22,
+ "title": "The sum of the opposite angles of quadrilaterals in circles equals two right angles.",
+ "body_md": "Euclid's Elements, Book III, Proposition 22\n\n- \n\n\n\n\n\n\n\n\nProposition 22\n\nThe sum of the opposite angles of quadrilaterals in circles equals two right angles.\n\nLet *ABCD* be a circle, and let *ABCD* be a quadrilateral in it. \n\n\nI say that the sum of the opposite angles equals two right angles.\n\n\n\n\n\nJoin *AC* and *BD.*\n\nI.32\n\nThen, since in any triangle the sum of the three angles equals two right angles, the sum of the three angles *CAB, ABC,* and *BCA* of the triangle *ABC* equals two right angles.\n\nIII.21\n\nBut the angle *CAB* equals the angle *BDC,* for they are in the same segment *BADC,* and the angle *ACB* equals the angle *ADB,* for they are in the same segment *ADCB,* therefore the whole angle *ADC* equals the sum of the angles *BAC* and *ACB.*\n\n\nAdd the angle *ABC* to each. Therefore the sum of the angles *ABC, BAC,* and *ACB* equals the sum of the angles *ABC* and *ADC.* But the sum of the angles *ABC, BAC,* and *ACB* equals two right angles, therefore the sum of the angles *ABC* and *ADC* also equal two right angles.\n\n\nSimilarly we can prove that the sum of the angles *BAD* and *DCB* also equals two right angles.\n\n\nTherefore *the sum of the opposite angles of quadrilaterals in circles equals two right angles. *\n\nQ.E.D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": true,
+ "x60_lemma": false
+}

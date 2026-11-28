@@ -1,0 +1,9 @@
+{
+ "slug": "prop-X-55",
+ "title_zh": "若一个面由有理直线与第二二项线所夹，则该面的“边”是称为第一双中项线的无理直线。",
+ "body_zh_md": "若一个面由有理直线与第二二项线所夹，则该面的“边”是称为第一双中项线的无理直线。\n\n因为，设面 ABCD 由有理直线 AB 与第二二项线 AD 所夹；\n我说，面 AC 的“边”是第一双中项线。\n\n因为，由于 AD 是第二二项线，设它在 E 处被划分成它的两段，使 AE 为较长的一段；\n所以 AE、ED 是仅平方可公度的有理直线，\nAE 上的正方形大于 ED 上的正方形，其差为一条与 AE 可公度的直线上的正方形，\n且较短的一段 ED 与 AB 长度可公度。[定义 10.6]\n\n设 ED 在 F 处被平分，\n并在 AE 上作矩形 AG、GE 等于 EF 上的正方形且缺少一个正方形图形；\n所以 AG 与 GE 长度可公度。[X. 17]\n\n过 G、E、F 作 GH、EK、FL 平行于 AB、CD；\n作正方形 SN 等于平行四边形 AH，作正方形 NQ 等于 GK，\n并使它们按 MN 与 NO 在一条直线上的方式放置；\n所以 RN 也与 NP 在一条直线上。\n\n完成正方形 SQ。\n那么由前面所证显然，MR 是 SN、NQ 之间的比例中项且等于 EL，且 MO 是面 AC 的“边”。\n\n现在求证 MO 是第一双中项线。\n\n由于 AE 与 ED 长度不可公度，\n而 ED 与 AB 可公度，\n所以 AE 与 AB 不可公度。[X. 13]\n\n又由于 AG 与 EG 可公度，\n所以 AE 也与直线 AG、GE 中的每一条可公度。[X. 15]\n\n但 AE 与 AB 长度不可公度；\n所以 AG、GE 也与 AB 不可公度。[X. 13]\n\n所以 BA、AG 与 BA、GE 是两对仅平方可公度的有理直线；\n于是矩形 AH、GK 中的每一个都是中项面。[X. 21]\n\n因此正方形 SN、NQ 中的每一个都是中项面。\n所以 MN、NO 也是中项线。\n\n又由于 AG 与 GE 长度可公度，\n所以 AH 也与 GK 可公度，[VI. 1, X. 11]\n即 SN 与 NQ 可公度，\n即 MN 上的正方形与 NO 上的正方形可公度。\n\n又由于 AE 与 ED 长度不可公度，\n而 AE 与 AG 可公度，ED 与 EF 可公度，\n所以 AG 与 EF 不可公度；[X. 13]\n于是 AH 也与 EL 不可公度，\n即 SN 与 MR 不可公度，\n即 MN 与 NO 长度不可公度。\n\n但前面已证 MN、NO 都是中项线且平方可公度；\n所以 MN、NO 是仅平方可公度的中项线。\n\n其次我说，它们所夹的矩形是有理的。\n因为，由于按假设 DE 与直线 AB、EF 中的每一条可公度，\n所以 EF 也与 EK 可公度。[X. 12]\n\n而它们各自是有理的；\n所以 EL——即 MR——是有理的，[X. 19]\n且 MR 是矩形 MN、NO。\n\n但若把两条仅平方可公度且所夹矩形为有理面的中项线相加，则全线是无理的，称为第一双中项线。[X. 37]\n\n所以 MO 是第一双中项线。\n\n证毕",
+ "translator": "agent-round-1-batch-B08",
+ "source": "heath-pdf",
+ "glossary_version": 2,
+ "notes": "英文源为 Heath 扫描 OCR 文本，噪声密集（bz'nomial→binomial、figt,lre→figure、paraIIel→parallel、lfL→EL、MilT→MN、Itisnowto→It is now to、行号 5/10/15…70 混入正文），已按数学上下文剔除行号并校正错字母；“[x. Deft: II. 2]”按内容校为 [定义 10.6]（第二二项线定义）；缺失引用 [X. 15]、[X. 37] 按论证结构补出。"
+}

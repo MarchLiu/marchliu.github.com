@@ -1,0 +1,8 @@
+{
+ "slug": "prop-IV-2",
+ "title_zh": "在已知圆内作一个与已知三角形等角的内接三角形。",
+ "body_zh_md": "在已知圆内作一个与已知三角形等角的内接三角形。\n\n设 $ABC$ 为已知圆，$DEF$ 为已知三角形。\n于是要求在圆 $ABC$ 内作一个与三角形 $DEF$ 等角的内接三角形。\n作 $GH$ 与圆 $ABC$ 在点 $A$ 相切；[III. 16, 推论]\n在直线 $AH$ 上、在其上的点 $A$ 处作角 $HAC$ 等于角 $DEF$，并在直线 $AG$ 上、在其上的点 $A$ 处作角 $GAB$ 等于角 $DFE$；[I. 23]连接 $BC$。\n那么，由于直线 $AH$ 与圆 $ABC$ 相切，且从切点 $A$ 在圆内作了直线 $AC$ 横截圆周，所以角 $HAC$ 等于圆内交错弓形上的角 $ABC$。[III. 32]\n但角 $HAC$ 等于角 $DEF$，所以角 $ABC$ 也等于角 $DEF$。\n同理，角 $ACB$ 也等于角 $DFE$，所以其余的角 $BAC$ 也等于其余的角 $EDF$。[I. 32]\n\n所以已在已知圆内作出了与已知三角形等角的内接三角形。[IV. 定义 2]\n\n作毕",
+ "translator": "agent-round-2-batch-B03",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

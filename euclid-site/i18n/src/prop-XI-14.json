@@ -1,0 +1,11 @@
+{
+ "id": "prop XI.14",
+ "slug": "prop-XI-14",
+ "book": "XI",
+ "num": 14,
+ "title": "\\section{Planes to which the same straight line is at right angles will be parallel.} For let any straight line $A B$ be at right angles to each of the planes $C D, E F$; I say that the planes are parallel.",
+ "body_md": "Planes to which the same straight line is at right angles will be parallel. For let any straight line AB be at right angles to each of the planes CD, EF; I say that the planes are parallel. F or, if not, they will meet jA~G when produced. Let them ill eet; they will then make, as common section, a straight line. [Xl. 3] Let them make GH; let a point K be taken at random on GH, and let A K, BK be joined. Now, since AB is at right angles to the plane EF, therefore AB is also at right angles to BK which is a straight line in the plane EF produced; [XI. Def. 3] therefore the angle ABK is right.\n\nFor the same reason the angle BAK is also right.\n\nThus, in the triangle ABK, the two angles ABK, BAK are equal to two right angles: Therefore the planes CD, EF will not meet when produced; therefore the planes CD, EF are parallel. [Xl. Def. 8]\n\nTherefore planes to which the same straight line is at right angles are parallel. Q. E. D.",
+ "source": "heath-pdf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

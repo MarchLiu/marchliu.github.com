@@ -1,0 +1,11 @@
+{
+ "id": "prop IV.8",
+ "slug": "prop-IV-8",
+ "book": "IV",
+ "num": 8,
+ "title": "In a given square to inscribe a circle.",
+ "body_md": "In a given square to inscribe a circle.\n\nLet ABCD be the given square; thus it is required to inscribe a circle in the given square ABCD. \nLet the straight lines $AD, AB$ be bisected at the points $E, F$ respectively [I. 10], \nthrough $E$ let $EH$ be drawn parallel to either $AB$ or $CD$ , and through $F$ let $FK$ be drawn parallel to either $AD$ or $BC$ ; [I. 31] \ntherefore each of the figures $AK, KB, AH, HD, AG, GC, BG, GD$ is a parallelogram, and their opposite sides are evidently equal. \nNow, since $AD$ is equal to $AB$ , and $AE$ is half of $AD$ , and $AF$ half of $AB$ , \ntherefore $AE$ is equal to $AF$ , so that the opposite sides are also equal; \ntherefore $FG$ is equal to $GE$ . \nSimilarly we can prove that each of the straight lines $GH$ , $GK$ is equal to each of the straight lines $FG, GE$ ; \ntherefore the four straight lines $GE, GF, GH, GK$ are equal to one another. \nTherefore the circle described with centre $G$ and distance one of the straight lines $GE, GF, GH, GK$ will pass also through the remaining points. \nAnd it will touch the straight lines $AB, BC, CD, DA$ , because the angles at $E, F, H, K$ are right. \nFor, if the circle cuts $AB, BC, CD, DA$ , the straight line drawn at right angles to the diameter of the circle from its extremity will fall within the circle: which was proved absurd; [III. 16] \ntherefore the circle described with centre $G$ and distance one of the straight lines $GE, GF, GH, GK$ will not cut the straight lines $AB, BC, CD, DA$ . \nTherefore it will touch them, and will have been inscribed in the square $ABCD$ . \nTherefore in the given square a circle has been inscribed.\n\nAs was remarked in the last note, a circle can be inscribed in any quadrilateral which has the sum of one pair of opposite sides equal to the sum of the other pair. In particular, it follows that a circle can be inscribed in a square or a rhombus, but not in a rectangle or a rhomboid.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

@@ -1,0 +1,11 @@
+{
+ "id": "prop IX.4",
+ "slug": "prop-IX-4",
+ "book": "IX",
+ "num": 4,
+ "title": "If a cube number by multiplying a cube number make some number, the product will be cube.",
+ "body_md": "If a cube number by multiplying a cube number make some number, the product will be cube.\n\nFor let the cube number $A$ by multiplying the cube number $B$ make $C$ ; \nI say that $C$ is cube. \nFor let $A$ by multiplying itself make $D$ ; \ntherefore $D$ is cube. [ix. 3] \nAnd, since $A$ by multiply \ning itself has made $D$ , and by multiplying $B$ has made $C$ , \ntherefore, as $A$ is to $B$ , so is $D$ to $C$ . \n[VII. 17] \nAnd, since $A$ , $B$ are cube numbers, \n$A$ , $B$ are similar solid numbers. \nTherefore two mean proportional numbers fall between $A$ , $B$ ; [VIII. 19] \nso that two mean proportional numbers will fall between $D$ , $C$ also. [VIII. 8] \nAnd $D$ is cube; \ntherefore $C$ is also cube. \n[VIII. 23]\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

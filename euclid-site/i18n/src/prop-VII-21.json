@@ -1,0 +1,11 @@
+{
+ "id": "prop VII.21",
+ "slug": "prop-VII-21",
+ "book": "VII",
+ "num": 21,
+ "title": "Numbers prime to one another are the least of those which have the same ratio with them.",
+ "body_md": "Numbers prime to one another are the least of those which have the same ratio with them.\n\nLet $A$ , $B$ be numbers prime to one another; \nI say that $A$ , $B$ are the least of those which have the same ratio with them. \nFor, if not, there will be some numbers less than $A$ , $B$ which are in the same ratio with $A$ , $B$ . \nLet them be $C$ , $D$ . \nSince, then, the least numbers of those which have the same ratio measure those which have the same ratio the same number of times, the greater the greater and the less the less, that is, the antecedent the antecedent and the consequent the consequent, [VII. 20] \ntherefore $C$ measures $A$ the same number of times that $D$ measures $B$ . \nNow, as many times as $C$ measures $A$ , so many units let there be in $E$ . \nTherefore $D$ also measures $B$ according to the units in $E$ .\n\nAnd, since $C$ measures $\\mathcal{A}$ according to the units in $E$ , therefore $E$ also measures $\\mathcal{A}$ according to the units in $C$ . \n[VII. 16] \nFor the same reason \n$E$ also measures $B$ according to the units in $D$ . \nTherefore $E$ measures $\\mathcal{A}$ , $B$ which are prime to one another: which is impossible. [VII. Def. 12] \nTherefore there will be no numbers less than $\\mathcal{A}$ , $B$ which are in the same ratio with $\\mathcal{A}$ , $B$ . \nTherefore $\\mathcal{A}$ , $B$ are the least of those which have the same ratio with them.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

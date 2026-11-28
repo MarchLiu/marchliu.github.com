@@ -1,0 +1,11 @@
+{
+ "id": "prop VI.31",
+ "slug": "prop-VI-31",
+ "book": "VI",
+ "num": 31,
+ "title": "In right- angled triangles the figure on the side subtending the right angle is equal to the similar and similarly described figures on the sides containing the right angle.",
+ "body_md": "In right- angled triangles the figure on the side subtending the right angle is equal to the similar and similarly described figures on the sides containing the right angle.\n\nLet $ABC$ be a right- angled triangle having the angle $BAC$ right; \nI say that the figure on $BC$ is equal to the similar and similarly described figures on $BA$ , $AC$ . \nLet $AD$ be drawn perpendicular. \nThen since, in the right- angled triangle $ABC$ , $AD$ has\n\nbeen drawn from the right angle at $A$ perpendicular to the base $BC$ , \nthe triangles $ABD$ , $ADC$ adjoining the perpendicular are similar both to the whole $ABC$ and to one another. [vi. 8] \nAnd, since $ABC$ is similar to $ABD$ , \ntherefore, as $CB$ is to $BA$ , so is $AB$ to $BD$ . [vi. Def. 1] \nAnd, since three straight lines are proportional, \nas the first is to the third, so is the figure on the first to the similar and similarly described figure on the second. [vi. 19, Por.] \nTherefore, as $CB$ is to $BD$ , so is the figure on $CB$ to the similar and similarly described figure on $BA$ . \nFor the same reason also, \nas $BC$ is to $CD$ , so is the figure on $BC$ to that on $CA$ ; so that, in addition, \nas $BC$ is to $BD$ , $DC$ , so is the figure on $BC$ to the similar and similarly described figures on $BA$ , $AC$ . \nBut $BC$ is equal to $BD$ , $DC$ ; \ntherefore the figure on $BC$ is also equal to the similar and similarly described figures on $BA$ , $AC$ . \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

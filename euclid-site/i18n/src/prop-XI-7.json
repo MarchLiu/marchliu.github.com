@@ -1,0 +1,11 @@
+{
+ "id": "prop XI.7",
+ "slug": "prop-XI-7",
+ "book": "XI",
+ "num": 7,
+ "title": "If two straight lines be parallel and points be taken at random on each of them, the straight line joining the points is in the same plane with the parallel straight lines.",
+ "body_md": "If two straight lines be parallel and points be taken at random on each of them, the straight line joining the points is in the same plane with the parallel straight lines.\n\nLet $A B, C D$ be two parallel straight lines, and let points $E, F$ be taken at random on them respectively;\nI say that the straight line joining the points $E, F$ is in the same plane with the parallel straight lines.\nFor suppose it is not, but, if possible, let it be in a more elevated plane as $E G F$,\nand let a plane be drawn through $E G F$;\nit will then make, as section in the plane of reference, a straight line.\n\nLet it make it, as $E F$;\nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

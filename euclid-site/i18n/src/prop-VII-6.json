@@ -1,0 +1,11 @@
+{
+ "id": "prop VII.6",
+ "slug": "prop-VII-6",
+ "book": "VII",
+ "num": 6,
+ "title": "If a number be parts of a number, and another be the same parts of another, the sum will also be the same parts of the sum that the one is of the one.",
+ "body_md": "If a number be parts of a number, and another be the same parts of another, the sum will also be the same parts of the sum that the one is of the one.\n\nFor let the number $AB$ be parts of the number $C$ and another, $DE$ , the same parts of another, $F$ , that $AB$ is of $C$ ; \nI say that the sum of $AB$ , $DE$ is also the same parts of the sum of $C$ , $F$ that $AB$ is of $C$ . \nFor since, whatever parts $AB$ is of $C$ , $DE$ is also the same parts of $F$ , \ntherefore, as many parts of $C$ as there are in $AB$ , so many parts of $F$ are there also in $DE$ . \nLet $AB$ be divided into the parts of $C$ , namely $AG$ , $GB$ , and $DE$ into the parts of $F$ , namely $DH$ , $HE$ ; \nthus the multitude of $AG$ , $GB$ will be equal to the multitude of $DH$ , $HE$ . \nAnd since, whatever part $AG$ is of $C$ , the same part is $DH$ of $F$ also, \ntherefore, whatever part $AG$ is of $C$ , the same part also is the sum of $AG$ , $DH$ of the sum of $C$ , $F$ . [VII. 5] \nFor the same reason, \nwhatever part $GB$ is of $C$ , the same part also is the sum of $GB$ , $HE$ of the sum of $C$ , $F$ . \nTherefore, whatever parts $AB$ is of $C$ , the same parts also is the sum of $AB$ , $DE$ of the sum of $C$ , $F$ .\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

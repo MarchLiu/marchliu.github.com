@@ -1,0 +1,11 @@
+{
+ "id": "prop VI.19",
+ "slug": "prop-VI-19",
+ "book": "VI",
+ "num": 19,
+ "title": "Similar triangles are to one another in the duplicate ratio of the corresponding sides.",
+ "body_md": "Similar triangles are to one another in the duplicate ratio of the corresponding sides.\n\nLet ABC, DEF be similar triangles having the angle at $B$ equal to the angle at $E$ , and such that, as $AB$ is to $BC$ , so is $DE$ to $EF$ , so that $BC$ corresponds to $EF$ ; [v. Def. 11] I say that the triangle $ABC$ has to the triangle $DEF$ a ratio duplicate of that which $BC$ has to $EF$ . \nFor let a third proportional $BG$ be taken to $BC$ , $EF$ , so that, as $BC$ is to $EF$ , so is $EF$ to $BG$ ; [vi. 11] to and let $AG$ be joined. \nSince then, as $AB$ is to $BC$ , so is $DE$ to $EF$ , therefore, alternately, as $AB$ is to $DE$ , so is $BC$ to $EF$ . [v. 16]\n\nBut, as $BC$ is to $EF$ , so is $EF$ to $BG$ ; \ntherefore also, as $AB$ is to $DE$ , so is $EF$ to $BG$ . [v. 11] \nTherefore in the triangles $ABG$ , $DEF$ the sides about the equal angles are reciprocally proportional. \nBut those triangles which have one angle equal to one angle, and in which the sides about the equal angles are reciprocally proportional, are equal; [v. 15] \ntherefore the triangle $ABG$ is equal to the triangle $DEF$ . \nNow since, as $BC$ is to $EF$ , so is $EF$ to $BG$ , \nand, if three straight lines be proportional, the first has to the third a ratio duplicate of that which it has to the second, \n[v. Def. 9] \ntherefore $BC$ has to $BG$ a ratio duplicate of that which $CB$ has to $EF$ . \nBut, as $CB$ is to $BG$ , so is the triangle $ABC$ to the triangle $ABG$ ; [v. 1] \ntherefore the triangle $ABC$ also has to the triangle $ABG$ a ratio duplicate of that which $BC$ has to $EF$ . \nBut the triangle $ABG$ is equal to the triangle $DEF$ ; \ntherefore the triangle $ABC$ also has to the triangle $DEF$ a ratio duplicate of that which $BC$ has to $EF$ . \nTherefore etc. \nPORISM. From this it is manifest that, if three straight lines be proportional, then, as the first is to the third, so is the figure described on the first to that which is similar and similarly described on the second.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

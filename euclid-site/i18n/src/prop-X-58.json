@@ -1,0 +1,11 @@
+{
+ "id": "prop X.58",
+ "slug": "prop-X-58",
+ "book": "X",
+ "num": 58,
+ "title": "} If an area be contained by a rational straight line and the fifth binomial, the \"side\" of the area is the irrational straight line called the side of a rational plus a medial area.",
+ "body_md": "}\nIf an area be contained by a rational straight line and the fifth binomial, the \"side\" of the area is the irrational straight line called the side of a rational plus a medial area.\n\nFor let the area $A C$ be contained by the rational straight line $A B$ and the fifth binomial $A D$ divided into its terms at $E$, so that $A E$ is the greater term;\nI say that the \"side\" of the area $A C$ is the irrational straight line called the side of a rational plus a medial area.\nFor let the same construction be made as before shown; it is then manifest that $M O$ is the \"side\" of the area $A C$.\n\nFor, since $A G$ is incommensurable with $G E$, [x. 18] therefore $A H$ is also commensurable with $H E$, [vi. I, x. II] that is, the square on $M N$ with the square on $N O$; therefore $M N, N O$ are incommensurable in square.\nAnd, since $A D$ is a fifth binomial straight line, and $E D$ the lesser segment, therefore $E D$ is commensurable in length with $A B$.\nBut $A E$ is incommensurable with $E D$;\nTherefore $A B$ is also incommensurable in length with $A E$.\nTherefore $A K$, that is, the sum of the squares on $M N$, $N O$, is medial.\nAnd, since $D E$ is commensurable in length with $A B$, that is, with $E K$,\nwhile $D E$ is commensurable with $E F$,\ntherefore $E F$ is also commensurable with $E K$.\n\nAnd $E K$ is rational ;\ntherefore $E L$, that is, $M R$, that is, the rectangle $M N, N O$, is also rational.\nTherefore $M N, N O$ are straight lines incommensurable in square which make the sum of the squares on them medial, but the rectangle contained by them rational.\nTherefore $M O$ is the side of a rational plus a medial area $[\\mathrm{x},$ and is the \"side\" of the area $A C$.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

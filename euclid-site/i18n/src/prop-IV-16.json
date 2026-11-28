@@ -1,0 +1,11 @@
+{
+ "id": "prop IV.16",
+ "slug": "prop-IV-16",
+ "book": "IV",
+ "num": 16,
+ "title": "In a given circle to inscribe a fifteen- angled figure which shall be both equilateral and equiangular.",
+ "body_md": "In a given circle to inscribe a fifteen- angled figure which shall be both equilateral and equiangular.\n\nLet ABCD be the given circle; \nthus it is required to inscribe in the circle ABCD a fifteen- angled figure which shall be both equilateral and equiangular. \nIn the circle ABCD let there be inscribed a side AC of the equilateral triangle inscribed in it, and a side AB of an equilateral pentagon; therefore, of the equal segments of which there are fifteen in the circle ABCD, there will be five in the circumference ABC which is one- third of the circle, and there will be three in the circumference AB which is one- fifth of the circle; \ntherefore in the remainder BC there will be two of the equal segments. \nLet BC be bisected at E ; [III. 30] therefore each of the circumferences BE, EC is a fifteenth of the circle ABCD. \nIf therefore we join BE, EC and fit into the circle ABCD straight lines equal to them and in contiguity, a fifteen- angled figure which is both equilateral and equiangular will have been inscribed in it.\n\nQ. E. F.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

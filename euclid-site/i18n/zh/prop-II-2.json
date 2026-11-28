@@ -1,0 +1,8 @@
+{
+ "slug": "prop-II-2",
+ "title_zh": "若一条直线被任意截断，则由整条直线与两段各自所夹的矩形之和等于整条直线上的正方形。",
+ "body_zh_md": "若一条直线被任意截断，则由整条直线与两段各自所夹的矩形之和等于整条直线上的正方形。\n\n设直线 $AB$ 在点 $C$ 处被任意截断；\n我说，矩形 $AB$、$BC$ 与矩形 $BA$、$AC$ 之和等于 $AB$ 上的正方形。\n因为在 $AB$ 上作正方形 $ADEB$；[I. 46]\n并过 $C$ 作 $CF$ 平行于 $AD$ 或 $BE$ 之一。[I. 31]\n于是 $AE$ 等于 $AF$、$CE$ 之和。\n现在，$AE$ 是 $AB$ 上的正方形；\n$AF$ 是矩形 $BA$、$AC$，因为它由 $DA$、$AC$ 所夹，而 $AD$ 等于 $AB$；\n$CE$ 是矩形 $AB$、$BC$，因为 $BE$ 等于 $AB$。\n所以矩形 $BA$、$AC$ 与矩形 $AB$、$BC$ 之和等于 $AB$ 上的正方形。\n因此等等。\n\n证毕",
+ "translator": "agent-round2-batch-B02",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

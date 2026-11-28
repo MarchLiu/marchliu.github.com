@@ -1,0 +1,11 @@
+{
+ "id": "prop VII.28",
+ "slug": "prop-VII-28",
+ "book": "VII",
+ "num": 28,
+ "title": "If two numbers be prime to one another, the sum will also be prime to each of them; and, if the sum of two numbers be prime to any one of them, the original numbers will also be prime to one another.",
+ "body_md": "If two numbers be prime to one another, the sum will also be prime to each of them; and, if the sum of two numbers be prime to any one of them, the original numbers will also be prime to one another.\n\nFor let two numbers $AB, BC$ prime to one another be added; \nI say that the sum $AC$ is also prime to each of the numbers $AB, BC$ . \nFor, if $CA, AB$ are not prime to one another, \nsome number will measure $CA, AB$ . \nLet a number measure them, and let it be $D$ . \nSince then $D$ measures $CA, AB$ , \ntherefore it will also measure the remainder $BC$ . \nBut it also measures $BA$ ; \ntherefore $D$ measures $AB, BC$ which are prime to one another: which is impossible. [VII. Def. 12] \nTherefore no number will measure the numbers $CA, AB$ ; therefore $CA, AB$ are prime to one another. \nFor the same reason \n$AC, CB$ are also prime to one another. \nTherefore $CA$ is prime to each of the numbers $AB, BC$ . \nAgain, let $CA, AB$ be prime to one another; \nI say that $AB, BC$ are also prime to one another. \nFor, if $AB, BC$ are not prime to one another, some number will measure $AB, BC$ .\n\nLet a number measure them, and let it be $D$ . \nNow, since $D$ measures each of the numbers $AB$ , $BC$ , it will also measure the whole $CA$ . \nBut it also measures $AB$ ; \ntherefore $D$ measures $CA$ , $AB$ which are prime to one another: which is impossible. [VII. Def. 12] \nTherefore no number will measure the numbers $AB$ , $BC$ . \nTherefore $AB$ , $BC$ are prime to one another.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

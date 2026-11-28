@@ -1,0 +1,9 @@
+{
+ "slug": "prop-VI-24",
+ "title_zh": "在任何平行四边形中，对角线上的平行四边形既与整体相似，也彼此相似。",
+ "body_zh_md": "在任何平行四边形中，对角线上的平行四边形既与整体相似，也彼此相似。\n\n设 $ABCD$ 为一平行四边形，$AC$ 为其对角线，$EG$、$HK$ 为在 $AC$ 上的平行四边形；\n我说，平行四边形 $EG$、$HK$ 中的每一个既与整体 $ABCD$ 相似，也与另一个相似。\n因为，由于已作 $EF$ 平行于三角形 $ABC$ 的一边 $BC$，\n成比例地，$BE$ 比 $EA$ 如同 $CF$ 比 $FA$。[VI. 2]\n再者，由于已作 $FG$ 平行于三角形 $ACD$ 的一边 $CD$，\n成比例地，$CF$ 比 $FA$ 如同 $DG$ 比 $GA$。[VI. 2]\n但已证，\n$CF$ 比 $FA$ 也如同 $BE$ 比 $EA$；\n所以也有，$BE$ 比 $EA$ 如同 $DG$ 比 $GA$，因而合比（componendo），\n$BA$ 比 $AE$ 如同 $DA$ 比 $AG$，[V. 18]\n且更比（alternando），\n$BA$ 比 $AD$ 如同 $EA$ 比 $AG$。[V. 16]\n所以在平行四边形 $ABCD$、$EG$ 中，夹公共角 $BAD$ 的边成比例。\n又，由于 $GF$ 平行于 $DC$，\n\n角 $AFG$ 等于角 $DCA$；而角 $DAC$ 为两个三角形 $ADC$、$AGF$ 所共有；\n所以三角形 $ADC$ 与三角形 $AGF$ 等角。\n同理，\n三角形 $ACB$ 也与三角形 $AFE$ 等角，\n且整个平行四边形 $ABCD$ 与平行四边形 $EG$ 等角。\n所以，成比例地，\n$AD$ 比 $DC$ 如同 $AG$ 比 $GF$，\n$DC$ 比 $CA$ 如同 $GF$ 比 $FA$，\n$AC$ 比 $CB$ 如同 $AF$ 比 $FE$，\n且进一步，$CB$ 比 $BA$ 如同 $FE$ 比 $EA$。\n又，由于已证，\n$DC$ 比 $CA$ 如同 $GF$ 比 $FA$，\n且 $AC$ 比 $CB$ 如同 $AF$ 比 $FE$，\n所以，由首末比（ex aequali），$DC$ 比 $CB$ 如同 $GF$ 比 $FE$。[V. 22]\n所以在平行四边形 $ABCD$、$EG$ 中，夹等角的边成比例；\n所以平行四边形 $ABCD$ 与平行四边形 $EG$ 相似。[VI. 定义 1]\n同理，\n平行四边形 $ABCD$ 也与平行四边形 $KH$ 相似；\n所以平行四边形 $EG$、$HK$ 中的每一个都与 $ABCD$ 相似。\n但与同一直线形相似的图形彼此也相似；[VI. 21]\n所以平行四边形 $EG$ 也与平行四边形 $HK$ 相似。\n因此等等。\n\n证毕",
+ "translator": "agent-round2-batch-B04",
+ "source": "heath-shelf",
+ "glossary_version": 2,
+ "notes": "源文引用标注小写/误字（v1/vi/1. 等）系扫描噪声，译文按站内编号体系统一恢复为大写罗马数字（[VI. x]/[V. x]/[I. x]）；数学内容未受影响。"
+}

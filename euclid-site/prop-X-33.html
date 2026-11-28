@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>prop X.33 | Euclid’s Elements (Heath)</title>
+<style>
+  :root {
+    --paper: #fbfaf7; --ink: #182230; --muted: #5f6b7a; --line: #d8d0c0;
+    --accent: #76520f; --accent-soft: #f1e4c3; --link: #174ea6; --panel: #fffdf8;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--paper); color: var(--ink); }
+  body {
+    margin: 0; font-family: ui-serif, Georgia, "Times New Roman", serif;
+    line-height: 1.62; font-size: 17px;
+  }
+  a { color: var(--link); text-underline-offset: 0.16em; }
+  a:hover { color: #0b3d91; }
+  :where(a, button):focus-visible { outline: 3px solid #b7791f; outline-offset: 3px; }
+  .site-header {
+    position: sticky; top: 0; z-index: 5; background: rgba(251,250,247,.96);
+    border-bottom: 1px solid var(--line); backdrop-filter: blur(4px);
+  }
+  .nav-inner {
+    max-width: 1040px; margin: 0 auto; padding: .75rem 1rem;
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  }
+  .home-link { font-weight: 700; text-decoration: none; }
+  .home-link:hover { text-decoration: underline; }
+  .book-chip {
+    color: var(--muted); font-size: .88rem; white-space: nowrap;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main { max-width: 1040px; margin: 0 auto; padding: 2rem 1rem 3rem; }
+  article > header {
+    border-bottom: 2px solid var(--line); margin-bottom: 1.4rem; padding-bottom: 1rem;
+  }
+  .kicker {
+    margin: 0 0 .3rem; color: var(--accent); font-size: .86rem; letter-spacing: .08em;
+    text-transform: uppercase; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  h1 { margin: 0 0 .65rem; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.12; }
+  h2 { margin: 1.7rem 0 .65rem; font-size: 1.35rem; line-height: 1.25; }
+  .enunciation {
+    margin: 0; font-size: clamp(1.1rem, 2vw, 1.35rem); line-height: 1.48; color: #263446;
+  }
+  .figure-card {
+    margin: 1.5rem 0 1.8rem; border: 1px solid var(--line); border-radius: 12px;
+    overflow: hidden; background: #fff; box-shadow: 0 2px 12px rgba(40,32,15,.06);
+  }
+  .figure-canvas {
+    background: #f8f5ee; display: grid; place-items: center; padding: .8rem;
+  }
+  .figure-canvas img, .figure-canvas svg {
+    display: block; max-width: 100%; height: auto; object-fit: contain;
+  }
+  .figure-canvas img { max-height: 520px; }
+  figcaption {
+    padding: .7rem .95rem; color: var(--muted); font-size: .88rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    border-top: 1px solid var(--line);
+  }
+  .prose {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+    padding: clamp(1rem, 2.5vw, 1.6rem);
+  }
+  .prose p { margin: 0 0 1rem; }
+  .prose p:last-child { margin-bottom: 0; }
+  .math { font-family: Georgia, "Times New Roman", serif; font-style: italic; white-space: nowrap; }
+  .qed { text-align: right; font-weight: 700; letter-spacing: .08em; }
+  .missing { color: #8a3b12; }
+  .link-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem;
+  }
+  .link-card {
+    border: 1px solid var(--line); border-radius: 12px; background: var(--panel); padding: 1rem;
+  }
+  .link-card h2 { margin-top: 0; font-size: 1.12rem; }
+  .link-card ul { margin: 0; padding-left: 1.25rem; columns: 2; column-gap: 1.8rem; }
+  .link-card li { break-inside: avoid; margin: .18rem 0; }
+  .empty-note, .caveat, .source-note {
+    color: var(--muted); font-size: .92rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .source-note {
+    margin: 0 0 1rem; padding: .75rem .9rem; border: 1px solid #dfc98f;
+    border-radius: 8px; background: #fff8df;
+  }
+  .caveat {
+    margin-top: 1.5rem; padding: .85rem 1rem; background: #f6f1e5;
+    border-left: 4px solid var(--accent-soft); border-radius: 6px;
+  }
+  footer {
+    max-width: 1040px; margin: 0 auto; padding: 0 1rem 2rem; color: var(--muted);
+    font-size: .86rem; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .bottom-nav { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+  @media (max-width: 720px) {
+    .link-grid { grid-template-columns: 1fr; }
+    .link-card ul { columns: 1; }
+    main { padding-top: 1.25rem; }
+  }
+
+  .lang-toggle {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: .82rem; font-weight: 700; padding: .28rem .7rem; cursor: pointer;
+    border: 1.5px solid var(--accent); border-radius: 999px; background: #fffdf5;
+    color: var(--accent); white-space: nowrap; min-width: 3.2rem;
+  }
+  .lang-toggle:hover { background: var(--accent-soft); }
+  .nav-right { display: flex; align-items: center; gap: .8rem; }
+  .zh-fallback-sep { border: none; border-top: 1px dashed var(--line); margin: 1rem 0; }
+  .translation-credit {
+    color: var(--muted); font-size: .85rem; margin-top: 1.2rem !important;
+    border-top: 1px solid var(--line); padding-top: .6rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  [data-lang-el][hidden] { display: none !important; }
+  div.prose[data-lang-el] { margin-top: 0; }
+  div.prose[data-lang-el="zh"] { background: #fdfbf4; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav-inner" aria-label="Primary">
+    <a class="home-link" href="index.html"><span data-lang-el="en">← Back to dependency graph</span><span data-lang-el="zh" hidden>← 返回依赖关系图</span></a>
+    <span class="nav-right">
+      <span class="book-chip"><span data-lang-el="en">Book X · Proposition 33</span><span data-lang-el="zh" hidden>卷 X · 命题 33</span></span>
+      <button class="lang-toggle" type="button" aria-pressed="false">中文</button>
+    </span>
+  </nav>
+</header>
+<main>
+  <article>
+    <header>
+      <p class="kicker"><span data-lang-el="en">Euclid’s Elements · Heath edition data</span><span data-lang-el="zh" hidden>欧几里得《几何原本》· Heath 版本数据</span></p>
+      <h1>prop X.33</h1>
+      <p class="enunciation"><span data-lang-el="en">Let there be set out two rational straight lines <span class="math">AB, BC</span> commensurable in square only and such that the square on the greater <span class="math">AB</span> is greater than the square on the less <span class="math">BC</span> by the square on a straight line incommensurable with <span class="math">AB</span>, [x. 39]</span><span data-lang-el="zh" hidden>求作两条平方不可公度的直线，使它们上的正方形之和是有理的，而它们所夹的矩形是中项面。</span></p>
+    </header>
+
+    <figure class="figure-card">
+      <div class="figure-canvas"><img src="figures/Euclid.X.33.fig.png" alt="Companion geometric diagram for prop X.33" width="1796" height="588"></div>
+      <figcaption><span data-lang-el="en">Companion diagram extracted from the local <code>euclid-fitzpatrick</code> archive and matched by book/number. It is not a scan of Heath’s printed figure, and lettering/edition details may differ.</span><span data-lang-el="zh" hidden>本配图提取自本地 <code>euclid-fitzpatrick</code> 档案，按卷号/命题号匹配。它并非 Heath 印刷版原图的扫描件，字母标注与版本细节可能有差异。</span></figcaption>
+    </figure>
+
+    <section aria-labelledby="full-text-heading">
+      <h2 id="full-text-heading"><span data-lang-el="en">Full text</span><span data-lang-el="zh" hidden>全文</span></h2>
+      <p class="source-note" data-lang-el="en"><strong>Text provenance:</strong> the local Heath shelf row for this proposition contains scraper-agent working notes and truncated/OCR-contaminated fragments. To avoid presenting those notes as Euclid, the full text below uses the complete companion Fitzpatrick English translation from the local shelf; wording is therefore not Heath’s.</p><p class="source-note" data-lang-el="zh" hidden><strong>文本出处：</strong>本条命题的本地 Heath 知识架条目混有抓取代理的工作笔记以及截断/OCR 污染的片段。为避免把这些笔记当作欧几里得原文呈现，下面的全文采用本地知识架中完整的配套 Fitzpatrick 英译本；因此措辞并非 Heath 的译文。</p>
+      <div class="prose" data-lang-el="en">
+<p>To find two straight-lines (which are) incommensurable in square, making the sum of the squares on them rational, and the (rectangle contained) by them medial.</p>
+<p>Let the two rational (straight-lines) <span class="math">AB</span> and <span class="math">BC</span>, (which are) commensurable in square only, be laid out such that the square on the greater, <span class="math">AB</span>, is larger than (the square on) the lesser, <span class="math">BC</span>, by the (square) on (some straight-line which is) incommensurable (in length) with (<span class="math">AB</span>) [Prop. 10.30]. And let <span class="math">BC</span> be cut in half at <span class="math">D</span>. And let a parallelogram equal to the (square) on either of <span class="math">BD</span> or <span class="math">DC</span>, (and) falling short by a square figure, be applied to <span class="math">AB</span> [Prop. 6.28], and let it be the (rectangle contained) by <span class="math">AEB</span>. And let the semi-circle <span class="math">AFB</span> be drawn on <span class="math">AB</span>. And let <span class="math">EF</span> be drawn at right-angles to <span class="math">AB</span>. And let <span class="math">AF</span> and <span class="math">FB</span> be joined.</p>
+<p>And since <span class="math">AB</span> and <span class="math">BC</span> are [two] unequal straight-lines, and the square on <span class="math">AB</span> is greater than (the square on) <span class="math">BC</span> by the (square) on (some straight-line which is) incommensurable (in length) with (<span class="math">AB</span>). And a parallelogram, equal to one quarter of the (square) on <span class="math">BC</span>—that is to say, (equal) to the (square) on half of it—(and) falling short by a square figure, has been applied to <span class="math">AB</span>, and makes the (rectangle contained) by <span class="math">AEB</span>. <span class="math">AE</span> is thus incommensurable (in length) with <span class="math">EB</span> [Prop. 10.18]. And as <span class="math">AE</span> is to <span class="math">EB</span>, so the (rectangle contained) by <span class="math">BA</span> and <span class="math">AE</span> (is) to the (rectangle contained) by <span class="math">AB</span> and <span class="math">BE</span>. And the (rectangle contained) by <span class="math">BA</span> and <span class="math">AE</span> (is) equal to the (square) on <span class="math">AF</span>, and the (rectangle contained) by <span class="math">AB</span> and <span class="math">BE</span> to the (square) on <span class="math">BF</span> [Prop. 10.32~lem.]. The (square) on <span class="math">AF</span> is thus incommensurable with the (square) on <span class="math">FB</span> [Prop. 10.11]. Thus, <span class="math">AF</span> and <span class="math">FB</span> are incommensurable in square. And since <span class="math">AB</span> is rational, the (square) on <span class="math">AB</span> is also rational. Hence, the sum of the (squares) on <span class="math">AF</span> and <span class="math">FB</span> is also rational [Prop. 1.47]. And, again, since the (rectangle contained) by <span class="math">AE</span> and <span class="math">EB</span> is equal to the (square) on <span class="math">EF</span>, and the (rectangle contained) by <span class="math">AE</span> and <span class="math">EB</span> was assumed (to be) equal to the (square) on <span class="math">BD</span>, <span class="math">FE</span> is thus equal to <span class="math">BD</span>. Thus, <span class="math">BC</span> is double <span class="math">FE</span>. And hence the (rectangle contained) by <span class="math">AB</span> and <span class="math">BC</span> is commensurable with the (rectangle contained) by <span class="math">AB</span> and <span class="math">EF</span> [Prop. 10.6]. And the (rectangle contained) by <span class="math">AB</span> and <span class="math">BC</span> (is) medial [Prop. 10.21]. Thus, the (rectangle contained) by <span class="math">AB</span> and <span class="math">EF</span> (is) also medial [Prop. 10.23~corr.]. And the (rectangle contained) by <span class="math">AB</span> and <span class="math">EF</span> (is) equal to the (rectangle contained) by <span class="math">AF</span> and <span class="math">FB</span> [Prop. 10.32~lem.]. Thus, the (rectangle contained) by <span class="math">AF</span> and <span class="math">FB</span> (is) also medial. And the sum of the squares on them was also shown (to be) rational.</p>
+<p>Thus, the two straight-lines, <span class="math">AF</span> and <span class="math">FB</span>, (which are) incommensurable in square, be found, making the sum of the squares on them rational, and the (rectangle contained) by them medial.</p>
+<p>(Which is) the very thing it was required to show.</p>
+      </div>
+      <div class="prose" data-lang-el="zh" hidden>
+<p>求作两条平方不可公度的直线，使它们上的正方形之和是有理的，而它们所夹的矩形是中项面。</p>
+<p>设取出两条仅平方可公度的有理直线 AB、BC，使较大直线 AB 上的正方形大于较小直线 BC 上的正方形，所大的是与 AB 长度不可公度的某条直线上的正方形[命题 10.30]。并设 BC 在 D 被平分。又设在 AB 上贴放一个等于 BD 或 DC 任一上的正方形、且缺少一个正方形的平行四边形[命题 6.28]，并设它为矩形 AE、EB。又设在 AB 上作半圆 AFB。并设 EF 与 AB 成直角。并连接 AF、FB。</p>
+<p>由于 AB、BC 是两条不相等的直线，且 AB 上的正方形大于 BC 上的正方形，所大的是与 AB 长度不可公度的某条直线上的正方形。又在 AB 上贴放了一个等于 BC 上正方形四分之一——即等于它一半上的正方形——且缺少一个正方形的平行四边形，作成矩形 AE、EB。所以 AE 与 EB 长度不可公度[命题 10.18]。而 AE 比 EB 如同矩形 BA、AE 比矩形 AB、BE。又矩形 BA、AE 等于 AF 上的正方形，矩形 AB、BE 等于 BF 上的正方形[命题 10.32 引理]。所以 AF 上的正方形与 FB 上的正方形不可公度[命题 10.11]。于是 AF、FB 平方不可公度。又由于 AB 是有理的，AB 上的正方形也是有理的。因此 AF、FB 上的正方形之和也是有理的[命题 1.47]。又再者，由于矩形 AE、EB 等于 EF 上的正方形，而矩形 AE、EB 被假设等于 BD 上的正方形，所以 FE 等于 BD。于是 BC 是 FE 的二倍。因此矩形 AB、BC 与矩形 AB、EF 可公度[命题 10.6]。而矩形 AB、BC 是中项面[命题 10.21]。所以矩形 AB、EF 也是中项面[命题 10.23 推论]。而矩形 AB、EF 等于矩形 AF、FB[命题 10.32 引理]。所以矩形 AF、FB 也是中项面。而它们上的正方形之和又被证明是有理的。</p>
+<p>于是，已求出两条直线 AF、FB，平方不可公度，使它们上的正方形之和是有理的，而它们所夹的矩形是中项面。</p>
+<p>（这就是）所求证（的）。</p>
+<p class="translation-credit">中文译文为 AI 辅助翻译（依据 Heath/Fitzpatrick 英文文本），术语遵循全站统一术语表（i18n/glossary.md）。如有疑义请以英文原文为准。</p>
+      </div>
+    </section>
+
+    <div class="link-grid">
+      <section class="link-card" aria-labelledby="uses-heading">
+        <h2 id="uses-heading"><span data-lang-el="en">Uses / depends on</span><span data-lang-el="zh" hidden>使用 / 依赖于</span> (6)</h2>
+        <ul><li><a href="prop-I-47.html">prop I.47</a></li><li><a href="prop-VI-28.html">prop VI.28</a></li><li><a href="prop-X-18.html">prop X.18</a></li><li><a href="prop-X-21.html">prop X.21</a></li><li><a href="prop-X-30.html">prop X.30</a></li><li><a href="prop-X-39.html">prop X.39</a></li></ul>
+      </section>
+      <section class="link-card" aria-labelledby="usedby-heading">
+        <h2 id="usedby-heading"><span data-lang-el="en">Cited by</span><span data-lang-el="zh" hidden>被引用</span> (2)</h2>
+        <ul><li><a href="prop-X-39.html">prop X.39</a></li><li><a href="prop-X-76.html">prop X.76</a></li></ul>
+      </section>
+    </div>
+
+    <p class="caveat"><span data-lang-el="en">Static page generated from local hypatia shelf data; body source on this page: <strong>companion Fitzpatrick translation</strong>. Known Heath-source imperfections are otherwise preserved, including the Book III numbering anomaly and the fact that X.60 is a lemma in the source entry.</span><span data-lang-el="zh" hidden>本静态页面由本地 hypatia 知识架数据生成；本页正文来源：<strong>配套 Fitzpatrick 英译本</strong>。已知的 Heath 源数据瑕疵均按原样保留，包括卷三编号错位问题，以及 X.60 在源数据中实为一条引理。</span></p>
+    <nav class="bottom-nav" aria-label="Secondary">
+      <a href="index.html"><span data-lang-el="en">← Back to dependency graph home</span><span data-lang-el="zh" hidden>← 返回依赖关系图首页</span></a>
+    </nav>
+  </article>
+</main>
+<footer>
+  <span data-lang-el="en">Figure type on this page: extracted companion figure. All links are relative and the site is intended to work directly from <code>file://</code>.</span><span data-lang-el="zh" hidden>本页附图类型：提取的配套插图。所有链接均为相对链接，本站设计为直接通过 <code>file://</code> 使用。</span>
+</footer>
+<script>
+(function () {
+  var KEY = 'euclid-lang';
+  function current() {
+    try { return localStorage.getItem(KEY) || 'en'; } catch (e) { return 'en'; }
+  }
+  function apply(lang) {
+    document.documentElement.setAttribute('data-lang', lang);
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    document.querySelectorAll('[data-lang-el]').forEach(function (el) {
+      el.hidden = el.getAttribute('data-lang-el') !== lang;
+    });
+    document.querySelectorAll('.lang-toggle').forEach(function (btn) {
+      btn.textContent = lang === 'zh' ? 'EN' : '中文';
+      btn.setAttribute('aria-pressed', lang === 'zh' ? 'true' : 'false');
+      btn.setAttribute('title', lang === 'zh' ? 'Switch to English' : '切换到中文');
+    });
+  }
+  window.euclidSetLang = function (lang) {
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+    apply(lang);
+  };
+  document.addEventListener('click', function (ev) {
+    var btn = ev.target.closest && ev.target.closest('.lang-toggle');
+    if (!btn) return;
+    ev.preventDefault();
+    window.euclidSetLang(current() === 'zh' ? 'en' : 'zh');
+  });
+  apply(current());
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+ "id": "prop VII.35",
+ "slug": "prop-VII-35",
+ "book": "VII",
+ "num": 35,
+ "title": "If two numbers measure any number, the least number measured by them will also measure the same.",
+ "body_md": "If two numbers measure any number, the least number measured by them will also measure the same.\n\nFor let the two numbers $A, B$ measure any number $CD$ and let $E$ be the least that they measure; \nI say that $E$ also measures $CD$ . \nFor, if $E$ does not measure $CD$ , let $E$ , measuring $DF$ , leave $CF$ less than itself. \nNow, since $A, B$ measure $E$ , and $E$ measures $DF$ , \ntherefore $A, B$ will also measure $DF$ . \nBut they also measure the whole $CD$ : \ntherefore they will also measure the remainder $CF$ which is less than $E$ : \nwhich is impossible. \nTherefore $E$ cannot fail to measure $CD$ ; therefore it measures it.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

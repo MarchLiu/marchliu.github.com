@@ -1,0 +1,11 @@
+{
+ "id": "prop I.32",
+ "slug": "prop-I-32",
+ "book": "I",
+ "num": 32,
+ "title": "In any triangle, if one of the sides be produced, the exterior angle is equal to the two interior and opposite angles, and the three interior angles of the triangle are equal to two right angles.",
+ "body_md": "In any triangle, if one of the sides be produced, the exterior angle is equal to the two interior and opposite angles, and the three interior angles of the triangle are equal to two right angles.\n\nLet $ABC$ be a triangle, and let one side of it $BC$ be produced to $D$ ; \nI say that the exterior angle $ACD$ is equal to the two interior and opposite angles $CAB$ , $ABC$ , and the three interior angles of the triangle $ABC$ , $BCA$ , $CAB$ are equal to two right angles.\n\nFor let $CE$ be drawn through the point $C$ parallel to the straight line $AB$. [1. 31] \nThen, since $AB$ is parallel to $CE$, \nand $AC$ has fallen upon them, the alternate angles $BAC, ACE$ are equal to one another. [1. 29] \nAgain, since $AB$ is parallel to $CE$, \nand the straight line $BD$ has fallen upon them, the exterior angle $ECD$ is equal to the interior and opposite angle $ABC$. [1. 29] \nBut the angle $ACE$ was also proved equal to the angle $BAC$; \ntherefore the whole angle $ACD$ is equal to the two interior and opposite angles $BAC, ABC$. \nLet the angle $ACB$ be added to each; \ntherefore the angles $ACD, ACB$ are equal to the three angles $ABC, BCA, CAB$. \nBut the angles $ACD, ACB$ are equal to two right angles; [1. 13] \ntherefore the angles $ABC, BCA, CAB$ are also equal to two right angles. \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

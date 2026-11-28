@@ -1,0 +1,8 @@
+{
+ "slug": "prop-I-25",
+ "title_zh": "若两个三角形的两边分别等于两边，但底边大于底边，则等边所夹的一角也大于另一角。",
+ "body_zh_md": "若两个三角形的两边分别等于两边，但底边大于底边，则等边所夹的一角也大于另一角。\n\n设 $ABC$、$DEF$ 为两个三角形，两边 $AB$、$AC$ 分别等于两边 $DE$、$DF$，即 $AB$ 等于 $DE$、$AC$ 等于 $DF$；且设底边 $BC$ 大于底边 $EF$；\n我说，角 $BAC$ 也大于角 $EDF$。\n因为，若不然，则它或等于或小于角 $EDF$。\n现在角 $BAC$ 不等于角 $EDF$；因为那样底边 $BC$ 也就会等于底边 $EF$，[I. 4]\n但它并不等于；\n所以角 $BAC$ 不等于角 $EDF$。\n再者，角 $BAC$ 也不小于角 $EDF$；因为那样底边 $BC$ 也就会小于底边 $EF$，[I. 24]\n但它并不小于；\n所以角 $BAC$ 不小于角 $EDF$。\n但已证它也不等于；\n所以角 $BAC$ 大于角 $EDF$。\n因此等等。\n\n证毕",
+ "translator": "agent-round2-batch-B01",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

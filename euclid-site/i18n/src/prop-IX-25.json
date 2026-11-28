@@ -1,0 +1,11 @@
+{
+ "id": "prop IX.25",
+ "slug": "prop-IX-25",
+ "book": "IX",
+ "num": 25,
+ "title": "If from an even number an odd number be subtracted, the remainder will be odd.",
+ "body_md": "If from an even number an odd number be subtracted, the remainder will be odd.\n\nFor from the even number $AB$ let the odd number $BC$ be subtracted; \nI say that the remainder $CA$ is odd. \nFor let the unit $CD$ be subtracted from $BC$ ; \ntherefore $DB$ is even. \nBut $AB$ is also even; \ntherefore the remainder $AD$ is also even. \nAnd $CD$ is an unit; therefore $CA$ is odd. \n[VII. Def. 7] \n[IX. 24] \n[VII. Def. 7]\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

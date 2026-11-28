@@ -1,0 +1,11 @@
+{
+ "id": "prop III.6",
+ "slug": "prop-III-6",
+ "book": "III",
+ "num": 6,
+ "title": "If two circles touch one another, they will not have the same centre.",
+ "body_md": "If two circles touch one another, they will not have the same centre.\n\nFor let the two circles $A B C$ , $C D E$ touch one another at the point $C$ ; \nI say that they will not have the same centre. \nFor, if possible, let it be $F$ ; let $F C$ be joined, and let $F E B$ be drawn through at random. \nThen, since the point $F$ is the centre of the circle $A B C$ , \n$F C$ is equal to $F B$ . \nAgain, since the point $F$ is the centre of the circle $C D E$ , \n$F C$ is equal to $F E$ . \nBut $F C$ was proved equal to $F B$ ; \ntherefore $F E$ is also equal to $F B$ , the less to the greater: which is impossible. \nTherefore $F$ is not the centre of the circles $A B C$ , $C D E$ . \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": true,
+ "x60_lemma": false
+}

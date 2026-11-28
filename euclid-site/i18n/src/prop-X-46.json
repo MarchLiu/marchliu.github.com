@@ -1,0 +1,11 @@
+{
+ "id": "prop X.46",
+ "slug": "prop-X-46",
+ "book": "X",
+ "num": 46,
+ "title": "The side of a rational plus a medial area is divided at one point only.",
+ "body_md": "The side of a rational plus a medial area is divided at one point only.\n\nLet AB be the side of a rational plus a medial area divided at C, so that AC, CB are incommensurable in square and make the sum of the squares on AC, CB medial, but twice the rectangle AC, CB rational; [x. 46]\n\nI say that AB is not so divided at another point.\n\nFor, if possible, let it be divided at D also, so that AD, DB are also incommensurable in square and make the sum of the squares on AD, DB medial, but twice the rectangle AD, DB rational.\n\nSince then that by which twice the rectangle AC, CB differs from twice the rectangle AD, DB is also that by which the squares on AD, DB differ from the squares on AC, CB, while twice the rectangle AC, CB exceeds twice the rectangle AD, DB by a rational area, therefore the squares on AD, DB also exceed the squares on AC, CB by a rational area, though they are medial: which is impossible. [x. 26]\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

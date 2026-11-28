@@ -1,0 +1,8 @@
+{
+ "slug": "prop-VII-18",
+ "title_zh": "若两数各乘某数得某数，则所得两数之比如同两乘数之比。",
+ "body_zh_md": "若两数各乘某数得某数，则所得两数之比如同两乘数之比。\n\n因为，设两数 $A$、$B$ 各乘某数 $C$ 得 $D$、$E$；\n我说，$A$ 比 $B$ 如同 $D$ 比 $E$。\n因为，由于 $A$ 乘 $C$ 已得 $D$，\n所以也有 $C$ 乘 $A$ 已得 $D$。[VII. 16]\n同理也有\n$C$ 乘 $B$ 已得 $E$。\n所以数 $C$ 乘两数 $A$、$B$ 已得 $D$、$E$。\n所以，$A$ 比 $B$ 如同 $D$ 比 $E$。[VII. 17]\n此处证明了 $a:b = ac:bc$。\n论证如下。\n$ac = ca$。[VII. 16]\n同理 $bc = cb$。\n而 $a:b = ca:cb$；[VII. 17]\n所以 $a:b = ac:bc$。",
+ "translator": "agent-round-1-batch-B05",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

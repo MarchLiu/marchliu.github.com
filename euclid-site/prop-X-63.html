@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>prop X.63 | Euclid’s Elements (Heath)</title>
+<style>
+  :root {
+    --paper: #fbfaf7; --ink: #182230; --muted: #5f6b7a; --line: #d8d0c0;
+    --accent: #76520f; --accent-soft: #f1e4c3; --link: #174ea6; --panel: #fffdf8;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--paper); color: var(--ink); }
+  body {
+    margin: 0; font-family: ui-serif, Georgia, "Times New Roman", serif;
+    line-height: 1.62; font-size: 17px;
+  }
+  a { color: var(--link); text-underline-offset: 0.16em; }
+  a:hover { color: #0b3d91; }
+  :where(a, button):focus-visible { outline: 3px solid #b7791f; outline-offset: 3px; }
+  .site-header {
+    position: sticky; top: 0; z-index: 5; background: rgba(251,250,247,.96);
+    border-bottom: 1px solid var(--line); backdrop-filter: blur(4px);
+  }
+  .nav-inner {
+    max-width: 1040px; margin: 0 auto; padding: .75rem 1rem;
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  }
+  .home-link { font-weight: 700; text-decoration: none; }
+  .home-link:hover { text-decoration: underline; }
+  .book-chip {
+    color: var(--muted); font-size: .88rem; white-space: nowrap;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main { max-width: 1040px; margin: 0 auto; padding: 2rem 1rem 3rem; }
+  article > header {
+    border-bottom: 2px solid var(--line); margin-bottom: 1.4rem; padding-bottom: 1rem;
+  }
+  .kicker {
+    margin: 0 0 .3rem; color: var(--accent); font-size: .86rem; letter-spacing: .08em;
+    text-transform: uppercase; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  h1 { margin: 0 0 .65rem; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.12; }
+  h2 { margin: 1.7rem 0 .65rem; font-size: 1.35rem; line-height: 1.25; }
+  .enunciation {
+    margin: 0; font-size: clamp(1.1rem, 2vw, 1.35rem); line-height: 1.48; color: #263446;
+  }
+  .figure-card {
+    margin: 1.5rem 0 1.8rem; border: 1px solid var(--line); border-radius: 12px;
+    overflow: hidden; background: #fff; box-shadow: 0 2px 12px rgba(40,32,15,.06);
+  }
+  .figure-canvas {
+    background: #f8f5ee; display: grid; place-items: center; padding: .8rem;
+  }
+  .figure-canvas img, .figure-canvas svg {
+    display: block; max-width: 100%; height: auto; object-fit: contain;
+  }
+  .figure-canvas img { max-height: 520px; }
+  figcaption {
+    padding: .7rem .95rem; color: var(--muted); font-size: .88rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    border-top: 1px solid var(--line);
+  }
+  .prose {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+    padding: clamp(1rem, 2.5vw, 1.6rem);
+  }
+  .prose p { margin: 0 0 1rem; }
+  .prose p:last-child { margin-bottom: 0; }
+  .math { font-family: Georgia, "Times New Roman", serif; font-style: italic; white-space: nowrap; }
+  .qed { text-align: right; font-weight: 700; letter-spacing: .08em; }
+  .missing { color: #8a3b12; }
+  .link-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem;
+  }
+  .link-card {
+    border: 1px solid var(--line); border-radius: 12px; background: var(--panel); padding: 1rem;
+  }
+  .link-card h2 { margin-top: 0; font-size: 1.12rem; }
+  .link-card ul { margin: 0; padding-left: 1.25rem; columns: 2; column-gap: 1.8rem; }
+  .link-card li { break-inside: avoid; margin: .18rem 0; }
+  .empty-note, .caveat, .source-note {
+    color: var(--muted); font-size: .92rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .source-note {
+    margin: 0 0 1rem; padding: .75rem .9rem; border: 1px solid #dfc98f;
+    border-radius: 8px; background: #fff8df;
+  }
+  .caveat {
+    margin-top: 1.5rem; padding: .85rem 1rem; background: #f6f1e5;
+    border-left: 4px solid var(--accent-soft); border-radius: 6px;
+  }
+  footer {
+    max-width: 1040px; margin: 0 auto; padding: 0 1rem 2rem; color: var(--muted);
+    font-size: .86rem; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .bottom-nav { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+  @media (max-width: 720px) {
+    .link-grid { grid-template-columns: 1fr; }
+    .link-card ul { columns: 1; }
+    main { padding-top: 1.25rem; }
+  }
+
+  .lang-toggle {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: .82rem; font-weight: 700; padding: .28rem .7rem; cursor: pointer;
+    border: 1.5px solid var(--accent); border-radius: 999px; background: #fffdf5;
+    color: var(--accent); white-space: nowrap; min-width: 3.2rem;
+  }
+  .lang-toggle:hover { background: var(--accent-soft); }
+  .nav-right { display: flex; align-items: center; gap: .8rem; }
+  .zh-fallback-sep { border: none; border-top: 1px dashed var(--line); margin: 1rem 0; }
+  .translation-credit {
+    color: var(--muted); font-size: .85rem; margin-top: 1.2rem !important;
+    border-top: 1px solid var(--line); padding-top: .6rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  [data-lang-el][hidden] { display: none !important; }
+  div.prose[data-lang-el] { margin-top: 0; }
+  div.prose[data-lang-el="zh"] { background: #fdfbf4; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav-inner" aria-label="Primary">
+    <a class="home-link" href="index.html"><span data-lang-el="en">← Back to dependency graph</span><span data-lang-el="zh" hidden>← 返回依赖关系图</span></a>
+    <span class="nav-right">
+      <span class="book-chip"><span data-lang-el="en">Book X · Proposition 63</span><span data-lang-el="zh" hidden>卷 X · 命题 63</span></span>
+      <button class="lang-toggle" type="button" aria-pressed="false">中文</button>
+    </span>
+  </nav>
+</header>
+<main>
+  <article>
+    <header>
+      <p class="kicker"><span data-lang-el="en">Euclid’s Elements · Heath edition data</span><span data-lang-el="zh" hidden>欧几里得《几何原本》· Heath 版本数据</span></p>
+      <h1>prop X.63</h1>
+      <p class="enunciation"><span data-lang-el="en">The square on the major straight line applied to a rational straight line produces as breadth the fourth binomial.</span><span data-lang-el="zh" hidden>主线上的正方形贴于一条有理直线，产生作为宽的第四二项线。</span></p>
+    </header>
+
+    <figure class="figure-card">
+      <div class="figure-canvas"><svg role="img" aria-labelledby="fig-title fig-desc" viewBox="0 0 640 340" xmlns="http://www.w3.org/2000/svg">
+  <title id="fig-title">Program-generated schematic for prop X.63</title>
+  <desc id="fig-desc">Approximate parallelogram schematic using lettered points A, B, C, D, E, F, G, L extracted from the proposition text. It is not metrically accurate.</desc>
+  <rect width="640" height="340" fill="#f8f5ee"/>
+  <polygon points="210,80 510,80 430,280 130,280" fill="none" stroke="#52606d" stroke-width="2.4" stroke-linejoin="round"/>
+  <line x1="210.0" y1="80.0" x2="510.0" y2="80.0" stroke="#2f62c9" stroke-width="1.5" opacity="0.36"/><line x1="210.0" y1="80.0" x2="430.0" y2="280.0" stroke="#2f62c9" stroke-width="1.5" opacity="0.36"/><line x1="510.0" y1="80.0" x2="430.0" y2="280.0" stroke="#2f62c9" stroke-width="1.5" opacity="0.36"/><line x1="130.0" y1="280.0" x2="360.0" y2="80.0" stroke="#2f62c9" stroke-width="1.5" opacity="0.36"/><line x1="130.0" y1="280.0" x2="470.0" y2="180.0" stroke="#2f62c9" stroke-width="1.5" opacity="0.36"/><line x1="130.0" y1="280.0" x2="280.0" y2="280.0" stroke="#2f62c9" stroke-width="1.5" opacity="0.36"/><line x1="130.0" y1="280.0" x2="170.0" y2="180.0" stroke="#2f62c9" stroke-width="1.5" opacity="0.36"/>
+  <circle cx="210.0" cy="80.0" r="4.2" fill="#111827"/><text x="210.0" y="102.0" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#111827">A</text><circle cx="510.0" cy="80.0" r="4.2" fill="#111827"/><text x="510.0" y="102.0" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#111827">B</text><circle cx="430.0" cy="280.0" r="4.2" fill="#111827"/><text x="430.0" y="271.0" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#111827">C</text><circle cx="130.0" cy="280.0" r="4.2" fill="#111827"/><text x="130.0" y="271.0" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#111827">D</text><circle cx="360.0" cy="80.0" r="4.2" fill="#111827"/><text x="360.0" y="102.0" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#111827">E</text><circle cx="470.0" cy="180.0" r="4.2" fill="#111827"/><text x="470.0" y="171.0" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#111827">F</text><circle cx="280.0" cy="280.0" r="4.2" fill="#111827"/><text x="280.0" y="271.0" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#111827">G</text><circle cx="170.0" cy="180.0" r="4.2" fill="#111827"/><text x="170.0" y="171.0" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#111827">L</text>
+  <text x="320" y="326" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#6b7280">schematic letter layout — not to scale</text>
+</svg></div>
+      <figcaption><span data-lang-el="en">Program-generated schematic reconstructed only from lettered points and construction words in the proposition text. It is not Heath’s or Fitzpatrick’s original figure and is not metrically accurate.</span><span data-lang-el="zh" hidden>本示意图由程序仅根据命题文本中的字母点与作图用词重建生成。它不是 Heath 或 Fitzpatrick 的原图，尺寸也不精确。</span></figcaption>
+    </figure>
+
+    <section aria-labelledby="full-text-heading">
+      <h2 id="full-text-heading"><span data-lang-el="en">Full text</span><span data-lang-el="zh" hidden>全文</span></h2>
+      
+      <div class="prose" data-lang-el="en">
+<p>The square on the major straight line applied to a rational straight line produces as breadth the fourth binomial.</p>
+<p>Let <span class="math">AB</span> be a major straight line divided at <span class="math">C</span>, so that <span class="math">AC</span> is greater than <span class="math">CB</span>; let <span class="math">DE</span> be a rational straight line,</p>
+<p>and to <span class="math">DE</span> let there be applied the parallelogram <span class="math">DF</span> equal to the square on <span class="math">AB</span> and producing <span class="math">DG</span> as its breadth; I say that <span class="math">DG</span> is a fourth binomial straight line. Let the same construction be made as before shown. Then, since <span class="math">AB</span> is a major straight line divided at <span class="math">C</span>, <span class="math">AC, CB</span> are straight lines incommensurable in square which make the sum of the squares on them rational, but the rectangle contained by them medial. [x. Since then the sum of the squares on <span class="math">AC, CB</span> is rational, therefore <span class="math">DL</span> is rational; therefore <span class="math">DM</span> is also rational and commensurable in length with <span class="math">DE</span>. Again, since twice the rectangle <span class="math">AC, CB</span>, that is, <span class="math">MF</span>, is medial, and it is applied to the rational straight line <span class="math">ML</span>, therefore <span class="math">MG</span> is also rational and incommensurable in length with <span class="math">DE</span>; therefore <span class="math">DM</span> is also incommensurable in length with <span class="math">MG</span>. Therefore <span class="math">DM, MG</span> are rational straight lines commensurable in square only; therefore <span class="math">DG</span> is binomial. In manner similar to the foregoing we can prove that <span class="math">DM</span> is greater than <span class="math">MG</span>, and that the rectangle <span class="math">DK, KM</span> is equal to the square on <span class="math">MN</span>. Since then the square on <span class="math">AC</span> is incommensurable with the square on <span class="math">CB</span>, therefore <span class="math">DH</span> is also incommensurable with <span class="math">KL</span>, so that <span class="math">DK</span> is also incommensurable with <span class="math">KM</span>. But, if there be two unequal straight lines, and to the greater there be applied a parallelogram equal to the fourth part of the square on the less and deficient by a square figure, and if it divide it into incommensurable parts, then the</p>
+<p>square on the greater will be greater than the square on the less by the square on a straight line incommensurable in length with the greater; And <span class="math">DM, MG</span> are rational straight lines commensurable in square only, and <span class="math">DM</span> is commensurable with the rational straight line <span class="math">DE</span> set out. Therefore <span class="math">DG</span> is a fourth binomial straight line. [x. Def. II. 4]</p>
+<p class="qed">Q. E. D.</p>
+      </div>
+      <div class="prose" data-lang-el="zh" hidden>
+<p>主线上的正方形贴于一条有理直线，产生作为宽的第四二项线。</p>
+<p>设 <span class="math">AB</span> 为一条主线，在 <span class="math">C</span> 处被分，使 <span class="math">AC</span> 大于 <span class="math">CB</span>； 设 <span class="math">DE</span> 为一条有理直线， 并把等于 <span class="math">AB</span> 上正方形的平行四边形 <span class="math">DF</span> 贴于 <span class="math">DE</span>，产生 <span class="math">DG</span> 作为它的宽； 我说，<span class="math">DG</span> 是一条第四二项线。</p>
+<p>作如前所示的相同作图。</p>
+<p>那么，由于 <span class="math">AB</span> 是在 <span class="math">C</span> 处被分的主线， <span class="math">AC</span>、<span class="math">CB</span> 是平方不可公度的直线，它们使自身上的正方形之和为有理的，而所夹矩形为中项的。[X. 39] 那么，由于 <span class="math">AC</span>、<span class="math">CB</span> 上的正方形之和是有理的，所以 <span class="math">DL</span> 是有理的； 所以 <span class="math">DM</span> 也是有理的，且与 <span class="math">DE</span> 长度可公度。 再者，由于二倍矩形 <span class="math">AC</span>、<span class="math">CB</span>（即 <span class="math">MF</span>）是中项的，且它贴于有理直线 <span class="math">ML</span>， 所以 <span class="math">MG</span> 也是有理的，且与 <span class="math">DE</span> 长度不可公度； 所以 <span class="math">DM</span> 也与 <span class="math">MG</span> 长度不可公度。 所以 <span class="math">DM</span>、<span class="math">MG</span> 是仅平方可公度的有理直线； 所以 <span class="math">DG</span> 是二项线。</p>
+<p>以与前面类似的方式可以证明 <span class="math">DM</span> 大于 <span class="math">MG</span>， 且矩形 <span class="math">DK</span>、<span class="math">KM</span> 等于 <span class="math">MN</span> 上的正方形。 那么，由于 <span class="math">AC</span> 上的正方形与 <span class="math">CB</span> 上的正方形不可公度， 所以 <span class="math">DH</span> 也与 <span class="math">KL</span> 不可公度， 于是 <span class="math">DK</span> 也与 <span class="math">KM</span> 不可公度。</p>
+<p>而如果有两条不相等的直线，在较大者上贴一个等于较小者上正方形四分之一且亏缺一个正方形的平行四边形，若它把较大者分成不可公度的两段，则较大者上的正方形大于较小者上的正方形，其差为一条与较大者长度不可公度的直线上的正方形；[X. 18] 又 <span class="math">DM</span>、<span class="math">MG</span> 是仅平方可公度的有理直线，且 <span class="math">DM</span> 与所设的有理直线 <span class="math">DE</span> 可公度。 所以 <span class="math">DG</span> 是一条第四二项线。[X. 定义 II. 4]</p>
+<p class="qed">证毕</p>
+<p class="translation-credit">中文译文为 AI 辅助翻译（依据 Heath/Fitzpatrick 英文文本），术语遵循全站统一术语表（i18n/glossary.md）。如有疑义请以英文原文为准。</p>
+      </div>
+    </section>
+
+    <div class="link-grid">
+      <section class="link-card" aria-labelledby="uses-heading">
+        <h2 id="uses-heading"><span data-lang-el="en">Uses / depends on</span><span data-lang-el="zh" hidden>使用 / 依赖于</span> (8)</h2>
+        <ul><li><a href="prop-VI-1.html">prop VI.1</a></li><li><a href="prop-X-11.html">prop X.11</a></li><li><a href="prop-X-13.html">prop X.13</a></li><li><a href="prop-X-18.html">prop X.18</a></li><li><a href="prop-X-20.html">prop X.20</a></li><li><a href="prop-X-22.html">prop X.22</a></li><li><a href="prop-X-36.html">prop X.36</a></li><li><a href="prop-X-39.html">prop X.39</a></li></ul>
+      </section>
+      <section class="link-card" aria-labelledby="usedby-heading">
+        <h2 id="usedby-heading"><span data-lang-el="en">Cited by</span><span data-lang-el="zh" hidden>被引用</span> (0)</h2>
+        <p class="empty-note"><span data-lang-el="en">None recorded in the extracted dependency graph.</span><span data-lang-el="zh" hidden>在已提取的依赖关系图中没有记录。</span></p>
+      </section>
+    </div>
+
+    <p class="caveat"><span data-lang-el="en">Static page generated from local hypatia shelf data; body source on this page: <strong>Heath shelf text</strong>. Known Heath-source imperfections are otherwise preserved, including the Book III numbering anomaly and the fact that X.60 is a lemma in the source entry.</span><span data-lang-el="zh" hidden>本静态页面由本地 hypatia 知识架数据生成；本页正文来源：<strong>Heath 知识架文本</strong>。已知的 Heath 源数据瑕疵均按原样保留，包括卷三编号错位问题，以及 X.60 在源数据中实为一条引理。</span></p>
+    <nav class="bottom-nav" aria-label="Secondary">
+      <a href="index.html"><span data-lang-el="en">← Back to dependency graph home</span><span data-lang-el="zh" hidden>← 返回依赖关系图首页</span></a>
+    </nav>
+  </article>
+</main>
+<footer>
+  <span data-lang-el="en">Figure type on this page: program-generated schematic. All links are relative and the site is intended to work directly from <code>file://</code>.</span><span data-lang-el="zh" hidden>本页附图类型：程序生成示意图。所有链接均为相对链接，本站设计为直接通过 <code>file://</code> 使用。</span>
+</footer>
+<script>
+(function () {
+  var KEY = 'euclid-lang';
+  function current() {
+    try { return localStorage.getItem(KEY) || 'en'; } catch (e) { return 'en'; }
+  }
+  function apply(lang) {
+    document.documentElement.setAttribute('data-lang', lang);
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    document.querySelectorAll('[data-lang-el]').forEach(function (el) {
+      el.hidden = el.getAttribute('data-lang-el') !== lang;
+    });
+    document.querySelectorAll('.lang-toggle').forEach(function (btn) {
+      btn.textContent = lang === 'zh' ? 'EN' : '中文';
+      btn.setAttribute('aria-pressed', lang === 'zh' ? 'true' : 'false');
+      btn.setAttribute('title', lang === 'zh' ? 'Switch to English' : '切换到中文');
+    });
+  }
+  window.euclidSetLang = function (lang) {
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+    apply(lang);
+  };
+  document.addEventListener('click', function (ev) {
+    var btn = ev.target.closest && ev.target.closest('.lang-toggle');
+    if (!btn) return;
+    ev.preventDefault();
+    window.euclidSetLang(current() === 'zh' ? 'en' : 'zh');
+  });
+  apply(current());
+})();
+</script>
+</body>
+</html>

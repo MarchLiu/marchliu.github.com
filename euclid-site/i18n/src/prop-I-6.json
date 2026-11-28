@@ -1,0 +1,11 @@
+{
+ "id": "prop I.6",
+ "slug": "prop-I-6",
+ "book": "I",
+ "num": 6,
+ "title": "If in a triangle two angles be equal to one another, the sides which subtend the equal angles will also be equal to one another.",
+ "body_md": "If in a triangle two angles be equal to one another, the sides which subtend the equal angles will also be equal to one another.\n\nLet $ABC$ be a triangle having the angle $ABC$ equal to the angle $ACB$ ; \nI say that the side $AB$ is also equal to the side $AC$ . \nFor, if $AB$ is unequal to $AC$ , one of them is greater. \nLet $AB$ be greater; and from $AB$ the greater let $DB$ be cut off equal to $AC$ the less; \nlet $DC$ be joined. \nThen, since $DB$ is equal to $AC$ , and $BC$ is common, . \nthe two sides $DB$ , $BC$ are equal to the two sides $AC$ , $CB$ respectively;\n\nand the angle $DBC$ is equal to the angle $ACB$ ; \ntherefore the base $DC$ is equal to the base $AB$ , \nand the triangle $DBC$ will be equal to the triangle $ACB$ , \nthe less to the greater : \nwhich is absurd. \nTherefore $AB$ is not unequal to $AC$ ; \nit is therefore equal to it. \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

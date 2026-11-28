@@ -1,0 +1,11 @@
+{
+ "id": "prop XIII.7",
+ "slug": "prop-XIII-7",
+ "book": "XIII",
+ "num": 7,
+ "title": "If three angles of an equilateral pentagon, taken either in order or not in order, be equal, the pentagon will be equiangular.",
+ "body_md": "If three angles of an equilateral pentagon, taken either in order or not in order, be equal, the pentagon will be equiangular.\n\nFor in the equilateral pentagon ABCDE let, first, three angles taken in order, those at $A, B, C$ , \nbe equal to one another; \nI say that the pentagon ABCDE is equiangular. \nFor let AC, BE, FD be joined. \nNow, since the two sides CB, BA are equal to the two sides BA, AE respectively, \nthe triangle ABC is equal to the triangle ABE, \nhence the side AF is also equal to the side BF. [I. 6]\n\nBut $CD$ is also equal to $DE$ . \nBut, by hypothesis, the angle $BCD$ is equal to the angles at $A$ , $B$ ; therefore the angle $AED$ is also equal to the angles at $A$ , $B$ . \nSimilarly we can prove that the angle $CDE$ is also equal to the angles at $A$ , $B$ , $C$ ; therefore the pentagon $ABCDE$ is equiangular. \nFor let $BD$ be joined. \nThen, since the two sides $BA$ , $AE$ are equal to the two sides $BC$ , $CD$ , and they contain equal angles, therefore the base $BE$ is equal to the base $BD$ , the triangle $ABE$ is equal to the triangle $BCD$ , and the remaining angles will be equal to the remaining angles, namely those which the equal sides subtend; [I. 4] therefore the angle $AEB$ is equal to the angle $CDB$ . \n\nFor the same reason the angle $ABC$ is also equal to the angles at $A, C, D$. Therefore the pentagon $ABCDE$ is equiangular.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

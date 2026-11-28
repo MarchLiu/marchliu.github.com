@@ -1,0 +1,9 @@
+{
+ "slug": "prop-XI-3",
+ "title_zh": "若两平面相交，则它们的公共截线是一条直线。",
+ "body_zh_md": "若两平面相交，则它们的公共截线是一条直线。\n\n因为，设两平面 $AB$、$BC$ 相交，并设线 $DB$ 为它们的公共截线；\n我说，线 $DB$ 是一条直线。\n因为，如果不是这样，在平面 $AB$ 内从 $D$ 到 $B$ 连接直线 $DEB$，在平面 $BC$ 内连接直线 $DFB$。\n\n于是〔两直线 $DEB$、$DFB$ 有相同的端点，却围出一个空间：这是不可能的。〕\n同理可以证明，除两平面 $AB$、$BC$ 的公共截线 $DB$ 之外，也不会有任何别的直线从 $D$ 连接到 $B$。\n因此等等。\n\n证毕",
+ "translator": "agent-round1-batch-B10",
+ "source": "heath-shelf",
+ "glossary_version": 2,
+ "notes": "源文 'Therefore DEB, DFB are not straight lines.' 一句系 OCR/排印脱漏（原文应为二者重合因此只有一条直线之类的论证），按数学上下文以〔〕补出不可能性说明。"
+}

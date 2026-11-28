@@ -1,0 +1,9 @@
+{
+ "slug": "prop-XII-2",
+ "title_zh": "圆彼此之比如同直径上的正方形之比。",
+ "body_zh_md": "圆彼此之比如同直径上的正方形之比。\n\n设 ABCD、EFGH 为圆，BD、FH 为它们的直径；\n我说，圆 ABCD 比圆 EFGH 如同 BD 上的正方形比 FH 上的正方形。\n因为如果 BD 上的正方形比 FH 上的正方形不如同圆 ABCD 比圆 EFGH，\n那么，BD 上的正方形比 FH 上的正方形，将如同圆 ABCD 比某个小于圆 EFGH 的面积，或比某个更大的面积。\n设正方形 EFGH 内接于圆 EFGH；则内接正方形大于圆 EFGH 的一半，因为若过点 E、F、G、H 作圆的切线，正方形 EFGH 是圆外切正方形的一半，而圆小于外切正方形；\n因此内接正方形 EFGH 大于圆 EFGH 的一半。\n设圆周 EF、FG、GH、HE 在点 K、L、M、N 处被二等分，\n连接 EK、KF、FL、LG、GM、MH、HN、NE；所以三角形 EKF、FLG、GMH、HNE 中的每一个也大于其所在弓形的一半，因为若过点 K、L、M、N 作圆的切线并在直线 EF、FG、GH、HE 上补成平行四边形，则三角形 EKF、\n\nFLG、GMH、HNE 中的每一个都是其所在平行四边形的一半，\n这样，通过不断二等分余下的圆周并连接直线，我们将留下一些弓形，它们小于圆 EFGH 超出面积 $S$ 的部分。\n因为在第十卷第一命题中已经证明：若设两个不等的量，从较大量中减去大于其一半的量，再从余量中减去大于一半的量，如此不断进行，则将余下某个小于所设较小量的量。\n设留下了如上所述的弓形，且圆 EFGH 在 $EK$、$KF$、$FL$、$LG$、$GM$、$MH$、$HN$、$NE$ 上的弓形小于圆 EFGH 超出面积 $S$ 的部分。\n再在圆 $ABCD$ 中内接与多边形 EKFLGMHN 相似的多边形 $AOBCQDR$；所以，BD 上的正方形比 FH 上的正方形如同多边形 $AOBCQDR$ 比多边形 EKFLGMHN。\n[XII. 1]\n但，BD 上的正方形比 FH 上的正方形也如同圆 $ABCD$ 比面积 $S$；\n所以也有，圆 $ABCD$ 比面积 $S$ 如同多边形 $AOBCQDR$ 比多边形 EKFLGMHN；\n[V. 11]\n所以，更比地，圆 $ABCD$ 比其内接多边形如同面积 $S$ 比多边形 EKFLGMHN。\n[V. 16]\n\n但它也较小：这是不可能的。\n所以，BD 上的正方形比 FH 上的正方形，不如同圆 $ABCD$ 比任何小于圆 $EFGH$ 的面积。\n同样可以证明，FH 上的正方形比 BD 上的正方形，也不如同圆 $EFGH$ 比任何小于圆 $ABCD$ 的面积。\n其次我说，BD 上的正方形比 FH 上的正方形，也不如同圆 $ABCD$ 比任何大于圆 $EFGH$ 的面积。\n因为如果可能，设它比某个更大的面积 $S$ 成此比。\n所以，反比地，FH 上的正方形比 DB 上的正方形如同面积 $S$ 比圆 $ABCD$。\n但，面积 $S$ 比圆 $ABCD$ 如同圆 $EFGH$ 比某个小于圆 $ABCD$ 的面积；\n所以也有，FH 上的正方形比 BD 上的正方形如同圆 $EFGH$ 比某个小于圆 $ABCD$ 的面积：[V. 11]\n而这已被证明是不可能的。\n所以，BD 上的正方形比 FH 上的正方形，不如同圆 $ABCD$ 比任何大于圆 $EFGH$ 的面积。\n而又已证明，它也不与任何小于圆 $EFGH$ 的面积成此比；\n所以，BD 上的正方形比 FH 上的正方形如同圆 $ABCD$ 比圆 $EFGH$。\n因此等等。\n\n证毕",
+ "translator": "agent-batch-B11",
+ "source": "heath-shelf",
+ "glossary_version": 2,
+ "notes": "英文源在“each of the triangles EKF, / FLG, GMH, HNE will be half...”处有句读断裂（Heath 排印跨行省略），译文按原文分段保留原貌；穷竭法引用第十卷第一命题处无编号标注，照原文直译。"
+}

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>prop III.8 | Euclid’s Elements (Heath)</title>
+<style>
+  :root {
+    --paper: #fbfaf7; --ink: #182230; --muted: #5f6b7a; --line: #d8d0c0;
+    --accent: #76520f; --accent-soft: #f1e4c3; --link: #174ea6; --panel: #fffdf8;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--paper); color: var(--ink); }
+  body {
+    margin: 0; font-family: ui-serif, Georgia, "Times New Roman", serif;
+    line-height: 1.62; font-size: 17px;
+  }
+  a { color: var(--link); text-underline-offset: 0.16em; }
+  a:hover { color: #0b3d91; }
+  :where(a, button):focus-visible { outline: 3px solid #b7791f; outline-offset: 3px; }
+  .site-header {
+    position: sticky; top: 0; z-index: 5; background: rgba(251,250,247,.96);
+    border-bottom: 1px solid var(--line); backdrop-filter: blur(4px);
+  }
+  .nav-inner {
+    max-width: 1040px; margin: 0 auto; padding: .75rem 1rem;
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  }
+  .home-link { font-weight: 700; text-decoration: none; }
+  .home-link:hover { text-decoration: underline; }
+  .book-chip {
+    color: var(--muted); font-size: .88rem; white-space: nowrap;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main { max-width: 1040px; margin: 0 auto; padding: 2rem 1rem 3rem; }
+  article > header {
+    border-bottom: 2px solid var(--line); margin-bottom: 1.4rem; padding-bottom: 1rem;
+  }
+  .kicker {
+    margin: 0 0 .3rem; color: var(--accent); font-size: .86rem; letter-spacing: .08em;
+    text-transform: uppercase; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  h1 { margin: 0 0 .65rem; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.12; }
+  h2 { margin: 1.7rem 0 .65rem; font-size: 1.35rem; line-height: 1.25; }
+  .enunciation {
+    margin: 0; font-size: clamp(1.1rem, 2vw, 1.35rem); line-height: 1.48; color: #263446;
+  }
+  .figure-card {
+    margin: 1.5rem 0 1.8rem; border: 1px solid var(--line); border-radius: 12px;
+    overflow: hidden; background: #fff; box-shadow: 0 2px 12px rgba(40,32,15,.06);
+  }
+  .figure-canvas {
+    background: #f8f5ee; display: grid; place-items: center; padding: .8rem;
+  }
+  .figure-canvas img, .figure-canvas svg {
+    display: block; max-width: 100%; height: auto; object-fit: contain;
+  }
+  .figure-canvas img { max-height: 520px; }
+  figcaption {
+    padding: .7rem .95rem; color: var(--muted); font-size: .88rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    border-top: 1px solid var(--line);
+  }
+  .prose {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+    padding: clamp(1rem, 2.5vw, 1.6rem);
+  }
+  .prose p { margin: 0 0 1rem; }
+  .prose p:last-child { margin-bottom: 0; }
+  .math { font-family: Georgia, "Times New Roman", serif; font-style: italic; white-space: nowrap; }
+  .qed { text-align: right; font-weight: 700; letter-spacing: .08em; }
+  .missing { color: #8a3b12; }
+  .link-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem;
+  }
+  .link-card {
+    border: 1px solid var(--line); border-radius: 12px; background: var(--panel); padding: 1rem;
+  }
+  .link-card h2 { margin-top: 0; font-size: 1.12rem; }
+  .link-card ul { margin: 0; padding-left: 1.25rem; columns: 2; column-gap: 1.8rem; }
+  .link-card li { break-inside: avoid; margin: .18rem 0; }
+  .empty-note, .caveat, .source-note {
+    color: var(--muted); font-size: .92rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .source-note {
+    margin: 0 0 1rem; padding: .75rem .9rem; border: 1px solid #dfc98f;
+    border-radius: 8px; background: #fff8df;
+  }
+  .caveat {
+    margin-top: 1.5rem; padding: .85rem 1rem; background: #f6f1e5;
+    border-left: 4px solid var(--accent-soft); border-radius: 6px;
+  }
+  footer {
+    max-width: 1040px; margin: 0 auto; padding: 0 1rem 2rem; color: var(--muted);
+    font-size: .86rem; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .bottom-nav { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+  @media (max-width: 720px) {
+    .link-grid { grid-template-columns: 1fr; }
+    .link-card ul { columns: 1; }
+    main { padding-top: 1.25rem; }
+  }
+
+  .lang-toggle {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: .82rem; font-weight: 700; padding: .28rem .7rem; cursor: pointer;
+    border: 1.5px solid var(--accent); border-radius: 999px; background: #fffdf5;
+    color: var(--accent); white-space: nowrap; min-width: 3.2rem;
+  }
+  .lang-toggle:hover { background: var(--accent-soft); }
+  .nav-right { display: flex; align-items: center; gap: .8rem; }
+  .zh-fallback-sep { border: none; border-top: 1px dashed var(--line); margin: 1rem 0; }
+  .translation-credit {
+    color: var(--muted); font-size: .85rem; margin-top: 1.2rem !important;
+    border-top: 1px solid var(--line); padding-top: .6rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  [data-lang-el][hidden] { display: none !important; }
+  div.prose[data-lang-el] { margin-top: 0; }
+  div.prose[data-lang-el="zh"] { background: #fdfbf4; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav-inner" aria-label="Primary">
+    <a class="home-link" href="index.html"><span data-lang-el="en">← Back to dependency graph</span><span data-lang-el="zh" hidden>← 返回依赖关系图</span></a>
+    <span class="nav-right">
+      <span class="book-chip"><span data-lang-el="en">Book III · Proposition 8</span><span data-lang-el="zh" hidden>卷 III · 命题 8</span></span>
+      <button class="lang-toggle" type="button" aria-pressed="false">中文</button>
+    </span>
+  </nav>
+</header>
+<main>
+  <article>
+    <header>
+      <p class="kicker"><span data-lang-el="en">Euclid’s Elements · Heath edition data</span><span data-lang-el="zh" hidden>欧几里得《几何原本》· Heath 版本数据</span></p>
+      <h1>prop III.8</h1>
+      <p class="enunciation"><span data-lang-el="en">If a point be taken outside a circle and from the point straight lines be drawn through to the circle, one of which is through the centre and the others are drawn at random, then, of the straight lines which fall on the concave circumference, that through the centre is greatest, while of the rest H. E. II.</span><span data-lang-el="zh" hidden>若在圆外取一点，从该点向圆引直线，其中一条过圆心，其余的任意引出，则在落在凹侧圆周上的各直线中，过圆心的那条最大，且其余的靠近过圆心直线的总大于较远的；而在落在凸侧圆周上的各直线中，位于该点与直径之间的那条最小，且其余的靠近最小线的总小于较远的；从该点落到圆上的相等直线只有两条，分别在最小直线的两侧。</span></p>
+    </header>
+
+    <figure class="figure-card">
+      <div class="figure-canvas"><img src="figures/Euclid.III.8.fig.png" alt="Companion geometric diagram for prop III.8" width="1492" height="1500"></div>
+      <figcaption><span data-lang-el="en">Companion diagram extracted from the local <code>euclid-fitzpatrick</code> archive and matched by book/number. It is not a scan of Heath’s printed figure, and lettering/edition details may differ. <strong>Caveat:</strong> the Heath shelf has a known Book III numbering anomaly, so this numbered correspondence may be unreliable.</span><span data-lang-el="zh" hidden>本配图提取自本地 <code>euclid-fitzpatrick</code> 档案，按卷号/命题号匹配。它并非 Heath 印刷版原图的扫描件，字母标注与版本细节可能有差异。 <strong>注意：</strong>Heath 知识架的卷三存在已知的编号错位问题，因此此编号对应关系可能不可靠。</span></figcaption>
+    </figure>
+
+    <section aria-labelledby="full-text-heading">
+      <h2 id="full-text-heading"><span data-lang-el="en">Full text</span><span data-lang-el="zh" hidden>全文</span></h2>
+      
+      <div class="prose" data-lang-el="en">
+<p>If a point be taken outside a circle and from the point straight lines be drawn through to the circle, one of which is through the centre and the others are drawn at random, then, of the straight lines which fall on the concave circumference, that through the centre is greatest, while of the rest</p>
+<p>the nearer to that through the centre is always greater than the more remote, but, of the straight lines falling on the convex circumference, that between the point and the diameter is least, while of the rest the nearer to the least is always less than the more remote, and only two equal straight lines will fall on the circle from the point, one on each side of the least.</p>
+<p>Let ABC be a circle, and let a point <span class="math">D</span> be taken outside <span class="math">ABC</span>; let there be drawn through from it straight lines <span class="math">DA</span>, <span class="math">DE</span>, <span class="math">DF</span>, <span class="math">DC</span>, and let <span class="math">DA</span> be through the centre; I say that, of the straight lines falling on the concave circumference <span class="math">AEFC</span>, the straight line <span class="math">DA</span> through the centre is greatest, while <span class="math">DE</span> is greater than <span class="math">DF</span> and <span class="math">DF</span> than <span class="math">DC</span>; but, of the straight lines falling on the convex circumference <span class="math">HLKG</span>, the straight line <span class="math">DG</span> between the point and the diameter <span class="math">AG</span> is least; and the nearer to the least <span class="math">DG</span> is always less than the more remote, namely <span class="math">DK</span> than <span class="math">DL</span>, and <span class="math">DL</span> than <span class="math">DH</span>. For let the centre of the circle <span class="math">ABC</span> be taken [III. r], and let it be <span class="math">M</span>; let <span class="math">ME</span>, <span class="math">MF</span>, <span class="math">MC</span>, <span class="math">MK</span>, <span class="math">ML</span>, <span class="math">MH</span> be joined. Then, since <span class="math">AM</span> is equal to <span class="math">EM</span>, let <span class="math">MD</span> be added to each; therefore <span class="math">AD</span> is equal to <span class="math">EM</span>, <span class="math">MD</span>. But <span class="math">EM</span>, <span class="math">MD</span> are greater than <span class="math">ED</span>; [I. 20] therefore <span class="math">AD</span> is also greater than <span class="math">ED</span>. Again, since <span class="math">ME</span> is equal to <span class="math">MF</span>, and <span class="math">MD</span> is common, therefore <span class="math">EM</span>, <span class="math">MD</span> are equal to <span class="math">FM</span>, <span class="math">MD</span>; and the angle <span class="math">EMD</span> is greater than the angle <span class="math">FMD</span>; therefore the base <span class="math">ED</span> is greater than the base <span class="math">FD</span>. [I. 24] Similarly we can prove that <span class="math">FD</span> is greater than <span class="math">CD</span>; therefore <span class="math">DA</span> is greatest, while <span class="math">DE</span> is greater than <span class="math">DF</span>, and <span class="math">DF</span> than <span class="math">DC</span>.</p>
+<p>Next, since <span class="math">MK, KD</span> are greater than <span class="math">MD,</span> [1.20] and <span class="math">MG</span> is equal to <span class="math">MK,</span> therefore the remainder <span class="math">KD</span> is greater than the remainder <span class="math">GD,</span> so that <span class="math">GD</span> is less than <span class="math">KD</span>. And, since on <span class="math">MD</span>, one of the sides of the triangle <span class="math">MLD</span>, two straight lines <span class="math">MK, KD</span> were constructed meeting within the triangle, therefore <span class="math">MK, KD</span> are less than <span class="math">ML, LD</span>; [1.21] and <span class="math">MK</span> is equal to <span class="math">ML</span>; therefore the remainder <span class="math">DK</span> is less than the remainder <span class="math">DL</span>. Similarly we can prove that <span class="math">DL</span> is also less than <span class="math">DH</span>; therefore <span class="math">DG</span> is least, while <span class="math">DK</span> is less than <span class="math">DL</span>, and <span class="math">DL</span> than <span class="math">DH</span>. I say also that only two equal straight lines will fall from the point <span class="math">D</span> on the circle, one on each side of the least <span class="math">DG</span>. On the straight line <span class="math">MD</span>, and at the point <span class="math">M</span> on it, let the angle <span class="math">DMB</span> be constructed equal to the angle <span class="math">KMD</span>, and let <span class="math">DB</span> be joined. Then, since <span class="math">MK</span> is equal to <span class="math">MB</span>, and <span class="math">MD</span> is common, the two sides <span class="math">KM, MD</span> are equal to the two sides <span class="math">BM</span>, <span class="math">MD</span> respectively; and the angle <span class="math">KMD</span> is equal to the angle <span class="math">BMD</span>; therefore the base <span class="math">DK</span> is equal to the base <span class="math">DB</span>. [1.4] I say that no other straight line equal to the straight line <span class="math">DK</span> will fall on the circle from the point <span class="math">D</span>. For, if possible, let a straight line so fall, and let it be <span class="math">DN</span>. Then, since <span class="math">DK</span> is equal to <span class="math">DN</span>, while <span class="math">DK</span> is equal to <span class="math">DB</span>, <span class="math">DB</span> is also equal to <span class="math">DN</span>, that is, the nearer to the least <span class="math">DG</span> equal to the more remote: which was proved impossible. Therefore no more than two equal straight lines will fall on the circle <span class="math">ABC</span> from the point <span class="math">D</span>, one on each side of <span class="math">DG</span> the least. Therefore etc.</p>
+<p>As De Morgan points out, there are here two assumptions similar to that tacitly made in the proof of III. 7, namely that <span class="math">K</span> falls within the triangle <span class="math">DLM</span> and <span class="math">E</span> outside the triangle <span class="math">DFM</span>. These facts can be proved in the same way as the assumption in III. 7. Let <span class="math">DE</span> meet <span class="math">FM</span> in <span class="math">Y</span> and <span class="math">LM</span> in <span class="math">Z</span>. Then, as before, <span class="math">MZ</span> is less than <span class="math">ML</span> and therefore than <span class="math">MK</span>. Therefore <span class="math">K</span> lies further than <span class="math">Z</span> from the foot of the perpendicular from <span class="math">M</span> on <span class="math">DE</span>. Similarly <span class="math">E</span> lies further than <span class="math">Y</span> from the foot of the same perpendicular. Heron deals with lines on opposite sides of the diameter through the external point in a manner similar to that adopted in his previous note. For the case where <span class="math">E</span>, <span class="math">F</span> are the second points in which <span class="math">AE</span>, <span class="math">AF</span> meet the circle the method answers well enough. If <span class="math">AE</span> is nearer the centre <span class="math">D</span> than <span class="math">AF</span> is, sqs. on <span class="math">DG</span>, <span class="math">GE = \text{sqs.}</span> on <span class="math">DH</span>, <span class="math">HF</span> and sqs. on <span class="math">DG</span>, <span class="math">GA = \text{sqs.}</span> on <span class="math">DH</span>, <span class="math">HA</span>, whence, since <span class="math">DG &lt; DH</span>, it follows that <span class="math">GE &gt; HF</span>, and <span class="math">AG &gt; AH</span>, so that, by addition, <span class="math">AE &gt; AF</span>. But, if <span class="math">K</span>, <span class="math">L</span> be the points in which <span class="math">AE</span>, <span class="math">AF</span> first meet the circle, the method fails, and Heron is reduced to proving, in the first instance, the property usually deduced from III. 36. He argues thus: <span class="math">AKD</span> being an obtuse angle, sq. on <span class="math">AD = \text{sum of sqs.}</span> on <span class="math">AK</span>, <span class="math">KD</span> and twice rect. <span class="math">AK</span>, <span class="math">KG</span>. [II. 12] <span class="math">ALD</span> is also an obtuse angle, and it follows that sum of sqs. on <span class="math">AK</span>, <span class="math">KD</span> and twice rect. <span class="math">AK</span>, <span class="math">KG</span> is equal to sum of sqs. on <span class="math">AL</span>, <span class="math">LD</span> and twice rect. <span class="math">AL</span>, <span class="math">LH</span>. Therefore, the squares on <span class="math">KD</span>, <span class="math">LD</span> being equal, sq. on <span class="math">AK</span> and twice rect. <span class="math">AK</span>, <span class="math">KG = \text{sq.}</span> on <span class="math">AL</span> and twice rect. <span class="math">AL</span>, <span class="math">LH</span>, or sq. on <span class="math">AK</span> and rect. <span class="math">AK</span>, <span class="math">KE = \text{sq.}</span> on <span class="math">AL</span> and rect. <span class="math">AL</span>, <span class="math">LF</span>, i.e. rect. <span class="math">AK</span>, <span class="math">AE = \text{rect.} AL</span>, <span class="math">AF</span>. But, by the first part, <span class="math">AE &gt; AF</span>. Therefore <span class="math">AK &lt; AL</span>. III. 7, 8 deal with the lengths of the several lines drawn to the circumference of a circle (1) from a point within it, (2) from a point outside it; but a similar proposition is true of straight lines drawn from a point on the circumference itself: If any point be taken on the circumference of a circle, then, of all the straight lines which can be drawn from it to the circumference, the greatest is that in which the centre is; of any others that which is nearer to the straight line which passes through the centre is greater than one more remote; and from the same point there can be drawn to the circumference two straight lines, and only two, which are equal to one another, one on each side of the greatest line.</p>
+<p>The converses of III. 7, 8 and of the proposition just given are also true and can easily be proved by reductio ad absurdum. They could be employed to throw light on such questions as that of internal contact, and the relative position of the centres of circles so touching. This is clear when part of the converses is stated: thus (1) if from any point in the plane of a circle a number of straight lines be drawn to the circumference of the circle, and one of these is greater than any other, the centre of the circle must lie on that one, (2) if one of them is less than any other, then, (a) if the point is within the circle, the centre is on the minimum straight line produced beyond the point, (b) if the point is outside the circle, the centre is on the minimum straight line produced beyond the point in which it meets the circle.</p>
+      </div>
+      <div class="prose" data-lang-el="zh" hidden>
+<p>若在圆外取一点，从该点向圆引直线，其中一条过圆心，其余的任意引出，则在落在凹侧圆周上的各直线中，过圆心的那条最大，且其余的靠近过圆心直线的总大于较远的；而在落在凸侧圆周上的各直线中，位于该点与直径之间的那条最小，且其余的靠近最小线的总小于较远的；从该点落到圆上的相等直线只有两条，分别在最小直线的两侧。</p>
+<p>设 <span class="math">ABC</span> 为一个圆，在 <span class="math">ABC</span> 外取一点 <span class="math">D</span>； 从它引直线 <span class="math">DA</span>、<span class="math">DE</span>、<span class="math">DF</span>、<span class="math">DC</span>，且 <span class="math">DA</span> 过圆心； 我说，在落在凹侧圆周 <span class="math">AEFC</span> 上的各直线中，过圆心的直线 <span class="math">DA</span> 最大， 且 <span class="math">DE</span> 大于 <span class="math">DF</span>，<span class="math">DF</span> 大于 <span class="math">DC</span>； 而在落在凸侧圆周 <span class="math">HLKG</span> 上的各直线中，位于该点与直径 <span class="math">AG</span> 之间的直线 <span class="math">DG</span> 最小； 且靠近最小线 <span class="math">DG</span> 的总小于较远的，即 <span class="math">DK</span> 小于 <span class="math">DL</span>，<span class="math">DL</span> 小于 <span class="math">DH</span>。 因为取圆 <span class="math">ABC</span> 的圆心 [III. 1]，设它为 <span class="math">M</span>； 连接 <span class="math">ME</span>、<span class="math">MF</span>、<span class="math">MC</span>、<span class="math">MK</span>、<span class="math">ML</span>、<span class="math">MH</span>。 那么，由于 <span class="math">AM</span> 等于 <span class="math">EM</span>，在两边各加上 <span class="math">MD</span>； 所以 <span class="math">AD</span> 等于 <span class="math">EM</span>、<span class="math">MD</span> 之和。 但 <span class="math">EM</span>、<span class="math">MD</span> 之和大于 <span class="math">ED</span>；[I. 20] 所以 <span class="math">AD</span> 也大于 <span class="math">ED</span>。 再者，由于 <span class="math">ME</span> 等于 <span class="math">MF</span>，且 <span class="math">MD</span> 公用， 所以 <span class="math">EM</span>、<span class="math">MD</span> 等于 <span class="math">FM</span>、<span class="math">MD</span>； 而角 <span class="math">EMD</span> 大于角 <span class="math">FMD</span>； 所以底边 <span class="math">ED</span> 大于底边 <span class="math">FD</span>。[I. 24] 同理可证 <span class="math">FD</span> 大于 <span class="math">CD</span>； 所以 <span class="math">DA</span> 最大，且 <span class="math">DE</span> 大于 <span class="math">DF</span>，<span class="math">DF</span> 大于 <span class="math">DC</span>。</p>
+<p>其次，由于 <span class="math">MK</span>、<span class="math">KD</span> 之和大于 <span class="math">MD</span>，[I. 20] 而 <span class="math">MG</span> 等于 <span class="math">MK</span>， 所以余量 <span class="math">KD</span> 大于余量 <span class="math">GD</span>， 因此 <span class="math">GD</span> 小于 <span class="math">KD</span>。 又由于在三角形 <span class="math">MLD</span> 的一边 <span class="math">MD</span> 上作了两条在三角形内相交的直线 <span class="math">MK</span>、<span class="math">KD</span>， 所以 <span class="math">MK</span>、<span class="math">KD</span> 之和小于 <span class="math">ML</span>、<span class="math">LD</span> 之和；[I. 21] 而 <span class="math">MK</span> 等于 <span class="math">ML</span>； 所以余量 <span class="math">DK</span> 小于余量 <span class="math">DL</span>。 同理可证 <span class="math">DL</span> 也小于 <span class="math">DH</span>； 所以 <span class="math">DG</span> 最小，且 <span class="math">DK</span> 小于 <span class="math">DL</span>，<span class="math">DL</span> 小于 <span class="math">DH</span>。 我又说，从点 <span class="math">D</span> 落到圆上的相等直线只有两条，分别在最小线 <span class="math">DG</span> 的两侧。 在直线 <span class="math">MD</span> 上、在其上的点 <span class="math">M</span> 处作角 <span class="math">DMB</span> 等于角 <span class="math">KMD</span>， 连接 <span class="math">DB</span>。 那么，由于 <span class="math">MK</span> 等于 <span class="math">MB</span>，且 <span class="math">MD</span> 公用， 两边 <span class="math">KM</span>、<span class="math">MD</span> 分别等于两边 <span class="math">BM</span>、<span class="math">MD</span>； 而角 <span class="math">KMD</span> 等于角 <span class="math">BMD</span>； 所以底边 <span class="math">DK</span> 等于底边 <span class="math">DB</span>。[I. 4] 我说，从点 <span class="math">D</span> 不会有另一条等于直线 <span class="math">DK</span> 的直线落到圆上。 因为如果可能，设有一条直线如此落下，设它为 <span class="math">DN</span>。 那么，由于 <span class="math">DK</span> 等于 <span class="math">DN</span>， 而 <span class="math">DK</span> 等于 <span class="math">DB</span>， <span class="math">DB</span> 也等于 <span class="math">DN</span>， 即靠近最小线 <span class="math">DG</span> 的等于较远的：这已被证为不可能。 所以从点 <span class="math">D</span> 落到圆 <span class="math">ABC</span> 上的相等直线不会多于两条，分别在最小线 <span class="math">DG</span> 的两侧。 因此等等。</p>
+<p class="qed">证毕</p>
+<p>〔希思注〕正如德摩根（De Morgan）所指出的，这里有两个与 III. 7 证明中隐含所作的假设类似的假设，即 <span class="math">K</span> 落在三角形 <span class="math">DLM</span> 之内、<span class="math">E</span> 落在三角形 <span class="math">DFM</span> 之外。这些事实可以用与 III. 7 中的假设相同的方法证明。设 <span class="math">DE</span> 与 <span class="math">FM</span> 交于 <span class="math">Y</span>，与 <span class="math">LM</span> 交于 <span class="math">Z</span>。于是如前，<span class="math">MZ</span> 小于 <span class="math">ML</span>，因此也小于 <span class="math">MK</span>。所以 <span class="math">K</span> 比 <span class="math">Z</span> 离从 <span class="math">M</span> 向 <span class="math">DE</span> 所作垂线的垂足更远。同理，<span class="math">E</span> 比 <span class="math">Y</span> 离同一垂线的垂足更远。 海伦（Heron）以与他前一条注类似的方法处理位于过外点的直径两侧的直线。 对于 <span class="math">E</span>、<span class="math">F</span> 是 <span class="math">AE</span>、<span class="math">AF</span> 第二次与圆相交的点的情形，这个方法足够适用。 若 <span class="math">AE</span> 比 <span class="math">AF</span> 更靠近圆心， 则 <span class="math">DG</span>、<span class="math">GE</span> 上的正方形之和等于 <span class="math">DH</span>、<span class="math">HF</span> 上的正方形之和，且 <span class="math">DG</span>、<span class="math">GA</span> 上的正方形之和等于 <span class="math">DH</span>、<span class="math">HA</span> 上的正方形之和；由此，由于 <span class="math">DG &lt; DH</span>，可得 <span class="math">GE &gt; HF</span> 且 <span class="math">AG &gt; AH</span>，于是相加得 <span class="math">AE &gt; AF</span>。 但若 <span class="math">K</span>、<span class="math">L</span> 是 <span class="math">AE</span>、<span class="math">AF</span> 第一次与圆相交的点，这个方法就失效了，于是海伦只得先证明通常由 III. 36 推出的性质。他论证如下： <span class="math">AKD</span> 为钝角，<span class="math">AD</span> 上的正方形等于 <span class="math">AK</span>、<span class="math">KD</span> 上的正方形之和加二倍矩形 <span class="math">AK</span>、<span class="math">KG</span>。[II. 12] <span class="math">ALD</span> 也是钝角，于是可得 <span class="math">AK</span>、<span class="math">KD</span> 上的正方形之和加二倍矩形 <span class="math">AK</span>、<span class="math">KG</span> 等于 <span class="math">AL</span>、<span class="math">LD</span> 上的正方形之和加二倍矩形 <span class="math">AL</span>、<span class="math">LH</span>。 所以，由于 <span class="math">KD</span>、<span class="math">LD</span> 上的正方形相等，<span class="math">AK</span> 上的正方形加二倍矩形 <span class="math">AK</span>、<span class="math">KG</span> 等于 <span class="math">AL</span> 上的正方形加二倍矩形 <span class="math">AL</span>、<span class="math">LH</span>，即 <span class="math">AK</span> 上的正方形加矩形 <span class="math">AK</span>、<span class="math">KE</span> 等于 <span class="math">AL</span> 上的正方形加矩形 <span class="math">AL</span>、<span class="math">LF</span>，亦即矩形 <span class="math">AK</span>、<span class="math">AE</span> 等于矩形 <span class="math">AL</span>、<span class="math">AF</span>。 但按第一部分，<span class="math">AE &gt; AF</span>。所以 <span class="math">AK &lt; AL</span>。 III. 7、8 讨论从一点（1）在圆内、（2）在圆外引向圆周的各条直线的长度；但一个类似的命题对从圆周本身上的点引出的直线也成立：若在圆周上任取一点，则在从它所能引向圆周的一切直线中，过圆心的那条最大；在其余的直线中，靠近过圆心直线的大于较远的；且从同一点能向圆周引出两条、也只有两条彼此相等的直线，分别在最大线的两侧。</p>
+<p>〔希思注〕III. 7、8 以及刚才所给命题的逆命题也成立，且容易用归谬法证明。它们可以用来阐明诸如内切以及如此相切两圆圆心的相对位置之类的问题。只要陈述逆命题的一部分，这一点就很清楚：(1) 若从圆所在平面内任一点向圆周引若干直线，其中一条大于其余任何一条，则圆心必在那一条上；(2) 若其中一条小于其余任何一条，则 (a) 当该点在圆内时，圆心在最小直线越过该点延长的部分上；(b) 当该点在圆外时，圆心在最小直线越过它与圆相交之点延长的部分上。</p>
+<p class="translation-credit">中文译文为 AI 辅助翻译（依据 Heath/Fitzpatrick 英文文本），术语遵循全站统一术语表（i18n/glossary.md）。如有疑义请以英文原文为准。</p>
+      </div>
+    </section>
+
+    <div class="link-grid">
+      <section class="link-card" aria-labelledby="uses-heading">
+        <h2 id="uses-heading"><span data-lang-el="en">Uses / depends on</span><span data-lang-el="zh" hidden>使用 / 依赖于</span> (5)</h2>
+        <ul><li><a href="prop-I-4.html">prop I.4</a></li><li><a href="prop-I-20.html">prop I.20</a></li><li><a href="prop-I-21.html">prop I.21</a></li><li><a href="prop-I-24.html">prop I.24</a></li><li><a href="prop-III-1.html">prop III.1</a></li></ul>
+      </section>
+      <section class="link-card" aria-labelledby="usedby-heading">
+        <h2 id="usedby-heading"><span data-lang-el="en">Cited by</span><span data-lang-el="zh" hidden>被引用</span> (0)</h2>
+        <p class="empty-note"><span data-lang-el="en">None recorded in the extracted dependency graph.</span><span data-lang-el="zh" hidden>在已提取的依赖关系图中没有记录。</span></p>
+      </section>
+    </div>
+
+    <p class="caveat"><span data-lang-el="en">Static page generated from local hypatia shelf data; body source on this page: <strong>Heath shelf text</strong>. Known Heath-source imperfections are otherwise preserved, including the Book III numbering anomaly and the fact that X.60 is a lemma in the source entry.</span><span data-lang-el="zh" hidden>本静态页面由本地 hypatia 知识架数据生成；本页正文来源：<strong>Heath 知识架文本</strong>。已知的 Heath 源数据瑕疵均按原样保留，包括卷三编号错位问题，以及 X.60 在源数据中实为一条引理。</span></p>
+    <nav class="bottom-nav" aria-label="Secondary">
+      <a href="index.html"><span data-lang-el="en">← Back to dependency graph home</span><span data-lang-el="zh" hidden>← 返回依赖关系图首页</span></a>
+    </nav>
+  </article>
+</main>
+<footer>
+  <span data-lang-el="en">Figure type on this page: extracted companion figure. All links are relative and the site is intended to work directly from <code>file://</code>.</span><span data-lang-el="zh" hidden>本页附图类型：提取的配套插图。所有链接均为相对链接，本站设计为直接通过 <code>file://</code> 使用。</span>
+</footer>
+<script>
+(function () {
+  var KEY = 'euclid-lang';
+  function current() {
+    try { return localStorage.getItem(KEY) || 'en'; } catch (e) { return 'en'; }
+  }
+  function apply(lang) {
+    document.documentElement.setAttribute('data-lang', lang);
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    document.querySelectorAll('[data-lang-el]').forEach(function (el) {
+      el.hidden = el.getAttribute('data-lang-el') !== lang;
+    });
+    document.querySelectorAll('.lang-toggle').forEach(function (btn) {
+      btn.textContent = lang === 'zh' ? 'EN' : '中文';
+      btn.setAttribute('aria-pressed', lang === 'zh' ? 'true' : 'false');
+      btn.setAttribute('title', lang === 'zh' ? 'Switch to English' : '切换到中文');
+    });
+  }
+  window.euclidSetLang = function (lang) {
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+    apply(lang);
+  };
+  document.addEventListener('click', function (ev) {
+    var btn = ev.target.closest && ev.target.closest('.lang-toggle');
+    if (!btn) return;
+    ev.preventDefault();
+    window.euclidSetLang(current() === 'zh' ? 'en' : 'zh');
+  });
+  apply(current());
+})();
+</script>
+</body>
+</html>

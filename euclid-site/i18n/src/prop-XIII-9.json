@@ -1,0 +1,11 @@
+{
+ "id": "prop XIII.9",
+ "slug": "prop-XIII-9",
+ "book": "XIII",
+ "num": 9,
+ "title": "If the side of the hexagon and that of the decagon inscribed in the same circle be added together, the whole straight line has been cut in extreme and mean ratio, and its greater segment is the side of the hexagon.",
+ "body_md": "If the side of the hexagon and that of the decagon inscribed in the same circle be added together, the whole straight line has been cut in extreme and mean ratio, and its greater segment is the side of the hexagon.\n\nLet $A B C$ be a circle; \nof the figures inscribed in the circle $A B C$ let $B C$ be the side of a decagon, $C D$ that of a hexagon, \nand let them be in a straight line; \nI say that the whole straight line $B D$ has been cut in extreme and mean ratio, and $C D$ is its greater segment. \nFor let the centre of the circle, the point $E$ , be taken, \nlet $E B$ , $E C$ , $E D$ be joined, \nand let $B E$ be carried through to $A$ . \nSince $B C$ is the side of an equilateral decagon,\n\nBut, as the circumference $AC$ is to $CB$ , so is the angle $AEC$ to the angle $CEB$ ; [VI. 33] therefore the angle $AEC$ is quadruple of the angle $CEB$ . \nAnd, since the angle $EBC$ is equal to the angle $ECB$ , [I. 5] therefore the angle $AEC$ is double of the angle $ECB$ . [I. 32] \nAnd, since the straight line $EC$ is equal to $CD$ , for each of them is equal to the side of the hexagon inscribed in the circle $ABC$ , [IV. 15, Por.] the angle $CED$ is also equal to the angle $CDE$ ; [I. 5] therefore the angle $ECB$ is double of the angle $EDC$ . [I. 32] \nTherefore, proportionally, as $DB$ is to $BE$ , so is $EB$ to $BC$ . \n[VI. 4] \nBut $EB$ is equal to $CD$ . \nTherefore, as $BD$ is to $DC$ , so is $DC$ to $CB$ . \nAnd $BD$ is greater than $DC$ ; \ntherefore $DC$ is also greater than $CB$ .\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

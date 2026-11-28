@@ -1,0 +1,8 @@
+{
+ "slug": "prop-I-35",
+ "title_zh": "在同底上且在相同的平行线之间的平行四边形彼此相等。",
+ "body_zh_md": "在同底上且在相同的平行线之间的平行四边形彼此相等。\n\n设 $ABCD$、$EBCF$ 是在同底 $BC$ 上且在相同的平行线 $AF$、$BC$ 之间的平行四边形；\n我说，$ABCD$ 等于平行四边形 $EBCF$。\n因为，由于 $ABCD$ 是平行四边形，\n$AD$ 等于 $BC$。\n\n同理也有\n$EF$ 等于 $BC$，\n所以 $AD$ 也等于 $EF$；[公理 1]\n又 $DE$ 公用；\n所以整个 $AE$ 等于整个 $DF$。[公理 2]\n但 $AB$ 也等于 $DC$；[I. 34]\n所以两边 $EA$、$AB$ 分别等于两边 $FD$、$DC$，\n且角 $FDC$ 等于角 $EAB$，外角等于内对角；[I. 29]\n所以底边 $EB$ 等于底边 $FC$，\n三角形 $EAB$ 将等于三角形 $FDC$。[I. 4]\n从每一个中减去 $DGE$；\n所以余下的梯形 $ABGD$ 等于余下的梯形 $EGCF$。[公理 3]\n给每一个加上三角形 $GBC$；\n所以整个平行四边形 $ABCD$ 等于整个平行四边形 $EBCF$。[公理 2]\n因此等等。\n\n证毕",
+ "translator": "agent-round3-batch-B01",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

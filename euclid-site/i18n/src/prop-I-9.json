@@ -1,0 +1,11 @@
+{
+ "id": "prop I.9",
+ "slug": "prop-I-9",
+ "book": "I",
+ "num": 9,
+ "title": "To bisect a given rectilineal angle.",
+ "body_md": "To bisect a given rectilineal angle.\n\nLet the angle $BAC$ be the given rectilineal angle. \nIt is then required to bisect it. \nLet a point $D$ be taken at random on $AB$ ; let $AE$ be cut off from $AC$ equal to $AD$ ; [1.3] let $DE$ be joined, and on $DE$ let the equilateral triangle $DEF$ be constructed; let $AF$ be joined. \nI say that the angle $BAC$ has been bisected by the straight line $AF$ . \nFor, since $AD$ is equal to $AE$ , and $AF$ is common, \nthe two sides $DA$ , $AF$ are equal to the two sides $EA$ , $AF$ respectively. \nAnd the base $DF$ is equal to the base $EF$ ; \ntherefore the angle $DAF$ is equal to the angle $EAF$ . \n[1.8] \nTherefore the given rectilineal angle $BAC$ has been bisected by the straight line $AF$ .\n\nQ. E. F.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

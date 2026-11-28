@@ -1,0 +1,9 @@
+{
+ "slug": "prop-XI-14",
+ "title_zh": "与同一直线成直角的诸平面彼此平行。",
+ "body_zh_md": "与同一直线成直角的诸平面彼此平行。\n因为，设任一直线 $AB$ 与两平面 $CD$、$EF$ 中的每一个都成直角；\n我说，这两个平面平行。\n\n因为，如果不是这样，它们延长后将相交。\n设它们相交；\n于是它们将交出一条直线作为公共截线。[XI. 3]\n设它们交出 $GH$；\n在 $GH$ 上任意取一点 $K$，并连接 $AK$、$BK$。\n现在，由于 $AB$ 与平面 $EF$ 成直角，所以 $AB$ 也与 $BK$ 成直角，$BK$ 是平面 $EF$ 内的直线；[XI. 定义 3]\n所以角 $ABK$ 是直角。\n\n同理，角 $BAK$ 也是直角。\n\n于是，在三角形 $ABK$ 中，两角 $ABK$、$BAK$ 等于两直角：这是不可能的。[I. 17]\n所以平面 $CD$、$EF$ 延长后不会相交；\n所以平面 $CD$、$EF$ 平行。[XI. 定义 8]\n\n所以，与同一直线成直角的诸平面彼此平行。\n\n证毕",
+ "translator": "agent-round1-batch-B10",
+ "source": "heath-pdf",
+ "glossary_version": 2,
+ "notes": "本条为 Heath 扫描恢复文本（heath-pdf）。OCR 噪声校正：'F or'→'For'；'they will meet jA~G when produced. Let them ill eet' 中的乱码按数学上下文校为 'they will meet when produced. Let them meet'；'[Xl. 3]'→[XI. 3]、'[Xl. Def. 8]'→[XI. 定义 8]；'in the plane EF produced' 中 produced 系衍字，按上下文略去；三角形两角等于两直角后脱漏的不可能性结论，按 [I. 17] 补出「这是不可能的」。源文标题含 \\section{} 排版残留与重复文本，译文取净化的 enunciation。"
+}

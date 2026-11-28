@@ -1,0 +1,11 @@
+{
+ "id": "prop XI.30",
+ "slug": "prop-XI-30",
+ "book": "XI",
+ "num": 30,
+ "title": "Parallelepipedal solids which are on the same base and of the same height, and in which the extremities of the sides which stand up are not on the same straight lines, are equal to one another.",
+ "body_md": "Parallelepipedal solids which are on the same base and of the same height, and in which the extremities of the sides which stand up are not on the same straight lines, are equal to one another.\n\nLet CM, CN be parallelepipedal solids on the same base AB and of the same height, \nand let the extremities of their sides which stand up, namely AF, AG, LM, LN, CD, CE, BH, BK, not be on the same straight lines; \nI say that the solid CM is equal to the solid CN. \nFor let NK, DH be produced and meet one another at R, \nand further let FM, GE be produced to P, Q; \nlet AO, LP, CQ, BR be joined. \nfor they are on the same base ACBL and of the same height, and the extremities of their sides which stand up, namely AF, AO, LM, LP, CD, CQ, BH, BR, are on the same straight lines FP, DR. [XI. 29] \nfor they are again on the same base ACBL and of the same height, and the extremities of their sides which stand up, namely AG, AO, CE, CQ, LN, LP, BK, BR, are on the same straight lines GQ, NR. \nHence the solid CM is also equal to the solid CN. \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

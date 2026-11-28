@@ -1,0 +1,11 @@
+{
+ "id": "prop X.83",
+ "slug": "prop-X-83",
+ "book": "X",
+ "num": 83,
+ "title": "To a straight line which produces with a rational area a medial whole only one straight line can be annexed which is incommensurable in square with the whole straight line and which with the whole straight line makes the sum of the squares on them medial, but twice the rectangle contained by them rational.",
+ "body_md": "To a straight line which produces with a rational area a medial whole only one straight line can be annexed which is incommensurable in square with the whole straight line and which with the whole straight line makes the sum of the squares on them medial, but twice the rectangle contained by them rational.\n\nLet $A B$ be the straight line which produces with a rational area a medial whole, and let $B C$ be an annex to $A B ; \\quad A \\quad B \\quad C \\quad D$ therefore $A C, C B$ are straight lines incommensurable in square which fulfil the given conditions.\n$[\\mathrm{x}, 77]$\nI say that no other straight line can be annexed to $A B$ which fulfils the same conditions.\nFor, if possible, let $B D$ be so annexed;\ntherefore $A D, D B$ are also straight lines incommensurable in square which fulfil the given conditions.\nSince then, as in the preceding cases,\nthe excess of the squares on $A D, D B$ over the squares on $A C, C B$ is also the excess of twice the rectangle $A D, D B$ over twice the rectangle $A C, C B$,\nwhile twice the rectangle $A D, D B$ exceeds twice the rectangle $A C, C B$ by a rational area, for both are rational, therefore the squares on $A D, D B$ also exceed the squares on $A C, C B$ by a rational area:\nTherefore no other straight line can be annexed to $A B$ which is incommensurable in square with the whole and which with the whole fulfils the aforesaid conditions;\ntherefore only one straight line can be so annexed.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

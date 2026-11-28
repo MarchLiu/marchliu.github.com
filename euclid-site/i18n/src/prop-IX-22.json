@@ -1,0 +1,11 @@
+{
+ "id": "prop IX.22",
+ "slug": "prop-IX-22",
+ "book": "IX",
+ "num": 22,
+ "title": "If as many odd numbers as we please be added together, and their multitude be even, the whole will be even.",
+ "body_md": "If as many odd numbers as we please be added together, and their multitude be even, the whole will be even.\n\nFor let as many odd numbers as we please, $AB, BC, CD, DE$ , even in multitude, be added together; \nI say that the whole $AE$ is even.\n\nFor, since each of the numbers $AB, BC, CD, DE$ is odd, if an unit be subtracted from each, each of the remainders will be even; [vii. Def. 7] so that the sum of them will be even. [ix. 21] \nBut the multitude of the units is also even. \nTherefore the whole $AE$ is also even. \n[ix. 21]\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

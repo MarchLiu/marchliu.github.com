@@ -1,0 +1,11 @@
+{
+ "id": "prop I.23",
+ "slug": "prop-I-23",
+ "book": "I",
+ "num": 23,
+ "title": "On a given straight line and at a point on it to construct a rectilinear angle equal to a given rectilinear angle.",
+ "body_md": "On a given straight line and at a point on it to construct a rectilinear angle equal to a given rectilinear angle.\n\nLet $AB$ be the given straight line, $A$ the point on it, and the angle $DCE$ the given rectilinear angle; \nthus it is required to construct on the given straight line $AB$ , and at the point $A$ on it, a rectilinear angle equal to the given rectilinear angle $DCE$ . \nOn the straight lines $CD$ , $CE$ respectively let the points $D$ , $E$ be taken at random; let $DE$ be joined, and out of three straight lines which are equal to the three\n\nstraight lines $CD$ , $DE$ , $CE$ let the triangle $AFG$ be constructed in such a way that $CD$ is equal to $AF$ , $CE$ to $AG$ , and further $DE$ to $FG$ . [1. 22] \nThen, since the two sides $DC$ , $CE$ are equal to the two sides $FA$ , $AG$ respectively, \nand the base $DE$ is equal to the base $FG$ , \nthe angle $DCE$ is equal to the angle $FAG$ . [1. 8] \nTherefore on the given straight line $AB$ , and at the point $A$ on it, the rectilinear angle $FAG$ has been constructed equal to the given rectilinear angle $DCE$ .\n\nQ. E. F.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

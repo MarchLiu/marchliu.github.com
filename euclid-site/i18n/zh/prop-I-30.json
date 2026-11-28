@@ -1,0 +1,8 @@
+{
+ "slug": "prop-I-30",
+ "title_zh": "平行于同一直线的直线也彼此平行。",
+ "body_zh_md": "平行于同一直线的直线也彼此平行。\n\n设直线 $AB$、$CD$ 中的每一条都平行于 $EF$；我说，$AB$ 也平行于 $CD$。\n因为，设直线 $GK$ 落在它们上。\n那么，由于直线 $GK$ 落在平行直线 $AB$、$EF$ 上，\n角 $AGK$ 等于角 $GHF$。\n[I. 29]\n再者，由于直线 $GK$ 落在平行直线 $EF$、$CD$ 上，\n角 $GHF$ 等于角 $GKD$。[I. 29]\n但已证角 $AGK$ 也等于角 $GHF$；\n所以角 $AGK$ 也等于角 $GKD$；[公理 1]\n且它们是内错角。\n所以 $AB$ 平行于 $CD$。\n\n证毕",
+ "translator": "agent-round2-batch-B01",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

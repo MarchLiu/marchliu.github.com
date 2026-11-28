@@ -1,0 +1,11 @@
+{
+ "id": "prop XII.8",
+ "slug": "prop-XII-8",
+ "book": "XII",
+ "num": 8,
+ "title": "Similar pyramids which have triangular bases are in the triplicate ratio of their corresponding sides.",
+ "body_md": "Similar pyramids which have triangular bases are in the triplicate ratio of their corresponding sides.\n\nLet there be similar and similarly situated pyramids of\n\nI say that the pyramid $ABCG$ has to the pyramid $DEFH$ the ratio triplicate of that which $BC$ has to $EF$ . \nFor let the parallelepipedal solids $BGML$ , $EHQP$ be completed. \nNow, since the pyramid $ABCG$ is similar to the pyramid $DEFH$ , therefore the angle $ABC$ is equal to the angle $DEF$ , the angle $GBC$ to the angle $HEF$ , and the angle $ABG$ to the angle $DEH$ ; and, as $AB$ is to $DE$ , so is $BC$ to $EF$ , and $BG$ to $EH$ . \nAnd since, as $AB$ is to $DE$ , so is $BC$ to $EF$ , and the sides are proportional about equal angles, therefore the parallelogram $BM$ is similar to the parallelogram $EQ$ . \nFor the same reason $BN$ is also similar to $ER$ , and $BK$ to $EO$ ; therefore the three parallelograms $MB$ , $BK$ , $BN$ are similar to the three $EQ$ , $EO$ , $ER$ . \n\nBut, as the solid $B G M L$ is to the solid $E H Q P$ , so is the pyramid $A B C G$ to the pyramid $D E F H$ , \ninasmuch as the pyramid is a sixth part of the solid, because the prism which is half of the parallelepipedal solid [xi. 28] is also triple of the pyramid. [xii. 7]\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

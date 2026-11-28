@@ -1,0 +1,11 @@
+{
+ "id": "prop IV.2",
+ "slug": "prop-IV-2",
+ "book": "IV",
+ "num": 2,
+ "title": "To inscribe a triangle equiangular with a given triangle in a given circle.",
+ "body_md": "Euclid's Elements, Book IV, Proposition 2\n\n- \n\n\n\n\n\n\n\n\nProposition 2\n\n\nTo inscribe a triangle equiangular with a given triangle in a given circle.\n\nLet *ABC* be the given circle, and *DEF* the given triangle.\n\n\n\n\n\n\n\n\n\nIt is required to inscribe a triangle equiangular with the triangle *DEF* in the circle *ABC.*\n\nIII.16,Cor\n\nDraw *GH* touching the circle *ABC* at *A.* \n\nI.23\n\nConstruct the angle *HAC* equal to the angle *DEF* on the straight line *AH* and at the point *A* on it, and construct the angle *GAB* equal to the angle *DFE* on the straight line *AG* and at the point *A* on it. Join *BC.*\n\nIII.32\n\nThen, since a straight line *AH* touches the circle *ABC,* and from the point of contact at *A* the straight line *AC* is drawn across in the circle, therefore the angle *HAC* equals the angle *ABC* in the alternate segment of the circle.\n\n\nBut the angle *HAC* equals the angle *DEF,* therefore the angle *ABC* also equals the angle *DEF.*\n\nI.32\n\nFor the same reason the angle *ACB* also equals the angle *DFE,* therefore the remaining angle *BAC* also equals the remaining angle *EDF.*\n\nIV.Def.2\n\nTherefore a triangle equiangular with the given triangle has been inscribed in the given circle.\n\nQ.E.F.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

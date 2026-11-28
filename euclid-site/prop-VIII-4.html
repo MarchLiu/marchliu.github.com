@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>prop VIII.4 | Euclid’s Elements (Heath)</title>
+<style>
+  :root {
+    --paper: #fbfaf7; --ink: #182230; --muted: #5f6b7a; --line: #d8d0c0;
+    --accent: #76520f; --accent-soft: #f1e4c3; --link: #174ea6; --panel: #fffdf8;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--paper); color: var(--ink); }
+  body {
+    margin: 0; font-family: ui-serif, Georgia, "Times New Roman", serif;
+    line-height: 1.62; font-size: 17px;
+  }
+  a { color: var(--link); text-underline-offset: 0.16em; }
+  a:hover { color: #0b3d91; }
+  :where(a, button):focus-visible { outline: 3px solid #b7791f; outline-offset: 3px; }
+  .site-header {
+    position: sticky; top: 0; z-index: 5; background: rgba(251,250,247,.96);
+    border-bottom: 1px solid var(--line); backdrop-filter: blur(4px);
+  }
+  .nav-inner {
+    max-width: 1040px; margin: 0 auto; padding: .75rem 1rem;
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  }
+  .home-link { font-weight: 700; text-decoration: none; }
+  .home-link:hover { text-decoration: underline; }
+  .book-chip {
+    color: var(--muted); font-size: .88rem; white-space: nowrap;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main { max-width: 1040px; margin: 0 auto; padding: 2rem 1rem 3rem; }
+  article > header {
+    border-bottom: 2px solid var(--line); margin-bottom: 1.4rem; padding-bottom: 1rem;
+  }
+  .kicker {
+    margin: 0 0 .3rem; color: var(--accent); font-size: .86rem; letter-spacing: .08em;
+    text-transform: uppercase; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  h1 { margin: 0 0 .65rem; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.12; }
+  h2 { margin: 1.7rem 0 .65rem; font-size: 1.35rem; line-height: 1.25; }
+  .enunciation {
+    margin: 0; font-size: clamp(1.1rem, 2vw, 1.35rem); line-height: 1.48; color: #263446;
+  }
+  .figure-card {
+    margin: 1.5rem 0 1.8rem; border: 1px solid var(--line); border-radius: 12px;
+    overflow: hidden; background: #fff; box-shadow: 0 2px 12px rgba(40,32,15,.06);
+  }
+  .figure-canvas {
+    background: #f8f5ee; display: grid; place-items: center; padding: .8rem;
+  }
+  .figure-canvas img, .figure-canvas svg {
+    display: block; max-width: 100%; height: auto; object-fit: contain;
+  }
+  .figure-canvas img { max-height: 520px; }
+  figcaption {
+    padding: .7rem .95rem; color: var(--muted); font-size: .88rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    border-top: 1px solid var(--line);
+  }
+  .prose {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+    padding: clamp(1rem, 2.5vw, 1.6rem);
+  }
+  .prose p { margin: 0 0 1rem; }
+  .prose p:last-child { margin-bottom: 0; }
+  .math { font-family: Georgia, "Times New Roman", serif; font-style: italic; white-space: nowrap; }
+  .qed { text-align: right; font-weight: 700; letter-spacing: .08em; }
+  .missing { color: #8a3b12; }
+  .link-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem;
+  }
+  .link-card {
+    border: 1px solid var(--line); border-radius: 12px; background: var(--panel); padding: 1rem;
+  }
+  .link-card h2 { margin-top: 0; font-size: 1.12rem; }
+  .link-card ul { margin: 0; padding-left: 1.25rem; columns: 2; column-gap: 1.8rem; }
+  .link-card li { break-inside: avoid; margin: .18rem 0; }
+  .empty-note, .caveat, .source-note {
+    color: var(--muted); font-size: .92rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .source-note {
+    margin: 0 0 1rem; padding: .75rem .9rem; border: 1px solid #dfc98f;
+    border-radius: 8px; background: #fff8df;
+  }
+  .caveat {
+    margin-top: 1.5rem; padding: .85rem 1rem; background: #f6f1e5;
+    border-left: 4px solid var(--accent-soft); border-radius: 6px;
+  }
+  footer {
+    max-width: 1040px; margin: 0 auto; padding: 0 1rem 2rem; color: var(--muted);
+    font-size: .86rem; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .bottom-nav { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+  @media (max-width: 720px) {
+    .link-grid { grid-template-columns: 1fr; }
+    .link-card ul { columns: 1; }
+    main { padding-top: 1.25rem; }
+  }
+
+  .lang-toggle {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: .82rem; font-weight: 700; padding: .28rem .7rem; cursor: pointer;
+    border: 1.5px solid var(--accent); border-radius: 999px; background: #fffdf5;
+    color: var(--accent); white-space: nowrap; min-width: 3.2rem;
+  }
+  .lang-toggle:hover { background: var(--accent-soft); }
+  .nav-right { display: flex; align-items: center; gap: .8rem; }
+  .zh-fallback-sep { border: none; border-top: 1px dashed var(--line); margin: 1rem 0; }
+  .translation-credit {
+    color: var(--muted); font-size: .85rem; margin-top: 1.2rem !important;
+    border-top: 1px solid var(--line); padding-top: .6rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  [data-lang-el][hidden] { display: none !important; }
+  div.prose[data-lang-el] { margin-top: 0; }
+  div.prose[data-lang-el="zh"] { background: #fdfbf4; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav-inner" aria-label="Primary">
+    <a class="home-link" href="index.html"><span data-lang-el="en">← Back to dependency graph</span><span data-lang-el="zh" hidden>← 返回依赖关系图</span></a>
+    <span class="nav-right">
+      <span class="book-chip"><span data-lang-el="en">Book VIII · Proposition 4</span><span data-lang-el="zh" hidden>卷 VIII · 命题 4</span></span>
+      <button class="lang-toggle" type="button" aria-pressed="false">中文</button>
+    </span>
+  </nav>
+</header>
+<main>
+  <article>
+    <header>
+      <p class="kicker"><span data-lang-el="en">Euclid’s Elements · Heath edition data</span><span data-lang-el="zh" hidden>欧几里得《几何原本》· Heath 版本数据</span></p>
+      <h1>prop VIII.4</h1>
+      <p class="enunciation"><span data-lang-el="en">Given as many ratios as we please in least numbers, to find numbers in continued proportion which are the least in the given ratios.</span><span data-lang-el="zh" hidden>已知任意多个以最小数给出的比，求作按已知比连续成比例且为最小的数。</span></p>
+    </header>
+
+    <figure class="figure-card">
+      <div class="figure-canvas"><img src="figures/Euclid.VIII.4.fig.png" alt="Companion geometric diagram for prop VIII.4" width="2079" height="1054"></div>
+      <figcaption><span data-lang-el="en">Companion diagram extracted from the local <code>euclid-fitzpatrick</code> archive and matched by book/number. It is not a scan of Heath’s printed figure, and lettering/edition details may differ.</span><span data-lang-el="zh" hidden>本配图提取自本地 <code>euclid-fitzpatrick</code> 档案，按卷号/命题号匹配。它并非 Heath 印刷版原图的扫描件，字母标注与版本细节可能有差异。</span></figcaption>
+    </figure>
+
+    <section aria-labelledby="full-text-heading">
+      <h2 id="full-text-heading"><span data-lang-el="en">Full text</span><span data-lang-el="zh" hidden>全文</span></h2>
+      
+      <div class="prose" data-lang-el="en">
+<p>Given as many ratios as we please in least numbers, to find numbers in continued proportion which are the least in the given ratios.</p>
+<p>Let the given ratios in least numbers be that of <span class="math">A</span> to <span class="math">B</span>, 5 that of <span class="math">C</span> to <span class="math">D</span>, and that of <span class="math">E</span> to <span class="math">F</span>; thus it is required to find numbers in continued proportion which are the least that are in the ratio of <span class="math">A</span> to <span class="math">B</span>, in the ratio of <span class="math">C</span> to <span class="math">D</span>, and in the ratio of <span class="math">E</span> to <span class="math">F</span>. Let <span class="math">G</span>, the least number measured by <span class="math">B</span>, <span class="math">C</span>, be taken. And, as many times as <span class="math">B</span> measures <span class="math">G</span>, so many times also let <span class="math">A</span> measure <span class="math">H</span>, and, as many times as <span class="math">C</span> measures <span class="math">G</span>, so many times also let <span class="math">D</span> measure <span class="math">K</span>. Now <span class="math">E</span> either measures or does not measure <span class="math">K</span>. First, let it measure it. And, as many times as <span class="math">E</span> measures <span class="math">K</span>, so many times let <span class="math">F</span> measure <span class="math">L</span> also. Now, since <span class="math">A</span> measures <span class="math">H</span> the same number of times that <span class="math">B</span> measures <span class="math">G</span>, therefore, as <span class="math">A</span> is to <span class="math">B</span>, so is <span class="math">H</span> to <span class="math">G</span>. For the same reason also, as <span class="math">C</span> is to <span class="math">D</span>, so is <span class="math">G</span> to <span class="math">K</span>, and further, as <span class="math">E</span> is to <span class="math">F</span>, so is <span class="math">K</span> to <span class="math">L</span>; therefore <span class="math">H</span>, <span class="math">G</span>, <span class="math">K</span>, <span class="math">L</span> are continuously proportional in the ratio of <span class="math">A</span> to <span class="math">B</span>, in the ratio of <span class="math">C</span> to <span class="math">D</span>, and in the ratio of <span class="math">E</span> to <span class="math">F</span> I say next that they are also the least that have this property.</p>
+<p>For, if <span class="math">H, G, K, L</span> are not the least numbers continuously proportional in the ratios of <span class="math">\mathcal{A}</span> to <span class="math">B</span>, of <span class="math">C</span> to <span class="math">D</span>, and of <span class="math">\bar{E}</span> to <span class="math">\bar{F}</span>, let them be <span class="math">N, O, M, P</span>. Then since, as <span class="math">\mathcal{A}</span> is to <span class="math">B</span>, so is <span class="math">\mathcal{N}</span> to <span class="math">O</span>, while <span class="math">\mathcal{A}</span>, <span class="math">B</span> are least, and the least numbers measure those which have the same ratio the same number of times, the greater the greater and the less the less, that is, the antecedent the antecedent and the consequent the consequent; therefore <span class="math">B</span> measures <span class="math">O</span>. [VII. 20] For the same reason <span class="math">C</span> also measures <span class="math">O</span>; therefore <span class="math">B</span>, <span class="math">C</span> measure <span class="math">O</span>; therefore the least number measured by <span class="math">B</span>, <span class="math">C</span> will also measure <span class="math">O</span>. [VII. 35] But <span class="math">G</span> is the least number measured by <span class="math">B</span>, <span class="math">C</span>; therefore <span class="math">G</span> measures <span class="math">O</span>, the greater the less: which is impossible. Therefore there will be no numbers less than <span class="math">H, G, K, L</span> which are continuously in the ratio of <span class="math">\mathcal{A}</span> to <span class="math">B</span>, of <span class="math">C</span> to <span class="math">D</span>, and of <span class="math">E</span> to <span class="math">F</span>. Next, let <span class="math">E</span> not measure <span class="math">K</span>. Let <span class="math">M</span>, the least number measured by <span class="math">E</span>, <span class="math">K</span>, be taken. And, as many times as <span class="math">K</span> measures <span class="math">\mathcal{M}</span>, so many times let <span class="math">H, G</span> measure <span class="math">N, O</span> respectively, and, as many times as <span class="math">E</span> measures <span class="math">\mathcal{M}</span>, so many times let <span class="math">F</span> 55 measure <span class="math">P</span> also. Since <span class="math">H</span> measures <span class="math">N</span> the same number of times that <span class="math">G</span> measures <span class="math">O</span>, therefore, as <span class="math">H</span> is to <span class="math">G</span>, so is <span class="math">\mathcal{N}</span> to <span class="math">O</span>. [VII. 13 and Def. 20]</p>
+<p>But, as <span class="math">H</span> is to <span class="math">G</span>, so is <span class="math">A</span> to <span class="math">B</span>; therefore also, as <span class="math">A</span> is to <span class="math">B</span>, so is <span class="math">N</span> to <span class="math">O</span>. For the same reason also, as <span class="math">C</span> is to <span class="math">D</span>, so is <span class="math">O</span> to <span class="math">M</span>. Again, since <span class="math">E</span> measures <span class="math">M</span> the same number of times that <span class="math">F</span> measures <span class="math">P</span>, therefore, as <span class="math">E</span> is to <span class="math">F</span>, so is <span class="math">M</span> to <span class="math">P</span>; [VII. 13 and Def. 20] therefore <span class="math">N</span>, <span class="math">O</span>, <span class="math">M</span>, <span class="math">P</span> are continuously proportional in the ratios of <span class="math">A</span> to <span class="math">B</span>, of <span class="math">C</span> to <span class="math">D</span>, and of <span class="math">E</span> to <span class="math">\bar{F}</span>. I say next that they are also the least that are in the ratios <span class="math">A:B, \bar{C}:D, E:F</span>. For, if not, there will be some numbers less than <span class="math">N</span>, <span class="math">O</span>, <span class="math">M</span>, <span class="math">P</span> continuously proportional in the ratios <span class="math">A:B</span>, <span class="math">C:D</span>, <span class="math">E:F</span>. Let them be <span class="math">Q</span>, <span class="math">R</span>, <span class="math">S</span>, <span class="math">T</span>. Now since, as <span class="math">Q</span> is to <span class="math">R</span>, so is <span class="math">A</span> to <span class="math">B</span>, while <span class="math">A</span>, <span class="math">B</span> are least, and the least numbers measure those which have the same ratio with them the same number of times, the antecedent the antecedent and the consequent the consequent, [VII. 20] therefore <span class="math">B</span> measures <span class="math">R</span>. For the same reason <span class="math">C</span> also measures <span class="math">R</span>; therefore <span class="math">B</span>, <span class="math">C</span> measure <span class="math">R</span>. Therefore the least number measured by <span class="math">B</span>, <span class="math">C</span> will also measure <span class="math">R</span>. [VII. 35] But <span class="math">G</span> is the least number measured by <span class="math">B</span>, <span class="math">C</span>; therefore <span class="math">G</span> measures <span class="math">R</span>. And, as <span class="math">G</span> is to <span class="math">R</span>, so is <span class="math">K</span> to <span class="math">S</span>: therefore <span class="math">K</span> also measures <span class="math">S</span>. But <span class="math">E</span> also measures <span class="math">S</span>; therefore <span class="math">E</span>, <span class="math">K</span> measure <span class="math">S</span>. Therefore the least number measured by <span class="math">E</span>, <span class="math">K</span> will also measure <span class="math">S</span>. [VII. 35] But <span class="math">M</span> is the least number measured by <span class="math">E</span>, <span class="math">K</span>; therefore <span class="math">M</span> measures <span class="math">S</span>, the greater the less: which is impossible. Therefore there will not be any numbers less than <span class="math">N</span>, <span class="math">O</span>, <span class="math">M</span>, <span class="math">P</span> continuously proportional in the ratios of <span class="math">A</span> to <span class="math">B</span>, of <span class="math">C</span> to <span class="math">D</span>, and of <span class="math">E</span> to <span class="math">F</span>;</p>
+<p>therefore <span class="math">N, O, M, P</span> are the least numbers continuously proportional in the ratios <span class="math">A: B, C: D, E: F</span>. Q. F. D. 69, 71, 99. the ratios A: B, C: D, E: F. This abbreviated expression is in the Greek ol AB, TA, EZ Aoyol. The term "in continued proportion" is here not used in its proper sense, since a geometrical progression is not meant, but a series of terms each of which bears to the succeeding term a given, but not the same, ratio. The proposition furnishes a good example of the cumbrousness of the Greek method of dealing with non-determinate numbers. The proof in fact is not easy to follow without the help of modern symbolical notation. If this be used, the reasoning can be made clear enough. Euclid takes three given ratios and therefore requires to find four numbers. We will leave out the simpler particular case which he puts first, that namely in which <span class="math">E</span> accidentally measures <span class="math">K</span>, the multiple of <span class="math">D</span> found in the first few lines; and we will reproduce the general case with three ratios. Let the ratios in their lowest terms be $<span class="math">a:b, c:d, e:f.</span><span class="math">Take</span>l_{1}<span class="math">, the L.C.M. of</span>b, c<span class="math">, and suppose that</span><span class="math">l_{1} = mb = nc.</span><span class="math">Form the numbers ma, mb</span>\}, n d.<span class="math"></span>= n c<span class="math">These are in the ratios of</span>a<span class="math">to</span>b<span class="math">and of</span>c<span class="math">to</span>d<span class="math">respectively. Next, let</span>l_{2}<span class="math">be the L.C.M. of</span>n d, e<span class="math">, and let</span><span class="math">l_{2} = p n d = q e.</span><span class="math">Now form the numbers and these are the four numbers required. If they are not the least in the given ratios, let</span><span class="math">x, y, z, u</span><span class="math">be less numbers in the given ratios. Since</span>a: b<span class="math">is in its lowest terms, and</span><span class="math">a:b = x:y,</span><span class="math"></span>b<span class="math">measures</span>y<span class="math">Similarly, since</span>c: d = y: z,<span class="math"></span>c<span class="math">measures</span>y<span class="math">Therefore</span>l_{1}<span class="math">, the L.C.M. of</span>b, c<span class="math">, measures</span>y<span class="math">But</span>l_{1}: n d [= c: d] = y: z.<span class="math">Therefore</span>n d<span class="math">measures</span>z<span class="math">And, since</span>e: f = z: u,<span class="math"></span>e<span class="math">measures</span>z<span class="math">Therefore</span>l_{2}<span class="math">, the L.C.M. of</span>n d, e<span class="math">, measures</span>z<span class="math">: which is impossible, since</span>z &lt; l_{2}<span class="math">or</span>p n d<span class="math">. The step (line 86) inferring that</span>G: R = K: S<span class="math">is of course alternando from</span>G: K = C: D = R: S$. It will be observed that viii.4 corresponds to the portion of vi. 23 which shows how to compound two ratios between straight lines.</p>
+      </div>
+      <div class="prose" data-lang-el="zh" hidden>
+<p>已知任意多个以最小数给出的比，求作按已知比连续成比例且为最小的数。</p>
+<p>设以最小数给出的已知比为 <span class="math">A</span> 与 <span class="math">B</span> 的比、<span class="math">C</span> 与 <span class="math">D</span> 的比，以及 <span class="math">E</span> 与 <span class="math">F</span> 的比； 于是要求作出连续成比例的数，它们是在 <span class="math">A</span> 与 <span class="math">B</span> 的比、<span class="math">C</span> 与 <span class="math">D</span> 的比以及 <span class="math">E</span> 与 <span class="math">F</span> 的比下最小的。 设取 <span class="math">G</span> 为被 <span class="math">B, C</span> 量尽的最小数。 又，<span class="math">B</span> 量尽 <span class="math">G</span> 多少次，就设 <span class="math">A</span> 也量尽 <span class="math">H</span> 多少次；<span class="math">C</span> 量尽 <span class="math">G</span> 多少次，就设 <span class="math">D</span> 也量尽 <span class="math">K</span> 多少次。 现在 <span class="math">E</span> 或者量尽 <span class="math">K</span>，或者不量尽 <span class="math">K</span>。 首先，设它量尽 <span class="math">K</span>。 又，<span class="math">E</span> 量尽 <span class="math">K</span> 多少次，就设 <span class="math">F</span> 也量尽 <span class="math">L</span> 多少次。 于是，由于 <span class="math">A</span> 量尽 <span class="math">H</span> 的次数与 <span class="math">B</span> 量尽 <span class="math">G</span> 的次数相同， 所以 <span class="math">A</span> 比 <span class="math">B</span> 如同 <span class="math">H</span> 比 <span class="math">G</span>。[VII. 13 和定义 20] 同理， <span class="math">C</span> 比 <span class="math">D</span> 如同 <span class="math">G</span> 比 <span class="math">K</span>， 又，<span class="math">E</span> 比 <span class="math">F</span> 如同 <span class="math">K</span> 比 <span class="math">L</span>； 所以 <span class="math">H, G, K, L</span> 按 <span class="math">A</span> 与 <span class="math">B</span> 的比、<span class="math">C</span> 与 <span class="math">D</span> 的比以及 <span class="math">E</span> 与 <span class="math">F</span> 的比连续成比例。 我接着说，它们也是具有这种性质的最小的数。</p>
+<p>因为，如果 <span class="math">H, G, K, L</span> 不是按 <span class="math">A</span> 与 <span class="math">B</span> 的比、<span class="math">C</span> 与 <span class="math">D</span> 的比以及 <span class="math">E</span> 与 <span class="math">F</span> 的比连续成比例的最小的数，设它们是 <span class="math">N, O, M, P</span>。 于是由于 <span class="math">A</span> 比 <span class="math">B</span> 如同 <span class="math">N</span> 比 <span class="math">O</span>， 而 <span class="math">A, B</span> 是最小的， 且最小数组量尽与它们有相同比的数相同的次数，大量尽大、小量尽小，也就是说，前项量尽前项、后项量尽后项； 所以 <span class="math">B</span> 量尽 <span class="math">O</span>。[VII. 20] 同理， <span class="math">C</span> 也量尽 <span class="math">O</span>； 所以 <span class="math">B, C</span> 量尽 <span class="math">O</span>； 所以被 <span class="math">B, C</span> 量尽的最小数也将量尽 <span class="math">O</span>。[VII. 35] 但 <span class="math">G</span> 是被 <span class="math">B, C</span> 量尽的最小数； 所以 <span class="math">G</span> 量尽 <span class="math">O</span>，大量尽小： 这是不可能的。 所以不会有比 <span class="math">H, G, K, L</span> 更小的数按 <span class="math">A</span> 与 <span class="math">B</span> 的比、<span class="math">C</span> 与 <span class="math">D</span> 的比以及 <span class="math">E</span> 与 <span class="math">F</span> 的比连续成比例。 其次，设 <span class="math">E</span> 不量尽 <span class="math">K</span>。 设取 <span class="math">M</span> 为被 <span class="math">E, K</span> 量尽的最小数。 又，<span class="math">K</span> 量尽 <span class="math">M</span> 多少次，就设 <span class="math">H, G</span> 分别量尽 <span class="math">N, O</span> 多少次， <span class="math">E</span> 量尽 <span class="math">M</span> 多少次，就设 <span class="math">F</span> 也量尽 <span class="math">P</span> 多少次。 由于 <span class="math">H</span> 量尽 <span class="math">N</span> 的次数与 <span class="math">G</span> 量尽 <span class="math">O</span> 的次数相同， 所以 <span class="math">H</span> 比 <span class="math">G</span> 如同 <span class="math">N</span> 比 <span class="math">O</span>。[VII. 13 和定义 20]</p>
+<p>但 <span class="math">H</span> 比 <span class="math">G</span> 如同 <span class="math">A</span> 比 <span class="math">B</span>； 所以也有 <span class="math">A</span> 比 <span class="math">B</span> 如同 <span class="math">N</span> 比 <span class="math">O</span>。 同理也有， <span class="math">C</span> 比 <span class="math">D</span> 如同 <span class="math">O</span> 比 <span class="math">M</span>。 再者，由于 <span class="math">E</span> 量尽 <span class="math">M</span> 的次数与 <span class="math">F</span> 量尽 <span class="math">P</span> 的次数相同， 所以 <span class="math">E</span> 比 <span class="math">F</span> 如同 <span class="math">M</span> 比 <span class="math">P</span>；[VII. 13 和定义 20] 所以 <span class="math">N, O, M, P</span> 按 <span class="math">A</span> 与 <span class="math">B</span> 的比、<span class="math">C</span> 与 <span class="math">D</span> 的比以及 <span class="math">E</span> 与 <span class="math">F</span> 的比连续成比例。 我接着说，它们也是在比 <span class="math">A:B, C:D, E:F</span> 下最小的。 因为，如果不是这样，就会有某些比 <span class="math">N, O, M, P</span> 更小的数按比 <span class="math">A:B, C:D, E:F</span> 连续成比例。 设它们是 <span class="math">Q, R, S, T</span>。 于是由于 <span class="math">Q</span> 比 <span class="math">R</span> 如同 <span class="math">A</span> 比 <span class="math">B</span>， 而 <span class="math">A, B</span> 是最小的， 且最小数组量尽与它们有相同比的数相同的次数，前项量尽前项、后项量尽后项，[VII. 20] 所以 <span class="math">B</span> 量尽 <span class="math">R</span>。 同理，<span class="math">C</span> 也量尽 <span class="math">R</span>；所以 <span class="math">B, C</span> 量尽 <span class="math">R</span>。 所以被 <span class="math">B, C</span> 量尽的最小数也将量尽 <span class="math">R</span>。[VII. 35] 但 <span class="math">G</span> 是被 <span class="math">B, C</span> 量尽的最小数； 所以 <span class="math">G</span> 量尽 <span class="math">R</span>。 又，<span class="math">G</span> 比 <span class="math">R</span> 如同 <span class="math">K</span> 比 <span class="math">S</span>： 所以 <span class="math">K</span> 也量尽 <span class="math">S</span>。 但 <span class="math">E</span> 也量尽 <span class="math">S</span>； 所以 <span class="math">E, K</span> 量尽 <span class="math">S</span>。 所以被 <span class="math">E, K</span> 量尽的最小数也将量尽 <span class="math">S</span>。[VII. 35] 但 <span class="math">M</span> 是被 <span class="math">E, K</span> 量尽的最小数； 所以 <span class="math">M</span> 量尽 <span class="math">S</span>，大量尽小： 这是不可能的。 所以不会有任何比 <span class="math">N, O, M, P</span> 更小的数按 <span class="math">A</span> 与 <span class="math">B</span> 的比、<span class="math">C</span> 与 <span class="math">D</span> 的比以及 <span class="math">E</span> 与 <span class="math">F</span> 的比连续成比例；</p>
+<p>所以 <span class="math">N, O, M, P</span> 是按比 <span class="math">A:B, C:D, E:F</span> 连续成比例的最小的数。</p>
+<p class="qed">作毕</p>
+<p>【Heath 注】（第 69、71、99 行）“比 <span class="math">A:B, C:D, E:F</span>”：这一简写表达在希腊文中为 οἱ ΑΒ, ΓΔ, ΕΖ λόγοι。 此处“连比例”一词并非其本义，因为并非指几何级数（等比数列），而是指一列项，其中每一项与后一项之比为已知、但各不相同的比。 本命题很好地展示了希腊方法处理不定数时的繁冗。若不借助现代符号记法，证明实在不易看懂；若使用现代记法，推理可以说得相当清楚。 欧几里得取三个已知比，因此需求出四个数。我们略去他先讨论的较简单的特殊情形，即 <span class="math">E</span> 恰好量尽 <span class="math">K</span>（在开头几行中求出的 <span class="math">D</span> 的倍数）的情形；我们将复现含三个比的一般情形。 设已约到最低的比为 $<span class="math">a:b, c:d, e:f.</span><span class="math">取</span>l_{1}<span class="math">为</span>b, c<span class="math">的最小公倍数，并设</span><span class="math">l_{1} = mb = nc.</span><span class="math">作数</span>ma, mb(=nc), nd<span class="math">。 这些数分别按</span>a<span class="math">与</span>b<span class="math">的比、</span>c<span class="math">与</span>d<span class="math">的比成比例。 其次，设</span>l_{2}<span class="math">为</span>nd, e<span class="math">的最小公倍数，并设</span><span class="math">l_{2} = pnd = qe.</span><span class="math">现在作数</span>pma, pmb(=pnc), pnd(=qe), qf<span class="math">， 它们就是所求的四个数。 若它们不是已知比下最小的数，设</span><span class="math">x, y, z, u</span><span class="math">是已知比下更小的数。 由于</span>a:b<span class="math">已约到最低，且</span><span class="math">a:b = x:y,</span><span class="math"></span>b<span class="math">量尽</span>y<span class="math">。 类似地，由于</span>c:d = y:z<span class="math">，</span>c<span class="math">量尽</span>y<span class="math">。 所以</span>l_{1}<span class="math">（即</span>b, c<span class="math">的最小公倍数）量尽</span>y<span class="math">。 但</span>l_{1}:nd [= c:d] = y:z<span class="math">。 所以</span>nd<span class="math">量尽</span>z<span class="math">。 又，由于</span>e:f = z:u<span class="math">，</span>e<span class="math">量尽</span>z<span class="math">。 所以</span>l_{2}<span class="math">（即</span>nd, e<span class="math">的最小公倍数）量尽</span>z<span class="math">：这是不可能的，因为</span>z &lt; l_{2}<span class="math">，即</span>z &lt; pnd<span class="math">。 （第 86 行）由</span>G:R = K:S<span class="math">的推断当然是由</span>G:K = C:D = R:S$ 经更比（alternando）而得。 可以看到，VIII.4 对应于 vi.23 中展示如何复合两条直线之间两个比的那一部分。</p>
+<p class="translation-credit">中文译文为 AI 辅助翻译（依据 Heath/Fitzpatrick 英文文本），术语遵循全站统一术语表（i18n/glossary.md）。如有疑义请以英文原文为准。</p>
+      </div>
+    </section>
+
+    <div class="link-grid">
+      <section class="link-card" aria-labelledby="uses-heading">
+        <h2 id="uses-heading"><span data-lang-el="en">Uses / depends on</span><span data-lang-el="zh" hidden>使用 / 依赖于</span> (4)</h2>
+        <ul><li><a href="prop-VII-13.html">prop VII.13</a></li><li><a href="prop-VII-20.html">prop VII.20</a></li><li><a href="prop-VII-34.html">prop VII.34</a></li><li><a href="prop-VII-35.html">prop VII.35</a></li></ul>
+      </section>
+      <section class="link-card" aria-labelledby="usedby-heading">
+        <h2 id="usedby-heading"><span data-lang-el="en">Cited by</span><span data-lang-el="zh" hidden>被引用</span> (2)</h2>
+        <ul><li><a href="prop-VIII-5.html">prop VIII.5</a></li><li><a href="prop-X-12.html">prop X.12</a></li></ul>
+      </section>
+    </div>
+
+    <p class="caveat"><span data-lang-el="en">Static page generated from local hypatia shelf data; body source on this page: <strong>Heath shelf text</strong>. Known Heath-source imperfections are otherwise preserved, including the Book III numbering anomaly and the fact that X.60 is a lemma in the source entry.</span><span data-lang-el="zh" hidden>本静态页面由本地 hypatia 知识架数据生成；本页正文来源：<strong>Heath 知识架文本</strong>。已知的 Heath 源数据瑕疵均按原样保留，包括卷三编号错位问题，以及 X.60 在源数据中实为一条引理。</span></p>
+    <nav class="bottom-nav" aria-label="Secondary">
+      <a href="index.html"><span data-lang-el="en">← Back to dependency graph home</span><span data-lang-el="zh" hidden>← 返回依赖关系图首页</span></a>
+    </nav>
+  </article>
+</main>
+<footer>
+  <span data-lang-el="en">Figure type on this page: extracted companion figure. All links are relative and the site is intended to work directly from <code>file://</code>.</span><span data-lang-el="zh" hidden>本页附图类型：提取的配套插图。所有链接均为相对链接，本站设计为直接通过 <code>file://</code> 使用。</span>
+</footer>
+<script>
+(function () {
+  var KEY = 'euclid-lang';
+  function current() {
+    try { return localStorage.getItem(KEY) || 'en'; } catch (e) { return 'en'; }
+  }
+  function apply(lang) {
+    document.documentElement.setAttribute('data-lang', lang);
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    document.querySelectorAll('[data-lang-el]').forEach(function (el) {
+      el.hidden = el.getAttribute('data-lang-el') !== lang;
+    });
+    document.querySelectorAll('.lang-toggle').forEach(function (btn) {
+      btn.textContent = lang === 'zh' ? 'EN' : '中文';
+      btn.setAttribute('aria-pressed', lang === 'zh' ? 'true' : 'false');
+      btn.setAttribute('title', lang === 'zh' ? 'Switch to English' : '切换到中文');
+    });
+  }
+  window.euclidSetLang = function (lang) {
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+    apply(lang);
+  };
+  document.addEventListener('click', function (ev) {
+    var btn = ev.target.closest && ev.target.closest('.lang-toggle');
+    if (!btn) return;
+    ev.preventDefault();
+    window.euclidSetLang(current() === 'zh' ? 'en' : 'zh');
+  });
+  apply(current());
+})();
+</script>
+</body>
+</html>

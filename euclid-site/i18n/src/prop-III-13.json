@@ -1,0 +1,11 @@
+{
+ "id": "prop III.13",
+ "slug": "prop-III-13",
+ "book": "III",
+ "num": 13,
+ "title": "A circle does not touch a circle at more points than one, whether it touch it internally or externally.",
+ "body_md": "A circle does not touch a circle at more points than one, whether it touch it internally or externally. \nFor, if possible, let the circle $ABDC$ touch the circle $EBFD$ , first internally, at more points than one, namely $D$ , $B$ .\n\nLet the centre $G$ of the circle $ABDC$ , and the centre $H$ of $EBFD$ , be taken. \nTherefore the straight line joined from $G$ to $H$ will fall on $B$ , $D$ . [III. 11] \nLet it so fall, as $BGHD$ . \nThen, since the point $G$ is the centre of the circle $ABCD$ , \n15 $BG$ is equal to $GD$ ;\n\ntherefore $BG$ is greater than $HD$ ; \ntherefore $BH$ is much greater than $HD$ . \nAgain, since the point $H$ is the centre of the circle $E B F D$ , \n20 \n$BH$ is equal to $HD$ ; \nbut it was also proved much greater than it: which is impossible. \nTherefore a circle does not touch a circle internally at more points than one. \nI say further that neither does it so touch it externally. \nFor, if possible, let the circle $ACK$ touch the circle $ABDC$ at more points than one, namely $A$ , $C$ , \nand let $AC$ be joined. \nThen, since on the circumference of each of the circles $30ABCD$ , $ACK$ two points $A$ , $C$ have been taken at random, the straight line joining the points will fall within each circle; [III. 2] \nbut it fell within the circle $ABCD$ and outside $ACK$ [III. Def. 3]: which is absurd. \nTherefore a circle does not touch a circle externally at more points than one. \nAnd it was proved that neither does it so touch it internally. \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": true,
+ "x60_lemma": false
+}

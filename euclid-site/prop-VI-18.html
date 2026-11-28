@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>prop VI.18 | Euclid’s Elements (Heath)</title>
+<style>
+  :root {
+    --paper: #fbfaf7; --ink: #182230; --muted: #5f6b7a; --line: #d8d0c0;
+    --accent: #76520f; --accent-soft: #f1e4c3; --link: #174ea6; --panel: #fffdf8;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--paper); color: var(--ink); }
+  body {
+    margin: 0; font-family: ui-serif, Georgia, "Times New Roman", serif;
+    line-height: 1.62; font-size: 17px;
+  }
+  a { color: var(--link); text-underline-offset: 0.16em; }
+  a:hover { color: #0b3d91; }
+  :where(a, button):focus-visible { outline: 3px solid #b7791f; outline-offset: 3px; }
+  .site-header {
+    position: sticky; top: 0; z-index: 5; background: rgba(251,250,247,.96);
+    border-bottom: 1px solid var(--line); backdrop-filter: blur(4px);
+  }
+  .nav-inner {
+    max-width: 1040px; margin: 0 auto; padding: .75rem 1rem;
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  }
+  .home-link { font-weight: 700; text-decoration: none; }
+  .home-link:hover { text-decoration: underline; }
+  .book-chip {
+    color: var(--muted); font-size: .88rem; white-space: nowrap;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main { max-width: 1040px; margin: 0 auto; padding: 2rem 1rem 3rem; }
+  article > header {
+    border-bottom: 2px solid var(--line); margin-bottom: 1.4rem; padding-bottom: 1rem;
+  }
+  .kicker {
+    margin: 0 0 .3rem; color: var(--accent); font-size: .86rem; letter-spacing: .08em;
+    text-transform: uppercase; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  h1 { margin: 0 0 .65rem; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.12; }
+  h2 { margin: 1.7rem 0 .65rem; font-size: 1.35rem; line-height: 1.25; }
+  .enunciation {
+    margin: 0; font-size: clamp(1.1rem, 2vw, 1.35rem); line-height: 1.48; color: #263446;
+  }
+  .figure-card {
+    margin: 1.5rem 0 1.8rem; border: 1px solid var(--line); border-radius: 12px;
+    overflow: hidden; background: #fff; box-shadow: 0 2px 12px rgba(40,32,15,.06);
+  }
+  .figure-canvas {
+    background: #f8f5ee; display: grid; place-items: center; padding: .8rem;
+  }
+  .figure-canvas img, .figure-canvas svg {
+    display: block; max-width: 100%; height: auto; object-fit: contain;
+  }
+  .figure-canvas img { max-height: 520px; }
+  figcaption {
+    padding: .7rem .95rem; color: var(--muted); font-size: .88rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    border-top: 1px solid var(--line);
+  }
+  .prose {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+    padding: clamp(1rem, 2.5vw, 1.6rem);
+  }
+  .prose p { margin: 0 0 1rem; }
+  .prose p:last-child { margin-bottom: 0; }
+  .math { font-family: Georgia, "Times New Roman", serif; font-style: italic; white-space: nowrap; }
+  .qed { text-align: right; font-weight: 700; letter-spacing: .08em; }
+  .missing { color: #8a3b12; }
+  .link-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem;
+  }
+  .link-card {
+    border: 1px solid var(--line); border-radius: 12px; background: var(--panel); padding: 1rem;
+  }
+  .link-card h2 { margin-top: 0; font-size: 1.12rem; }
+  .link-card ul { margin: 0; padding-left: 1.25rem; columns: 2; column-gap: 1.8rem; }
+  .link-card li { break-inside: avoid; margin: .18rem 0; }
+  .empty-note, .caveat, .source-note {
+    color: var(--muted); font-size: .92rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .source-note {
+    margin: 0 0 1rem; padding: .75rem .9rem; border: 1px solid #dfc98f;
+    border-radius: 8px; background: #fff8df;
+  }
+  .caveat {
+    margin-top: 1.5rem; padding: .85rem 1rem; background: #f6f1e5;
+    border-left: 4px solid var(--accent-soft); border-radius: 6px;
+  }
+  footer {
+    max-width: 1040px; margin: 0 auto; padding: 0 1rem 2rem; color: var(--muted);
+    font-size: .86rem; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .bottom-nav { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+  @media (max-width: 720px) {
+    .link-grid { grid-template-columns: 1fr; }
+    .link-card ul { columns: 1; }
+    main { padding-top: 1.25rem; }
+  }
+
+  .lang-toggle {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: .82rem; font-weight: 700; padding: .28rem .7rem; cursor: pointer;
+    border: 1.5px solid var(--accent); border-radius: 999px; background: #fffdf5;
+    color: var(--accent); white-space: nowrap; min-width: 3.2rem;
+  }
+  .lang-toggle:hover { background: var(--accent-soft); }
+  .nav-right { display: flex; align-items: center; gap: .8rem; }
+  .zh-fallback-sep { border: none; border-top: 1px dashed var(--line); margin: 1rem 0; }
+  .translation-credit {
+    color: var(--muted); font-size: .85rem; margin-top: 1.2rem !important;
+    border-top: 1px solid var(--line); padding-top: .6rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  [data-lang-el][hidden] { display: none !important; }
+  div.prose[data-lang-el] { margin-top: 0; }
+  div.prose[data-lang-el="zh"] { background: #fdfbf4; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav-inner" aria-label="Primary">
+    <a class="home-link" href="index.html"><span data-lang-el="en">← Back to dependency graph</span><span data-lang-el="zh" hidden>← 返回依赖关系图</span></a>
+    <span class="nav-right">
+      <span class="book-chip"><span data-lang-el="en">Book VI · Proposition 18</span><span data-lang-el="zh" hidden>卷 VI · 命题 18</span></span>
+      <button class="lang-toggle" type="button" aria-pressed="false">中文</button>
+    </span>
+  </nav>
+</header>
+<main>
+  <article>
+    <header>
+      <p class="kicker"><span data-lang-el="en">Euclid’s Elements · Heath edition data</span><span data-lang-el="zh" hidden>欧几里得《几何原本》· Heath 版本数据</span></p>
+      <h1>prop VI.18</h1>
+      <p class="enunciation"><span data-lang-el="en">On a given straight line to describe a rectilinear figure similar and similarly situated to a given rectilinear figure.</span><span data-lang-el="zh" hidden>在一条已知直线上作一个与已知直线形相似且位置相似的直线形。</span></p>
+    </header>
+
+    <figure class="figure-card">
+      <div class="figure-canvas"><img src="figures/Euclid.VI.18.fig.png" alt="Companion geometric diagram for prop VI.18" width="1642" height="775"></div>
+      <figcaption><span data-lang-el="en">Companion diagram extracted from the local <code>euclid-fitzpatrick</code> archive and matched by book/number. It is not a scan of Heath’s printed figure, and lettering/edition details may differ.</span><span data-lang-el="zh" hidden>本配图提取自本地 <code>euclid-fitzpatrick</code> 档案，按卷号/命题号匹配。它并非 Heath 印刷版原图的扫描件，字母标注与版本细节可能有差异。</span></figcaption>
+    </figure>
+
+    <section aria-labelledby="full-text-heading">
+      <h2 id="full-text-heading"><span data-lang-el="en">Full text</span><span data-lang-el="zh" hidden>全文</span></h2>
+      
+      <div class="prose" data-lang-el="en">
+<p>On a given straight line to describe a rectilinear figure similar and similarly situated to a given rectilinear figure.</p>
+<p>Let <span class="math">AB</span> be the given straight line and <span class="math">CE</span> the given rectilinear figure; thus it is required to describe on the straight line <span class="math">AB</span> a rectilinear figure similar and similarly situated to the rectilinear figure <span class="math">CE</span>. Let <span class="math">DF</span> be joined, and on the straight line <span class="math">AB</span>, and at the points <span class="math">A</span>, <span class="math">B</span> on it, let the angle <span class="math">GAB</span> be constructed equal to the angle at <span class="math">C</span>, and the angle <span class="math">ABG</span> equal to the angle <span class="math">CDF</span>. [I. 23] Therefore the remaining angle <span class="math">CFD</span> is equal to the angle <span class="math">AGB</span>; [I. 32] therefore the triangle <span class="math">FCD</span> is equiangular with the triangle <span class="math">GAB</span>. Therefore, proportionally, as <span class="math">FD</span> is to <span class="math">GB</span>, so is <span class="math">FC</span> to <span class="math">GA</span>, and <span class="math">CD</span> to <span class="math">AB</span>.</p>
+<p>Again, on the straight line <span class="math">BG</span>, and at the points <span class="math">B</span>, <span class="math">G</span> on it, let the angle <span class="math">BGH</span> be constructed equal to the angle <span class="math">DFE</span>, and the angle <span class="math">GBH</span> equal to the angle <span class="math">FDE</span>. [1. 23] Therefore the remaining angle at <span class="math">E</span> is equal to the remaining angle at <span class="math">H</span>; [1. 32] therefore the triangle <span class="math">FDE</span> is equiangular with the triangle <span class="math">GBH</span>; therefore, proportionally, as <span class="math">FD</span> is to <span class="math">GB</span>, so is <span class="math">FE</span> to <span class="math">GH</span>, and <span class="math">ED</span> to <span class="math">HB</span>. [1. 4] But it was also proved that, as <span class="math">FD</span> is to <span class="math">GB</span>, so is <span class="math">FC</span> to <span class="math">GA</span>, and <span class="math">CD</span> to <span class="math">AB</span>; therefore also, as <span class="math">FC</span> is to <span class="math">AG</span>, so is <span class="math">CD</span> to <span class="math">AB</span>, and <span class="math">FE</span> to <span class="math">GH</span>, and further <span class="math">ED</span> to <span class="math">HB</span>. And, since the angle <span class="math">CFD</span> is equal to the angle <span class="math">AGB</span>, and the angle <span class="math">DFE</span> to the angle <span class="math">BGH</span>, therefore the whole angle <span class="math">CFE</span> is equal to the whole angle <span class="math">AGH</span>. For the same reason the angle <span class="math">CDE</span> is also equal to the angle <span class="math">ABH</span>. And the angle at <span class="math">C</span> is also equal to the angle at <span class="math">A</span>, and the angle at <span class="math">E</span> to the angle at <span class="math">H</span>. Therefore <span class="math">AH</span> is equiangular with <span class="math">CE</span>; and they have the sides about their equal angles proportional; therefore the rectilineal figure <span class="math">AH</span> is similar to the rectilineal figure <span class="math">CE</span>. [1. Def. 1] Therefore on the given straight line <span class="math">AB</span> the rectilineal figure <span class="math">AH</span> has been described similar and similarly situated to the given rectilineal figure <span class="math">CE</span>.</p>
+<p class="qed">Q. E. F.</p>
+      </div>
+      <div class="prose" data-lang-el="zh" hidden>
+<p>在一条已知直线上作一个与已知直线形相似且位置相似的直线形。</p>
+<p>设 <span class="math">AB</span> 为已知直线，<span class="math">CE</span> 为已知的直线形； 于是要求在直线 <span class="math">AB</span> 上作一个与直线形 <span class="math">CE</span> 相似且位置相似的直线形。 连接 <span class="math">DF</span>，并在直线 <span class="math">AB</span> 上及其上的点 <span class="math">A</span>、<span class="math">B</span> 处，作角 <span class="math">GAB</span> 等于 <span class="math">C</span> 处角，角 <span class="math">ABG</span> 等于角 <span class="math">CDF</span>。[I. 23] 因此其余的角 <span class="math">CFD</span> 等于角 <span class="math">AGB</span>；[I. 32] 因此三角形 <span class="math">FCD</span> 与三角形 <span class="math">GAB</span> 等角。 因此成比例地，<span class="math">FD</span> 比 <span class="math">GB</span> 如同 <span class="math">FC</span> 比 <span class="math">GA</span>，且 <span class="math">CD</span> 比 <span class="math">AB</span>。</p>
+<p>再者，在直线 <span class="math">BG</span> 上及其上的点 <span class="math">B</span>、<span class="math">G</span> 处，作角 <span class="math">BGH</span> 等于角 <span class="math">DFE</span>，角 <span class="math">GBH</span> 等于角 <span class="math">FDE</span>。[I. 23] 因此其余的 <span class="math">E</span> 处角等于其余的 <span class="math">H</span> 处角；[I. 32] 因此三角形 <span class="math">FDE</span> 与三角形 <span class="math">GBH</span> 等角； 因此成比例地，<span class="math">FD</span> 比 <span class="math">GB</span> 如同 <span class="math">FE</span> 比 <span class="math">GH</span>，且 <span class="math">ED</span> 比 <span class="math">HB</span>。[VI. 4] 但也已证 <span class="math">FD</span> 比 <span class="math">GB</span> 如同 <span class="math">FC</span> 比 <span class="math">GA</span>，且 <span class="math">CD</span> 比 <span class="math">AB</span>； 因此也有，<span class="math">FC</span> 比 <span class="math">AG</span> 如同 <span class="math">CD</span> 比 <span class="math">AB</span>，且 <span class="math">FE</span> 比 <span class="math">GH</span>，且还有 <span class="math">ED</span> 比 <span class="math">HB</span>。 又，由于角 <span class="math">CFD</span> 等于角 <span class="math">AGB</span>，且角 <span class="math">DFE</span> 等于角 <span class="math">BGH</span>，因此整个角 <span class="math">CFE</span> 等于整个角 <span class="math">AGH</span>。 同理 角 <span class="math">CDE</span> 也等于角 <span class="math">ABH</span>。 且 <span class="math">C</span> 处角也等于 <span class="math">A</span> 处角， 且 <span class="math">E</span> 处角等于 <span class="math">H</span> 处角。 因此 <span class="math">AH</span> 与 <span class="math">CE</span> 等角；且它们夹等角的边成比例； 因此直线形 <span class="math">AH</span> 与直线形 <span class="math">CE</span> 相似。[VI. 定义 1] 因此已在已知直线 <span class="math">AB</span> 上作出了与已知直线形 <span class="math">CE</span> 相似且位置相似的直线形 <span class="math">AH</span>。</p>
+<p class="qed">作毕</p>
+<p class="translation-credit">中文译文为 AI 辅助翻译（依据 Heath/Fitzpatrick 英文文本），术语遵循全站统一术语表（i18n/glossary.md）。如有疑义请以英文原文为准。</p>
+      </div>
+    </section>
+
+    <div class="link-grid">
+      <section class="link-card" aria-labelledby="uses-heading">
+        <h2 id="uses-heading"><span data-lang-el="en">Uses / depends on</span><span data-lang-el="zh" hidden>使用 / 依赖于</span> (3)</h2>
+        <ul><li><a href="prop-I-23.html">prop I.23</a></li><li><a href="prop-I-32.html">prop I.32</a></li><li><a href="prop-VI-4.html">prop VI.4</a></li></ul>
+      </section>
+      <section class="link-card" aria-labelledby="usedby-heading">
+        <h2 id="usedby-heading"><span data-lang-el="en">Cited by</span><span data-lang-el="zh" hidden>被引用</span> (3)</h2>
+        <ul><li><a href="prop-VI-22.html">prop VI.22</a></li><li><a href="prop-VI-25.html">prop VI.25</a></li><li><a href="prop-VI-28.html">prop VI.28</a></li></ul>
+      </section>
+    </div>
+
+    <p class="caveat"><span data-lang-el="en">Static page generated from local hypatia shelf data; body source on this page: <strong>Heath shelf text</strong>. Known Heath-source imperfections are otherwise preserved, including the Book III numbering anomaly and the fact that X.60 is a lemma in the source entry.</span><span data-lang-el="zh" hidden>本静态页面由本地 hypatia 知识架数据生成；本页正文来源：<strong>Heath 知识架文本</strong>。已知的 Heath 源数据瑕疵均按原样保留，包括卷三编号错位问题，以及 X.60 在源数据中实为一条引理。</span></p>
+    <nav class="bottom-nav" aria-label="Secondary">
+      <a href="index.html"><span data-lang-el="en">← Back to dependency graph home</span><span data-lang-el="zh" hidden>← 返回依赖关系图首页</span></a>
+    </nav>
+  </article>
+</main>
+<footer>
+  <span data-lang-el="en">Figure type on this page: extracted companion figure. All links are relative and the site is intended to work directly from <code>file://</code>.</span><span data-lang-el="zh" hidden>本页附图类型：提取的配套插图。所有链接均为相对链接，本站设计为直接通过 <code>file://</code> 使用。</span>
+</footer>
+<script>
+(function () {
+  var KEY = 'euclid-lang';
+  function current() {
+    try { return localStorage.getItem(KEY) || 'en'; } catch (e) { return 'en'; }
+  }
+  function apply(lang) {
+    document.documentElement.setAttribute('data-lang', lang);
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    document.querySelectorAll('[data-lang-el]').forEach(function (el) {
+      el.hidden = el.getAttribute('data-lang-el') !== lang;
+    });
+    document.querySelectorAll('.lang-toggle').forEach(function (btn) {
+      btn.textContent = lang === 'zh' ? 'EN' : '中文';
+      btn.setAttribute('aria-pressed', lang === 'zh' ? 'true' : 'false');
+      btn.setAttribute('title', lang === 'zh' ? 'Switch to English' : '切换到中文');
+    });
+  }
+  window.euclidSetLang = function (lang) {
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+    apply(lang);
+  };
+  document.addEventListener('click', function (ev) {
+    var btn = ev.target.closest && ev.target.closest('.lang-toggle');
+    if (!btn) return;
+    ev.preventDefault();
+    window.euclidSetLang(current() === 'zh' ? 'en' : 'zh');
+  });
+  apply(current());
+})();
+</script>
+</body>
+</html>

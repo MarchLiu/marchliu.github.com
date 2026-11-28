@@ -1,0 +1,11 @@
+{
+ "id": "prop VII.36",
+ "slug": "prop-VII-36",
+ "book": "VII",
+ "num": 36,
+ "title": "Given three numbers, to find the least number which they measure.",
+ "body_md": "Given three numbers, to find the least number which they measure.\n\nLet $A, B, C$ be the three given numbers; thus it is required to find the least number which they measure. \nLet $D$ , the least number measured by the two numbers $A, B$ , be taken. [VII. 34] \nThen $C$ either measures, or does not measure, $D$ . \nFirst, let it measure it.\n\nBut $A, B$ also measure $D$ ; therefore $A, B, C$ measure $D$ . \nI say next that it is also the least that they measure. \nFor, if not, $A, B, C$ will measure some number which is less than $D$ . \nLet them measure $E$ . \nSince $A, B, C$ measure $E$ , \ntherefore also $A, B$ measure $E$ . \nTherefore the least number measured by $A, B$ will also measure $E$ . [VII. 35] \nBut $D$ is the least number measured by $A, B$ ; therefore $D$ will measure $E$ , the greater the less : which is impossible. \nTherefore $A, B, C$ will not measure any number which is less than $D$ ; \ntherefore $D$ is the least that $A, B, C$ measure. \nAgain, let $C$ not measure $D$ , \nand let $E$ , the least number measured by $C, D$ , be taken. [VII. 34] \nSince $A, B$ measure $D$ , and $D$ measures $E$ , \ntherefore also $A, B$ measure $E$ . \nBut $C$ also measures $E$ ; therefore also $A, B, C$ measure $E$ . \nI say next that it is also the least that they measure. \nFor, if not, $A, B, C$ will measure some number which is less than $E$ . \nLet them measure $F$ . \nSince $A, B, C$ measure $F$ , \ntherefore also $A, B$ measure $F$ ; \ntherefore the least number measured by $A, B$ will also measure $F$ . [VII. 35] \nBut $D$ is the least number measured by $A, B$ ; therefore $D$ measures $F$ . \nBut $C$ also measures $F$ ; \ntherefore $D, C$ measure $F$ , \nso that the least number measured by $D, C$ will also measure $F$ .\n\nBut $E$ is the least number measured by $C$ , $D$ ; therefore $E$ measures $F$ , the greater the less: which is impossible. \nTherefore $\\mathcal{A}$ , $B$ , $C$ will not measure any number which is less than $E$ . \nTherefore $E$ is the least that is measured by $\\mathcal{A}$ , $B$ , $C$ .\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

@@ -1,0 +1,11 @@
+{
+ "id": "prop VIII.3",
+ "slug": "prop-VIII-3",
+ "book": "VIII",
+ "num": 3,
+ "title": "If as many numbers as we please in continued proportion be the least of those which have the same ratio with them, the extremes of them are prime to one another.",
+ "body_md": "If as many numbers as we please in continued proportion be the least of those which have the same ratio with them, the extremes of them are prime to one another.\n\nLet as many numbers as we please, $A$ , $B$ , $C$ , $D$ , in continued proportion be the least of those which have the same ratio with them;\n\nI say that the extremes of them $\\mathcal{A}, D$ are prime to one another. \nFor let two numbers $E, F$ , the least that are in the ratio of $A, B, C, D$ , be taken, [VII. 33] \nthen three others $G, H, K$ with the same property; \nand others, more by one continually, \nuntil the multitude taken becomes equal to the multitude of the numbers $\\mathcal{A}, B, C, D$ . \nLet them be taken, and let them be $L, M, N, O$ . \nNow, since $E, F$ are the least of those which have the same ratio with them, they are prime to one another. [VII. 22] \nAnd, since the numbers $E, F$ by multiplying themselves respectively have made the numbers $G, K$ , and by multiplying the numbers $G, K$ respectively have made the numbers $L, O$ , \ntherefore both $G, K$ and $L, O$ are prime to one another. [VII. 27] \nAnd, since $A, B, C, D$ are the least of those which have the same ratio with them, \nwhile $L, M, N, O$ are the least that are in the same ratio with $A, B, C, D$ , \nand the multitude of the numbers $A, B, C, D$ is equal to the multitude of the numbers $L, M, N, O$ , \ntherefore the numbers $A, B, C, D$ are equal to the numbers $L, M, N, O$ respectively; \ntherefore $A$ is equal to $L$ , and $D$ to $O$ . \nAnd $L, O$ are prime to one another. \nTherefore $A, D$ are also prime to one another.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

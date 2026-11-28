@@ -1,0 +1,11 @@
+{
+ "id": "prop III.28",
+ "slug": "prop-III-28",
+ "book": "III",
+ "num": 28,
+ "title": "In equal circles equal straight lines cut off equal circumferences, the greater equal to the greater and the less to the less.",
+ "body_md": "In equal circles equal straight lines cut off equal circumferences, the greater equal to the greater and the less to the less.\n\nLet $ABC$ , $DEF$ be equal circles, and in the circles let $AB$ , $DE$ be equal straight lines cutting off $ACB$ , $DFE$ as greater circumferences and $AGB$ , $DHE$ as lesser; I say that the greater circumference $ACB$ is equal to the greater circumference $DFE$ , and the less circumference $AGB$ to $DHE$ . \nFor let the centres $K$ , $L$ of the circles be taken, and let $AK$ , $KB$ , $DL$ , $LE$ be joined. \nNow, since the circles are equal, \nthe radii are also equal; \ntherefore the two sides $AK$ , $KB$ are equal to the two sides $DL$ , $LE$ ; \nand the base $AB$ is equal to the base $DE$ ; \ntherefore the angle $AKB$ is equal to the angle $DLE$ . \n[1. 8] \nBut equal angles stand on equal circumferences, when they are at the centres; [III. 26] \ntherefore the circumference $AGB$ is equal to $DHE$ .\n\nAnd the whole circle $ABC$ is also equal to the whole circle $DEF$ ; therefore the circumference $ACB$ which remains is also equal to the circumference $DFE$ which remains. \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": true,
+ "x60_lemma": false
+}

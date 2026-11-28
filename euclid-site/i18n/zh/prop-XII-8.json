@@ -1,0 +1,9 @@
+{
+ "slug": "prop-XII-8",
+ "title_zh": "以三角形为底的相似棱锥彼此之比为其对应边之比的三倍比。",
+ "body_zh_md": "以三角形为底的相似棱锥彼此之比为其对应边之比的三倍比。\n\n设有相似且位置相似的棱锥，\n\n我说，棱锥 $ABCG$ 比棱锥 $DEFH$ 之比为 $BC$ 比 $EF$ 的三倍比。\n补成平行六面体 $BGML$、$EHQP$。\n现在，由于棱锥 $ABCG$ 与棱锥 $DEFH$ 相似，所以角 $ABC$ 等于角 $DEF$，角 $GBC$ 等于角 $HEF$，角 $ABG$ 等于角 $DEH$；且 AB 比 DE 如同 BC 比 EF，如同 BG 比 EH。\n又由于 AB 比 DE 如同 BC 比 EF，且夹等角的边成比例，所以平行四边形 $BM$ 与平行四边形 $EQ$ 相似。\n同理，$BN$ 也与 $ER$ 相似，$BK$ 与 $EO$ 相似；所以三个平行四边形 $MB$、$BK$、$BN$ 与三个平行四边形 $EQ$、$EO$、$ER$ 相似。\n\n但，立体 $BGML$ 比立体 $EHQP$ 如同棱锥 $ABCG$ 比棱锥 $DEFH$，\n因为棱锥是立体的六分之一，这是由于为平行六面体一半的棱柱 [XI. 28] 又是棱锥的三倍。[XII. 7]\n\n证毕",
+ "translator": "agent-batch-B11",
+ "source": "heath-shelf",
+ "glossary_version": 2,
+ "notes": "英文源首段残缺（“of”后即中断，Heath 节略本原样），译文照原文直译保留缺口；中段论证亦有省略跳跃。小写罗马数字引用已规范为大写。"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "prop I.30",
+ "slug": "prop-I-30",
+ "book": "I",
+ "num": 30,
+ "title": "Straight lines parallel to the same straight line are also parallel to one another.",
+ "body_md": "Straight lines parallel to the same straight line are also parallel to one another.\n\nLet each of the straight lines $AB$ , $CD$ be parallel to $EF$ ; I say that $AB$ is also parallel to $CD$ . \nFor let the straight line $GK$ fall upon them. \nThen, since the straight line $GK$ has fallen on the parallel straight lines $AB$ , $EF$ , \nthe angle $AGK$ is equal to the angle $GHF$ . \nAgain, since the straight line $GK$ has fallen on the parallel straight lines $EF$ , $CD$ , \nthe angle $GHF$ is equal to the angle $GKD$ . [1. 29] \nBut the angle $AGK$ was also proved equal to the angle $GHF$ ; \ntherefore the angle $AGK$ is also equal to the angle $GKD$ ; [C. N. x] \nand they are alternate. \nTherefore $AB$ is parallel to $CD$ .\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

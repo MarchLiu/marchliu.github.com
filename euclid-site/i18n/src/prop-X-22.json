@@ -1,0 +1,11 @@
+{
+ "id": "prop X.22",
+ "slug": "prop-X-22",
+ "book": "X",
+ "num": 22,
+ "title": "The square on a medial straight line, if applied to a rational straight line, produces as breadth a straight line rational and incommensurable in length with that to which it is applied.",
+ "body_md": "The square on a medial straight line, if applied to a rational straight line, produces as breadth a straight line rational and incommensurable in length with that to which it is applied.\n\nLet $A$ be medial and $CB$ rational, and let a rectangular area $BD$ equal to the square on $A$ be applied to $BC$, producing $CD$ as breadth; \nI say that $CD$ is rational and incommensurable in length with $CB$. \n\nFor, since $A$ is medial, the square on it is equal to a rectangular area contained by rational straight lines commensurable in square only. \n[x. 21] \n\nLet the square on it be equal to $GF$. \n\nBut it is also equiangular with it; and in equal and equiangular parallelograms the sides about the equal angles are reciprocally proportional; [vi. 14] therefore, proportionally, as $BC$ is to $EG$, so is $EF$ to $CD$. \n\nTherefore also, as the square on $BC$ is to the square on $EG$, so is the square on $EF$ to the square on $CD$. [vi. 22] \n\n4-2\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

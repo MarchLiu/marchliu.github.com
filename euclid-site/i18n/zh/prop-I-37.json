@@ -1,0 +1,8 @@
+{
+ "slug": "prop-I-37",
+ "title_zh": "在同底上且在相同的平行线之间的三角形彼此相等。",
+ "body_zh_md": "在同底上且在相同的平行线之间的三角形彼此相等。\n\n设 $ABC$、$DBC$ 是在同底 $BC$ 上且在相同的平行线 $AD$、$BC$ 之间的三角形；\n我说，三角形 $ABC$ 等于三角形 $DBC$。\n向两个方向延长 $AD$ 至 $E$、$F$；\n过 $B$ 作 $BE$ 平行于 $CA$，[I. 31]\n过 $C$ 作 $CF$ 平行于 $BD$。[I. 31]\n那么，图形 $EBCA$、$DBCF$ 中的每一个都是平行四边形；\n且它们相等，\n因为它们在同底 $BC$ 上且在相同的平行线 $BC$、$EF$ 之间。[I. 35]\n又，三角形 $ABC$ 是平行四边形 $EBCA$ 的一半，因为对角线 $AB$ 平分它。[I. 34]\n而三角形 $DBC$ 是平行四边形 $DBCF$ 的一半，因为对角线 $DC$ 平分它。[I. 34]\n〔但相等量的一半彼此相等。〕\n所以三角形 $ABC$ 等于三角形 $DBC$。\n因此等等。\n\n证毕",
+ "translator": "agent-round3-batch-B01",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

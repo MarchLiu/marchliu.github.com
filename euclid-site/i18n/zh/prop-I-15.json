@@ -1,0 +1,8 @@
+{
+ "slug": "prop-I-15",
+ "title_zh": "若两条直线相交，则它们作成的对顶角彼此相等。",
+ "body_zh_md": "若两条直线相交，则它们作成的对顶角彼此相等。\n\n因为，设直线 $AB$、$CD$ 相交于点 $E$；\n我说，角 $AEC$ 等于角 $DEB$，\n角 $CEB$ 等于角 $AED$。\n因为，由于直线 $AE$ 立于直线 $CD$ 上，作成角 $CEA$、$AED$，角 $CEA$、$AED$ 等于两个直角。\n\n再者，由于直线 $DE$ 立于直线 $AB$ 上，作成角 $AED$、$DEB$，\n角 $AED$、$DEB$ 等于两个直角。\n[I. 13]\n但已证角 $CEA$、$AED$ 也等于两个直角；\n所以角 $CEA$、$AED$ 等于角 $AED$、$DEB$。[公设 4 与公理 1]\n从两边各减去角 $AED$；\n所以其余的角 $CEA$ 等于其余的角 $BED$。[公理 3]\n同样可以证明角 $CEB$、$DEA$ 也相等。\n因此等等。\n\n证毕",
+ "translator": "agent-round2-batch-B01",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

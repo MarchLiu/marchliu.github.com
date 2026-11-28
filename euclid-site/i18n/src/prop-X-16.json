@@ -1,0 +1,11 @@
+{
+ "id": "prop X.16",
+ "slug": "prop-X-16",
+ "book": "X",
+ "num": 16,
+ "title": "If two incommensurable magnitudes be added together, the whole will also be incommensurable with each of them; and, if the whole be incommensurable with one of them, the original magnitudes will also be incommensurable.",
+ "body_md": "If two incommensurable magnitudes be added together, th.e whole will also be incommensurable with each of them,. and, if the whole be incommensurable with one of them, the original magnz'tudes will also be incommensurable. For let the two incommensurable magnitudes AB, BC be added together; I say that the whole A C is also incommensurable A with each of the magnitudes A H, BC. For, if CA, AB are not incommensurable, some magnitude will measure them. Let it measure them, if possible, and let it be D. B Since then D measures CA, A B, therefore it will also measure the remainder BC. therefore D measures AB, BC. Therefore AB, BC are commensurable; but they were also, by hypothesis, incommensurable: which is impossible. Therefore no magnitude will measure CA, AB; therefore CA, AB are incommensurable. [x. Def. I] Similarly we can prove that A C, CB are also incommensurable. Therefore A C is incommensurable with each of the magnitudes AB, BC. Next, let A C be incommensurable with one of the magnitudes AB, BC. Firstr let it be incommensurable with AB; I say that AB, BC are also incommensurable. For, if they are commensurable, some magnitude will measure them. Let it measure them, and let it be D. Since then D measures A B, BC, therefore it will also measure the whole A e. But it measures AB also; therefore D measures CA, A B.\n\nTherefore CA, AB are commensurable; but they were also, by hypothesis, incommensurable: which is impossible. Therefore no magnitude will measure AB, BC; therefore AB, BC are incommensurable. [x. Def. I] Therefore etc.",
+ "source": "heath-pdf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

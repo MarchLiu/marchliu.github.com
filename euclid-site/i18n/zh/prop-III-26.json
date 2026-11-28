@@ -1,0 +1,8 @@
+{
+ "slug": "prop-III-26",
+ "title_zh": "在相等的圆内，相等的角立在相等的圆周上，无论它们立在圆心还是立在圆周上。",
+ "body_zh_md": "在相等的圆内，相等的角立在相等的圆周上，无论它们立在圆心还是立在圆周上。\n\n设 $ABC$、$DEF$ 为相等的圆，\n在它们之中有相等的角，即圆心处的角 $BGC$、$EHF$ 与圆周上的角 $BAC$、$EDF$；\n我说，圆周 $BKC$ 等于圆周 $ELF$。\n因为连接 $BC$、$EF$。\n现在，由于圆 $ABC$、$DEF$ 相等，\n半径相等。\n于是两直线 $BG$、$GC$ 等于两直线 $EH$、$HF$；\n而 $G$ 处的角等于 $H$ 处的角；\n所以底边 $BC$ 等于底边 $EF$。[I. 4]\n又由于 $A$ 处的角等于 $D$ 处的角，\n弓形 $BAC$ 与弓形 $EDF$ 相似；[III. 定义 11]\n而它们在相等的直线上。\n但相等直线上的相似弓形彼此相等；[III. 24]\n所以弓形 $BAC$ 等于 $EDF$。\n而整个圆 $ABC$ 也等于整个圆 $DEF$；\n所以余下的圆周 $BKC$ 等于圆周 $ELF$。\n因此等等。\n\n证毕",
+ "translator": "agent-round2-batch-B02",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

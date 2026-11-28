@@ -1,0 +1,11 @@
+{
+ "id": "prop X.31",
+ "slug": "prop-X-31",
+ "book": "X",
+ "num": 31,
+ "title": "Let there be set out two rational straight lines $A$, $B$ commensurable in square only and such that the square on $A$, being the greater, is greater than the square on $B$ the less by the square on a straight line commensurable in length with $A$. [x. 29] And let the square on $C$ be equal to the rectangle $A$, $B$.",
+ "body_md": "To find two medial straight lines commensurable in square only, containing a rational rectangle, and such that the square on the greater is greater than the square on the less by the square on a straight line commensurable in length with the greater. Let there be set out two rational straight lines A, B commensurable in square only and such that the square on A, being the greater, is greater than the square on B the less by the square on a straight line commensurable in length with A.\n\nAnd let the square on C be equal to the rectangle A, B. Now the rectangle A, B is medial; [x. 211\n\ntherefore the square on C is also medial; 7° Let the rectangle C, D be equal to the square on B. Now the square on B is rational; therefore the rectangle C, D is also rational. And since, as A is to B, so is the rectangle A, B to the square on B, while the square on C is equal to the rectangle A, B, and the rectangle C, D is equal to the square on B, therefore, as A is to B, so is the square on C to the rectangle But, as the square on C is to the rectangle C, D, so is C to D; therefore also, as A is to B, so is C to D. But A is commensurable with B in square only; therefore C is also commensurable with D in square only. [x. I I] And C is medial; therefore D is also medial. [x. 23, addition] And since, as A is to B, so is C to D, and the square on A is greater than the square on B by the square on a straight line commensurable with A, therefore also the square on C is greater than the square on D by the square on a straight line commensurable with C. Therefore two medial straight lines C, D, commensurable in square only and containing a rational rectangle, have been found, and the square on C is greater than the square on D by the square on a straight line commensurable in length with C.",
+ "source": "heath-pdf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

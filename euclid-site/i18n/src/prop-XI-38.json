@@ -1,0 +1,11 @@
+{
+ "id": "prop XI.38",
+ "slug": "prop-XI-38",
+ "book": "XI",
+ "num": 38,
+ "title": "If the sides of the opposite planes of a cube be bisected, and planes be carried through the points of section, the common section of the planes and the diameter of the cube bisect one another.",
+ "body_md": "If the sides of the opposite planes of a cube be bisected, and planes be carried through the points of section, the common section of the planes and the diameter of the cube bisect one another.\n\nFor let the sides of the opposite planes $CF, AH$ of the cube $AF$ be bisected at the points $K, L, M, N, O, Q, P, R$ ,\n\nand through the points of section let the planes $KN$ , $OR$ be carried; \nlet $US$ be the common section of the planes, and $DG$ the diameter of the cube $AF$ . \nI say that $UT$ is equal to $TS$ , and $DT$ to $TG$ . \nFor let $DU$ , $UE$ , $BS$ , $SG$ be joined. \nThen, since $DO$ is parallel to $PE$ , the alternate angles $DOU$ , $UPE$ are equal to one another. [1. 29] \nAnd, since $DO$ is equal to $PE$ , and $OU$ to $UP$ , and they contain equal angles, therefore the base $DU$ is equal to the base $UE$ , the triangle $DOU$ is equal to the triangle $PUE$ , and the remaining angles are equal to the remaining angles; therefore the angle $OUD$ is equal to the angle $PUE$ . \nFor the same reason, $BSG$ is also a straight line, and $BS$ is equal to $SG$ . \nNow, since $CA$ is equal and parallel to $DB$ , while $CA$ is also equal and parallel to $EG$ , therefore $DB$ is also equal and parallel to $EG$ .\n\nTherefore $DTU, GTS$ are two triangles which have two angles equal to two angles, and one side equal to one side, namely that subtending one of the equal angles, that is, $DU$ equal to $GS$, \nfor they are the halves of $DE, BG$; \ntherefore they will also have the remaining sides equal to the remaining sides. \nTherefore $DT$ is equal to $TG$, and $UT$ to $TS$. \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

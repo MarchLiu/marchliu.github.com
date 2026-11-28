@@ -1,0 +1,11 @@
+{
+ "id": "prop III.27",
+ "slug": "prop-III-27",
+ "book": "III",
+ "num": 27,
+ "title": "In equal circles angles standing on equal circumferences are equal to one another, whether they stand at the centres or at the circumferences.",
+ "body_md": "In equal circles angles standing on equal circumferences are equal to one another, whether they stand at the centres or at the circumferences.\n\nFor in equal circles ABC, DEF, on equal circumferences BC, EF, let the angles BGC, EHF stand at the centres G, H, and the angles BAC, EDF at the circumferences; I say that the angle BGC is equal to the angle EHF, and the angle BAC is equal to the angle EDF. \nFor, if the angle BGC is unequal to the angle EHF, one of them is greater. \nLet the angle BGC be greater; and on the straight line BG, and at the point G on it, let the angle BGK be constructed equal to the angle EHF. [I. 23] \nNow equal angles stand on equal circumferences, when they are at the centres; [III. 26] \ntherefore the circumference BK is equal to the circumference EF. \nBut EF is equal to BC; \ntherefore BK is also equal to BC, the less to the greater: which is impossible. \nTherefore the angle BGC is not unequal to the angle EHF; \ntherefore it is equal to it.\n\nAnd the angle at $A$ is half of the angle $BGC$ , and the angle at $D$ half of the angle $EHF$ ; [III. 20] therefore the angle at $A$ is also equal to the angle at $D$ . Therefore etc. \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": true,
+ "x60_lemma": false
+}

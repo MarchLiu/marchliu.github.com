@@ -1,0 +1,11 @@
+{
+ "id": "prop VII.23",
+ "slug": "prop-VII-23",
+ "book": "VII",
+ "num": 23,
+ "title": "If two numbers be prime to one another, the number which measures the one of them will be prime to the remaining number.",
+ "body_md": "If two numbers be prime to one another, the number which measures the one of them will be prime to the remaining number.\n\nLet $A$ , $B$ be two numbers prime to one another, and let any number $C$ measure $A$ ; \nI say that $C$ , $B$ are also prime to one another. \nFor, if $C$ , $B$ are not prime to one another, some number will measure $C$ , $B$ . \nLet a number measure them, and let it be $D$ . \nSince $D$ measures $C$ , and $C$ measures $A$ , therefore $D$ also measures $A$ . \nBut it also measures $B$ ;\n\ntherefore $D$ measures $\\mathcal{A}$ , $B$ which are prime to one another: which is impossible. [VII. Def. 12] \nTherefore no number will measure the numbers $C$ , $B$ . \nTherefore $C$ , $B$ are prime to one another.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

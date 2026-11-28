@@ -1,0 +1,11 @@
+{
+ "id": "prop XI.1",
+ "slug": "prop-XI-1",
+ "book": "XI",
+ "num": 1,
+ "title": "A part of a straight line cannot be in the plane of reference and a part in a plane more elevated.",
+ "body_md": "A part of a straight line cannot be in the plane of reference and a part in a plane more elevated.\nFor, if possible, let a part $A B$ of the straight line $A B C$ be in the plane of reference, and a part $B C$ in a plane more elevated.\nThere will then be in the plane of reference some straight line continuous with $A B$ in a straight line.\n\nLet it be $B D$;\ntherefore $A B$ is a common segment of the two straight lines $A B C, A B D$ :\nTherefore a part of a straight line cannot be in the plane of reference, and a part in a plane more elevated.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

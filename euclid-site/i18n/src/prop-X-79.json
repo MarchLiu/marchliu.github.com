@@ -1,0 +1,11 @@
+{
+ "id": "prop X.79",
+ "slug": "prop-X-79",
+ "book": "X",
+ "num": 79,
+ "title": "To an apotome only one rational straight line can be annexed which is commensurable with the whole in square only.",
+ "body_md": "To an apotome only one rational straight line can be annexed which is commensurable with the whole in square only.\n\nLet $A B$ be an apotome, and $B C$ an annex to it;\ntherefore $A C, C B$ are rational straight lines commensurable in square only.\n$$[x .$$\nI say that no other rational\nstraight line can be annexed to $A B$ which is commensurable with the whole in square only.\nFor, if possible, let $B D$ be so annexed;\ntherefore $A D, D B$ are also rational straight lines commensurable in square only.\nNow, since the excess of the squares on $A D, D B$ over twice the rectangle $A D, D B$ is also the excess of the squares on $A C, C B$ over twice the rectangle $A C, C B$, for both exceed by the same, the square on $A B$,\n\ntherefore, alternately, the excess of the squares on $A D, D B$ over the squares on $A C, C B$ is the excess of twice the rectangle $A D, D B$ over twice the rectangle $A C, C B$.\ntherefore twice the rectangle $A D, D B$ also exceeds twice the rectangle $A C, C B$ by a rational area :\nfor both are medial $[x .2 \\mathrm{I}]$, and a medial area does not exceed a medial by a rational area.\nTherefore no other rational straight line can be annexed to $A B$ which is commensurable with the whole in square only.\nTherefore only one rational straight line can be annexed to an apoptome which is commensurable with the whole in square only.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

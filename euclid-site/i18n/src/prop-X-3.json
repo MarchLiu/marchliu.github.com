@@ -1,0 +1,11 @@
+{
+ "id": "prop X.3",
+ "slug": "prop-X-3",
+ "book": "X",
+ "num": 3,
+ "title": "Given two commensurable magnitudes, to find their greatest common measure.",
+ "body_md": "Given two commensurable magnitudes, to find their greatest common measure.\n\nLet the two given commensurable magnitudes be $AB, CD$ of which $AB$ is the less; thus it is required to find the greatest common measure of $AB, CD$.\n\n\nIf then it measures it—and it measures itself also—$AB$ is a common measure of $AB, CD$.\n\nAnd it is manifest that it is also the greatest; for a greater magnitude than the magnitude $AB$ will not measure $AB$.\n\n[Diagram: Two horizontal lines with labeled points.]\n\n\nThen, if the less be continually subtracted in turn from the greater, that which is left over will sometime measure the one before it, because $AB, CD$ are not incommensurable; [cf. x. 2]\n\nlet $AB$, measuring $ED$, leave $EC$ less than itself,\n\nlet $EC$, measuring $FB$, leave $AF$ less than itself,\n\nand let $AF$ measure $CE$.\n\nSince, then, $AF$ measures $CE$,\n\nwhile $CE$ measures $FB$,\n\ntherefore $AF$ will also measure $FB$.\n\nBut it measures itself also;\n\ntherefore $AF$ will also measure the whole $AB$.\n```\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>prop X.88 | Euclid’s Elements (Heath)</title>
+<style>
+  :root {
+    --paper: #fbfaf7; --ink: #182230; --muted: #5f6b7a; --line: #d8d0c0;
+    --accent: #76520f; --accent-soft: #f1e4c3; --link: #174ea6; --panel: #fffdf8;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--paper); color: var(--ink); }
+  body {
+    margin: 0; font-family: ui-serif, Georgia, "Times New Roman", serif;
+    line-height: 1.62; font-size: 17px;
+  }
+  a { color: var(--link); text-underline-offset: 0.16em; }
+  a:hover { color: #0b3d91; }
+  :where(a, button):focus-visible { outline: 3px solid #b7791f; outline-offset: 3px; }
+  .site-header {
+    position: sticky; top: 0; z-index: 5; background: rgba(251,250,247,.96);
+    border-bottom: 1px solid var(--line); backdrop-filter: blur(4px);
+  }
+  .nav-inner {
+    max-width: 1040px; margin: 0 auto; padding: .75rem 1rem;
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  }
+  .home-link { font-weight: 700; text-decoration: none; }
+  .home-link:hover { text-decoration: underline; }
+  .book-chip {
+    color: var(--muted); font-size: .88rem; white-space: nowrap;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main { max-width: 1040px; margin: 0 auto; padding: 2rem 1rem 3rem; }
+  article > header {
+    border-bottom: 2px solid var(--line); margin-bottom: 1.4rem; padding-bottom: 1rem;
+  }
+  .kicker {
+    margin: 0 0 .3rem; color: var(--accent); font-size: .86rem; letter-spacing: .08em;
+    text-transform: uppercase; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  h1 { margin: 0 0 .65rem; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.12; }
+  h2 { margin: 1.7rem 0 .65rem; font-size: 1.35rem; line-height: 1.25; }
+  .enunciation {
+    margin: 0; font-size: clamp(1.1rem, 2vw, 1.35rem); line-height: 1.48; color: #263446;
+  }
+  .figure-card {
+    margin: 1.5rem 0 1.8rem; border: 1px solid var(--line); border-radius: 12px;
+    overflow: hidden; background: #fff; box-shadow: 0 2px 12px rgba(40,32,15,.06);
+  }
+  .figure-canvas {
+    background: #f8f5ee; display: grid; place-items: center; padding: .8rem;
+  }
+  .figure-canvas img, .figure-canvas svg {
+    display: block; max-width: 100%; height: auto; object-fit: contain;
+  }
+  .figure-canvas img { max-height: 520px; }
+  figcaption {
+    padding: .7rem .95rem; color: var(--muted); font-size: .88rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    border-top: 1px solid var(--line);
+  }
+  .prose {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+    padding: clamp(1rem, 2.5vw, 1.6rem);
+  }
+  .prose p { margin: 0 0 1rem; }
+  .prose p:last-child { margin-bottom: 0; }
+  .math { font-family: Georgia, "Times New Roman", serif; font-style: italic; white-space: nowrap; }
+  .qed { text-align: right; font-weight: 700; letter-spacing: .08em; }
+  .missing { color: #8a3b12; }
+  .link-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem;
+  }
+  .link-card {
+    border: 1px solid var(--line); border-radius: 12px; background: var(--panel); padding: 1rem;
+  }
+  .link-card h2 { margin-top: 0; font-size: 1.12rem; }
+  .link-card ul { margin: 0; padding-left: 1.25rem; columns: 2; column-gap: 1.8rem; }
+  .link-card li { break-inside: avoid; margin: .18rem 0; }
+  .empty-note, .caveat, .source-note {
+    color: var(--muted); font-size: .92rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .source-note {
+    margin: 0 0 1rem; padding: .75rem .9rem; border: 1px solid #dfc98f;
+    border-radius: 8px; background: #fff8df;
+  }
+  .caveat {
+    margin-top: 1.5rem; padding: .85rem 1rem; background: #f6f1e5;
+    border-left: 4px solid var(--accent-soft); border-radius: 6px;
+  }
+  footer {
+    max-width: 1040px; margin: 0 auto; padding: 0 1rem 2rem; color: var(--muted);
+    font-size: .86rem; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .bottom-nav { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+  @media (max-width: 720px) {
+    .link-grid { grid-template-columns: 1fr; }
+    .link-card ul { columns: 1; }
+    main { padding-top: 1.25rem; }
+  }
+
+  .lang-toggle {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: .82rem; font-weight: 700; padding: .28rem .7rem; cursor: pointer;
+    border: 1.5px solid var(--accent); border-radius: 999px; background: #fffdf5;
+    color: var(--accent); white-space: nowrap; min-width: 3.2rem;
+  }
+  .lang-toggle:hover { background: var(--accent-soft); }
+  .nav-right { display: flex; align-items: center; gap: .8rem; }
+  .zh-fallback-sep { border: none; border-top: 1px dashed var(--line); margin: 1rem 0; }
+  .translation-credit {
+    color: var(--muted); font-size: .85rem; margin-top: 1.2rem !important;
+    border-top: 1px solid var(--line); padding-top: .6rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  [data-lang-el][hidden] { display: none !important; }
+  div.prose[data-lang-el] { margin-top: 0; }
+  div.prose[data-lang-el="zh"] { background: #fdfbf4; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav-inner" aria-label="Primary">
+    <a class="home-link" href="index.html"><span data-lang-el="en">← Back to dependency graph</span><span data-lang-el="zh" hidden>← 返回依赖关系图</span></a>
+    <span class="nav-right">
+      <span class="book-chip"><span data-lang-el="en">Book X · Proposition 88</span><span data-lang-el="zh" hidden>卷 X · 命题 88</span></span>
+      <button class="lang-toggle" type="button" aria-pressed="false">中文</button>
+    </span>
+  </nav>
+</header>
+<main>
+  <article>
+    <header>
+      <p class="kicker"><span data-lang-el="en">Euclid’s Elements · Heath edition data</span><span data-lang-el="zh" hidden>欧几里得《几何原本》· Heath 版本数据</span></p>
+      <h1>prop X.88</h1>
+      <p class="enunciation"><span data-lang-el="en">Let a rational straight line <span class="math">A</span> be set out, and <span class="math">BG</span> commensurable in length with it; therefore <span class="math">BG</span> is also rational.</span><span data-lang-el="zh" hidden>求作第四余线。</span></p>
+    </header>
+
+    <figure class="figure-card">
+      <div class="figure-canvas"><img src="figures/Euclid.X.88.fig.png" alt="Companion geometric diagram for prop X.88" width="1654" height="379"></div>
+      <figcaption><span data-lang-el="en">Companion diagram extracted from the local <code>euclid-fitzpatrick</code> archive and matched by book/number. It is not a scan of Heath’s printed figure, and lettering/edition details may differ.</span><span data-lang-el="zh" hidden>本配图提取自本地 <code>euclid-fitzpatrick</code> 档案，按卷号/命题号匹配。它并非 Heath 印刷版原图的扫描件，字母标注与版本细节可能有差异。</span></figcaption>
+    </figure>
+
+    <section aria-labelledby="full-text-heading">
+      <h2 id="full-text-heading"><span data-lang-el="en">Full text</span><span data-lang-el="zh" hidden>全文</span></h2>
+      
+      <div class="prose" data-lang-el="en">
+<p>Let a rational straight line <span class="math">A</span> be set out, and <span class="math">BG</span> commensurable in length with it; therefore <span class="math">BG</span> is also rational.</p>
+<p>Let two numbers <span class="math">DF, FE</span> be set out such that the whole <span class="math">DE</span> has not to either of the numbers <span class="math">DF, EF</span> the ratio which a square number has to a square number. Let it be contrived that, as <span class="math">DE</span> is to <span class="math">EF</span>, so is the square on <span class="math">BG</span> to the square on <span class="math">GC</span>; [x. 6, Por. <span class="math">]</span> therefore the square on <span class="math">BG</span> is commensurable with the square on <span class="math">GC</span>. therefore <span class="math">GC</span> is rational.</p>
+<p>Now, since <span class="math">DE</span> has not to <span class="math">EF</span> the ratio which a square number has to a square number, therefore neither has the square on <span class="math">BG</span> to the square on <span class="math">GC</span> the ratio which a square number has to a square number; therefore <span class="math">BG</span> is incommensurable in length with <span class="math">GC</span>. [x. 9] And both are rational; therefore <span class="math">BG, GC</span> are rational straight lines commensurable in square only; therefore <span class="math">BC</span> is an apotome. Since then, as <span class="math">DE</span> is to <span class="math">EF</span>, so is the square on <span class="math">BG</span> to the square on <span class="math">GC</span>, therefore also, convertendo, as <span class="math">ED</span> is to <span class="math">DF</span>, so is the square on <span class="math">GB</span> to the square on <span class="math">H</span>. But <span class="math">ED</span> has not to <span class="math">DF</span> the ratio which a square number has to a square number; therefore neither has the square on <span class="math">GB</span> to the square on <span class="math">H</span> the ratio which a square number has to a square number; therefore <span class="math">BG</span> is incommensurable in length with <span class="math">H</span>. Therefore <span class="math">BC</span> is a fourth apotome. [x. Def. III.</p>
+<p class="qed">Q. E. D.</p>
+      </div>
+      <div class="prose" data-lang-el="zh" hidden>
+<p>求作第四余线。</p>
+<p>设有理直线 <span class="math">A</span> 已作出，且 <span class="math">BG</span> 与它长度可公度； 所以 <span class="math">BG</span> 也是有理的。</p>
+<p>设两个数 <span class="math">DF</span>、<span class="math">FE</span> 已给出，使整体 <span class="math">DE</span> 比数 <span class="math">DF</span>、<span class="math">EF</span> 中的每一个都不是一个平方数比一个平方数。 设法使 <span class="math">DE</span> 比 <span class="math">EF</span> 如同 <span class="math">BG</span> 上的正方形比 <span class="math">GC</span> 上的正方形；[X. 6，推论] 所以 <span class="math">BG</span> 上的正方形与 <span class="math">GC</span> 上的正方形可公度。 而 <span class="math">BG</span> 上的正方形是有理的； 所以 <span class="math">GC</span> 上的正方形也是有理的， 所以 <span class="math">GC</span> 是有理的。</p>
+<p>那么，由于 <span class="math">DE</span> 比 <span class="math">EF</span> 不是一个平方数比一个平方数， 所以 <span class="math">BG</span> 上的正方形比 <span class="math">GC</span> 上的正方形也不是一个平方数比一个平方数； 所以 <span class="math">BG</span> 与 <span class="math">GC</span> 长度不可公度。[X. 9] 而两者都是有理的； 所以 <span class="math">BG</span>、<span class="math">GC</span> 是仅平方可公度的有理直线； 所以 <span class="math">BC</span> 是余线。[X. 73]</p>
+<p>我又说，它还是第四余线。</p>
+<p>那么，由于 <span class="math">DE</span> 比 <span class="math">EF</span> 如同 <span class="math">BG</span> 上的正方形比 <span class="math">GC</span> 上的正方形， 设 <span class="math">H</span> 上的正方形为 <span class="math">BG</span> 上的正方形大于 <span class="math">GC</span> 上的正方形的差， 则换比（convertendo），<span class="math">ED</span> 比 <span class="math">DF</span> 如同 <span class="math">GB</span> 上的正方形比 <span class="math">H</span> 上的正方形。[V. 19，推论] 而 <span class="math">ED</span> 比 <span class="math">DF</span> 不是一个平方数比一个平方数； 所以 <span class="math">GB</span> 上的正方形比 <span class="math">H</span> 上的正方形也不是一个平方数比一个平方数； 所以 <span class="math">BG</span> 与 <span class="math">H</span> 长度不可公度。[X. 9] 所以 <span class="math">BG</span> 上的正方形大于 <span class="math">GC</span> 上的正方形，其差为一条与 <span class="math">BG</span> 不可公度的直线上的正方形。 又全线 <span class="math">BG</span> 与所设的有理直线 <span class="math">A</span> 长度可公度。 所以 <span class="math">BC</span> 是第四余线。[X. 定义 III. 4]</p>
+<p class="qed">证毕</p>
+<p class="translation-credit">中文译文为 AI 辅助翻译（依据 Heath/Fitzpatrick 英文文本），术语遵循全站统一术语表（i18n/glossary.md）。如有疑义请以英文原文为准。</p>
+      </div>
+    </section>
+
+    <div class="link-grid">
+      <section class="link-card" aria-labelledby="uses-heading">
+        <h2 id="uses-heading"><span data-lang-el="en">Uses / depends on</span><span data-lang-el="zh" hidden>使用 / 依赖于</span> (3)</h2>
+        <ul><li><a href="prop-X-6.html">prop X.6</a></li><li><a href="prop-X-9.html">prop X.9</a></li><li><a href="prop-X-73.html">prop X.73</a></li></ul>
+      </section>
+      <section class="link-card" aria-labelledby="usedby-heading">
+        <h2 id="usedby-heading"><span data-lang-el="en">Cited by</span><span data-lang-el="zh" hidden>被引用</span> (0)</h2>
+        <p class="empty-note"><span data-lang-el="en">None recorded in the extracted dependency graph.</span><span data-lang-el="zh" hidden>在已提取的依赖关系图中没有记录。</span></p>
+      </section>
+    </div>
+
+    <p class="caveat"><span data-lang-el="en">Static page generated from local hypatia shelf data; body source on this page: <strong>Heath shelf text</strong>. Known Heath-source imperfections are otherwise preserved, including the Book III numbering anomaly and the fact that X.60 is a lemma in the source entry.</span><span data-lang-el="zh" hidden>本静态页面由本地 hypatia 知识架数据生成；本页正文来源：<strong>Heath 知识架文本</strong>。已知的 Heath 源数据瑕疵均按原样保留，包括卷三编号错位问题，以及 X.60 在源数据中实为一条引理。</span></p>
+    <nav class="bottom-nav" aria-label="Secondary">
+      <a href="index.html"><span data-lang-el="en">← Back to dependency graph home</span><span data-lang-el="zh" hidden>← 返回依赖关系图首页</span></a>
+    </nav>
+  </article>
+</main>
+<footer>
+  <span data-lang-el="en">Figure type on this page: extracted companion figure. All links are relative and the site is intended to work directly from <code>file://</code>.</span><span data-lang-el="zh" hidden>本页附图类型：提取的配套插图。所有链接均为相对链接，本站设计为直接通过 <code>file://</code> 使用。</span>
+</footer>
+<script>
+(function () {
+  var KEY = 'euclid-lang';
+  function current() {
+    try { return localStorage.getItem(KEY) || 'en'; } catch (e) { return 'en'; }
+  }
+  function apply(lang) {
+    document.documentElement.setAttribute('data-lang', lang);
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    document.querySelectorAll('[data-lang-el]').forEach(function (el) {
+      el.hidden = el.getAttribute('data-lang-el') !== lang;
+    });
+    document.querySelectorAll('.lang-toggle').forEach(function (btn) {
+      btn.textContent = lang === 'zh' ? 'EN' : '中文';
+      btn.setAttribute('aria-pressed', lang === 'zh' ? 'true' : 'false');
+      btn.setAttribute('title', lang === 'zh' ? 'Switch to English' : '切换到中文');
+    });
+  }
+  window.euclidSetLang = function (lang) {
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+    apply(lang);
+  };
+  document.addEventListener('click', function (ev) {
+    var btn = ev.target.closest && ev.target.closest('.lang-toggle');
+    if (!btn) return;
+    ev.preventDefault();
+    window.euclidSetLang(current() === 'zh' ? 'en' : 'zh');
+  });
+  apply(current());
+})();
+</script>
+</body>
+</html>

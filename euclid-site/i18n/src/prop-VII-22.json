@@ -1,0 +1,11 @@
+{
+ "id": "prop VII.22",
+ "slug": "prop-VII-22",
+ "book": "VII",
+ "num": 22,
+ "title": "The least numbers of those which have the same ratio with them are prime to one another.",
+ "body_md": "The least numbers of those which have the same ratio with them are prime to one another.\n\nLet $A$ , $B$ be the least numbers of those which have the same ratio with them; \nI say that $A$ , $B$ are prime to one another. \nFor, if they are not prime to one another, some number will measure them. \nLet some number measure them, and let it be $C$ .\n\nAnd, as many times as $C$ measures $A$ , so many units let there be in $\\bar{D}$ , \nand, as many times as $C$ measures $B$ , so many units let there be in $E$ . \nSince $C$ measures $A$ according to the units in $D$ , therefore $C$ by multiplying $D$ has made $A$ . [VII. Def. 15] \nFor the same reason also $C$ by multiplying $E$ has made $B$ . \nThus the number $C$ by multiplying the two numbers $D$ , $E$ has made $A$ , $B$ ; \ntherefore, as $D$ is to $E$ , so is $A$ to $B$ ; [VII. 17] therefore $D$ , $E$ are in the same ratio with $A$ , $B$ , being less than they: which is impossible. \nTherefore no number will measure the numbers $A$ , $B$ . \nTherefore $A$ , $B$ are prime to one another.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

@@ -1,0 +1,11 @@
+{
+ "id": "prop XI.39",
+ "slug": "prop-XI-39",
+ "book": "XI",
+ "num": 39,
+ "title": "If there be two prisms of equal height, and one have a parallelogram as base and the other a triangle, and if the parallelogram be double of the triangle, the prisms will be equal.",
+ "body_md": "If there be two prisms of equal height, and one have a parallelogram as base and the other a triangle, and if the parallelogram be double of the triangle, the prisms will be equal.\n\nLet $ABCDEF$ , $GHKLMN$ be two prisms of equal height, let one have the parallelogram $AF$ as base, and the other the triangle $GHK$, and let the parallelogram $AF$ be double of the triangle $GHK$; I say that the prism $ABCDEF$ is equal to the prism $GHKLMN$. \nFor let the solids $AO, GP$ be completed. \nBut parallelepipedal solids which are on equal bases and of the same height are equal to one another; [xi. 31] therefore the solid $AO$ is equal to the solid $GP$. \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

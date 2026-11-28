@@ -1,0 +1,9 @@
+{
+ "slug": "prop-VI-30",
+ "title_zh": "将一条已知有限直线截成中外比。",
+ "body_zh_md": "将一条已知有限直线截成中外比。\n\n设 $AB$ 为已知的有限直线；\n于是要求将 $AB$ 截成中外比。\n在 $AB$ 上作正方形 $BC$；\n并在 $AC$ 上贴放平行四边形 $CD$ 等于 $BC$，且超出一个与 $BC$ 相似的图形 $AD$。[VI. 29]\n现在 $BC$ 是正方形；\n所以 $AD$ 也是正方形。\n又，由于 $BC$ 等于 $CD$，设两边各减去 $CE$；\n所以余量 $BF$ 等于余量 $AD$。\n\n但它也与 $AD$ 等角；所以在 $BF$、$AD$ 中，夹等角的边互反成比例；[VI. 14]\n所以，$FE$ 比 $ED$ 如同 $AE$ 比 $EB$。\n但 $FE$ 等于 $AB$，$ED$ 等于 $AE$。\n所以，$BA$ 比 $AE$ 如同 $AE$ 比 $EB$。\n而 $AB$ 大于 $AE$；\n所以 $AE$ 也大于 $EB$。\n所以直线 $AB$ 已在 $E$ 被截成中外比，其较大的一段为 $AE$。\n\n作毕",
+ "translator": "agent-round2-batch-B04",
+ "source": "heath-shelf",
+ "glossary_version": 2,
+ "notes": "源文引用标注小写/误字（v1/vi/1. 等）系扫描噪声，译文按站内编号体系统一恢复为大写罗马数字（[VI. x]/[V. x]/[I. x]）；数学内容未受影响。"
+}

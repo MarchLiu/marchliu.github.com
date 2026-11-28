@@ -1,0 +1,11 @@
+{
+ "id": "prop XIII.8",
+ "slug": "prop-XIII-8",
+ "book": "XIII",
+ "num": 8,
+ "title": "If in an equilateral and equiangular pentagon straight lines subtend two angles taken in order, they cut one another in extreme and mean ratio, and their greater segments are equal to the side of the pentagon.",
+ "body_md": "If in an equilateral and equiangular pentagon straight lines subtend two angles taken in order, they cut one another in extreme and mean ratio, and their greater segments are equal to the side of the pentagon.\n\nFor in the equilateral and equiangular pentagon $ABCDE$ \nlet the straight lines $AC, BE$ , cutting one another at the point $H$ , subtend two angles taken in order, the angles at $A, B$ ; \nI say that each of them has been cut in extreme and mean ratio at the point $H$ , and their greater segments are equal to the side of the pentagon. \nFor let the circle $ABCDE$ be circumscribed about the pentagon $ABCDE$ .\n\nThen, since the two straight lines $EA, AB$ are equal to the two $AB, BC,$ \nand they contain equal angles, \nthe triangle $ABE$ is equal to the triangle $ABC,$ \nAnd, since the straight line $BA$ is equal to $AE,$ the angle $ABE$ is also equal to the angle $AEB.$ [1. 5] \ntherefore, proportionally, as $EB$ is to $BA,$ so is $AB$ to $BH.$ \ntherefore, as $BE$ is to $EH,$ so is $EH$ to $HB.$ \nAnd $BE$ is greater than $EH$ ; \ntherefore $EH$ is also greater than $HB.$ \nTherefore $BE$ has been cut in extreme and mean ratio at $H,$ and the greater segment $HE$ is equal to the side of the pentagon. \nSimilarly we can prove that $AC$ has also been cut in extreme and mean ratio at $H,$ and its greater segment $CH$ is equal to the side of the pentagon.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

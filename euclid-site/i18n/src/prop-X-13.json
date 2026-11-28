@@ -1,0 +1,11 @@
+{
+ "id": "prop X.13",
+ "slug": "prop-X-13",
+ "book": "X",
+ "num": 13,
+ "title": "If two magnitudes be commensurable, and the one of them be incommensurable with any magnitude, the remaining one will also be incommensurable with the same.",
+ "body_md": "If two magnitudes are commensurable, and\none of them is incommensurable  with some magnitude, then the remaining (magnitude)\nwill also be incommensurable with it.\n\nLet $A$ and $B$ be two commensurable magnitudes, and let one\nof them, $A$, be incommensurable with some other (magnitude),\n$C$. I say that the remaining (magnitude), $B$, is also incommensurable\nwith $C$.\n\nFor if $B$ is commensurable with $C$, but $A$ is also commensurable\nwith $B$, $A$ is thus also commensurable with $C$ [Prop.~10.12]. But, (it is) also incommensurable (with\n$C$). The very thing (is) impossible. Thus, $B$ is not commensurable\nwith $C$. Thus, (it is) incommensurable.\n\nThus, if two magnitudes are commensurable, and so on .",
+ "source": "fitzpatrick",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

@@ -1,0 +1,11 @@
+{
+ "id": "prop VII.30",
+ "slug": "prop-VII-30",
+ "book": "VII",
+ "num": 30,
+ "title": "If two numbers by multiplying one another make some number, and any prime number measure the product, it will also measure one of the original numbers.",
+ "body_md": "If two numbers by multiplying one another make some number, and any prime number measure the product, it will also measure one of the original numbers.\n\nFor let the two numbers $A, B$ by multiplying one another make $C$, and let any prime number \n$D$ measure $C$ ; \nI say that $D$ measures one of the numbers $A, B$ . \nFor let it not measure $A$ . \nNow $D$ is prime; \ntherefore $A, D$ are prime to one another. \n[VII. 29] \nAnd, as many times as $D$ measures $C$, so many units let there be in $E$ . \nSince then $D$ measures $C$ according to the units in $E$, therefore $D$ by multiplying $E$ has made $C$. [VII. Def. 15] \nFurther, $A$ by multiplying $B$ has also made $C$; therefore the product of $D, E$ is equal to the product of $A, B$ . \nTherefore, as $D$ is to $A$, so is $B$ to $E$. \n[VII. 19] \nBut $D, A$ are prime to one another, \nprimes are also least, \n[VII. 21] \nand the least measure the numbers which have the same ratio the same number of times, the greater the greater and the less the less, that is, the antecedent the antecedent and the consequent the consequent; [VII. 20] \ntherefore $D$ measures $B$ . \nSimilarly we can also show that, if $D$ do not measure $B$, it will measure $A$ . \nTherefore $D$ measures one of the numbers $A, B$ .\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

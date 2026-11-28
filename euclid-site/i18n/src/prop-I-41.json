@@ -1,0 +1,11 @@
+{
+ "id": "prop I.41",
+ "slug": "prop-I-41",
+ "book": "I",
+ "num": 41,
+ "title": "If a parallelogram have the same base with a triangle and be in the same parallels, the parallelogram is double of the triangle.",
+ "body_md": "If a parallelogram have the same base with a triangle and be in the same parallels, the parallelogram is double of the triangle.\n\nFor let the parallelogram $ABCD$ have the same base $BC$ with the triangle $EBC$ , and let it be in the same parallels $BC$ , $AE$ ; \nI say that the parallelogram $ABCD$ is double of the triangle $BEC$ . \nFor let $AC$ be joined. \nThen the triangle $ABC$ is equal to the triangle $EBC$ ; \nfor it is on the same base $BC$ with it and in the same parallels $BC$ , $AE$ . \n[1. 37] \nBut the parallelogram $ABCD$ is double of the triangle $ABC$ ; \nfor the diameter $AC$ bisects it; [1. 34] so that the parallelogram $ABCD$ is also double of the triangle $EBC$ . \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

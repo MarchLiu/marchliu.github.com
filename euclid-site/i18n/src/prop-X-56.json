@@ -1,0 +1,11 @@
+{
+ "id": "prop X.56",
+ "slug": "prop-X-56",
+ "book": "X",
+ "num": 56,
+ "title": "} If an area be contained by a rational straight line and the third binomial, the \"side\" of the area is the irrational straight line called a second bimedial.",
+ "body_md": "}\nIf an area be contained by a rational straight line and the third binomial, the \"side\" of the area is the irrational straight line called a second bimedial.\n\nFor let the area $A B C D$ be contained by the rational straight line $A B$ and the third binomial $A D$ divided into its terms at $E$, of which terms $A E$ is the greater;\nI say that the \"side\" of the area $A C$ is the irrational straight line called a second bimedial.\nFor let the same construction be made as before.\n\nNow, since $A D$ is a third binomial straight line, therefore $A E, E D$ are rational straight lines commensurable in square only, the square on $A E$ is greater than the square on $E D$ by the square on a straight line commensurable with $A E$, and neither of the terms $A E, E D$ is commensurable in length with $A B$.\n[ x. Def. II. \nThen, in manner similar to the foregoing, we shall prove that $M O$ is the \"side\" of the area $A C$, and $M N, N O$ are medial straight lines commensurable in square only; so that $M O$ is bimedial.\nSince $D E$ is incommensurable in length with $A B$, that is, with $E K$,\nand $D E$ is commensurable with $E F$,\ntherefore $E F$ is incommensurable in length with $E K$. [x. 13$]$ And they are rational ;\n\ntherefore $F E, E K$ are rational straight lines commensurable in square only.\nTherefore $E L$, that is, $M R$, is medial.\nAnd it is contained by $M N, N O$;\nTherefore $M O$ is a second bimedial straight line. $\\quad[\\mathrm{x}, 38]$\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

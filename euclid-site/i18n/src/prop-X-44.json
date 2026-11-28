@@ -1,0 +1,11 @@
+{
+ "id": "prop X.44",
+ "slug": "prop-X-44",
+ "book": "X",
+ "num": 44,
+ "title": "A second bimedian straight line is divided at one point only.",
+ "body_md": "A second bimedian straight line is divided at one point only.\n\nLet $AB$ be a second bimedian straight line divided at $C$, so that $AC$, $CB$ are medial straight lines commensurable in square only and containing a medial rectangle; [x. 38] it is then manifest that $C$ is not at the point of bisection, because the segments are not commensurable in length. \nI say that $AB$ is not so divided at another point. \n\n\nFor, if possible, let it be divided at $D$ also, so that $AC$ is not the same with $DB$, but $AC$ is supposed greater; it is then clear that the squares on $AD$, $DB$ are also, as we proved above [Lemma], less than the squares on $AC$, $CB$; and suppose that $AD$, $DB$ are medial straight lines commensurable in square only and containing a medial rectangle. \nAgain, let there be subtracted $EL$, equal to the squares on $AD$, $DB$, which were proved less than the squares on $AC$, $CB$ [Lemma];\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

@@ -1,0 +1,11 @@
+{
+ "id": "prop X.48",
+ "slug": "prop-X-48",
+ "book": "X",
+ "num": 48,
+ "title": "To find the first binomial straight line.",
+ "body_md": "*To find the first binomial straight line.* \n\nLet two numbers $AC, CB$ be set out such that the sum of them $AB$ has to $BC$ the ratio which a square number has to a square number, but has not to $CA$ the ratio which a square number has to a square number; [Lemma r after x. 28] let any rational straight line $D$ be set out, and let $EF$ be commensurable in length with $D$. Therefore $EF$ is also rational.\n\nLet it be contrived that, \n\nBut $AB$ has to $AC$ the ratio which a number has to a number; \nso that the square on $EF$ is commensurable with the square on $FG$. [x. 6] \n\nAnd $EF$ is rational; \ntherefore $FG$ is also rational. \n\nAnd, since $BA$ has not to $AC$ the ratio which a square number has to a square number,\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

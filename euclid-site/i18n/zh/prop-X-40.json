@@ -1,0 +1,9 @@
+{
+ "slug": "prop-X-40",
+ "title_zh": "若把两条平方不可公度、且使其上的正方形之和为中项面、而所夹矩形为有理面的直线相加，则全线是无理的；称之为有理面与中项面之和的边。",
+ "body_zh_md": "若把两条平方不可公度、且使其上的正方形之和为中项面、而所夹矩形为有理面的直线相加，则全线是无理的；称之为有理面与中项面之和的边。\n\n因为，设两条平方不可公度且满足所给条件的直线 AB、BC 相加 [X. 34]。\n我说，AC 是无理的。\n\n因为，由于 AB、BC 上的正方形之和是中项面，\n而二倍矩形 AB、BC 是有理的，\n所以 AB、BC 上的正方形之和与二倍矩形 AB、BC 不可公度。\n因此 AC 上的正方形也与二倍矩形 AB、BC 不可公度 [X. 16]。\n而二倍矩形 AB、BC 是有理的。\n所以 AC 上的正方形是无理的。\n因此 AC 是无理的 [定义 10.4]——称之为有理面与中项面之和的边。\n\n（这就是）所求证（的）。",
+ "translator": "agent-round-1-batch-B08",
+ "source": "fitzpatrick",
+ "glossary_version": 2,
+ "notes": "the side of a rational plus a medial area 译“有理面与中项面之和的边”，与术语表“中项面的边”一族译法一致；Fitzpatrick 本作 the square-root of a rational plus a medial (area)，按 pilot（X.46 等）已统一的术语译名。"
+}

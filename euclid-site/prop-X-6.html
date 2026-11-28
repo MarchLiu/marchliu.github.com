@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>prop X.6 | Euclid’s Elements (Heath)</title>
+<style>
+  :root {
+    --paper: #fbfaf7; --ink: #182230; --muted: #5f6b7a; --line: #d8d0c0;
+    --accent: #76520f; --accent-soft: #f1e4c3; --link: #174ea6; --panel: #fffdf8;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--paper); color: var(--ink); }
+  body {
+    margin: 0; font-family: ui-serif, Georgia, "Times New Roman", serif;
+    line-height: 1.62; font-size: 17px;
+  }
+  a { color: var(--link); text-underline-offset: 0.16em; }
+  a:hover { color: #0b3d91; }
+  :where(a, button):focus-visible { outline: 3px solid #b7791f; outline-offset: 3px; }
+  .site-header {
+    position: sticky; top: 0; z-index: 5; background: rgba(251,250,247,.96);
+    border-bottom: 1px solid var(--line); backdrop-filter: blur(4px);
+  }
+  .nav-inner {
+    max-width: 1040px; margin: 0 auto; padding: .75rem 1rem;
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  }
+  .home-link { font-weight: 700; text-decoration: none; }
+  .home-link:hover { text-decoration: underline; }
+  .book-chip {
+    color: var(--muted); font-size: .88rem; white-space: nowrap;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main { max-width: 1040px; margin: 0 auto; padding: 2rem 1rem 3rem; }
+  article > header {
+    border-bottom: 2px solid var(--line); margin-bottom: 1.4rem; padding-bottom: 1rem;
+  }
+  .kicker {
+    margin: 0 0 .3rem; color: var(--accent); font-size: .86rem; letter-spacing: .08em;
+    text-transform: uppercase; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  h1 { margin: 0 0 .65rem; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.12; }
+  h2 { margin: 1.7rem 0 .65rem; font-size: 1.35rem; line-height: 1.25; }
+  .enunciation {
+    margin: 0; font-size: clamp(1.1rem, 2vw, 1.35rem); line-height: 1.48; color: #263446;
+  }
+  .figure-card {
+    margin: 1.5rem 0 1.8rem; border: 1px solid var(--line); border-radius: 12px;
+    overflow: hidden; background: #fff; box-shadow: 0 2px 12px rgba(40,32,15,.06);
+  }
+  .figure-canvas {
+    background: #f8f5ee; display: grid; place-items: center; padding: .8rem;
+  }
+  .figure-canvas img, .figure-canvas svg {
+    display: block; max-width: 100%; height: auto; object-fit: contain;
+  }
+  .figure-canvas img { max-height: 520px; }
+  figcaption {
+    padding: .7rem .95rem; color: var(--muted); font-size: .88rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    border-top: 1px solid var(--line);
+  }
+  .prose {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+    padding: clamp(1rem, 2.5vw, 1.6rem);
+  }
+  .prose p { margin: 0 0 1rem; }
+  .prose p:last-child { margin-bottom: 0; }
+  .math { font-family: Georgia, "Times New Roman", serif; font-style: italic; white-space: nowrap; }
+  .qed { text-align: right; font-weight: 700; letter-spacing: .08em; }
+  .missing { color: #8a3b12; }
+  .link-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem;
+  }
+  .link-card {
+    border: 1px solid var(--line); border-radius: 12px; background: var(--panel); padding: 1rem;
+  }
+  .link-card h2 { margin-top: 0; font-size: 1.12rem; }
+  .link-card ul { margin: 0; padding-left: 1.25rem; columns: 2; column-gap: 1.8rem; }
+  .link-card li { break-inside: avoid; margin: .18rem 0; }
+  .empty-note, .caveat, .source-note {
+    color: var(--muted); font-size: .92rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .source-note {
+    margin: 0 0 1rem; padding: .75rem .9rem; border: 1px solid #dfc98f;
+    border-radius: 8px; background: #fff8df;
+  }
+  .caveat {
+    margin-top: 1.5rem; padding: .85rem 1rem; background: #f6f1e5;
+    border-left: 4px solid var(--accent-soft); border-radius: 6px;
+  }
+  footer {
+    max-width: 1040px; margin: 0 auto; padding: 0 1rem 2rem; color: var(--muted);
+    font-size: .86rem; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .bottom-nav { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+  @media (max-width: 720px) {
+    .link-grid { grid-template-columns: 1fr; }
+    .link-card ul { columns: 1; }
+    main { padding-top: 1.25rem; }
+  }
+
+  .lang-toggle {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: .82rem; font-weight: 700; padding: .28rem .7rem; cursor: pointer;
+    border: 1.5px solid var(--accent); border-radius: 999px; background: #fffdf5;
+    color: var(--accent); white-space: nowrap; min-width: 3.2rem;
+  }
+  .lang-toggle:hover { background: var(--accent-soft); }
+  .nav-right { display: flex; align-items: center; gap: .8rem; }
+  .zh-fallback-sep { border: none; border-top: 1px dashed var(--line); margin: 1rem 0; }
+  .translation-credit {
+    color: var(--muted); font-size: .85rem; margin-top: 1.2rem !important;
+    border-top: 1px solid var(--line); padding-top: .6rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  [data-lang-el][hidden] { display: none !important; }
+  div.prose[data-lang-el] { margin-top: 0; }
+  div.prose[data-lang-el="zh"] { background: #fdfbf4; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav-inner" aria-label="Primary">
+    <a class="home-link" href="index.html"><span data-lang-el="en">← Back to dependency graph</span><span data-lang-el="zh" hidden>← 返回依赖关系图</span></a>
+    <span class="nav-right">
+      <span class="book-chip"><span data-lang-el="en">Book X · Proposition 6</span><span data-lang-el="zh" hidden>卷 X · 命题 6</span></span>
+      <button class="lang-toggle" type="button" aria-pressed="false">中文</button>
+    </span>
+  </nav>
+</header>
+<main>
+  <article>
+    <header>
+      <p class="kicker"><span data-lang-el="en">Euclid’s Elements · Heath edition data</span><span data-lang-el="zh" hidden>欧几里得《几何原本》· Heath 版本数据</span></p>
+      <h1>prop X.6</h1>
+      <p class="enunciation"><span data-lang-el="en">If two magnitudes have to one another the ratio which a number has to a number, the magnitudes will be commensurable.</span><span data-lang-el="zh" hidden>若两个量彼此之间的比如同一个数比一个数，则这两个量是可公度的。</span></p>
+    </header>
+
+    <figure class="figure-card">
+      <div class="figure-canvas"><img src="figures/Euclid.X.6.fig.png" alt="Companion geometric diagram for prop X.6" width="1383" height="379"></div>
+      <figcaption><span data-lang-el="en">Companion diagram extracted from the local <code>euclid-fitzpatrick</code> archive and matched by book/number. It is not a scan of Heath’s printed figure, and lettering/edition details may differ.</span><span data-lang-el="zh" hidden>本配图提取自本地 <code>euclid-fitzpatrick</code> 档案，按卷号/命题号匹配。它并非 Heath 印刷版原图的扫描件，字母标注与版本细节可能有差异。</span></figcaption>
+    </figure>
+
+    <section aria-labelledby="full-text-heading">
+      <h2 id="full-text-heading"><span data-lang-el="en">Full text</span><span data-lang-el="zh" hidden>全文</span></h2>
+      <p class="source-note" data-lang-el="en"><strong>Text provenance:</strong> the local Heath shelf row for this proposition contains scraper-agent working notes and truncated/OCR-contaminated fragments. To avoid presenting those notes as Euclid, the full text below uses the complete companion Fitzpatrick English translation from the local shelf; wording is therefore not Heath’s.</p><p class="source-note" data-lang-el="zh" hidden><strong>文本出处：</strong>本条命题的本地 Heath 知识架条目混有抓取代理的工作笔记以及截断/OCR 污染的片段。为避免把这些笔记当作欧几里得原文呈现，下面的全文采用本地知识架中完整的配套 Fitzpatrick 英译本；因此措辞并非 Heath 的译文。</p>
+      <div class="prose" data-lang-el="en">
+<p>If two magnitudes have to one another the ratio which (some) number (has) to (some) number then the magnitudes will be commensurable.</p>
+<p>For let the two magnitudes <span class="math">A</span> and <span class="math">B</span> have to one another the ratio which the number <span class="math">D</span> (has) to the number <span class="math">E</span>. I say that the magnitudes <span class="math">A</span> and <span class="math">B</span> are commensurable.</p>
+<p>For, as many units as there are in <span class="math">D</span>, let <span class="math">A</span> be divided into so many equal (divisions). And let <span class="math">C</span> be equal to one of them. And as many units as there are in <span class="math">E</span>, let <span class="math">F</span> be the sum of so many magnitudes equal to <span class="math">C</span>.</p>
+<p>Therefore, since as many units as there are in <span class="math">D</span>, so many magnitudes equal to <span class="math">C</span> are also in <span class="math">A</span>, therefore whichever part a unit is of <span class="math">D</span>, <span class="math">C</span> is also the same part of <span class="math">A</span>. Thus, as <span class="math">C</span> is to <span class="math">A</span>, so a unit (is) to <span class="math">D</span> [Def. 7.20]. And a unit measures the number <span class="math">D</span>. Thus, <span class="math">C</span> also measures <span class="math">A</span>. And since as <span class="math">C</span> is to <span class="math">A</span>, so a unit (is) to the [number] <span class="math">D</span>, thus, inversely, as <span class="math">A</span> (is) to <span class="math">C</span>, so the number <span class="math">D</span> (is) to a unit [Prop. 5.7~corr.]. Again, since as many units as there are in <span class="math">E</span>, so many (magnitudes) equal to <span class="math">C</span> are also in <span class="math">F</span>, thus as <span class="math">C</span> is to <span class="math">F</span>, so a unit (is) to the [number] <span class="math">E</span> [Def. 7.20]. And it was also shown that as <span class="math">A</span> (is) to <span class="math">C</span>, so <span class="math">D</span> (is) to a unit. Thus, via equality, as <span class="math">A</span> is to <span class="math">F</span>, so <span class="math">D</span> (is) to <span class="math">E</span> [Prop. 5.22]. But, as <span class="math">D</span> (is) to <span class="math">E</span>, so <span class="math">A</span> is to <span class="math">B</span>. And thus as <span class="math">A</span> (is) to <span class="math">B</span>, so (it) also is to <span class="math">F</span> [Prop. 5.11]. Thus, <span class="math">A</span> has the same ratio to each of <span class="math">B</span> and <span class="math">F</span>. Thus, <span class="math">B</span> is equal to <span class="math">F</span> [Prop. 5.9]. And <span class="math">C</span> measures <span class="math">F</span>. Thus, it also measures <span class="math">B</span>. But, in fact, (it) also (measures) <span class="math">A</span>. Thus, <span class="math">C</span> measures (both) <span class="math">A</span> and <span class="math">B</span>. Thus, <span class="math">A</span> is commensurable with <span class="math">B</span> [Def. 10.1].</p>
+<p>Thus, if two magnitudes to one another, and so on.</p>
+<p>Corollary</p>
+<p>So it is clear, from this, that if there are two numbers, like <span class="math">D</span> and <span class="math">E</span>, and a straight-line, like <span class="math">A</span>, then it is possible to contrive that as the number <span class="math">D</span> (is) to the number <span class="math">E</span>, so the straight-line (is) to (another) straight-line ({ i.e.,} <span class="math">F</span>). And if the mean proportion, (say) <span class="math">B</span>, is taken of <span class="math">A</span> and <span class="math">F</span>, then as <span class="math">A</span> is to <span class="math">F</span>, so the (square) on <span class="math">A</span> (will be) to the (square) on <span class="math">B</span>. That is to say, as the first (is) to the third, so the (figure) on the first (is) to the similar, and similarly described, (figure) on the second [Prop. 6.19~corr.]. But, as <span class="math">A</span> (is) to <span class="math">F</span>, so the number <span class="math">D</span> is to the number <span class="math">E</span>. Thus, it has also been contrived that as the number <span class="math">D</span> (is) to the number <span class="math">E</span>, so the (figure) on the straight-line <span class="math">A</span> (is) to the (similar figure) on the straight-line <span class="math">B</span>. (Which is) the very thing it was required to show.</p>
+      </div>
+      <div class="prose" data-lang-el="zh" hidden>
+<p>若两个量彼此之间的比如同一个数比一个数，则这两个量是可公度的。</p>
+<p>因为，设两个量 A、B 彼此之间的比如同数 D 比数 E。我说，量 A、B 是可公度的。</p>
+<p>因为，D 中有多少个单位，就把 A 分成多少个相等的部分。并设 C 等于其中之一。又，E 中有多少个单位，就设 F 为多少个等于 C 的量之和。</p>
+<p>那么，由于 D 中有多少个单位，A 中也有多少个等于 C 的量，所以单位是 D 的怎样一部分，C 也是 A 的同样一部分。于是，C 比 A 如同单位比 D[定义 7.20]。而单位量尽数 D。所以 C 也量尽 A。又由于 C 比 A 如同单位比数 D，所以，反比，A 比 C 如同数 D 比单位[命题 5.7 推论]。再者，由于 E 中有多少个单位，F 中也有多少个等于 C 的量，所以 C 比 F 如同单位比数 E[定义 7.20]。而又已证明 A 比 C 如同 D 比单位。所以，取首末比，A 比 F 如同 D 比 E[命题 5.22]。但 D 比 E 如同 A 比 B。于是 A 比 B 也如同 A 比 F[命题 5.11]。所以 A 比 B、F 中的每一个有相同的比。所以 B 等于 F[命题 5.9]。而 C 量尽 F。所以它也量尽 B。但其实它也量尽 A。所以 C 量尽 A、B。于是 A 与 B 可公度[定义 10.1]。</p>
+<p>于是，若两个量彼此之间，等等。</p>
+<p>推论</p>
+<p>由此可见，若有两个数，如 D、E，和一条直线，如 A，则可以做到使数 D 比数 E 如同直线比另一条直线（即 F）。又若取 A、F 的比例中项（设为）B，则 A 比 F 如同 A 上的正方形比 B 上的正方形。这就是说，第一项比第三项，如同第一项上的图形比第二项上相似且相似地作出的图形[命题 6.19 推论]。但 A 比 F 如同数 D 比数 E。于是也已做到使数 D 比数 E 如同直线 A 上的图形比直线 B 上的相似图形。（这就是）所求证（的）。</p>
+<p class="translation-credit">中文译文为 AI 辅助翻译（依据 Heath/Fitzpatrick 英文文本），术语遵循全站统一术语表（i18n/glossary.md）。如有疑义请以英文原文为准。</p>
+      </div>
+    </section>
+
+    <div class="link-grid">
+      <section class="link-card" aria-labelledby="uses-heading">
+        <h2 id="uses-heading"><span data-lang-el="en">Uses / depends on</span><span data-lang-el="zh" hidden>使用 / 依赖于</span> (3)</h2>
+        <ul><li><a href="prop-V-9.html">prop V.9</a></li><li><a href="prop-V-11.html">prop V.11</a></li><li><a href="prop-V-22.html">prop V.22</a></li></ul>
+      </section>
+      <section class="link-card" aria-labelledby="usedby-heading">
+        <h2 id="usedby-heading"><span data-lang-el="en">Cited by</span><span data-lang-el="zh" hidden>被引用</span> (29)</h2>
+        <ul><li><a href="prop-X-7.html">prop X.7</a></li><li><a href="prop-X-9.html">prop X.9</a></li><li><a href="prop-X-10.html">prop X.10</a></li><li><a href="prop-X-11.html">prop X.11</a></li><li><a href="prop-X-12.html">prop X.12</a></li><li><a href="prop-X-17.html">prop X.17</a></li><li><a href="prop-X-18.html">prop X.18</a></li><li><a href="prop-X-26.html">prop X.26</a></li><li><a href="prop-X-29.html">prop X.29</a></li><li><a href="prop-X-34.html">prop X.34</a></li><li><a href="prop-X-36.html">prop X.36</a></li><li><a href="prop-X-38.html">prop X.38</a></li><li><a href="prop-X-39.html">prop X.39</a></li><li><a href="prop-X-44.html">prop X.44</a></li><li><a href="prop-X-48.html">prop X.48</a></li><li><a href="prop-X-49.html">prop X.49</a></li><li><a href="prop-X-50.html">prop X.50</a></li><li><a href="prop-X-51.html">prop X.51</a></li><li><a href="prop-X-53.html">prop X.53</a></li><li><a href="prop-X-73.html">prop X.73</a></li><li><a href="prop-X-75.html">prop X.75</a></li><li><a href="prop-X-81.html">prop X.81</a></li><li><a href="prop-X-85.html">prop X.85</a></li><li><a href="prop-X-86.html">prop X.86</a></li><li><a href="prop-X-87.html">prop X.87</a></li><li><a href="prop-X-88.html">prop X.88</a></li><li><a href="prop-X-89.html">prop X.89</a></li><li><a href="prop-X-90.html">prop X.90</a></li><li><a href="prop-XIII-6.html">prop XIII.6</a></li></ul>
+      </section>
+    </div>
+
+    <p class="caveat"><span data-lang-el="en">Static page generated from local hypatia shelf data; body source on this page: <strong>companion Fitzpatrick translation</strong>. Known Heath-source imperfections are otherwise preserved, including the Book III numbering anomaly and the fact that X.60 is a lemma in the source entry.</span><span data-lang-el="zh" hidden>本静态页面由本地 hypatia 知识架数据生成；本页正文来源：<strong>配套 Fitzpatrick 英译本</strong>。已知的 Heath 源数据瑕疵均按原样保留，包括卷三编号错位问题，以及 X.60 在源数据中实为一条引理。</span></p>
+    <nav class="bottom-nav" aria-label="Secondary">
+      <a href="index.html"><span data-lang-el="en">← Back to dependency graph home</span><span data-lang-el="zh" hidden>← 返回依赖关系图首页</span></a>
+    </nav>
+  </article>
+</main>
+<footer>
+  <span data-lang-el="en">Figure type on this page: extracted companion figure. All links are relative and the site is intended to work directly from <code>file://</code>.</span><span data-lang-el="zh" hidden>本页附图类型：提取的配套插图。所有链接均为相对链接，本站设计为直接通过 <code>file://</code> 使用。</span>
+</footer>
+<script>
+(function () {
+  var KEY = 'euclid-lang';
+  function current() {
+    try { return localStorage.getItem(KEY) || 'en'; } catch (e) { return 'en'; }
+  }
+  function apply(lang) {
+    document.documentElement.setAttribute('data-lang', lang);
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    document.querySelectorAll('[data-lang-el]').forEach(function (el) {
+      el.hidden = el.getAttribute('data-lang-el') !== lang;
+    });
+    document.querySelectorAll('.lang-toggle').forEach(function (btn) {
+      btn.textContent = lang === 'zh' ? 'EN' : '中文';
+      btn.setAttribute('aria-pressed', lang === 'zh' ? 'true' : 'false');
+      btn.setAttribute('title', lang === 'zh' ? 'Switch to English' : '切换到中文');
+    });
+  }
+  window.euclidSetLang = function (lang) {
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+    apply(lang);
+  };
+  document.addEventListener('click', function (ev) {
+    var btn = ev.target.closest && ev.target.closest('.lang-toggle');
+    if (!btn) return;
+    ev.preventDefault();
+    window.euclidSetLang(current() === 'zh' ? 'en' : 'zh');
+  });
+  apply(current());
+})();
+</script>
+</body>
+</html>

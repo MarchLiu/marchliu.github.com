@@ -1,0 +1,11 @@
+{
+ "id": "prop VII.19",
+ "slug": "prop-VII-19",
+ "book": "VII",
+ "num": 19,
+ "title": "If four numbers be proportional, the number produced from the first and fourth will be equal to the number produced from the second and third; and, if the number produced from the first and fourth be equal to that produced from the second and third, the four numbers will be proportional.",
+ "body_md": "If four numbers be proportional, the number produced from the first and fourth will be equal to the number produced from the second and third; and, if the number produced from the first and fourth be equal to that produced from the second and third, the four numbers will be proportional.\n\nLet $A$ , $B$ , $C$ , $D$ be four numbers in proportion, so that, \nas $A$ is to $B$ , so is $C$ to $D$ ; \nand let $A$ by multiplying $D$ make $E$ , and let $B$ by multiplying $C$ make $F$ ; \nI say that $E$ is equal to $F$ . \nFor let $A$ by multiplying $C$ make $G$ .\n\nSince, then, $A$ by multiplying $C$ has made $G$ , and by multiplying $D$ has made $E$ , \nthe number $A$ by multiplying the two numbers $C$ , $D$ has made $G$ , $E$ . \nTherefore, as $C$ is to $D$ , so is $G$ to $E$ . \nBut, as $C$ is to $D$ , so is $A$ to $B$ ; therefore also, as $A$ is to $B$ , so is $G$ to $E$ . \nAgain, since $A$ by multiplying $C$ has made $G$ , \nbut, further, $B$ has also by multiplying $C$ made $F$ , \nthe two numbers $A$ , $B$ by multiplying a certain number $C$ have made $G$ , $F$ . \nTherefore, as $A$ is to $B$ , so is $G$ to $F$ . \nBut further, as $A$ is to $B$ , so is $G$ to $E$ also; \ntherefore also, as $G$ is to $E$ , so is $G$ to $F$ . \nTherefore $G$ has to each of the numbers $E$ , $F$ the same ratio; \ntherefore $E$ is equal to $F$ . [cf. v. 9] \nAgain, let $E$ be equal to $F$ ; \nI say that, as $A$ is to $B$ , so is $C$ to $D$ . \nFor, with the same construction, since $E$ is equal to $F$ , \ntherefore, as $G$ is to $E$ , so is $G$ to $F$ . \nBut, as $G$ is to $E$ , so is $C$ to $D$ , \nand, as $G$ is to $F$ , so is $A$ to $B$ . \nTherefore also, as $A$ is to $B$ , so is $C$ to $D$ .\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

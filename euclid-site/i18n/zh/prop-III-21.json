@@ -1,0 +1,9 @@
+{
+ "slug": "prop-III-21",
+ "title_zh": "在圆内，同一弓形内的角彼此相等。",
+ "body_zh_md": "在圆内，同一弓形内的角彼此相等。\n\n设 $ABCD$ 为一个圆，角 $BAD$ 与角 $BED$ 为同一弓形 $BAED$ 内的角。\n我说，角 $BAD$ 与角 $BED$ 彼此相等。\n取圆 $ABCD$ 的圆心 $F$，[III. 1]\n连接 $BF$、$FD$。\n现在，由于角 $BFD$ 是圆心角，角 $BAD$ 是圆周角，且它们以同一圆周 $BCD$ 为底，\n所以角 $BFD$ 是角 $BAD$ 的二倍。[III. 20]\n同理，角 $BFD$ 也是角 $BED$ 的二倍。\n所以角 $BAD$ 等于角 $BED$。\n\n所以在圆内，同一弓形内的角彼此相等。\n\n证毕",
+ "translator": "agent-round2-batch-B02",
+ "source": "heath-shelf",
+ "glossary_version": 2,
+ "notes": "英文源虽标记 heath-shelf，实文本为 Fitzpatrick 现代英文体式（导航冗余行已略去）。"
+}

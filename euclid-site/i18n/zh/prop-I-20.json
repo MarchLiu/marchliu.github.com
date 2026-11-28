@@ -1,0 +1,8 @@
+{
+ "slug": "prop-I-20",
+ "title_zh": "在任意三角形中，任意两边之和大于其余的一边。",
+ "body_zh_md": "在任意三角形中，任意两边之和大于其余的一边。\n\n因为，设 $ABC$ 为一个三角形；\n我说，在三角形 $ABC$ 中，任意两边之和大于其余的一边，即\n$BA$、$AC$ 大于 $BC$，$AB$、$BC$ 大于 $AC$，$BC$、$CA$ 大于 $AB$。\n因为，延长 $BA$ 到点 $D$，作 $DA$ 等于 $CA$，并连接 $DC$。\n那么，由于 $DA$ 等于 $AC$，角 $ADC$ 也等于角 $ACD$；[I. 5]\n所以角 $BCD$ 大于角 $ADC$。[公理 5]\n又，由于 $DCB$ 是一个三角形，其中角 $BCD$ 大于角 $BDC$，\n而大角对大边，[I. 19]\n所以 $DB$ 大于 $BC$。\n\n但 $DA$ 等于 $AC$；\n所以 $BA$、$AC$ 大于 $BC$。\n同样我们可以证明 $AB$、$BC$ 也大于 $CA$，$BC$、$CA$ 大于 $AB$。\n因此等等。\n\n证毕",
+ "translator": "agent-round2-batch-B01",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

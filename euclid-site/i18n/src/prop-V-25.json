@@ -1,0 +1,11 @@
+{
+ "id": "prop V.25",
+ "slug": "prop-V-25",
+ "book": "V",
+ "num": 25,
+ "title": "If four magnitudes be proportional, the greatest and the least are greater than the remaining two.",
+ "body_md": "If four magnitudes be proportional, the greatest and the least are greater than the remaining two.\n\nLet the four magnitudes $A B, C D, E, F$ be proportional so that, as $A B$ is to $C D$ , so is $E$ to $F$ , and let $A B$ be the greatest of them and $F$ the least; \n$F$ and let $A B$ be the greatest of them and $F$ the least; I say that $A B$ , $F$ are greater than $C D$ , $E$ . \nFor let $A G$ be made equal to $E$ , and $C H$ equal to $F$ . \nSince, as $A B$ is to $C D$ , so is $E$ to $F$ , \nand $E$ is equal to $A G$ , and $F$ to $C H$ , \ntherefore, as $A B$ is to $C D$ , so is $A G$ to $C H$ . \nAnd since, as the whole $A B$ is to the whole $C D$ , so is the part $A G$ subtracted to the part $C H$ subtracted, \nthe remainder $G B$ will also be to the remainder $H D$ as the whole $A B$ is to the whole $C D$ . [v. 19] \nBut $A B$ is greater than $C D$ ; \ntherefore $G B$ is also greater than $H D$ . \nAnd, since $A G$ is equal to $E$ , and $C H$ to $F$ , therefore $A G$ , $F$ are equal to $C H$ , $E$ . \nAnd if, $G B$ , $H D$ being unequal, and $G B$ greater, $A G$ , $F$ be added to $G B$ and $C H$ , $E$ be added to $H D$ , \nit follows that $A B$ , $F$ are greater than $C D$ , $E$ . \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

@@ -1,0 +1,11 @@
+{
+ "id": "prop X.86",
+ "slug": "prop-X-86",
+ "book": "X",
+ "num": 86,
+ "title": "} Let a rational straight line $A$ be set out, and $G C$ commensurable in length with $A$; therefore $G C$ is rational.",
+ "body_md": "}\nLet a rational straight line $A$ be set out, and $G C$ commensurable in length with $A$;\ntherefore $G C$ is rational.\n\nLet two square numbers $D E$,\n$E F$ be set out, and let their difference $D F$ not be square.\n\n[x. 6, Por.]\ntherefore $B G$ is rational.\nAnd, since the square $\\frac{1}{\\text { ten }} G C$ has not to the square on $G B$ the ratio which a square number has to a square number,\n$C G$ is incommensurable in length with $G B$.\nAnd both are rational ;\ntherefore $C G, G B$ are rational straight lines commensurable in square only;\ntherefore $B C$ is an apotome.\nI say next that it is also a second apotome.\nFor let the square on $H$ be that by which the square on $B G$ is greater than the square on $G C$.\nSince then, as the square on $B G$ is to the square on $G C$, so is the number $E D$ to the number $D F$,\ntherefore, convertendo,\n$[v$. I9, Por.]\nAnd each of the numbers $D E, E F$ is square;\ntherefore $B G$ is commensurable in length with $H$.\n\nAnd $C G$, the annex, is commensurable with the rational straight line $A$ set out.\nTherefore $B C$ is a second apotome. [x. Deff. III. 2]\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

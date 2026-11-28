@@ -1,0 +1,11 @@
+{
+ "id": "prop IX.6",
+ "slug": "prop-IX-6",
+ "book": "IX",
+ "num": 6,
+ "title": "If a number by multiplying itself make a cube number, it will itself also be cube.",
+ "body_md": "If a number by multiplying itself make a cube number, it will itself also be cube.\n\nFor let the number $A$ by multiplying itself make the cube number $B$ ; \nI say that $A$ is also cube. \nFor let $A$ by multiplying $B$ make $C$ . \nSince, then, $A$ by multiplying itself has made $B$ , and by multiplying $B$ has made $C$ , \ntherefore $C$ is cube. \nAnd, since $A$ by multiplying itself has made $B$ , \ntherefore $A$ measures $B$ according to the units in itself. \nBut the unit also measures $A$ according to the units in it. \nTherefore, as the unit is to $A$ , so is $A$ to $B$ . [vii. Def. 20] \nAnd, since $A$ by multiplying $B$ has made $C$ , \ntherefore $B$ measures $C$ according to the units in $A$ . \nBut the unit also measures $A$ according to the units in it.\n\nTherefore, as the unit is to $\\mathcal{A}$ , so is $B$ to $C$ . [vii. Def. 20] \nBut, as the unit is to $\\mathcal{A}$ , so is $\\mathcal{A}$ to $B$ ; therefore also, as $\\mathcal{A}$ is to $B$ , so is $B$ to $C$ . \nAnd, since $B$ , $C$ are cube, \nthey are similar solid numbers. \nTherefore there are two mean proportional numbers between $B$ , $C$ . [viii. 19] \nAnd, as $B$ is to $C$ , so is $\\mathcal{A}$ to $B$ . \nTherefore there are two mean proportional numbers between $\\mathcal{A}$ , $B$ also. [viii. 8] \nAnd $B$ is cube; \ntherefore $\\mathcal{A}$ is also cube. \n[cf. viii. 23]\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

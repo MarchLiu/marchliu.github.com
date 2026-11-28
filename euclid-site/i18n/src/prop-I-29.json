@@ -1,0 +1,11 @@
+{
+ "id": "prop I.29",
+ "slug": "prop-I-29",
+ "book": "I",
+ "num": 29,
+ "title": "A straight line falling on parallel straight lines makes the alternate angles equal to one another, the exterior angle equal to the interior and opposite angle, and the interior angles on the same side equal to two right angles.",
+ "body_md": "A straight line falling on parallel straight lines makes the alternate angles equal to one another, the exterior angle equal to the interior and opposite angle, and the interior angles on the same side equal to two right angles.\n\nFor let the straight line EF fall on the parallel straight lines AB, CD; \nI say that it makes the alternate angles AGH, GHD equal; the exterior angle EGB equal to the interior and opposite angle GHD, and the interior angles on the same side, namely BGH, GHD, equal to two right angles. \nFor, if the angle AGH is unequal to the angle GHD, one of them is greater. \nLet the angle AGH be greater. 15 Let the angle BGH be added to each; therefore the angles AGH, BGH are greater than the angles BGH, GHD.\nBut the angles $AGH, BGH$ are equal to two right angles; [1.13] \ntherefore the angles $BGH, GHD$ are less than two right angles. \nBut straight lines produced indefinitely from angles less than two right angles meet; [Post. 5] \ntherefore $AB, CD$, if produced indefinitely, will meet;\nbut they do not meet, because they are by hypothesis parallel. \nTherefore the angle $AGH$ is not unequal to the angle $GHD$, \nand is therefore equal to it. \nAgain, the angle $AGH$ is equal to the angle $EGB$; [1.15]\ntherefore the angle $EGB$ is also equal to the angle $GHD$. [C. N. 1] \nLet the angle $BGH$ be added to each; \ntherefore the angles $EGB, BGH$ are equal to the angles $BGH, GHD$. [C. N. 2] \nBut the angles $EGB, BGH$ are equal to two right angles; [1.13] \ntherefore the angles $BGH, GHD$ are also equal to two right angles. \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

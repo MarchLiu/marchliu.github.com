@@ -1,0 +1,11 @@
+{
+ "id": "prop I.13",
+ "slug": "prop-I-13",
+ "book": "I",
+ "num": 13,
+ "title": "If a straight line set up on a straight line make angles, it will make either two right angles or angles equal to two right angles.",
+ "body_md": "If a straight line set up on a straight line make angles, it will make either two right angles or angles equal to two right angles.\n\nFor let any straight line $AB$ set up on the straight line $5CD$ make the angles $CBA$ , $ABD$ ; \nI say that the angles $CBA$ , $ABD$ are either two right angles or equal to two right angles. \nNow, if the angle $CBA$ is equal to $10$ the angle $ABD$ , \nthey are two right angles. [Def. 10] But, if not, let $BE$ be drawn from the point $B$ at right angles to $CD$ ; [1. 11] \ntherefore the angles $CBE$ , $EBD$ are two right angles. \nThen, since the angle $CBE$ is equal to the two angles $CBA$ , $ABE$ , \nlet the angle $EBD$ be added to each; \ntherefore the angles $CBE$ , $EBD$ are equal to the three angles $CBA$ , $ABE$ , $EBD$ . [C. N. 2] \nAgain, since the angle $DBA$ is equal to the two angles $DBE$ , $EBA$ , \nlet the angle $ABC$ be added to each; \ntherefore the angles $DBA$ , $ABC$ are equal to the three angles $DBE$ , $EBA$ , $ABC$ . [C. N. 2] \nBut the angles $CBE$ , $EBD$ were also proved equal to the same three angles; \nand things which are equal to the same thing are also equal to one another; [C. N. 1] \ntherefore the angles $CBE$ , $EBD$ are also equal to the angles $DBA$ , $ABC$ .\n\nBut the angles CBE, EBD are two right angles; \ntherefore the angles DBA, ABC are also equal to two right angles. \nTherefore etc:\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

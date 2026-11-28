@@ -1,0 +1,11 @@
+{
+ "id": "prop XII.6",
+ "slug": "prop-XII-6",
+ "book": "XII",
+ "num": 6,
+ "title": "Pyramids which are of the same height and have polygonal bases are to one another as the bases.",
+ "body_md": "Pyramids which are of the same height and have polygonal bases are to one another as the bases.\n\nLet there be pyramids of the same height of which the polygons $ABCDE$ , $FGHKL$ are the bases and the points $M$ , $N$ the vertices; \nI say that, as the base $ABCDE$ is to the base $FGHKL$ , so is the pyramid $ABCDEM$ to the pyramid $FGHKLN$ . \nFor let $AC$ , $AD$ , $FH$ , $FK$ be joined. \nSince then $ABCDM$ , $ACDM$ are two pyramids which have triangular bases and equal height, \nthey are to one another as the bases; [xii. 5] therefore, as the base $ABC$ is to the base $ACD$ , so is the pyramid $ABCDM$ to the pyramid $ACDM$ . \nAnd, componendo, as the base $ABCD$ is to the base $ACD$ , so is the pyramid $ABCDM$ to the pyramid $ACDM$ . [v. 18] \nBut also, as the base $ACD$ is to the base $ADE$ , so is the pyramid $ACDM$ to the pyramid $ADEM$ . [xii. 5] \nTherefore, ex aequali, as the base $ABCD$ is to the base $ADE$ , so is the pyramid $ABCDM$ to the pyramid $ADEM$ . [v. 22] \nAnd, again componendo, as the base $ABCDE$ is to the base $ADE$ , so is the pyramid $ABCDEM$ to the pyramid $ADEM$ . [v. 18] \nSimilarly also it can be proved that, as the base $FGHKL$ is to the base $FGH$ , so is the pyramid $FGHKLN$ to the pyramid $FGHN$ .\n\nAnd, since $ADEM, FGHN$ are two pyramids which have triangular bases and equal height, \ntherefore, as the base $ADE$ is to the base $FGH$ , so is the pyramid $ADEM$ to the pyramid $FGHN$ . [xii. 5] \nBut, as the base $ADE$ is to the base $ABCDE$ , so was the pyramid $ADEM$ to the pyramid $ABCDEM$ . \nTherefore also, ex aequali, as the base $ABCDE$ is to the base $FGH$ , so is the pyramid $ABCDEM$ to the pyramid $FGHN$ . [v. 22] \nBut further, as the base $FGH$ is to the base $FGHKL$ , so also was the pyramid $FGHN$ to the pyramid $FGHKLN$ . \nTherefore also, ex aequali, as the base $ABCDE$ is to the base $FGHKL$ , so is the pyramid $ABCDEM$ to the pyramid $FGHKLN$ . [v. 22]\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

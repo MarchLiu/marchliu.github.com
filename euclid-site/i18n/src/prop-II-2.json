@@ -1,0 +1,11 @@
+{
+ "id": "prop II.2",
+ "slug": "prop-II-2",
+ "book": "II",
+ "num": 2,
+ "title": "If a straight line be cut at random, the rectangle contained by the whole and both of the segments is equal to the square on the whole.",
+ "body_md": "If a straight line be cut at random, the rectangle contained by the whole and both of the segments is equal to the square on the whole.\n\nFor let the straight line AB be cut at random at the point $C$ ; \nI say that the rectangle contained by. $A B$ , $B C$ together with the rectangle contained by $B A$ , $A C$ is equal to the square on $A B$ \nFor let the square $A D E B$ be described on $A B$ [1. 46], and let $C F$ be drawn through $C$ parallel to either $A D$ or $B E$ . [1. 31] \nThen $A E$ is equal to $A F$ , $C E$ . \nNow $A E$ is the square on $A B$ ; \n$A F$ is the rectangle contained by $B A$ , $A C$ , for it is contained by $D A$ , $A C$ , and $A D$ is equal to $A B$ ; \nand $C E$ is the rectangle $A B$ , $B C$ , for $B E$ is equal to $A B$ . \nTherefore the rectangle $B A$ , $A C$ together with the rectangle $A B$ , $B C$ is equal to the square on $A B$ . \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

@@ -1,0 +1,9 @@
+{
+ "slug": "prop-X-34",
+ "title_zh": "求作两条平方不可公度的直线，使它们上的正方形之和是中项面，而它们所夹的矩形是有理的。",
+ "body_zh_md": "求作两条平方不可公度的直线，使它们上的正方形之和是中项面，而它们所夹的矩形是有理的。设取出两条仅平方可公度的中项线 AB、BC，使它们所夹的矩形是有理的，且 AB 上的正方形大于 BC 上的正方形，所大的是与 AB 不可公度的一条直线上的正方形；\n\n设在 AB 上作半圆 ADB，设 BC 在 E 被平分，设在 AB 上贴放一个等于 BE 上正方形且缺少一个正方形的平行四边形，即矩形 AE、EB；所以 AF 与 FB 长度不可公度。[X. 18]设从 F 作 FD 与 AB 成直角，并连接 AD、DB。\n\n由于 AF 与 FB 长度不可公度，所以矩形 BA、AF 也与矩形 AB、BF 不可公度。但矩形 BA、AF 等于 AD 上的正方形，矩形 AB、BF 等于 DB 上的正方形；所以 AD 上的正方形也与 DB 上的正方形不可公度。又，由于 AB 上的正方形是中项面，所以 AD、DB 上的正方形之和也是中项面。[III. 31, I. 47]又，由于 BC 是 DF 的二倍，所以矩形 AB、BC 也是矩形 AB、FD 的二倍。但矩形 AB、BC 是有理的；所以矩形 AB、FD 也是有理的。[X. 6]但矩形 AB、FD 等于矩形 AD、DB，所以矩形 AD、DB 也是有理的。于是已求出两条平方不可公度的直线 AD、DB，使它们上的正方形之和是中项面，而它们所夹的矩形是有理的。\n\n证毕",
+ "translator": "agent-29-batch-B07",
+ "source": "heath-pdf",
+ "glossary_version": 2,
+ "notes": "英文源为 Heath 扫描版 OCR 文本，噪声较多（如\"namely the rectangle\"后缺\"AE, EB\"、\"incom-\"断词、F-llB--~E----:C 为图示残迹、\"incommensurable with\"后缺\"the rectangle AB, BF\"、\"the rectangle\"后缺\"AB, FD\"），译文按数学上下文补全校正。"
+}

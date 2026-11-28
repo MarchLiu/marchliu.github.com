@@ -1,0 +1,11 @@
+{
+ "id": "prop I.46",
+ "slug": "prop-I-46",
+ "book": "I",
+ "num": 46,
+ "title": "On a given straight line to describe a square.",
+ "body_md": "On a given straight line to describe a square.\n\nLet $AB$ be the given straight line; thus it is required to describe a square on the straight line $AB$ . \nLet $AC$ be drawn at right angles to the straight line $AB$ from the point $A$ on it [1. 11], and let $AD$ be made equal to $AB$ ; \nthrough the point $D$ let $DE$ be drawn to parallel to $AB$ , \nand through the point $B$ let $BE$ be drawn parallel to $AD$ .\n\nTherefore $ADEB$ is a parallelogram; \ntherefore $AB$ is equal to $DE$ , and $AD$ to $BE$ . [1. 34] \nBut $AB$ is equal to $AD$ ; \ntherefore the four straight lines $BA$ , $AD$ , $DE$ , $EB$ are equal to one another; \ntherefore the parallelogram $ADEB$ is equilateral. \nI say next that it is also right- angled. \nFor, since the straight line $AD$ falls upon the parallels $20 AB$ , $DE$ , \nthe angles $BAD$ , $ADE$ are equal to two right angles. \n[1. 29] \nBut the angle $BAD$ is right; \ntherefore the angle $ADE$ is also right. \nAnd in parallelogrammic areas the opposite sides and $25$ angles are equal to one another; [1. 34] \ntherefore each of the opposite angles $ABE$ , $BED$ is also right. \nTherefore $ADEB$ is right- angled. \nAnd it was also proved equilateral. \nTherefore it is a square; and it is described on the straight line $AB$ .\n\nQ. E. F.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

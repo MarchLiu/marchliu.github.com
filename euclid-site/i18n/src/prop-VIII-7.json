@@ -1,0 +1,11 @@
+{
+ "id": "prop VIII.7",
+ "slug": "prop-VIII-7",
+ "book": "VIII",
+ "num": 7,
+ "title": "If there be as many numbers as we please in continued proportion, and the first measure the last, it will measure the second also.",
+ "body_md": "If there be as many numbers as we please in continued proportion, and the first measure the last, it will measure the second also.\n\nLet there be as many numbers as we please, $A, B, C, D$ , in continued proportion; and let $A$ measure $D$ ; \nlet $A$ measure $D$ ; \nI say that $A$ also measures $B$ . \nFor, if $A$ does not measure \n$B$ , neither will any other of the numbers measure any other. \nBut $A$ measures $D$ . \nTherefore $A$ also measures $B$ . \n[VIII. 6]\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

@@ -1,0 +1,11 @@
+{
+ "id": "prop VI.17",
+ "slug": "prop-VI-17",
+ "book": "VI",
+ "num": 17,
+ "title": "If three straight lines be proportional, the rectangle contained by the extremes is equal to the square on the mean; and, if the rectangle contained by the extremes be equal to the square on the mean, the three straight lines will be proportional.",
+ "body_md": "If three straight lines be proportional, the rectangle contained by the extremes is equal to the square on the mean; and, if the rectangle contained by the extremes be equal to the square on the mean, the three straight lines will be proportional.\n\nLet the three straight lines $A$ , $B$ , $C$ be proportional, so that, as $A$ is to $B$ , so is $B$ to $C$ ; \nI say that the rectangle contained by $A$ , $C$ is equal to the square on $B$ . \nLet $D$ be made equal to $B$ . \nThen, since, as $A$ is to $B$ , so is $B$ to $C$ , and $B$ is equal to $D$ , \ntherefore, as $A$ is to $B$ , so is $D$ to $C$ . \nBut, if four straight lines be proportional, the rectangle contained by the extremes is equal to the rectangle contained by the means. [VI. 16] \nTherefore the rectangle $A$ , $C$ is equal to the rectangle $B$ , $D$ . \nBut the rectangle $B$ , $D$ is the square on $B$ , for $B$ is equal to $D$ ; \ntherefore the rectangle contained by $A$ , $C$ is equal to the square on $B$ . \nNext, let the rectangle $A$ , $C$ be equal to the square on $B$ ; I say that, as $A$ is to $B$ , so is $B$ to $C$ .\n\nFor, with the same construction, since the rectangle $A$ , $C$ is equal to the square on $B$ , while the square on $B$ is the rectangle $B$ , $D$ , for $B$ is equal to $D$ , therefore the rectangle $A$ , $C$ is equal to the rectangle $B$ , $D$ . \nBut, if the rectangle contained by the extremes be equal to that contained by the means, the four straight lines are proportional. [VI. 16] \nTherefore, as $A$ is to $B$ , so is $D$ to $C$ . \nBut $B$ is equal to $D$ ; \ntherefore, as $A$ is to $B$ , so is $B$ to $C$ . \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

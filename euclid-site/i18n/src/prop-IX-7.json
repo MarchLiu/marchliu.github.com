@@ -1,0 +1,11 @@
+{
+ "id": "prop IX.7",
+ "slug": "prop-IX-7",
+ "book": "IX",
+ "num": 7,
+ "title": "If a composite number by multiplying any number make some number, the product will be solid.",
+ "body_md": "If a composite number by multiplying any number make some number, the product will be solid.\n\nFor let the composite number $\\mathcal{A}$ by multiplying any number $B$ make $C$ ; \nI say that $C$ is solid. \nFor, since $\\mathcal{A}$ is composite, it will be measured by some number. [vii. Def. 13] \nLet it be measured by $D$ ; \nand, as many times as $D$ measures $\\mathcal{A}$ , so many units let there be in $\\mathcal{E}$ .\n\nSince then $D$ measures $\\mathcal{A}$ according to the units in $E$ , therefore $E$ by multiplying $D$ has made $\\mathcal{A}$ . [VII. Def. 15] \nAnd, since $\\mathcal{A}$ by multiplying $B$ has made $C$ , and $\\mathcal{A}$ is the product of $D$ , $E$ , therefore the product of $D$ , $E$ by multiplying $B$ has made $C$ . \nTherefore $C$ is solid, and $D$ , $E$ , $B$ are its sides.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

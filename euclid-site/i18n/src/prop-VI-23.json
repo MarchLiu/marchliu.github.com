@@ -1,0 +1,11 @@
+{
+ "id": "prop VI.23",
+ "slug": "prop-VI-23",
+ "book": "VI",
+ "num": 23,
+ "title": "Equiangular parallelograms have to one another the ratio compounded of the ratios of their sides.",
+ "body_md": "Equiangular parallelograms have to one another the ratio compounded of the ratios of their sides.\n\nLet $A C$ , $C F$ be equiangular parallelograms having the angle $B C D$ equal to the angle $E C G$ ; \nI say that the parallelogram $A C$ has to the parallelogram $C F$ the ratio compounded of the ratios of the sides. \nFor let them be placed so that $B C$ is in a straight line with $C G$ ; \ntherefore $D C$ is also in a straight line with $C E$ . \nLet the parallelogram $D G$ be completed; \nlet a straight line $K$ be set out, and let it be contrived that, \nas $B C$ is to $C G$ , so is $K$ to $L$ , \nand, as $D C$ is to $C E$ , so is $L$ to $M$ . [vi. 12]\n\nThen the ratios of $K$ to $L$ and of $L$ to $M$ are the same as the ratios of the sides, namely of $BC$ to $CG$ and of $DC$ to $CE$ . \nBut the ratio of $K$ to $M$ is compounded of the ratio of $K$ to $L$ and of that of $L$ to $M$ ; \nso that $K$ has also to $M$ the ratio compounded of the ratios of the sides. \nNow since, as $BC$ is to $CG$ , so is the parallelogram $AC$ to the parallelogram $CH$ , [VI. 1] \nwhile, as $BC$ is to $CG$ , so is $K$ to $L$ , \ntherefore also, as $K$ is to $L$ , so is $AC$ to $CH$ . [V. 11] \nAgain, since, as $DC$ is to $CE$ , so is the parallelogram $CH$ to $CF$ , [VI. 1] \nwhile, as $DC$ is to $CE$ , so is $L$ to $M$ , \ntherefore also, as $L$ is to $M$ , so is the parallelogram $CH$ to the parallelogram $CF$ . [V. 11] \nSince then it was proved that, as $K$ is to $L$ , so is the parallelogram $AC$ to the parallelogram $CH$ , \nand, as $L$ is to $M$ , so is the parallelogram $CH$ to the parallelogram $CF$ , \ntherefore, ex aequali, as $K$ is to $M$ , so is $AC$ to the parallelogram $CF$ . \nBut $K$ has to $M$ the ratio compounded of the ratios of the sides; \ntherefore $AC$ also has to $CF$ the ratio compounded of the ratios of the sides. \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

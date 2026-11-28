@@ -1,0 +1,11 @@
+{
+ "id": "prop IX.21",
+ "slug": "prop-IX-21",
+ "book": "IX",
+ "num": 21,
+ "title": "If as many even numbers as we please be added together, the whole is even.",
+ "body_md": "If as many even numbers as we please be added together, the whole is even.\n\nFor let as many even numbers as we please, $AB, BC, CD, DE$ , be added together; \nI say that the whole $AE$ is even. \nFor, since each of the numbers $AB, BC, CD, DE$ is even, it has a half part; [vii. Def. 6] \nso that the whole $AE$ also has a half part. \nBut an even number is that which is divisible into two equal parts; [id.] therefore $AE$ is even.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

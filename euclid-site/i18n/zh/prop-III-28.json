@@ -1,0 +1,8 @@
+{
+ "slug": "prop-III-28",
+ "title_zh": "在相等的圆内，相等的直线截出相等的圆周，大圆周等于大圆周，小圆周等于小圆周。",
+ "body_zh_md": "在相等的圆内，相等的直线截出相等的圆周，大圆周等于大圆周，小圆周等于小圆周。\n\n设 $ABC$、$DEF$ 为相等的圆，\n在两圆内设 $AB$、$DE$ 为相等的直线，\n截出大圆周 $ACB$、$DFE$ 与小圆周 $AGB$、$DHE$；\n我说，大圆周 $ACB$ 等于大圆周 $DFE$，小圆周 $AGB$ 等于 $DHE$。\n因为取两圆的圆心 $K$、$L$，\n连接 $AK$、$KB$、$DL$、$LE$。\n现在，由于两圆相等，\n半径也相等；\n所以两边 $AK$、$KB$ 等于两边 $DL$、$LE$；\n而底边 $AB$ 等于底边 $DE$；\n所以角 $AKB$ 等于角 $DLE$。[I. 8]\n但立在圆心处的等角立在相等的圆周上；[III. 26]\n所以圆周 $AGB$ 等于 $DHE$。\n\n而整个圆 $ABC$ 也等于整个圆 $DEF$；\n所以余下的圆周 $ACB$ 也等于余下的圆周 $DFE$。\n因此等等。\n\n证毕",
+ "translator": "agent-round2-batch-B02",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

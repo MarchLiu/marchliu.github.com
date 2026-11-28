@@ -1,0 +1,11 @@
+{
+ "id": "prop X.21",
+ "slug": "prop-X-21",
+ "book": "X",
+ "num": 21,
+ "title": "The rectangle contained by rational straight lines commensurable in square only is irrational, and the side of the square equal to it is irrational. Let the latter be called medial.",
+ "body_md": "The rectangle contained by rational straight lines commensurable in square only is irrational, and the side of the square equal to it is irrational. Let the latter be called medial. For let the rectangle A C be contained by the rational straight lines AB, BC commensurable in square only; 5° I say that A C is irrational, and the side of the square equal to it is irrational; and let the latter be called medial. D..----, For on AB let the square AD be described; therefore AD is rational. [x. Def. 4] B - - A And, since AB is incommensurable in length with BC, for by hypothesis they are commensurable 111 Cl...-----1 square only, while AB is equal to BD, therefore DB is also incommensurable in length with BC. And, as DB is toBC, so is AD to AC; [VI. I] therefore DA is incommensurable with A C. [x. II] But DA is rational; therefore A C is irrational, so that the side of the square equal to A C is also irrational. And let the latter be called medial. Q. E. D.",
+ "source": "heath-pdf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

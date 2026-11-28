@@ -1,0 +1,11 @@
+{
+ "id": "prop XIII.5",
+ "slug": "prop-XIII-5",
+ "book": "XIII",
+ "num": 5,
+ "title": "If a straight line be cut in extreme and mean ratio, and there be added to it a straight line equal to the greater segment, the whole straight line has been cut in extreme and mean ratio, and the original straight line is the greater segment.",
+ "body_md": "If a straight line be cut in extreme and mean ratio, and there be added to it a straight line equal to the greater segment, the whole straight line has been cut in extreme and mean ratio, and the original straight line is the greater segment.\n\nFor let the straight line $AB$ be cut in extreme and mean ratio at the point $C$ , \nlet $AC$ be the greater segment, and let $AD$ be equal to $AC$ . \nI say that the straight line $DB$ has been cut in extreme and mean ratio at $A$ , and the original straight line $AB$ is the greater segment. \nFor let the square $AE$ be described on $AB$ , and let the figure be drawn.\n\nSince $AB$ has been cut in extreme and mean ratio at $C$ , therefore the rectangle $AB$ , $BC$ is equal to the square on $AC$ . [vi. Def. 3, vi. 17] \nAnd $CE$ is the rectangle $AB$ , $BC$ , and $CH$ the square on $AC$ ; \ntherefore $CE$ is equal to $HC$ . \nBut $HE$ is equal to $CE$ , and $DH$ is equal to $HC$ ; \ntherefore $DH$ is also equal to $HE$ . \nAnd $DK$ is the rectangle $BD$ , $DA$ , \nfor $AD$ is equal to $DL$ ; \nand $AE$ is the square on $AB$ ; \nTherefore, as $DB$ is to $BA$ , so is $BA$ to $AD$ . [vi. 17] \nAnd $DB$ is greater than $BA$ ; \ntherefore $BA$ is also greater than $AD$ . [vi. 14] \nTherefore $DB$ has been cut in extreme and mean ratio at $A$ , and $AB$ is the greater segment.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

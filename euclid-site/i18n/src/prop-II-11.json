@@ -1,0 +1,11 @@
+{
+ "id": "prop II.11",
+ "slug": "prop-II-11",
+ "book": "II",
+ "num": 11,
+ "title": "To cut a given straight line so that the rectangle contained by the whole and one of the segments is equal to the square on the remaining segment.",
+ "body_md": "To cut a given straight line so that the rectangle contained by the whole and one of the segments is equal to the square on the remaining segment.\n\nLet $AB$ be the given straight line; thus it is required to cut $AB$ so that the rectangle contained by the whole and one of the segments is equal to the square on the remaining segment. \nFor let the square $ABDC$ be described on $AB$ ; [1. 46] \nlet $AC$ be bisected at the point $E$ , and let $BE$ be joined; \nlet $CA$ be drawn through to $F$ , and let $EF$ be made equal to $BE$ ; \nlet the square $FH$ be described on $AF$ , and let $GH$ be drawn through to $K$ . \nI say that $AB$ has been cut at $H$ so as to make the rectangle contained by $AB$ , $BH$ equal to the square on $AH$ . \nFor, since the straight line $AC$ has been bisected at $E$ , and $FA$ is added to it, \nthe rectangle contained by $CF$ , $FA$ together with the square on $AE$ is equal to the square on $EF$ . [1. 6] \nBut $EF$ is equal to $EB$ ; \ntherefore the rectangle $CF$ , $FA$ together with the square on $AE$ is equal to the square on $EB$ . \nBut the squares on $BA$ , $AE$ are equal to the square on $EB$ , for the angle at $A$ is right; [1. 47] \ntherefore the rectangle $CF$ , $FA$ together with the square on $AE$ is equal to the squares on $BA$ , $AE$ . \nLet the square on $AE$ be subtracted from each; \ntherefore the rectangle $CF$ , $FA$ which remains is equal to the square on $AB$ .\n\nNow the rectangle $CF, FA$ is $FK$ , for $AF$ is equal to $FG$ ; \nand the square on $AB$ is $AD$ ; \ntherefore $FK$ is equal to $AD$ . \nLet $AK$ be subtracted from each ; \ntherefore $FH$ which remains is equal to $HD$ . \nAnd $HD$ is the rectangle $AB, BH$ , for $AB$ is equal to $BD$ ; \nand $FH$ is the square on $AH$ ; \ntherefore the rectangle contained by $AB, BH$ is equal to the square on $HA$ . \ntherefore the given straight line $AB$ has been cut at $H$ so as to make the rectangle contained by $AB, BH$ equal to the square on $HA$ .\n\nQ. E. F.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

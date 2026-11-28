@@ -1,0 +1,11 @@
+{
+ "id": "prop X.73",
+ "slug": "prop-X-73",
+ "book": "X",
+ "num": 73,
+ "title": "If from a rational straight line there be subtracted a rational straight line commensurable with the whole in square only, the remainder is irrational; and let it be called an apotome.",
+ "body_md": "If from a rational straight line there be subtracted a rational straight line commensurable with the whole in square only, the remainder is irrational; and let it be called an apotome.\n\nFor from the rational straight line $A B$ let the rational straight line $B C$, commensurable with the whole in square only, be subtracted ;\nI say that the remainder $A C$ is the irrational straight line called apotome.\nFor, since $A B$ is incommensurable in length with $B C$, and, as $A B$ is to $B C$, so is the square on $A B$ to the rectangle $A B, B C$, therefore the square on $A B$ is incommensurable with the rectangle $A B, B C$.\n\nAnd, inasmuch as the squares on $A B, B C$ are equal to twice the rectangle $A B, B C$ together with the square on $C A$,\ntherefore $A C$ is irrational.\nAnd let it be called an apoptome.\n$$\\begin{array}{l}\n\\text { [11, } 7 \\\\\n\\text { [x. } 13,16\n\\end{array}$$\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

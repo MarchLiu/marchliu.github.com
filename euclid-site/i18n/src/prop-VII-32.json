@@ -1,0 +1,11 @@
+{
+ "id": "prop VII.32",
+ "slug": "prop-VII-32",
+ "book": "VII",
+ "num": 32,
+ "title": "Any number either is prime or is measured by some prime number.",
+ "body_md": "Any number either is prime or is measured by some prime number.\n\nLet $\\mathcal{A}$ be a number; \nI say that $\\mathcal{A}$ either is prime or is measured by some prime number. \nIf now $\\mathcal{A}$ is prime, that which was A enjoined will have been done. \nBut if it is composite, some prime number will measure it. \nTherefore any number either is prime or is measured by some prime number.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

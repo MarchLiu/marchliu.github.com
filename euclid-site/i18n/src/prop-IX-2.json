@@ -1,0 +1,11 @@
+{
+ "id": "prop IX.2",
+ "slug": "prop-IX-2",
+ "book": "IX",
+ "num": 2,
+ "title": "If two numbers by multiplying one another make a square number, they are similar plane numbers.",
+ "body_md": "If two numbers by multiplying one another make a square number, they are similar plane numbers.\n\nLet $A, B$ be two numbers, and let $A$ by multiplying $B$ make the square number $C$ ; \nI say that $A, B$ are similar plane numbers. \nFor let $A$ by multiplying itself make $D$ ; \ntherefore $D$ is square. \nNow, since $A$ by multiplying itself has made $D$ , and by multiplying $B$ has made $C$ , \ntherefore, as $A$ is to $B$ , so is $D$ to $C$ . \nAnd, since $D$ is square, and $C$ is so also, therefore $D$ , $C$ are similar plane numbers. \nTherefore one mean proportional number falls between $D$ , $C$ . [VII. 18] \nAnd, as $D$ is to $C$ , so is $A$ to $B$ ; \ntherefore one mean proportional number falls between $A, B$ also. [VII. 8] \nBut, if one mean proportional number fall between two numbers, they are similar plane numbers; [VII. 20] therefore $A, B$ are similar plane numbers.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

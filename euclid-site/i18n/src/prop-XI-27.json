@@ -1,0 +1,11 @@
+{
+ "id": "prop XI.27",
+ "slug": "prop-XI-27",
+ "book": "XI",
+ "num": 27,
+ "title": "On a given straight line to describe a parallelepipedal solid similar and similarly situated to a given parallelepipedal solid.",
+ "body_md": "On a given straight line to describe a parallelepipedal solid similar and similarly situated to a given parallelepipedal solid.\n\nLet $AB$ be the given straight line and $CD$ the given parallelepipedal solid; thus it is required to describe on the given straight line $AB$ a parallelepipedal solid similar and similarly situated to the given parallelepipedal solid $CD$ . \nFor on the straight line $AB$ and at the point $A$ on it let the solid angle, contained by the angles $BAH$ , $HAK$ , $KAB$ , be constructed equal to the solid angle at $C$ , so that the angle $BAH$ is equal to the angle $ECF$ , the angle $BAK$ equal to the angle $ECG$ , and the angle $KAH$ to the angle $GCF$ ; and let it be contrived that, as $EC$ is to $CG$ , so is $BA$ to $AK$ , and, as $GC$ is to $CF$ , so is $KA$ to $AH$ . \nTherefore also, ex aequali, as $EC$ is to $CF$ , so is $BA$ to $AH$ . \nLet the parallelogram $HB$ and the solid $AL$ be completed. \nNow since, as $EC$ is to $CG$ , so is $BA$ to $AK$ , and the sides about the equal angles $ECG$ , $BAK$ are thus proportional,\n\nFor the same reason the parallelogram $KH$ is also similar to the parallelogram $GF$ , and further $FE$ to $HB$ ; therefore three parallelograms of the solid $CD$ are similar to three parallelograms of the solid $AL$ . \nTherefore on the given straight line $AB$ there has been described $AL$ similar and similarly situated to the given parallelepipedal solid $CD$ .\n\nQ. E. F.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

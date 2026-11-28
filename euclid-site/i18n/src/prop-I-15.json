@@ -1,0 +1,11 @@
+{
+ "id": "prop I.15",
+ "slug": "prop-I-15",
+ "book": "I",
+ "num": 15,
+ "title": "If two straight lines cut one another, they make the vertical angles equal to one another.",
+ "body_md": "If two straight lines cut one another, they make the vertical angles equal to one another.\n\nFor let the straight lines $AB$ , $CD$ cut one another at the point $E$ ; \nI say that the angle $AEC$ is equal to the angle $DEB$ , \nand the angle $CEB$ to the angle $AED$ . \nFor, since the straight line $AE$ stands on the straight line $CD$ , making the angles $CEA$ , $AED$ , the angles $CEA$ , $AED$ are equal to two right angles.\n\nAgain, since the straight line $DE$ stands on the straight line $AB$ , making the angles $AED$ , $DEB$ , \nthe angles $AED$ , $DEB$ are equal to two right angles. \n[1.13] \nBut the angles $CEA$ , $AED$ were also proved equal to two right angles; \ntherefore the angles $CEA$ , $AED$ are equal to the angles $AED$ , $DEB$ . [Post. 4 and C. N. 1] \nLet the angle $AED$ be subtracted from each; \ntherefore the remaining angle $CEA$ is equal to the remaining angle $BED$ . [C. N. 3] \nSimilarly it can be proved that the angles $CEB$ , $DEA$ are also equal. \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

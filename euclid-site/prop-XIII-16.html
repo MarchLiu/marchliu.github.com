@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>prop XIII.16 | Euclid’s Elements (Heath)</title>
+<style>
+  :root {
+    --paper: #fbfaf7; --ink: #182230; --muted: #5f6b7a; --line: #d8d0c0;
+    --accent: #76520f; --accent-soft: #f1e4c3; --link: #174ea6; --panel: #fffdf8;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--paper); color: var(--ink); }
+  body {
+    margin: 0; font-family: ui-serif, Georgia, "Times New Roman", serif;
+    line-height: 1.62; font-size: 17px;
+  }
+  a { color: var(--link); text-underline-offset: 0.16em; }
+  a:hover { color: #0b3d91; }
+  :where(a, button):focus-visible { outline: 3px solid #b7791f; outline-offset: 3px; }
+  .site-header {
+    position: sticky; top: 0; z-index: 5; background: rgba(251,250,247,.96);
+    border-bottom: 1px solid var(--line); backdrop-filter: blur(4px);
+  }
+  .nav-inner {
+    max-width: 1040px; margin: 0 auto; padding: .75rem 1rem;
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  }
+  .home-link { font-weight: 700; text-decoration: none; }
+  .home-link:hover { text-decoration: underline; }
+  .book-chip {
+    color: var(--muted); font-size: .88rem; white-space: nowrap;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main { max-width: 1040px; margin: 0 auto; padding: 2rem 1rem 3rem; }
+  article > header {
+    border-bottom: 2px solid var(--line); margin-bottom: 1.4rem; padding-bottom: 1rem;
+  }
+  .kicker {
+    margin: 0 0 .3rem; color: var(--accent); font-size: .86rem; letter-spacing: .08em;
+    text-transform: uppercase; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  h1 { margin: 0 0 .65rem; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.12; }
+  h2 { margin: 1.7rem 0 .65rem; font-size: 1.35rem; line-height: 1.25; }
+  .enunciation {
+    margin: 0; font-size: clamp(1.1rem, 2vw, 1.35rem); line-height: 1.48; color: #263446;
+  }
+  .figure-card {
+    margin: 1.5rem 0 1.8rem; border: 1px solid var(--line); border-radius: 12px;
+    overflow: hidden; background: #fff; box-shadow: 0 2px 12px rgba(40,32,15,.06);
+  }
+  .figure-canvas {
+    background: #f8f5ee; display: grid; place-items: center; padding: .8rem;
+  }
+  .figure-canvas img, .figure-canvas svg {
+    display: block; max-width: 100%; height: auto; object-fit: contain;
+  }
+  .figure-canvas img { max-height: 520px; }
+  figcaption {
+    padding: .7rem .95rem; color: var(--muted); font-size: .88rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    border-top: 1px solid var(--line);
+  }
+  .prose {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+    padding: clamp(1rem, 2.5vw, 1.6rem);
+  }
+  .prose p { margin: 0 0 1rem; }
+  .prose p:last-child { margin-bottom: 0; }
+  .math { font-family: Georgia, "Times New Roman", serif; font-style: italic; white-space: nowrap; }
+  .qed { text-align: right; font-weight: 700; letter-spacing: .08em; }
+  .missing { color: #8a3b12; }
+  .link-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem;
+  }
+  .link-card {
+    border: 1px solid var(--line); border-radius: 12px; background: var(--panel); padding: 1rem;
+  }
+  .link-card h2 { margin-top: 0; font-size: 1.12rem; }
+  .link-card ul { margin: 0; padding-left: 1.25rem; columns: 2; column-gap: 1.8rem; }
+  .link-card li { break-inside: avoid; margin: .18rem 0; }
+  .empty-note, .caveat, .source-note {
+    color: var(--muted); font-size: .92rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .source-note {
+    margin: 0 0 1rem; padding: .75rem .9rem; border: 1px solid #dfc98f;
+    border-radius: 8px; background: #fff8df;
+  }
+  .caveat {
+    margin-top: 1.5rem; padding: .85rem 1rem; background: #f6f1e5;
+    border-left: 4px solid var(--accent-soft); border-radius: 6px;
+  }
+  footer {
+    max-width: 1040px; margin: 0 auto; padding: 0 1rem 2rem; color: var(--muted);
+    font-size: .86rem; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .bottom-nav { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+  @media (max-width: 720px) {
+    .link-grid { grid-template-columns: 1fr; }
+    .link-card ul { columns: 1; }
+    main { padding-top: 1.25rem; }
+  }
+
+  .lang-toggle {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: .82rem; font-weight: 700; padding: .28rem .7rem; cursor: pointer;
+    border: 1.5px solid var(--accent); border-radius: 999px; background: #fffdf5;
+    color: var(--accent); white-space: nowrap; min-width: 3.2rem;
+  }
+  .lang-toggle:hover { background: var(--accent-soft); }
+  .nav-right { display: flex; align-items: center; gap: .8rem; }
+  .zh-fallback-sep { border: none; border-top: 1px dashed var(--line); margin: 1rem 0; }
+  .translation-credit {
+    color: var(--muted); font-size: .85rem; margin-top: 1.2rem !important;
+    border-top: 1px solid var(--line); padding-top: .6rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  [data-lang-el][hidden] { display: none !important; }
+  div.prose[data-lang-el] { margin-top: 0; }
+  div.prose[data-lang-el="zh"] { background: #fdfbf4; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav-inner" aria-label="Primary">
+    <a class="home-link" href="index.html"><span data-lang-el="en">← Back to dependency graph</span><span data-lang-el="zh" hidden>← 返回依赖关系图</span></a>
+    <span class="nav-right">
+      <span class="book-chip"><span data-lang-el="en">Book XIII · Proposition 16</span><span data-lang-el="zh" hidden>卷 XIII · 命题 16</span></span>
+      <button class="lang-toggle" type="button" aria-pressed="false">中文</button>
+    </span>
+  </nav>
+</header>
+<main>
+  <article>
+    <header>
+      <p class="kicker"><span data-lang-el="en">Euclid’s Elements · Heath edition data</span><span data-lang-el="zh" hidden>欧几里得《几何原本》· Heath 版本数据</span></p>
+      <h1>prop XIII.16</h1>
+      <p class="enunciation"><span data-lang-el="en">To construct an icosahedron and comprehend it in a sphere, like the aforesaid figures; and to prove that the side of the icosahedron is the irrational straight line called minor.</span><span data-lang-el="zh" hidden>求作一个二十面体并把它包含在一个球内，如上述各图形那样；并证明二十面体的边是称为小线的无理直线。</span></p>
+    </header>
+
+    <figure class="figure-card">
+      <div class="figure-canvas"><img src="figures/Euclid.XIII.16.fig.png" alt="Companion geometric diagram for prop XIII.16" width="2092" height="2125"></div>
+      <figcaption><span data-lang-el="en">Companion diagram extracted from the local <code>euclid-fitzpatrick</code> archive and matched by book/number. It is not a scan of Heath’s printed figure, and lettering/edition details may differ.</span><span data-lang-el="zh" hidden>本配图提取自本地 <code>euclid-fitzpatrick</code> 档案，按卷号/命题号匹配。它并非 Heath 印刷版原图的扫描件，字母标注与版本细节可能有差异。</span></figcaption>
+    </figure>
+
+    <section aria-labelledby="full-text-heading">
+      <h2 id="full-text-heading"><span data-lang-el="en">Full text</span><span data-lang-el="zh" hidden>全文</span></h2>
+      
+      <div class="prose" data-lang-el="en">
+<p>To construct an icosahedron and comprehend it in a sphere, like the aforesaid figures; and to prove that the side of the icosahedron is the irrational straight line called minor.</p>
+<p>Let the diameter <span class="math">AB</span> of the given sphere be set out, and let it be cut at <span class="math">C</span> so that <span class="math">AC</span> is quadruple of <span class="math">CB</span>, let the semicircle <span class="math">ADB</span> be described on <span class="math">AB</span>, let the straight line <span class="math">CD</span> be drawn from <span class="math">C</span> at right angles to <span class="math">AB</span>, and let <span class="math">DB</span> be joined; let the circle <span class="math">EFGHK</span> be set out and let its radius be equal to <span class="math">DB</span>, let the equilateral and equiangular pentagon <span class="math">EFGHK</span> be inscribed in the circle <span class="math">EFGHK</span>, let the circumferences <span class="math">EF</span>, <span class="math">FG</span>, <span class="math">GH</span>, <span class="math">HK</span>, <span class="math">KE</span> be bisected at the points <span class="math">L</span>, <span class="math">M</span>, <span class="math">N</span>, <span class="math">O</span>, <span class="math">P</span>, and let <span class="math">LM</span>, <span class="math">MN</span>, <span class="math">NO</span>, <span class="math">OP</span>, <span class="math">PL</span>, <span class="math">EP</span> be joined.</p>
+<p>Now from the points <span class="math">E, F, G, H, K</span> let the straight lines <span class="math">EQ, FR, GS, HT, KU</span> be set up at right angles to the plane of the circle, and let them be equal to the radius of the circle <span class="math">EFGHK</span>, let <span class="math">QR, RS, ST, TU, UQ, QL, LR, RM, MS, SN, NT, TO, OU, UP, PQ</span> be joined. Now, since each of the straight lines <span class="math">EQ, KU</span> is at right angles to the same plane, therefore <span class="math">EQ</span> is parallel to <span class="math">KU</span>. [x1. 6] But it is also equal to it; and the straight lines joining those extremities of equal and parallel straight lines which are in the same direction are equal and parallel. [1. 33] Therefore <span class="math">QU</span> is equal and parallel to <span class="math">EK</span>. But <span class="math">EK</span> belongs to an equilateral pentagon; therefore <span class="math">QU</span> also belongs to the equilateral pentagon inscribed in the circle <span class="math">EFGHK</span>. For the same reason And, since <span class="math">QE</span> belongs to a hexagon, and <span class="math">EP</span> to a decagon, and the angle <span class="math">QEP</span> is right, therefore <span class="math">QP</span> belongs to a pentagon; for the square on the side of the pentagon is equal to the square on the side of the hexagon and the square on the side of the decagon inscribed in the same circle. For the same reason <span class="math">PU</span> is also a side of a pentagon. But <span class="math">QU</span> also belongs to a pentagon; therefore the triangle <span class="math">QPU</span> is equilateral. For the same reason each of the triangles <span class="math">QLR, RMS, SNT, TOU</span> is also equi-. lateral.</p>
+<p>And, since each of the straight lines <span class="math">QL</span>, <span class="math">QP</span> was proved to belong to a pentagon, and <span class="math">LP</span> also belongs to a pentagon, therefore the triangle <span class="math">QLP</span> is equilateral. For the same reason each of the triangles <span class="math">LRM</span>, <span class="math">MSN</span>, <span class="math">NTO</span>, <span class="math">OUP</span> is also equilateral. Let the centre of the circle <span class="math">EFGHK</span>, the point <span class="math">V</span>, be taken; from <span class="math">V</span> let <span class="math">VZ</span> be set up at right angles to the plane of the circle, let it be produced in the other direction, as <span class="math">VX</span>, let there be cut off <span class="math">VW</span>, the side of a hexagon, and each of the straight lines <span class="math">VX</span>, <span class="math">WZ</span>, being sides of a decagon, and let <span class="math">QZ</span>, <span class="math">QW</span>, <span class="math">UZ</span>, <span class="math">EV</span>, <span class="math">LV</span>, <span class="math">LX</span>, <span class="math">XM</span> be joined. Now, since each of the straight lines <span class="math">VW</span>, <span class="math">QE</span> is at right angles to the plane of the circle, therefore <span class="math">VW</span> is parallel to <span class="math">QE</span>. [xi. 6] But they are also equal; therefore <span class="math">EV</span>, <span class="math">QW</span> are also equal and parallel. [i. 33] But <span class="math">EV</span> belongs to a hexagon; therefore <span class="math">QW</span> also belongs to a hexagon. And, since <span class="math">QW</span> belongs to a hexagon, and <span class="math">WZ</span> to a decagon, and the angle <span class="math">QWZ</span> is right, therefore <span class="math">QZ</span> belongs to a pentagon. For the same reason <span class="math">UZ</span> also belongs to a pentagon, inasmuch as, if we join <span class="math">VK</span>, <span class="math">WU</span>, they will be equal and opposite, and <span class="math">VK</span>, being a radius, belongs to a hexagon; [iv. 15, Por.] therefore <span class="math">WU</span> also belongs to a hexagon. But <span class="math">WZ</span> belongs to a decagon, and the angle <span class="math">UWZ</span> is right; therefore <span class="math">UZ</span> belongs to a pentagon. But <span class="math">QU</span> also belongs to a pentagon; therefore the triangle <span class="math">QUZ</span> is equilateral.</p>
+<p>For the same reason each of the remaining triangles of which the straight lines <span class="math">QR, RS, ST, TU</span> are the bases, and the point <span class="math">Z</span> the vertex, is also equilateral. Again, since <span class="math">VL</span> belongs to a hexagon, and <span class="math">VX</span> to a decagon, and the angle <span class="math">LVX</span> is right, therefore <span class="math">LX</span> belongs to a pentagon. For the same reason, if we join <span class="math">MV</span>, which belongs to a hexagon, <span class="math">MX</span> is also inferred to belong to a pentagon. But <span class="math">LM</span> also belongs to a pentagon; therefore the triangle <span class="math">LMX</span> is equilateral. Similarly it can be proved that each of the remaining triangles of which <span class="math">MN, NO, OP, PL</span> are the bases, and the point <span class="math">X</span> the vertex, is also equilateral. Therefore an icosahedron has been constructed which is contained by twenty equilateral triangles. For, since <span class="math">VW</span> belongs to a hexagon, and <span class="math">WZ</span> to a decagon, therefore <span class="math">VZ</span> has been cut in extreme and mean ratio at <span class="math">W</span>, and <span class="math">VW</span> is its greater segment; therefore, as <span class="math">ZV</span> is to <span class="math">VW</span>, so is <span class="math">VW</span> to <span class="math">WZ</span>. But <span class="math">VW</span> is equal to <span class="math">VE</span>, and <span class="math">WZ</span> to <span class="math">VX</span>; therefore, as <span class="math">ZV</span> is to <span class="math">VE</span>, so is <span class="math">EV</span> to <span class="math">VX</span>. For the same reason, since, as <span class="math">ZV</span> is to <span class="math">VW</span>, so is <span class="math">VW</span> to <span class="math">WZ</span>, and <span class="math">ZV</span> is equal to <span class="math">XW</span>, and <span class="math">VW</span> to <span class="math">WQ</span>, therefore, as <span class="math">XW</span> is to <span class="math">WQ</span>, so is <span class="math">QW</span> to <span class="math">WZ</span>.</p>
+<p>And for this reason again, if we join <span class="math">QX</span>, the angle at <span class="math">Q</span> will be right; And if, <span class="math">XZ</span> remaining fixed, the semicircle be carried round and restored to the same position from which it began to be moved, it will also pass through <span class="math">Q</span> and the remaining angular points of the icosahedron, I say next that it is also comprehended in the given sphere. For let <span class="math">VW</span> be bisected at <span class="math">A'</span>. Then, since the straight line <span class="math">VZ</span> has been cut in extreme and mean ratio at <span class="math">W</span>, and <span class="math">ZW</span> is its lesser segment, And <span class="math">ZX</span> is double of <span class="math">ZA'</span>, and <span class="math">VW</span> double of <span class="math">A'W</span>; therefore the square on <span class="math">ZX</span> is five times the square on <span class="math">WV</span>. And, since <span class="math">AC</span> is quadruple of <span class="math">CB</span>, therefore <span class="math">AB</span> is five times <span class="math">BC</span>. But, as <span class="math">AB</span> is to <span class="math">BC</span>, so is the square on <span class="math">AB</span> to the square on <span class="math">BD</span>; [vi. 8, v. Def. 9] And <span class="math">DB</span> is equal to <span class="math">VW</span>, for each of them is equal to the radius of the circle <span class="math">EFGHK</span>; therefore <span class="math">AB</span> is also equal to <span class="math">XZ</span>. And <span class="math">AB</span> is the diameter of the given sphere; therefore <span class="math">XZ</span> is also equal to the diameter of the given sphere.</p>
+<p>I say next that the side of the icosahedron is the irrational straight line called minor. For, since the diameter of the sphere is rational, and the square on it is five times the square on the radius of the circle EFGHK, therefore the radius of the circle EFGHK is also rational; hence its diameter is also rational. But, if an equilateral pentagon be inscribed in a circle which has its diameter rational, the side of the pentagon is the irrational straight line called minor. [XIII. 11] PORISM. From this it is manifest that the square on the diameter of the sphere is five times the square on the radius of the circle from which the icosahedron has been described, and that the diameter of the sphere is composed of the side of the hexagon and two of the sides of the decagon inscribed in the same circle.</p>
+<p class="qed">Q. E. D.</p>
+      </div>
+      <div class="prose" data-lang-el="zh" hidden>
+<p>求作一个二十面体并把它包含在一个球内，如上述各图形那样；并证明二十面体的边是称为小线的无理直线。</p>
+<p>设已知球的直径 <span class="math">AB</span> 已给出，并设它在 <span class="math">C</span> 处被截，使 <span class="math">AC</span> 是 <span class="math">CB</span> 的四倍；在 <span class="math">AB</span> 上作半圆 <span class="math">ADB</span>，从 <span class="math">C</span> 作直线 <span class="math">CD</span> 与 <span class="math">AB</span> 成直角，并连接 <span class="math">DB</span>； 设取圆 <span class="math">EFGHK</span>，并使其半径等于 <span class="math">DB</span>； 在圆 <span class="math">EFGHK</span> 内内接等边等角五边形 <span class="math">EFGHK</span>； 设圆周 <span class="math">EF</span>、<span class="math">FG</span>、<span class="math">GH</span>、<span class="math">HK</span>、<span class="math">KE</span> 在点 <span class="math">L</span>、<span class="math">M</span>、<span class="math">N</span>、<span class="math">O</span>、<span class="math">P</span> 处被二等分， 并连接 <span class="math">LM</span>、<span class="math">MN</span>、<span class="math">NO</span>、<span class="math">OP</span>、<span class="math">PL</span>、<span class="math">EP</span>。</p>
+<p>现在，从点 <span class="math">E</span>、<span class="math">F</span>、<span class="math">G</span>、<span class="math">H</span>、<span class="math">K</span> 立起直线 <span class="math">EQ</span>、<span class="math">FR</span>、<span class="math">GS</span>、<span class="math">HT</span>、<span class="math">KU</span> 与圆所在平面成直角，并使它们等于圆 <span class="math">EFGHK</span> 的半径； 连接 <span class="math">QR</span>、<span class="math">RS</span>、<span class="math">ST</span>、<span class="math">TU</span>、<span class="math">UQ</span>、<span class="math">QL</span>、<span class="math">LR</span>、<span class="math">RM</span>、<span class="math">MS</span>、<span class="math">SN</span>、<span class="math">NT</span>、<span class="math">TO</span>、<span class="math">OU</span>、<span class="math">UP</span>、<span class="math">PQ</span>。 现在，由于直线 <span class="math">EQ</span>、<span class="math">KU</span> 中的每一条都与同一平面成直角， 所以 <span class="math">EQ</span> 平行于 <span class="math">KU</span>。 [XI. 6] 但它也等于它；而连接相等且平行的直线在同方向上的端点的直线也相等且平行。[I. 33] 所以 <span class="math">QU</span> 相等且平行于 <span class="math">EK</span>。 但 <span class="math">EK</span> 属于等边五边形；所以 <span class="math">QU</span> 也属于内接于圆 <span class="math">EFGHK</span> 的等边五边形。 同理， 又由于 <span class="math">QE</span> 属于六边形，<span class="math">EP</span> 属于十边形，而角 <span class="math">QEP</span> 为直角，所以 <span class="math">QP</span> 属于五边形；因为五边形一边上的正方形等于同一圆内内接六边形一边上与内接十边形一边上的正方形（之和）。[XIII. 10] 同理，<span class="math">PU</span> 也是五边形的一边。 但 <span class="math">QU</span> 也属于五边形；所以三角形 <span class="math">QPU</span> 是等边的。 同理，三角形 <span class="math">QLR</span>、<span class="math">RMS</span>、<span class="math">SNT</span>、<span class="math">TOU</span> 中的每一个也是等边的。</p>
+<p>又由于已证直线 <span class="math">QL</span>、<span class="math">QP</span> 中的每一条都属于五边形，而 <span class="math">LP</span> 也属于五边形，所以三角形 <span class="math">QLP</span> 是等边的。 同理，三角形 <span class="math">LRM</span>、<span class="math">MSN</span>、<span class="math">NTO</span>、<span class="math">OUP</span> 中的每一个也是等边的。 设取圆 <span class="math">EFGHK</span> 的圆心，即点 <span class="math">V</span>；从 <span class="math">V</span> 立起 <span class="math">VZ</span> 与圆所在平面成直角，设它向另一方向延长，即 <span class="math">VX</span>；截取 <span class="math">VW</span> 为六边形的一边，直线 <span class="math">VX</span>、<span class="math">WZ</span> 中的每一条为十边形的一边，并连接 <span class="math">QZ</span>、<span class="math">QW</span>、<span class="math">UZ</span>、<span class="math">EV</span>、<span class="math">LV</span>、<span class="math">LX</span>、<span class="math">XM</span>。 现在，由于直线 <span class="math">VW</span>、<span class="math">QE</span> 中的每一条都与圆所在平面成直角，所以 <span class="math">VW</span> 平行于 <span class="math">QE</span>。[XI. 6] 但它们也相等；所以 <span class="math">EV</span>、<span class="math">QW</span> 也相等且平行。[I. 33] 但 <span class="math">EV</span> 属于六边形；所以 <span class="math">QW</span> 也属于六边形。 又由于 <span class="math">QW</span> 属于六边形，<span class="math">WZ</span> 属于十边形，而角 <span class="math">QWZ</span> 为直角，所以 <span class="math">QZ</span> 属于五边形。 同理，<span class="math">UZ</span> 也属于五边形，因为若连接 <span class="math">VK</span>、<span class="math">WU</span>，它们将相等且相对，而 <span class="math">VK</span> 作为半径属于六边形；[IV. 15, 推论] 所以 <span class="math">WU</span> 也属于六边形。 但 <span class="math">WZ</span> 属于十边形，而角 <span class="math">UWZ</span> 为直角；所以 <span class="math">UZ</span> 属于五边形。 但 <span class="math">QU</span> 也属于五边形；所以三角形 <span class="math">QUZ</span> 是等边的。</p>
+<p>同理，以直线 <span class="math">QR</span>、<span class="math">RS</span>、<span class="math">ST</span>、<span class="math">TU</span> 为底、以点 <span class="math">Z</span> 为顶点的其余三角形中的每一个也是等边的。 再者，由于 <span class="math">VL</span> 属于六边形，<span class="math">VX</span> 属于十边形，而角 <span class="math">LVX</span> 为直角，所以 <span class="math">LX</span> 属于五边形。 同理，若连接属于六边形的 <span class="math">MV</span>，也可推得 <span class="math">MX</span> 属于五边形。 但 <span class="math">LM</span> 也属于五边形；所以三角形 <span class="math">LMX</span> 是等边的。 类似地可以证明，以 <span class="math">MN</span>、<span class="math">NO</span>、<span class="math">OP</span>、<span class="math">PL</span> 为底、以点 <span class="math">X</span> 为顶点的其余三角形中的每一个也是等边的。 于是，一个由二十个等边三角形围成的二十面体已经作成。 因为，由于 <span class="math">VW</span> 属于六边形，而 <span class="math">WZ</span> 属于十边形， 所以 <span class="math">VZ</span> 在 <span class="math">W</span> 处被截成中外比，且 <span class="math">VW</span> 是其较大段；[XIII. 9] 所以 <span class="math">ZV</span> 比 <span class="math">VW</span> 如同 <span class="math">VW</span> 比 <span class="math">WZ</span>。 但 <span class="math">VW</span> 等于 <span class="math">VE</span>，<span class="math">WZ</span> 等于 <span class="math">VX</span>；所以 <span class="math">ZV</span> 比 <span class="math">VE</span> 如同 <span class="math">EV</span> 比 <span class="math">VX</span>。 同理，由于 <span class="math">ZV</span> 比 <span class="math">VW</span> 如同 <span class="math">VW</span> 比 <span class="math">WZ</span>，而 <span class="math">ZV</span> 等于 <span class="math">XW</span>，<span class="math">VW</span> 等于 <span class="math">WQ</span>，所以 <span class="math">XW</span> 比 <span class="math">WQ</span> 如同 <span class="math">QW</span> 比 <span class="math">WZ</span>。</p>
+<p>且由于这个理由， 若连接 <span class="math">QX</span>，则 <span class="math">Q</span> 处的角将为直角； 又若保持 <span class="math">XZ</span> 固定，使半圆旋转一周并恢复到它开始移动的原位，它也将经过 <span class="math">Q</span> 及二十面体其余的角点， 我说，它也被包含在已知的球内。 因为，设 <span class="math">VW</span> 在 <span class="math">A'</span> 处被二等分。 那么，由于直线 <span class="math">VZ</span> 已在 <span class="math">W</span> 处被截成中外比， 且 <span class="math">ZW</span> 是其较小段， 而 <span class="math">ZX</span> 是 <span class="math">ZA'</span> 的二倍，<span class="math">VW</span> 是 <span class="math">A'W</span> 的二倍；所以 <span class="math">ZX</span> 上的正方形是 <span class="math">WV</span> 上正方形的五倍。 又由于 <span class="math">AC</span> 是 <span class="math">CB</span> 的四倍，所以 <span class="math">AB</span> 是 <span class="math">BC</span> 的五倍。 但 <span class="math">AB</span> 比 <span class="math">BC</span> 如同 <span class="math">AB</span> 上的正方形比 <span class="math">BD</span> 上的正方形；[VI. 8, V. 定义 9] 而 <span class="math">DB</span> 等于 <span class="math">VW</span>， 因为它们中的每一个都等于圆 <span class="math">EFGHK</span> 的半径；所以 <span class="math">AB</span> 也等于 <span class="math">XZ</span>。 而 <span class="math">AB</span> 是已知球的直径； 所以 <span class="math">XZ</span> 也等于已知球的直径。</p>
+<p>我说，二十面体的边是称为小线的无理直线。 因为，由于球的直径是有理的，且其上的正方形是圆 <span class="math">EFGHK</span> 半径上正方形的五倍，所以圆 <span class="math">EFGHK</span> 的半径也是有理的；因此其直径也是有理的。 但若在直径为有理直线的圆内内接等边五边形，则五边形的边是称为小线的无理直线。[XIII. 11] 推论。由此显然，球直径上的正方形是二十面体所由作成的那个圆的半径上正方形的五倍，且球的直径由同一圆内内接六边形的一边与内接十边形的两边合成。</p>
+<p class="qed">证毕</p>
+<p class="translation-credit">中文译文为 AI 辅助翻译（依据 Heath/Fitzpatrick 英文文本），术语遵循全站统一术语表（i18n/glossary.md）。如有疑义请以英文原文为准。</p>
+      </div>
+    </section>
+
+    <div class="link-grid">
+      <section class="link-card" aria-labelledby="uses-heading">
+        <h2 id="uses-heading"><span data-lang-el="en">Uses / depends on</span><span data-lang-el="zh" hidden>使用 / 依赖于</span> (8)</h2>
+        <ul><li><a href="prop-I-33.html">prop I.33</a></li><li><a href="prop-III-31.html">prop III.31</a></li><li><a href="prop-VI-8.html">prop VI.8</a></li><li><a href="prop-XI-6.html">prop XI.6</a></li><li><a href="prop-XIII-3.html">prop XIII.3</a></li><li><a href="prop-XIII-9.html">prop XIII.9</a></li><li><a href="prop-XIII-10.html">prop XIII.10</a></li><li><a href="prop-XIII-11.html">prop XIII.11</a></li></ul>
+      </section>
+      <section class="link-card" aria-labelledby="usedby-heading">
+        <h2 id="usedby-heading"><span data-lang-el="en">Cited by</span><span data-lang-el="zh" hidden>被引用</span> (1)</h2>
+        <ul><li><a href="prop-XIII-18.html">prop XIII.18</a></li></ul>
+      </section>
+    </div>
+
+    <p class="caveat"><span data-lang-el="en">Static page generated from local hypatia shelf data; body source on this page: <strong>Heath shelf text</strong>. Known Heath-source imperfections are otherwise preserved, including the Book III numbering anomaly and the fact that X.60 is a lemma in the source entry.</span><span data-lang-el="zh" hidden>本静态页面由本地 hypatia 知识架数据生成；本页正文来源：<strong>Heath 知识架文本</strong>。已知的 Heath 源数据瑕疵均按原样保留，包括卷三编号错位问题，以及 X.60 在源数据中实为一条引理。</span></p>
+    <nav class="bottom-nav" aria-label="Secondary">
+      <a href="index.html"><span data-lang-el="en">← Back to dependency graph home</span><span data-lang-el="zh" hidden>← 返回依赖关系图首页</span></a>
+    </nav>
+  </article>
+</main>
+<footer>
+  <span data-lang-el="en">Figure type on this page: extracted companion figure. All links are relative and the site is intended to work directly from <code>file://</code>.</span><span data-lang-el="zh" hidden>本页附图类型：提取的配套插图。所有链接均为相对链接，本站设计为直接通过 <code>file://</code> 使用。</span>
+</footer>
+<script>
+(function () {
+  var KEY = 'euclid-lang';
+  function current() {
+    try { return localStorage.getItem(KEY) || 'en'; } catch (e) { return 'en'; }
+  }
+  function apply(lang) {
+    document.documentElement.setAttribute('data-lang', lang);
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    document.querySelectorAll('[data-lang-el]').forEach(function (el) {
+      el.hidden = el.getAttribute('data-lang-el') !== lang;
+    });
+    document.querySelectorAll('.lang-toggle').forEach(function (btn) {
+      btn.textContent = lang === 'zh' ? 'EN' : '中文';
+      btn.setAttribute('aria-pressed', lang === 'zh' ? 'true' : 'false');
+      btn.setAttribute('title', lang === 'zh' ? 'Switch to English' : '切换到中文');
+    });
+  }
+  window.euclidSetLang = function (lang) {
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+    apply(lang);
+  };
+  document.addEventListener('click', function (ev) {
+    var btn = ev.target.closest && ev.target.closest('.lang-toggle');
+    if (!btn) return;
+    ev.preventDefault();
+    window.euclidSetLang(current() === 'zh' ? 'en' : 'zh');
+  });
+  apply(current());
+})();
+</script>
+</body>
+</html>

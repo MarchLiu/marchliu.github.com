@@ -1,0 +1,11 @@
+{
+ "id": "prop III.15",
+ "slug": "prop-III-15",
+ "book": "III",
+ "num": 15,
+ "title": "Of straight lines in a circle the diameter is greatest, and of the rest the nearer to the centre is always greater than the more remote.",
+ "body_md": "Of straight lines in a circle the diameter is greatest, and of the rest the nearer to the centre is always greater than the more remote.\n\nLet $ABCD$ be a circle, let $AD$ be its diameter and $E$ the centre; and let $BC$ be nearer to the \ndiameter $AD$ , and $FG$ more remote; \nI say that $AD$ is greatest and $BC$ greater than $FG$ . \nFor from the centre $E$ let $EH$ , $EK$ be drawn perpendicular to $BC$ , $FG$ . \nThen, since $BC$ is nearer to the centre and $FG$ more remote, $EK$ is greater than $EH$ . [III. Def. 5] \nLet $EL$ be made equal to $EH$ , through $L$ let $LM$ be drawn at right angles to $EK$ and carried through to $N$ , and let $ME$ , $EN$ , $FE$ , $EG$ be joined. \nThen, since $EH$ is equal to $EL$ , \n$BC$ is also equal to $MN$ . [III. 14] Again, since $AE$ is equal to $EM$ , and $ED$ to $EN$ , $AD$ is equal to $ME$ , $EN$ .\n\nBut ME, EN are greater than MN, and MN is equal to BC; \ntherefore AD is greater than BC. \nAnd, since the two sides ME, EN are equal to the two sides FE, EG, \nand the angle MEN greater than the angle FEG, \ntherefore the base MN is greater than the base FG. [1. 24] \nBut MN was proved equal to BC. \nTherefore the diameter AD is greatest and BC greater than FG. \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": true,
+ "x60_lemma": false
+}

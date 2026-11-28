@@ -1,0 +1,9 @@
+{
+ "slug": "prop-XI-17",
+ "title_zh": "若两条直线被平行平面所截，则它们被截成相同的比。",
+ "body_zh_md": "若两条直线被平行平面所截，则它们被截成相同的比。\n\n因为，设两条直线 $AB$、$CD$ 被平行平面 $GH$、$KL$、$MN$ 分别截于点 $A$、$E$、$B$ 和 $C$、$F$、$D$；\n我说，直线 $AE$ 比 $EB$ 如同 $CF$ 比 $FD$。\n因为，连接 $AC$、$BD$、$AD$，\n设 $AD$ 与平面 $KL$ 交于点 $O$，\n并连接 $EO$、$OF$。\n\n现在，由于两平行平面 $KL$、$MN$ 被平面 $EBDO$ 所截，\n它们的公共截线 $EO$、$BD$ 平行。[XI. 16]\n同理，由于两平行平面 $GH$、$KL$ 被平面 $AOFC$ 所截，\n它们的公共截线 $AC$、$OF$ 平行。\n又，由于直线 $EO$ 平行于三角形 $ABD$ 的一边 $BD$ 而作出，\n所以，成比例地，$AE$ 比 $EB$ 如同 $AO$ 比 $OD$。[VI. 2]\n再者，由于直线 $OF$ 平行于三角形 $ADC$ 的一边 $AC$ 而作出，\n成比例地，$AO$ 比 $OD$ 如同 $CF$ 比 $FD$。\n但也已证明，$AO$ 比 $OD$ 如同 $AE$ 比 $EB$；\n所以也有，$AE$ 比 $EB$ 如同 $CF$ 比 $FD$。[V. 11]\n因此等等。\n\n证毕",
+ "translator": "agent-round1-batch-B10",
+ "source": "heath-shelf",
+ "glossary_version": 2,
+ "notes": "源文末无 Q.E.D. 字样（仅有 'Therefore etc.'），按全书体例补「证毕」收尾；引文 [VI. 2]、[V. 11] 按上下文补全。"
+}

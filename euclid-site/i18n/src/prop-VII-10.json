@@ -1,0 +1,11 @@
+{
+ "id": "prop VII.10",
+ "slug": "prop-VII-10",
+ "book": "VII",
+ "num": 10,
+ "title": "If a number be parts of a number, and another be the same parts of another, alternately also, whatever parts or part the first is of the third, the same parts or the same part will the second also be of the fourth.",
+ "body_md": "If a number be parts of a number, and another be the same parts of another, alternately also, whatever parts or part the first is of the third, the same parts or the same part will the second also be of the fourth.\n\nFor let the number $AB$ be parts of the number $C$ , and another, $DE$ , the same parts of another, $F$ ; \nI say that, alternately also, whatever parts or part $AB$ is of $DE$ , the same parts or the same part is $C$ of $F$ also. \nFor since, whatever parts $AB$ is of $C$ , the same parts also is $DE$ of $F$ , \ntherefore, as many parts of $C$ as there are in $AB$ , so many parts also of $F$ are there in $DE$ . \nLet $AB$ be divided into the parts of $C$ , namely $AG$ , $GB$ , and $DE$ into the parts of $F$ , namely $DH$ , $HE$ ; thus the multitude of $AG$ , $GB$ will be equal to the multitude of $DH$ , $HE$ . \nNow since, whatever part $AG$ is of $C$ , the same part also is $DH$ of $F$ , \nalternately also, whatever part or parts $AG$ is of $DH$ , the same part or the same parts is $C$ of $F$ also. \nFor the same reason also, whatever part or parts $GB$ is of $HE$ , the same part or the same parts is $C$ of $F$ also;\n\nso that, in addition, whatever parts or part $AB$ is of $DE$ , the same parts also, or the same part, is $C$ of $F$ . [vii. 5, 6]\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

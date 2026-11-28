@@ -1,0 +1,11 @@
+{
+ "id": "prop XI.3",
+ "slug": "prop-XI-3",
+ "book": "XI",
+ "num": 3,
+ "title": "If two planes cut one another, their common section is a straight line.",
+ "body_md": "If two planes cut one another, their common section is a straight line.\n\nFor let the two planes $A B, B C$ cut one another, and let the line $D B$ be their common section ;\nI say that the line $D B$ is a straight line.\nFor, if not, from $D$ to $B$ let the straight line $D E B$ be joined in the plane $A B$, and in the plane $B C$ the straight line $D F B$.\n\nTherefore $D E B, D F B$ are not straight lines.\nSimilarly we can prove that neither will there be any other straight line joined from $D$ to $B$ except $D B$ the common section of the planes $A B, B C$.\nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

@@ -1,0 +1,11 @@
+{
+ "id": "prop XI.12",
+ "slug": "prop-XI-12",
+ "book": "XI",
+ "num": 12,
+ "title": "To set up a straight line at right angles to a given plane from a given point in it.",
+ "body_md": "To set up a straight line at right angles to a given plane from a given point in it.\n\nLet the plane of reference be the given plane,\nand $A$ the point in it;\nthus it is required to set up from the point $A$ a straight line at right angles to the plane of reference.\nLet any elevated point $B$ be conceived, from $B$ let $B C$ be drawn perpendicular to the plane of reference, and through the point $A$ let $A D$ be drawn parallel to $B C$.\n\nThen, since $A D, C B$ are two parallel straight lines, while one of them, $B C$, is at right angles to the plane of reference,\nTherefore $A D$ has been set up at right angles to the given plane from the point $A$ in it.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

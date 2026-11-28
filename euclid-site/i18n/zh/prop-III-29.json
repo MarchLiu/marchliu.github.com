@@ -1,0 +1,8 @@
+{
+ "slug": "prop-III-29",
+ "title_zh": "在相等的圆内，相等的圆周由相等的直线所对。",
+ "body_zh_md": "在相等的圆内，相等的圆周由相等的直线所对。\n\n设 $ABC$、$DEF$ 为相等的圆，\n在它们之中截出相等的圆周 $BGC$、$EHF$；\n连接直线 $BC$、$EF$；\n我说，$BC$ 等于 $EF$。\n因为取两圆的圆心，设它们为 $K$、$L$；\n连接 $BK$、$KC$、$EL$、$LF$。\n现在，由于圆周 $BGC$ 等于圆周 $EHF$，\n角 $BKC$ 也等于角 $ELF$。[III. 27]\n又由于圆 $ABC$、$DEF$ 相等，\n半径也相等；\n所以两边 $BK$、$KC$ 等于两边 $EL$、$LF$；\n而它们夹着等角；\n所以底边 $BC$ 等于底边 $EF$。[I. 4]\n因此等等。\n\n证毕",
+ "translator": "agent-round2-batch-B02",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

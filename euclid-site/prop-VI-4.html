@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>prop VI.4 | Euclid’s Elements (Heath)</title>
+<style>
+  :root {
+    --paper: #fbfaf7; --ink: #182230; --muted: #5f6b7a; --line: #d8d0c0;
+    --accent: #76520f; --accent-soft: #f1e4c3; --link: #174ea6; --panel: #fffdf8;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--paper); color: var(--ink); }
+  body {
+    margin: 0; font-family: ui-serif, Georgia, "Times New Roman", serif;
+    line-height: 1.62; font-size: 17px;
+  }
+  a { color: var(--link); text-underline-offset: 0.16em; }
+  a:hover { color: #0b3d91; }
+  :where(a, button):focus-visible { outline: 3px solid #b7791f; outline-offset: 3px; }
+  .site-header {
+    position: sticky; top: 0; z-index: 5; background: rgba(251,250,247,.96);
+    border-bottom: 1px solid var(--line); backdrop-filter: blur(4px);
+  }
+  .nav-inner {
+    max-width: 1040px; margin: 0 auto; padding: .75rem 1rem;
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  }
+  .home-link { font-weight: 700; text-decoration: none; }
+  .home-link:hover { text-decoration: underline; }
+  .book-chip {
+    color: var(--muted); font-size: .88rem; white-space: nowrap;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main { max-width: 1040px; margin: 0 auto; padding: 2rem 1rem 3rem; }
+  article > header {
+    border-bottom: 2px solid var(--line); margin-bottom: 1.4rem; padding-bottom: 1rem;
+  }
+  .kicker {
+    margin: 0 0 .3rem; color: var(--accent); font-size: .86rem; letter-spacing: .08em;
+    text-transform: uppercase; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  h1 { margin: 0 0 .65rem; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.12; }
+  h2 { margin: 1.7rem 0 .65rem; font-size: 1.35rem; line-height: 1.25; }
+  .enunciation {
+    margin: 0; font-size: clamp(1.1rem, 2vw, 1.35rem); line-height: 1.48; color: #263446;
+  }
+  .figure-card {
+    margin: 1.5rem 0 1.8rem; border: 1px solid var(--line); border-radius: 12px;
+    overflow: hidden; background: #fff; box-shadow: 0 2px 12px rgba(40,32,15,.06);
+  }
+  .figure-canvas {
+    background: #f8f5ee; display: grid; place-items: center; padding: .8rem;
+  }
+  .figure-canvas img, .figure-canvas svg {
+    display: block; max-width: 100%; height: auto; object-fit: contain;
+  }
+  .figure-canvas img { max-height: 520px; }
+  figcaption {
+    padding: .7rem .95rem; color: var(--muted); font-size: .88rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    border-top: 1px solid var(--line);
+  }
+  .prose {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+    padding: clamp(1rem, 2.5vw, 1.6rem);
+  }
+  .prose p { margin: 0 0 1rem; }
+  .prose p:last-child { margin-bottom: 0; }
+  .math { font-family: Georgia, "Times New Roman", serif; font-style: italic; white-space: nowrap; }
+  .qed { text-align: right; font-weight: 700; letter-spacing: .08em; }
+  .missing { color: #8a3b12; }
+  .link-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem;
+  }
+  .link-card {
+    border: 1px solid var(--line); border-radius: 12px; background: var(--panel); padding: 1rem;
+  }
+  .link-card h2 { margin-top: 0; font-size: 1.12rem; }
+  .link-card ul { margin: 0; padding-left: 1.25rem; columns: 2; column-gap: 1.8rem; }
+  .link-card li { break-inside: avoid; margin: .18rem 0; }
+  .empty-note, .caveat, .source-note {
+    color: var(--muted); font-size: .92rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .source-note {
+    margin: 0 0 1rem; padding: .75rem .9rem; border: 1px solid #dfc98f;
+    border-radius: 8px; background: #fff8df;
+  }
+  .caveat {
+    margin-top: 1.5rem; padding: .85rem 1rem; background: #f6f1e5;
+    border-left: 4px solid var(--accent-soft); border-radius: 6px;
+  }
+  footer {
+    max-width: 1040px; margin: 0 auto; padding: 0 1rem 2rem; color: var(--muted);
+    font-size: .86rem; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .bottom-nav { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+  @media (max-width: 720px) {
+    .link-grid { grid-template-columns: 1fr; }
+    .link-card ul { columns: 1; }
+    main { padding-top: 1.25rem; }
+  }
+
+  .lang-toggle {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: .82rem; font-weight: 700; padding: .28rem .7rem; cursor: pointer;
+    border: 1.5px solid var(--accent); border-radius: 999px; background: #fffdf5;
+    color: var(--accent); white-space: nowrap; min-width: 3.2rem;
+  }
+  .lang-toggle:hover { background: var(--accent-soft); }
+  .nav-right { display: flex; align-items: center; gap: .8rem; }
+  .zh-fallback-sep { border: none; border-top: 1px dashed var(--line); margin: 1rem 0; }
+  .translation-credit {
+    color: var(--muted); font-size: .85rem; margin-top: 1.2rem !important;
+    border-top: 1px solid var(--line); padding-top: .6rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  [data-lang-el][hidden] { display: none !important; }
+  div.prose[data-lang-el] { margin-top: 0; }
+  div.prose[data-lang-el="zh"] { background: #fdfbf4; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav-inner" aria-label="Primary">
+    <a class="home-link" href="index.html"><span data-lang-el="en">← Back to dependency graph</span><span data-lang-el="zh" hidden>← 返回依赖关系图</span></a>
+    <span class="nav-right">
+      <span class="book-chip"><span data-lang-el="en">Book VI · Proposition 4</span><span data-lang-el="zh" hidden>卷 VI · 命题 4</span></span>
+      <button class="lang-toggle" type="button" aria-pressed="false">中文</button>
+    </span>
+  </nav>
+</header>
+<main>
+  <article>
+    <header>
+      <p class="kicker"><span data-lang-el="en">Euclid’s Elements · Heath edition data</span><span data-lang-el="zh" hidden>欧几里得《几何原本》· Heath 版本数据</span></p>
+      <h1>prop VI.4</h1>
+      <p class="enunciation"><span data-lang-el="en">In equiangular triangles the sides about the equal angles are proportional, and those are corresponding sides which subtend the equal angles.</span><span data-lang-el="zh" hidden>在等角的三角形中，夹等角的边成比例，且对等角的边为对应边。</span></p>
+    </header>
+
+    <figure class="figure-card">
+      <div class="figure-canvas"><img src="figures/Euclid.VI.4.fig.png" alt="Companion geometric diagram for prop VI.4" width="1817" height="1242"></div>
+      <figcaption><span data-lang-el="en">Companion diagram extracted from the local <code>euclid-fitzpatrick</code> archive and matched by book/number. It is not a scan of Heath’s printed figure, and lettering/edition details may differ.</span><span data-lang-el="zh" hidden>本配图提取自本地 <code>euclid-fitzpatrick</code> 档案，按卷号/命题号匹配。它并非 Heath 印刷版原图的扫描件，字母标注与版本细节可能有差异。</span></figcaption>
+    </figure>
+
+    <section aria-labelledby="full-text-heading">
+      <h2 id="full-text-heading"><span data-lang-el="en">Full text</span><span data-lang-el="zh" hidden>全文</span></h2>
+      
+      <div class="prose" data-lang-el="en">
+<p>In equiangular triangles the sides about the equal angles are proportional, and those are corresponding sides which subtend the equal angles.</p>
+<p>Let ABC, DCE be equiangular triangles having the angle ABC equal to the angle DCE, the angle BAC to the angle CDE, and further the angle ACB to the angle CED; I say that in the triangles ABC, DCE the sides about the equal angles are proportional, and those are corresponding sides which subtend the equal angles. For let BC be placed in a straight line with CE. Then, since the angles ABC, ACB are less than two right angles, [1. 17] and the angle ACB is equal to the angle DEC, therefore the angles ABC, DEC are less than two right angles; therefore BA, ED, when produced, will meet. [1. Post. 5] Let them be produced and meet at F. Now, since the angle DCE is equal to the angle ABC, BF is parallel to CD. [1. 28] Again, since the angle ACB is equal to the angle DEC, AC is parallel to FE. [1. 28] Therefore FACD is a parallelogram; therefore FA is equal to DC, and AC to FD. [1. 34] And, since AC has been drawn parallel to FE, one side of the triangle FBE, therefore, as BA is to AF, so is BC to CE. [vi. 2] But AF is equal to CD; therefore, as BA is to CD, so is BC to CE, and alternately, as AB is to BC, so is DC to CE. [vi. 16] Again, since CD is parallel to BF, therefore, as BC is to CE, so is FD to DE. [vi. 2] But FD is equal to AC; therefore, as BC is to CE, so is AC to DE, and alternately, as BC is to CA, so is CE to ED. [vi. 16]</p>
+<p>Since then it was proved that, as <span class="math">AB</span> is to <span class="math">BC</span>, so is <span class="math">DC</span> to <span class="math">CE</span>, and, as <span class="math">BC</span> is to <span class="math">CA</span>, so is <span class="math">CE</span> to <span class="math">ED</span>; therefore, ex aequali, as <span class="math">BA</span> is to <span class="math">AC</span>, so is <span class="math">CD</span> to <span class="math">DE</span>. [v. 22] Therefore etc.</p>
+<p class="qed">Q. E. D.</p>
+      </div>
+      <div class="prose" data-lang-el="zh" hidden>
+<p>在等角的三角形中，夹等角的边成比例，且对等角的边为对应边。</p>
+<p>设 <span class="math">ABC</span>、<span class="math">DCE</span> 为等角的三角形，角 <span class="math">ABC</span> 等于角 <span class="math">DCE</span>，角 <span class="math">BAC</span> 等于角 <span class="math">CDE</span>，且还有角 <span class="math">ACB</span> 等于角 <span class="math">CED</span>； 我说，在三角形 <span class="math">ABC</span>、<span class="math">DCE</span> 中，夹等角的边成比例，且对等角的边为对应边。 因为将 <span class="math">BC</span> 与 <span class="math">CE</span> 置于一条直线上。 那么，由于角 <span class="math">ABC</span>、<span class="math">ACB</span> 之和小于两直角，[I. 17] 且角 <span class="math">ACB</span> 等于角 <span class="math">DEC</span>， 因此角 <span class="math">ABC</span>、<span class="math">DEC</span> 之和小于两直角； 因此 <span class="math">BA</span>、<span class="math">ED</span> 延长后必相交。[I. 公设 5] 将它们延长并相交于 <span class="math">F</span>。 现在，由于角 <span class="math">DCE</span> 等于角 <span class="math">ABC</span>， <span class="math">BF</span> 平行于 <span class="math">CD</span>。[I. 28] 再者，由于角 <span class="math">ACB</span> 等于角 <span class="math">DEC</span>， <span class="math">AC</span> 平行于 <span class="math">FE</span>。[I. 28] 因此 <span class="math">FACD</span> 是平行四边形；因此 <span class="math">FA</span> 等于 <span class="math">DC</span>，且 <span class="math">AC</span> 等于 <span class="math">FD</span>。[I. 34] 又，由于已作 <span class="math">AC</span> 平行于三角形 <span class="math">FBE</span> 的一边 <span class="math">FE</span>， 因此，<span class="math">BA</span> 比 <span class="math">AF</span> 如同 <span class="math">BC</span> 比 <span class="math">CE</span>。[VI. 2] 但 <span class="math">AF</span> 等于 <span class="math">CD</span>； 因此，<span class="math">BA</span> 比 <span class="math">CD</span> 如同 <span class="math">BC</span> 比 <span class="math">CE</span>，且更比（alternando），<span class="math">AB</span> 比 <span class="math">BC</span> 如同 <span class="math">DC</span> 比 <span class="math">CE</span>。[V. 16] 再者，由于 <span class="math">CD</span> 平行于 <span class="math">BF</span>，因此，<span class="math">BC</span> 比 <span class="math">CE</span> 如同 <span class="math">FD</span> 比 <span class="math">DE</span>。[VI. 2] 但 <span class="math">FD</span> 等于 <span class="math">AC</span>； 因此，<span class="math">BC</span> 比 <span class="math">CE</span> 如同 <span class="math">AC</span> 比 <span class="math">DE</span>，且更比（alternando），<span class="math">BC</span> 比 <span class="math">CA</span> 如同 <span class="math">CE</span> 比 <span class="math">ED</span>。[V. 16]</p>
+<p>那么，既然已证 <span class="math">AB</span> 比 <span class="math">BC</span> 如同 <span class="math">DC</span> 比 <span class="math">CE</span>，且 <span class="math">BC</span> 比 <span class="math">CA</span> 如同 <span class="math">CE</span> 比 <span class="math">ED</span>；因此按首末比（ex aequali），<span class="math">BA</span> 比 <span class="math">AC</span> 如同 <span class="math">CD</span> 比 <span class="math">DE</span>。[V. 22] 因此等等。</p>
+<p class="qed">证毕</p>
+<p class="translation-credit">中文译文为 AI 辅助翻译（依据 Heath/Fitzpatrick 英文文本），术语遵循全站统一术语表（i18n/glossary.md）。如有疑义请以英文原文为准。</p>
+      </div>
+    </section>
+
+    <div class="link-grid">
+      <section class="link-card" aria-labelledby="uses-heading">
+        <h2 id="uses-heading"><span data-lang-el="en">Uses / depends on</span><span data-lang-el="zh" hidden>使用 / 依赖于</span> (7)</h2>
+        <ul><li><a href="prop-I-17.html">prop I.17</a></li><li><a href="prop-I-28.html">prop I.28</a></li><li><a href="prop-I-34.html">prop I.34</a></li><li><a href="prop-V-16.html">prop V.16</a></li><li><a href="prop-V-22.html">prop V.22</a></li><li><a href="prop-VI-2.html">prop VI.2</a></li><li><a href="prop-VI-16.html">prop VI.16</a></li></ul>
+      </section>
+      <section class="link-card" aria-labelledby="usedby-heading">
+        <h2 id="usedby-heading"><span data-lang-el="en">Cited by</span><span data-lang-el="zh" hidden>被引用</span> (14)</h2>
+        <ul><li><a href="prop-VI-5.html">prop VI.5</a></li><li><a href="prop-VI-6.html">prop VI.6</a></li><li><a href="prop-VI-7.html">prop VI.7</a></li><li><a href="prop-VI-8.html">prop VI.8</a></li><li><a href="prop-VI-18.html">prop VI.18</a></li><li><a href="prop-VI-20.html">prop VI.20</a></li><li><a href="prop-X-32.html">prop X.32</a></li><li><a href="prop-XI-23.html">prop XI.23</a></li><li><a href="prop-XII-1.html">prop XII.1</a></li><li><a href="prop-XIII-8.html">prop XIII.8</a></li><li><a href="prop-XIII-9.html">prop XIII.9</a></li><li><a href="prop-XIII-10.html">prop XIII.10</a></li><li><a href="prop-XIII-13.html">prop XIII.13</a></li><li><a href="prop-XIII-18.html">prop XIII.18</a></li></ul>
+      </section>
+    </div>
+
+    <p class="caveat"><span data-lang-el="en">Static page generated from local hypatia shelf data; body source on this page: <strong>Heath shelf text</strong>. Known Heath-source imperfections are otherwise preserved, including the Book III numbering anomaly and the fact that X.60 is a lemma in the source entry.</span><span data-lang-el="zh" hidden>本静态页面由本地 hypatia 知识架数据生成；本页正文来源：<strong>Heath 知识架文本</strong>。已知的 Heath 源数据瑕疵均按原样保留，包括卷三编号错位问题，以及 X.60 在源数据中实为一条引理。</span></p>
+    <nav class="bottom-nav" aria-label="Secondary">
+      <a href="index.html"><span data-lang-el="en">← Back to dependency graph home</span><span data-lang-el="zh" hidden>← 返回依赖关系图首页</span></a>
+    </nav>
+  </article>
+</main>
+<footer>
+  <span data-lang-el="en">Figure type on this page: extracted companion figure. All links are relative and the site is intended to work directly from <code>file://</code>.</span><span data-lang-el="zh" hidden>本页附图类型：提取的配套插图。所有链接均为相对链接，本站设计为直接通过 <code>file://</code> 使用。</span>
+</footer>
+<script>
+(function () {
+  var KEY = 'euclid-lang';
+  function current() {
+    try { return localStorage.getItem(KEY) || 'en'; } catch (e) { return 'en'; }
+  }
+  function apply(lang) {
+    document.documentElement.setAttribute('data-lang', lang);
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    document.querySelectorAll('[data-lang-el]').forEach(function (el) {
+      el.hidden = el.getAttribute('data-lang-el') !== lang;
+    });
+    document.querySelectorAll('.lang-toggle').forEach(function (btn) {
+      btn.textContent = lang === 'zh' ? 'EN' : '中文';
+      btn.setAttribute('aria-pressed', lang === 'zh' ? 'true' : 'false');
+      btn.setAttribute('title', lang === 'zh' ? 'Switch to English' : '切换到中文');
+    });
+  }
+  window.euclidSetLang = function (lang) {
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+    apply(lang);
+  };
+  document.addEventListener('click', function (ev) {
+    var btn = ev.target.closest && ev.target.closest('.lang-toggle');
+    if (!btn) return;
+    ev.preventDefault();
+    window.euclidSetLang(current() === 'zh' ? 'en' : 'zh');
+  });
+  apply(current());
+})();
+</script>
+</body>
+</html>

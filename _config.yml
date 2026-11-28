@@ -57,6 +57,7 @@ production_url : http://marchliu.github.io
 ###############################################
 
 navbar-links:
+  Euclid: "euclid-site/"
   About Me: "aboutme"
   Resources:
     - My Github: "http://github.com/MarchLiu/"

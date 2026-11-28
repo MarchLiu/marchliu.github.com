@@ -1,0 +1,11 @@
+{
+ "id": "prop VII.17",
+ "slug": "prop-VII-17",
+ "book": "VII",
+ "num": 17,
+ "title": "If a number by multiplying two numbers make certain numbers, the numbers so produced will have the same ratio as the numbers multiplied.",
+ "body_md": "If a number by multiplying two numbers make certain numbers, the numbers so produced will have the same ratio as the numbers multiplied.\n\nFor let the number $\\mathcal{A}$ by multiplying the two numbers $B$ , $C$ make $D$ , $E$ ; \nI say that, as $B$ is to $C$ , so is $D$ to $E$ . \nFor, since $\\mathcal{A}$ by multiplying $B$ has made $D$ , therefore $B$ measures $D$ according to the units in $\\mathcal{A}$ . \nBut the unit $F$ also measures the number $\\mathcal{A}$ according to the units in it; therefore the unit $F$ measures the number $\\mathcal{A}$ the same number of times that $B$ measures $D$ . \nTherefore, as the unit $F$ is to the number $\\mathcal{A}$ , so is $B$ to $D$ . [VII. Def. 20] \nFor the same reason, \nas the unit $F$ is to the number $\\mathcal{A}$ , so also is $C$ to $E$ ; therefore also, as $B$ is to $D$ , so is $C$ to $E$ . \nTherefore, alternately, as $B$ is to $C$ , so is $D$ to $E$ . [VII. 13]\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

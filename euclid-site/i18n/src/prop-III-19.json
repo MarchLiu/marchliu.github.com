@@ -1,0 +1,11 @@
+{
+ "id": "prop III.19",
+ "slug": "prop-III-19",
+ "book": "III",
+ "num": 19,
+ "title": "If a straight line touches a circle, and from the point of contact a straight line is drawn at right angles to the tangent, the center of the circle will be on the straight line so drawn.",
+ "body_md": "Euclid's Elements, Book III, Proposition 19\n\n- \n\n\n\n\n\n\n\n\nProposition 19\n\nIf a straight line touches a circle, and from the point of contact a straight line is drawn at right angles to the tangent, the center of the circle will be on the straight line so drawn.\n\nI.11\n\nFor let a straight line *DE* touch the circle *ABC* at the point *C.* Draw *CA* from *C* at right angles to *DE.*\n\n\n\n\n\nI say that the center of the circle is on *AC.*\n\n\nFor suppose it is not, but, if possible, let *F* be the center, and join *CF.*\n\nIII.18\n\nSince a straight line *DE* touches the circle *ABC,* and *FC* has been joined from the center to the point of contact, *FC* is perpendicular to *DE.* Therefore the angle *FCE* is right.\n\n\nBut the angle *ACE* is also right, therefore the angle *FCE* equals the angle *ACE,* the less equals the greater, which is impossible. \n\n\nTherefore *F* is not the center of the circle *ABC.* \n\n\nSimilarly we can prove that neither is any other point except a point on *AC.*\n\n\nTherefore *if a straight line touches a circle, and from the point of contact a straight line is drawn at right angles to the tangent, the center of the circle will be on the straight line so drawn.\n*\n\nQ.E.D.\n\n\n\nGuide\n\nThis proposition is used in proposition III.32.",
+ "source": "heath-shelf",
+ "book3_numbering_note": true,
+ "x60_lemma": false
+}

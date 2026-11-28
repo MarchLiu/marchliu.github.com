@@ -1,0 +1,9 @@
+{
+ "slug": "prop-III-4",
+ "title_zh": "若在圆内两条不过圆心的直线相交，则它们不互相平分。",
+ "body_zh_md": "若在圆内两条不过圆心的直线相交，则它们不互相平分。\n\n设 $ABCD$ 为一个圆，在其中两条不过圆心的直线 $AC$、$BD$ 在 $E$ 处相交；\n我说，它们不互相平分。\n因为如果可能，设它们互相平分，使 $AE$ 等于 $EC$，$BE$ 等于 $ED$；\n取圆 $ABCD$ 的圆心 [III. 1]，设它为 $F$；\n连接 $FE$。\n那么，由于过圆心的直线 $FE$ 平分不过圆心的直线 $AC$，\n它也与它交成直角；[III. 3]\n所以角 $FEA$ 是直角。\n再者，由于直线 $FE$ 平分直线 $BD$，\n它也与它交成直角；[III. 3]\n所以角 $FEB$ 是直角。\n\n但已证角 $FEA$ 也是直角；\n所以角 $FEA$ 等于角 $FEB$，小者等于大者：这是不可能的。\n所以 $AC$、$BD$ 不互相平分。\n因此等等。\n\n证毕",
+ "translator": "agent-round2-batch-B02",
+ "source": "heath-shelf",
+ "glossary_version": 2,
+ "notes": "英文源引注 [III. r] 为 [III. 1] 的 OCR 体式，已校正。"
+}

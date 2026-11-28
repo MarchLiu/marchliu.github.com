@@ -1,0 +1,11 @@
+{
+ "id": "prop VII.9",
+ "slug": "prop-VII-9",
+ "book": "VII",
+ "num": 9,
+ "title": "If a number be a part of a number, and another be the same part of another, alternately also, whatever part or parts the first is of the third, the same part, or the same parts, will the second also be of the fourth.",
+ "body_md": "If a number be a part of a number, and another be the same part of another, alternately also, whatever part or parts the first is of the third, the same part, or the same parts, will the second also be of the fourth.\n\nFor let the number $A$ be a part of the number $BC$ and another, $D$ , the same part of another, $EF$ , \nthat $A$ is of $BC$ ; \nI say that, alternately also, whatever part or parts $A$ is of $D$ , the same part or parts is $BC$ of $EF$ also. \nFor since, whatever part $A$ is of $BC$ , the same part also is $D$ of $EF$ , \ntherefore, as many numbers as there are in $BC$ equal to $A$ , so many also are there in $EF$ equal to $D$ . \nLet $BC$ be divided into the numbers equal to $A$ , namely $BG, GC$ , \nand $EF$ into those equal to $D$ , namely $EH, HF$ ; \nthus the multitude of $BG, GC$ will be equal to the multitude of $EH, HF$ . \nNow, since the numbers $BG, GC$ are equal to one another, and the numbers $EH, HF$ are also equal to one another, \nwhile the multitude of $BG, GC$ is equal to the multitude of $EH, HF$ , \ntherefore, whatever part or parts $BG$ is of $EH$ , the same part or the same parts is $GC$ of $HF$ also; \nso that, in addition, whatever part or parts $BG$ is of $EH$ , the same part also, or the same parts, is the sum $BC$ of the sum $EF$ . [VII. 5, 6]\n\nBut $BG$ is equal to $A$ , and $EH$ to $D$ ; therefore, whatever part or parts $A$ is of $D$ , the same part or the same parts is $BC$ of $EF$ also.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

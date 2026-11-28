@@ -1,0 +1,11 @@
+{
+ "id": "prop X.52",
+ "slug": "prop-X-52",
+ "book": "X",
+ "num": 52,
+ "title": "Let two numbers $AC$, $CB$ be set out such that $AB$ has not to either of them the ratio which a square number has to a square number;",
+ "body_md": "Let two numbers $AC$, $CB$ be set out such that $AB$ has not to either of them the ratio which a square number has to a square number;\n\nlet any rational straight line $D$ be set out,\n\nLet it be contrived that, as CA is to AB, so is the square on EF to the square on FG. [x. 6, Por.]\n\nBut CA has not to AB the ratio which a square number has to a square number; therefore neither has the square on EF to the square on FG the ratio which a square number has to a square number.\n\nTherefore EF, FG are rational straight lines commensurable in square only; [x. 9] therefore EG is binomial. [x. 36]\n\nI say next that it is also a fifth binomial straight line.\n\nFor since, as CA is to AB, so is the square on EF to the square on FG, inversely, as BA is to AC, so is the square on FG to the square on FE; therefore the square on GF is greater than the square on FE.\n\nLet then the squares on EF, H be equal to the square on GF; therefore, convertendo, as the number AB is to BC, so is the square on GF to the square on H. [v. 19, Por.]\n\nBut AB has not to BC the ratio which a square number has to a square number; therefore neither has the square on FG to the square on H the ratio which a square number has to a square number.\n\nTherefore FG is incommensurable in length with H; [x. 9] so that the square on FG is greater than the square on FE by the square on a straight line incommensurable with FG.\n\nAnd GF, FE are rational straight lines commensurable in square only, and the lesser term EF is commensurable in length with the rational straight line D set out.\n\nTherefore EG is a fifth binomial straight line.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

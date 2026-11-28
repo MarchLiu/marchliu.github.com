@@ -1,0 +1,9 @@
+{
+ "slug": "prop-XII-15",
+ "title_zh": "在相等的圆锥与圆柱中，底与高互反成比例；底与高互反成比例的圆锥与圆柱彼此相等。",
+ "body_zh_md": "在相等的圆锥与圆柱中，底与高互反成比例；底与高互反成比例的圆锥与圆柱彼此相等。\n\n设有相等的圆锥与圆柱，圆 ABCD、EFGH 为它们的底，AC、EG 为底的直径，KL、MN 为轴，也即圆锥或圆柱的高；设圆柱 AO、EP 已补成。\n我说，在圆柱 AO、EP 中，底与高互反成比例，即底 ABCD 比底 EFGH 如同高 MN 比高 KL。\n\n因为高 LK 或者等于高 MN，或者不等。\n首先，设它相等。\n现在圆柱 AO 也等于圆柱 EP。\n但同高的圆锥与圆柱彼此之比如同其底之比；[XII. 11]\n所以底 ABCD 也等于底 EFGH。\n因此，反比地，底 ABCD 比底 EFGH 如同高 MN 比高 KL。\n其次，设高 LK 不等于 MN，而 MN 较大；\n从高 MN 上截取 QN 等于 KL，\n过点 Q 用平行于圆 EFGH、RP 所在平面的平面 TUS 截圆柱 EP，\n并设想以圆 EFGH 为底、以 NQ 为高立起圆柱 ES。\n现在，由于圆柱 AO 等于圆柱 EP，\n所以，圆柱 AO 比圆柱 ES 如同圆柱 EP 比圆柱 ES。\n但，圆柱 AO 比圆柱 ES 如同底 ABCD 比底 EFGH，因为圆柱 AO、ES 同高；[XII. 11]\n而圆柱 EP 比圆柱 ES 如同高 MN 比高 QN，因为圆柱 EP 被一个平行于两底的平面所截。\n所以，底 ABCD 比底 EFGH 如同高 MN 比高 QN。[V. 11]\n但高 QN 等于高 KL；\n所以，底 ABCD 比底 EFGH 如同高 MN 比高 KL。\n所以在圆柱 AO、EP 中，底与高互反成比例。\n\n其次，在圆柱 AO、EP 中，设底与高互反成比例，即底 ABCD 比底 EFGH 如同高 MN 比高 KL；\n我说，圆柱 AO 等于圆柱 EP。\n因为，用同样的作图，由于底 ABCD 比底 EFGH 如同高 MN 比高 KL，而高 KL 等于高 QN，\n所以，底 ABCD 比底 EFGH 如同高 MN 比高 QN。\n但，底 ABCD 比底 EFGH 如同圆柱 AO 比圆柱 ES，因为它们同高；[XII. 11]\n而高 MN 比 QN 如同圆柱 EP 比圆柱 ES；\n所以，圆柱 AO 比圆柱 ES 如同圆柱 EP 比圆柱 ES。[V. 11]\n\n所以圆柱 AO 等于圆柱 EP。[V. 9]\n对圆锥也有同样的结论。\n\n证毕",
+ "translator": "agent-round-1-pilot",
+ "source": "heath-pdf",
+ "glossary_version": 2,
+ "notes": "英文源为 Heath 扫描版 OCR 文本，字母识别噪声较多（ABLLJ 实为 ABCD、hez\"ghts 实为 heights、A 0 实为 AO、E 5/EP 混排、底名 EFGN 实为 EFGH 等），译文按数学上下文校正；XII.15 在 OCR 中脱落的一个词（cylinder ES 前的 cylinder）已按 Heath 原文方括号补出。"
+}

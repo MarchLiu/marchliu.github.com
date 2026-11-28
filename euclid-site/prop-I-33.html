@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>prop I.33 | Euclid’s Elements (Heath)</title>
+<style>
+  :root {
+    --paper: #fbfaf7; --ink: #182230; --muted: #5f6b7a; --line: #d8d0c0;
+    --accent: #76520f; --accent-soft: #f1e4c3; --link: #174ea6; --panel: #fffdf8;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--paper); color: var(--ink); }
+  body {
+    margin: 0; font-family: ui-serif, Georgia, "Times New Roman", serif;
+    line-height: 1.62; font-size: 17px;
+  }
+  a { color: var(--link); text-underline-offset: 0.16em; }
+  a:hover { color: #0b3d91; }
+  :where(a, button):focus-visible { outline: 3px solid #b7791f; outline-offset: 3px; }
+  .site-header {
+    position: sticky; top: 0; z-index: 5; background: rgba(251,250,247,.96);
+    border-bottom: 1px solid var(--line); backdrop-filter: blur(4px);
+  }
+  .nav-inner {
+    max-width: 1040px; margin: 0 auto; padding: .75rem 1rem;
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  }
+  .home-link { font-weight: 700; text-decoration: none; }
+  .home-link:hover { text-decoration: underline; }
+  .book-chip {
+    color: var(--muted); font-size: .88rem; white-space: nowrap;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main { max-width: 1040px; margin: 0 auto; padding: 2rem 1rem 3rem; }
+  article > header {
+    border-bottom: 2px solid var(--line); margin-bottom: 1.4rem; padding-bottom: 1rem;
+  }
+  .kicker {
+    margin: 0 0 .3rem; color: var(--accent); font-size: .86rem; letter-spacing: .08em;
+    text-transform: uppercase; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  h1 { margin: 0 0 .65rem; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.12; }
+  h2 { margin: 1.7rem 0 .65rem; font-size: 1.35rem; line-height: 1.25; }
+  .enunciation {
+    margin: 0; font-size: clamp(1.1rem, 2vw, 1.35rem); line-height: 1.48; color: #263446;
+  }
+  .figure-card {
+    margin: 1.5rem 0 1.8rem; border: 1px solid var(--line); border-radius: 12px;
+    overflow: hidden; background: #fff; box-shadow: 0 2px 12px rgba(40,32,15,.06);
+  }
+  .figure-canvas {
+    background: #f8f5ee; display: grid; place-items: center; padding: .8rem;
+  }
+  .figure-canvas img, .figure-canvas svg {
+    display: block; max-width: 100%; height: auto; object-fit: contain;
+  }
+  .figure-canvas img { max-height: 520px; }
+  figcaption {
+    padding: .7rem .95rem; color: var(--muted); font-size: .88rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    border-top: 1px solid var(--line);
+  }
+  .prose {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+    padding: clamp(1rem, 2.5vw, 1.6rem);
+  }
+  .prose p { margin: 0 0 1rem; }
+  .prose p:last-child { margin-bottom: 0; }
+  .math { font-family: Georgia, "Times New Roman", serif; font-style: italic; white-space: nowrap; }
+  .qed { text-align: right; font-weight: 700; letter-spacing: .08em; }
+  .missing { color: #8a3b12; }
+  .link-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem;
+  }
+  .link-card {
+    border: 1px solid var(--line); border-radius: 12px; background: var(--panel); padding: 1rem;
+  }
+  .link-card h2 { margin-top: 0; font-size: 1.12rem; }
+  .link-card ul { margin: 0; padding-left: 1.25rem; columns: 2; column-gap: 1.8rem; }
+  .link-card li { break-inside: avoid; margin: .18rem 0; }
+  .empty-note, .caveat, .source-note {
+    color: var(--muted); font-size: .92rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .source-note {
+    margin: 0 0 1rem; padding: .75rem .9rem; border: 1px solid #dfc98f;
+    border-radius: 8px; background: #fff8df;
+  }
+  .caveat {
+    margin-top: 1.5rem; padding: .85rem 1rem; background: #f6f1e5;
+    border-left: 4px solid var(--accent-soft); border-radius: 6px;
+  }
+  footer {
+    max-width: 1040px; margin: 0 auto; padding: 0 1rem 2rem; color: var(--muted);
+    font-size: .86rem; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .bottom-nav { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+  @media (max-width: 720px) {
+    .link-grid { grid-template-columns: 1fr; }
+    .link-card ul { columns: 1; }
+    main { padding-top: 1.25rem; }
+  }
+
+  .lang-toggle {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: .82rem; font-weight: 700; padding: .28rem .7rem; cursor: pointer;
+    border: 1.5px solid var(--accent); border-radius: 999px; background: #fffdf5;
+    color: var(--accent); white-space: nowrap; min-width: 3.2rem;
+  }
+  .lang-toggle:hover { background: var(--accent-soft); }
+  .nav-right { display: flex; align-items: center; gap: .8rem; }
+  .zh-fallback-sep { border: none; border-top: 1px dashed var(--line); margin: 1rem 0; }
+  .translation-credit {
+    color: var(--muted); font-size: .85rem; margin-top: 1.2rem !important;
+    border-top: 1px solid var(--line); padding-top: .6rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  [data-lang-el][hidden] { display: none !important; }
+  div.prose[data-lang-el] { margin-top: 0; }
+  div.prose[data-lang-el="zh"] { background: #fdfbf4; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav-inner" aria-label="Primary">
+    <a class="home-link" href="index.html"><span data-lang-el="en">← Back to dependency graph</span><span data-lang-el="zh" hidden>← 返回依赖关系图</span></a>
+    <span class="nav-right">
+      <span class="book-chip"><span data-lang-el="en">Book I · Proposition 33</span><span data-lang-el="zh" hidden>卷 I · 命题 33</span></span>
+      <button class="lang-toggle" type="button" aria-pressed="false">中文</button>
+    </span>
+  </nav>
+</header>
+<main>
+  <article>
+    <header>
+      <p class="kicker"><span data-lang-el="en">Euclid’s Elements · Heath edition data</span><span data-lang-el="zh" hidden>欧几里得《几何原本》· Heath 版本数据</span></p>
+      <h1>prop I.33</h1>
+      <p class="enunciation"><span data-lang-el="en">The straight lines joining equal and parallel straight lines (at the extremities which are) in the same directions (respectively) are themselves also equal and parallel.</span><span data-lang-el="zh" hidden>连接相等且平行的直线（在同侧各端点处）的直线，其自身也相等且平行。</span></p>
+    </header>
+
+    <figure class="figure-card">
+      <div class="figure-canvas"><img src="figures/Euclid.I.33.fig.png" alt="Companion geometric diagram for prop I.33" width="1375" height="792"></div>
+      <figcaption><span data-lang-el="en">Companion diagram extracted from the local <code>euclid-fitzpatrick</code> archive and matched by book/number. It is not a scan of Heath’s printed figure, and lettering/edition details may differ.</span><span data-lang-el="zh" hidden>本配图提取自本地 <code>euclid-fitzpatrick</code> 档案，按卷号/命题号匹配。它并非 Heath 印刷版原图的扫描件，字母标注与版本细节可能有差异。</span></figcaption>
+    </figure>
+
+    <section aria-labelledby="full-text-heading">
+      <h2 id="full-text-heading"><span data-lang-el="en">Full text</span><span data-lang-el="zh" hidden>全文</span></h2>
+      
+      <div class="prose" data-lang-el="en">
+<p>The straight lines joining equal and parallel straight lines (at the extremities which are) in the same directions (respectively) are themselves also equal and parallel.</p>
+<p>Let <span class="math">AB</span>, <span class="math">CD</span> be equal and parallel, and let the straight lines <span class="math">AC</span>, <span class="math">BD</span> join them (at the extremities which are) in the same directions (respectively); I say that the opposite sides and angles of the parallelogram <span class="math">ACDB</span> are equal to one another, and the diameter <span class="math">BC</span> bisects it. For, since <span class="math">AB</span> is parallel to <span class="math">CD</span>, and the straight line <span class="math">BC</span> has fallen upon them, the alternate angles <span class="math">ABC,BCD</span> are equal to one another. [1. 29] Again, since <span class="math">AC</span> is parallel to <span class="math">BD</span>, and <span class="math">BC</span> has fallen upon them, the alternate angles <span class="math">ACB, CBD</span> are equal to one another. [1. 29] Therefore <span class="math">ABC, DCB</span> are two triangles having the two angles <span class="math">ABC, BCA</span> equal to the two angles <span class="math">DCB, CBD</span> respectively, and one side equal to one side, namely that adjoining the equal angles and common to both of them, <span class="math">BC</span>; therefore they will also have the remaining sides equal to the remaining sides respectively, and the remaining angle to the remaining angle; [1. 26] therefore the side <span class="math">AB</span> is equal to <span class="math">CD</span>, and <span class="math">AC</span> to <span class="math">BD</span>, and further the angle <span class="math">BAC</span> is equal to the angle <span class="math">CDB</span>. And, since the angle <span class="math">ABC</span> is equal to the angle <span class="math">BCD</span>, and the angle <span class="math">CBD</span> to the angle <span class="math">ACB</span>, the whole angle <span class="math">ABD</span> is equal to the whole angle <span class="math">ACD</span>. [C. N. 2] And the angle <span class="math">BAC</span> was also proved equal to the angle <span class="math">CDB</span>. Therefore in parallelogramic areas the opposite sides and angles are equal to one another. I say, next, that the diameter also bisects the areas. For, since <span class="math">AB</span> is equal to <span class="math">CD</span>, and <span class="math">BC</span> is common, the two sides <span class="math">AB, BC</span> are equal to the two sides <span class="math">DC, CB</span> respectively; and the angle <span class="math">ABC</span> is equal to the angle <span class="math">BCD</span>; therefore the base <span class="math">AC</span> is also equal to <span class="math">DB</span>, and the triangle <span class="math">ABC</span> is equal to the triangle <span class="math">DCB</span>. [1. 4] Therefore the diameter <span class="math">BC</span> bisects the parallelogram <span class="math">ACDB</span>.</p>
+<p>1. It is to be observed that, when parallelograms have to be mentioned for the first time, Euclid calls them "parallelogrammic areas" or, more exactly, "parallelogram" areas (παραλληλόγραμμα χωρία). The meaning is simply areas bounded by parallel straight lines with the further limitation placed upon the term by Euclid that only four-sided figures are so called, although of course there are certain regular polygons which have opposite sides parallel, and which therefore might be said to be areas bounded by parallel straight lines. We gather from Proclus (p. 393) that the word "parallelogram" was first introduced by Euclid, that its use was suggested by 1. 33, and that the formation of the word παραλληλόγραμμος (parallel-lined) was analogous to that of εὐθύγραμμος (straight-lined or rectilinear). 17, 18, 40. DCB and 36. DC, CB. The Greek has in these places "BCD" and "CD, BC" respectively. Cf. note on 1. 33, lines 15, 18. After specifying the particular kinds of parallelograms (squares and rhombi) in which the diagonals bisect the angles which they join, as well as the areas, and those (rectangles and rhomboids) in which the diagonals do not bisect the angles, Proclus proceeds (pp. 390 sqq.) to analyse this proposition with reference to the distinction in Aristotle's Anal. Post. (1. 4, 5, 73 a 21- 74 b 4) between attributes which are only predicable of every individual thing (κατά παντός) in a class and those which are true of it primarily (τούτου πράτου) and generally (καθόλου). We are apt, says Aristotle, to mistake a proof κατά παντός for a proof τούτου πράτου καθόλου because it is either impossible to find a higher generality to comprehend all the particulars of which the predicate is true, or to find a name for it. (Part of this passage of Aristotle has been quoted above in the note on 1. 32, pp. 319- 320.) Now, says Proclus, adapting Aristotle's distinction to theorems, the present proposition exhibits the distinction between theorems which are general and theorems which are not general. According to Proclus, the first part of the proposition stating that the opposite sides and angles of a parallelogram are equal is general because the property is only true of parallelograms; but the second part which asserts that the diameter bisects the area is not general because it does not include all the figures of which this property is true, e.g. circles and ellipses. Indeed, says Proclus, the first attempts upon problems seem usually to have been of this partial character (μερικώτερα), and generality was only attained by degrees. Thus "the ancients, after investigating the fact that the diameter bisects an ellipse, a circle, and a parallelogram respectively, proceeded to investigate what was common to these cases," though "it is difficult to show what is common to an ellipse, a circle and a parallelogram." I doubt whether the supposed distinction between the two parts of the proposition, in point of "generality," can be sustained. Proclus himself admits that it is presupposed that the subject of the proposition is a quadrilateral, because there are other figures (e.g. regular polygons of an even number of sides) besides parallelograms which have their opposite sides and angles equal; therefore the second part of the theorem is, in this respect, no more general than the other, and, if we are entitled to the tacit limitation of the theorem to quadrilaterals in one part, we are equally entitled to it in the other. It would almost appear as though Proclus had drawn the distinction for the mere purpose of alluding to investigations by Greek geometers on the general subject of diameters of all sorts of figures; and it may have been these which brought the subject to the point at which Apollonius could say in the first definitions at the beginning of his Conics that "In any bent line, such as is in one plane, I give the name diameter to any straight line which, being drawn from the bent line, bisects all the straight lines (chords) drawn in the line parallel to any straight line." The term bent line (καμπύλη γραμμή) includes, e.g. in Archimedes, not only curves, but any composite line made</p>
+<p>up of straight lines and curves joined together in any manner. It is of course clear that either diagonal of a parallelogram bisects all lines drawn within the parallelogram parallel to the other diagonal. An- Nairizi gives after 1. 31 a neat construction for dividing a straight line into any number of equal parts (ed. Curtze, p. 74, ed. Besthorn- Heiberg, pp. 141- 3) which requires only one measurement repeated, together with the properties of parallel lines including 1. 33, 34. As 1. 33, 34 are assumed, I place the problem here. The particular case taken is the problem of dividing a straight line into three equal parts. Let <span class="math">AB</span> be the given straight line. Draw <span class="math">AC, BD</span> at right angles to it on opposite sides. An- Nairizi takes <span class="math">AC, BD</span> of the same length and then bisects <span class="math">AC</span> at <span class="math">E</span> and <span class="math">BD</span> at <span class="math">F</span>. But of course it is even simpler to measure <span class="math">AE, EC</span> along one perpendicular equal and of any length, and <span class="math">BF, FD</span> along the other also equal and of the same length. Join <span class="math">ED, CF</span> meeting <span class="math">AB</span> in <span class="math">G, H</span> respectively. Then shall <span class="math">AG, GH, HB</span> all be equal. Draw <span class="math">HK</span> parallel to <span class="math">AC</span>, or at right angles to <span class="math">AB</span>. Since now <span class="math">EC, FD</span> are equal and parallel, <span class="math">ED, CF</span> are equal and parallel. [1. 33] And <span class="math">HK</span> was drawn parallel to <span class="math">AC</span>. Therefore <span class="math">ECHK</span> is a parallelogram; whence <span class="math">KH</span> is equal as well as parallel to <span class="math">EC</span>, and therefore to <span class="math">EA</span>. The triangles <span class="math">EAG, KHG</span> have now two angles respectively equal and the sides <span class="math">AE, HK</span> equal. Thus the triangles are equal in all respects, and <span class="math">AG</span> is equal to <span class="math">GH</span>. Similarly the triangles <span class="math">KHG, FBH</span> are equal in all respects, and <span class="math">GH</span> is equal to <span class="math">HB</span>. If now we wish to extend the problem to the case where <span class="math">AB</span> is to be divided into <span class="math">n</span> parts, we have only to measure <span class="math">(n - 1)</span> successive equal lengths along <span class="math">AC</span> and <span class="math">(n - 1)</span> successive lengths, each equal to the others, along <span class="math">BD</span>. Then join the first point arrived at on <span class="math">AC</span> to the last point on <span class="math">BD</span>, the second on <span class="math">AC</span> to the last but one on <span class="math">BD</span>, and so on; and the joining lines cut <span class="math">AB</span> in points dividing it into <span class="math">n</span> equal parts.</p>
+      </div>
+      <div class="prose" data-lang-el="zh" hidden>
+<p>连接相等且平行的直线（在同侧各端点处）的直线，其自身也相等且平行。</p>
+<p>设 <span class="math">AB</span>、<span class="math">CD</span> 相等且平行，并设直线 <span class="math">AC</span>、<span class="math">BD</span> 在同侧各端点处连接它们； 我说，平行四边形 <span class="math">ACDB</span> 的对边与对角彼此相等，且对角线 <span class="math">BC</span> 将它平分。 因为，由于 <span class="math">AB</span> 平行于 <span class="math">CD</span>，且直线 <span class="math">BC</span> 落在它们上，内错角 <span class="math">ABC</span>、<span class="math">BCD</span> 彼此相等。[I. 29] 再者，由于 <span class="math">AC</span> 平行于 <span class="math">BD</span>，且 <span class="math">BC</span> 落在它们上， 内错角 <span class="math">ACB</span>、<span class="math">CBD</span> 彼此相等。[I. 29] 所以 <span class="math">ABC</span>、<span class="math">DCB</span> 是两个三角形，有两角 <span class="math">ABC</span>、<span class="math">BCA</span> 分别等于两角 <span class="math">DCB</span>、<span class="math">CBD</span>，且一边等于一边，即等角所夹、为两者所共有的 <span class="math">BC</span>； 所以其余的边也将分别等于其余的边，其余的角等于其余的角；[I. 26] 所以边 <span class="math">AB</span> 等于 <span class="math">CD</span>， <span class="math">AC</span> 等于 <span class="math">BD</span>， 且角 <span class="math">BAC</span> 等于角 <span class="math">CDB</span>。 而，由于角 <span class="math">ABC</span> 等于角 <span class="math">BCD</span>， 角 <span class="math">CBD</span> 等于角 <span class="math">ACB</span>， 所以整个角 <span class="math">ABD</span> 等于整个角 <span class="math">ACD</span>。[公理 2] 又已证角 <span class="math">BAC</span> 等于角 <span class="math">CDB</span>。 所以在平行四边形面中，对边与对角彼此相等。 我又说，对角线也平分这些面。 因为，由于 <span class="math">AB</span> 等于 <span class="math">CD</span>， 且 <span class="math">BC</span> 公用， 两边 <span class="math">AB</span>、<span class="math">BC</span> 分别等于两边 <span class="math">DC</span>、<span class="math">CB</span>； 且角 <span class="math">ABC</span> 等于角 <span class="math">BCD</span>； 所以底边 <span class="math">AC</span> 也等于 <span class="math">DB</span>， 三角形 <span class="math">ABC</span> 等于三角形 <span class="math">DCB</span>。[I. 4] 所以对角线 <span class="math">BC</span> 平分平行四边形 <span class="math">ACDB</span>。</p>
+<p>【编者评注】应当注意，当平行四边形首次需要被提及时，欧几里得称之为“平行四边形面”，或更确切地说是“平行四边行”面（παραλληλόγραμμα χωρία）。其含义就是由平行直线所围成的面，外加欧几里得对该词所加的限制：只有四边图形才这样称呼——尽管当然也有某些正多边形具有平行的对边，因而也可说是由平行直线围成的面。我们从 Proclus（第 393 页）得知，“平行四边形”一词是欧几里得最先引入的，其用法是由 I. 33 提示的，且 παραλληλόγραμμος（由平行线构成的）一词的构词方式与 εὐθύγραμμος（由直线构成的、即直线形的）类似。第 17、18、40 行的 DCB 与第 36 行的 DC、CB，希腊文在这些地方分别作“BCD”与“CD、BC”。参见 I. 33 第 15、18 行的注。 【编者评注】在指明了几类特殊的平行四边形（正方形与菱形——其对角线平分它们所连接的角以及面积；矩形与长菱形——其对角线不平分角）之后，Proclus 进而（第 390 页以下）参照亚里士多德《后分析篇》（I. 4、5，73 a 21–74 b 4）中关于两类属性的区分来分析本命题：一类属性只可断言于一类中每一个体事物（κατά παντός），另一类则首先（τούτου πράτου）且普遍地（καθόλου）为真。亚里士多德说，我们容易把 κατά παντός 的证明误当作 τούτου πράτου καθόλου 的证明，因为要么不可能找到更高的普遍性来概括该谓词为真的所有个别情形，要么找不到一个名称来称呼它。（亚里士多德这段话的一部分已在上文 I. 32 的注中引用，第 319–320 页。） 【编者评注】Proclus 说，把亚里士多德的区分应用于定理，本命题展示了一般定理与非一般定理之间的区别。按 Proclus 的说法，命题第一部分——平行四边形的对边与对角相等——是一般的，因为该性质只对平行四边形为真；但第二部分——直径平分面积——不是一般的，因为它没有包括该性质为真的所有图形，例如圆与椭圆。Proclus 还说，事实上，对问题的最初尝试通常似乎都具有这种部分的性质（μερικώτερα），普遍性只是逐步达到的。于是“古人在分别研究了直径平分椭圆、圆与平行四边形的事实之后，进而研究这些情形的共同之处”，尽管“很难说明椭圆、圆与平行四边形的共同之处是什么”。 【编者评注】我怀疑命题两部分之间在“普遍性”上的这种所谓区分能否成立。Proclus 自己承认，命题的主词被预设为四边形，因为除平行四边形外还有其他图形（例如边数为偶数的正多边形）其对边与对角相等；因此定理的第二部分在这方面并不比第一部分更一般，而且，如果我们有权在一部分中默示地把定理限制于四边形，我们在另一部分中同样有权这样做。 【编者评注】几乎可以说，Proclus 作出这个区分，似乎只是为了借此提及希腊几何学家关于各种图形直径这一普遍课题的研究；也可能正是这些研究把该课题推进到这样的程度，使 Apollonius 能够在其《圆锥曲线论》开头的第一批定义中说：“在任何弯曲线——例如在一平面内的——中，我把直径之名给予任一直线，它是从该弯曲线引出的、并平分在该线内平行于任一直线所作的所有直线（弦）。”弯曲线（καμπύλη γραμμή）一词，例如在阿基米德那里，不仅包括曲线，还包括由直线与曲线以任何方式接合而成的任何复合线。当然很明显，平行四边形的任一条对角线平分在平行四边形内平行于另一条对角线所作的所有直线。 【编者评注】An-Nairizi 在 I. 31 之后给出了一个把一条直线分成任意若干等份的简洁作图（Curtze 版第 74 页，Besthorn-Heiberg 版第 141–143 页），它只需要一次重复量取，以及包括 I. 33、34 在内的平行线性质。由于用到 I. 33、34，我把这个问题放在这里。所取的特例是把一条直线分成三等份的问题。 设 <span class="math">AB</span> 为已知直线。在其异侧作 <span class="math">AC</span>、<span class="math">BD</span> 与它成直角。 An-Nairizi 取 <span class="math">AC</span>、<span class="math">BD</span> 等长，然后在 <span class="math">E</span> 平分 <span class="math">AC</span>、在 <span class="math">F</span> 平分 <span class="math">BD</span>。但当然更简单的做法是：沿一条垂线量取 <span class="math">AE</span>、<span class="math">EC</span> 相等且为任意长度，沿另一条垂线量取 <span class="math">BF</span>、<span class="math">FD</span> 也相等且为同一长度。 连接 <span class="math">ED</span>、<span class="math">CF</span>，分别交 <span class="math">AB</span> 于 <span class="math">G</span>、<span class="math">H</span>。 则 <span class="math">AG</span>、<span class="math">GH</span>、<span class="math">HB</span> 皆相等。 作 <span class="math">HK</span> 平行于 <span class="math">AC</span>，即与 <span class="math">AB</span> 成直角。 由于 <span class="math">EC</span>、<span class="math">FD</span> 相等且平行，<span class="math">ED</span>、<span class="math">CF</span> 相等且平行。[I. 33] 而 <span class="math">HK</span> 是平行于 <span class="math">AC</span> 作出的。 所以 <span class="math">ECHK</span> 是平行四边形；因此 <span class="math">KH</span> 既等于又平行于 <span class="math">EC</span>，因而也等于且平行于 <span class="math">EA</span>。 三角形 <span class="math">EAG</span>、<span class="math">KHG</span> 现在有两角分别相等，且边 <span class="math">AE</span>、<span class="math">HK</span> 相等。 于是这两个三角形各方面都相等， <span class="math">AG</span> 等于 <span class="math">GH</span>。 同理，三角形 <span class="math">KHG</span>、<span class="math">FBH</span> 各方面都相等， <span class="math">GH</span> 等于 <span class="math">HB</span>。 现在若要把这个问题推广到把 <span class="math">AB</span> 分成 <span class="math">n</span> 等份的情形，只需沿 <span class="math">AC</span> 量取 <span class="math">(n-1)</span> 个相继的相等长度，沿 <span class="math">BD</span> 量取 <span class="math">(n-1)</span> 个相继的相等长度；然后把 <span class="math">AC</span> 上所得的第一点与 <span class="math">BD</span> 上的最后一点相连，<span class="math">AC</span> 上的第二点与 <span class="math">BD</span> 上的倒数第二点相连，依此类推；这些连线与 <span class="math">AB</span> 相交的点就把它分成 <span class="math">n</span> 等份。</p>
+<p class="translation-credit">中文译文为 AI 辅助翻译（依据 Heath/Fitzpatrick 英文文本），术语遵循全站统一术语表（i18n/glossary.md）。如有疑义请以英文原文为准。</p>
+      </div>
+    </section>
+
+    <div class="link-grid">
+      <section class="link-card" aria-labelledby="uses-heading">
+        <h2 id="uses-heading"><span data-lang-el="en">Uses / depends on</span><span data-lang-el="zh" hidden>使用 / 依赖于</span> (3)</h2>
+        <ul><li><a href="prop-I-4.html">prop I.4</a></li><li><a href="prop-I-27.html">prop I.27</a></li><li><a href="prop-I-29.html">prop I.29</a></li></ul>
+      </section>
+      <section class="link-card" aria-labelledby="usedby-heading">
+        <h2 id="usedby-heading"><span data-lang-el="en">Cited by</span><span data-lang-el="zh" hidden>被引用</span> (6)</h2>
+        <ul><li><a href="prop-I-36.html">prop I.36</a></li><li><a href="prop-I-45.html">prop I.45</a></li><li><a href="prop-XI-10.html">prop XI.10</a></li><li><a href="prop-XI-38.html">prop XI.38</a></li><li><a href="prop-XII-17.html">prop XII.17</a></li><li><a href="prop-XIII-16.html">prop XIII.16</a></li></ul>
+      </section>
+    </div>
+
+    <p class="caveat"><span data-lang-el="en">Static page generated from local hypatia shelf data; body source on this page: <strong>Heath shelf text</strong>. Known Heath-source imperfections are otherwise preserved, including the Book III numbering anomaly and the fact that X.60 is a lemma in the source entry.</span><span data-lang-el="zh" hidden>本静态页面由本地 hypatia 知识架数据生成；本页正文来源：<strong>Heath 知识架文本</strong>。已知的 Heath 源数据瑕疵均按原样保留，包括卷三编号错位问题，以及 X.60 在源数据中实为一条引理。</span></p>
+    <nav class="bottom-nav" aria-label="Secondary">
+      <a href="index.html"><span data-lang-el="en">← Back to dependency graph home</span><span data-lang-el="zh" hidden>← 返回依赖关系图首页</span></a>
+    </nav>
+  </article>
+</main>
+<footer>
+  <span data-lang-el="en">Figure type on this page: extracted companion figure. All links are relative and the site is intended to work directly from <code>file://</code>.</span><span data-lang-el="zh" hidden>本页附图类型：提取的配套插图。所有链接均为相对链接，本站设计为直接通过 <code>file://</code> 使用。</span>
+</footer>
+<script>
+(function () {
+  var KEY = 'euclid-lang';
+  function current() {
+    try { return localStorage.getItem(KEY) || 'en'; } catch (e) { return 'en'; }
+  }
+  function apply(lang) {
+    document.documentElement.setAttribute('data-lang', lang);
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    document.querySelectorAll('[data-lang-el]').forEach(function (el) {
+      el.hidden = el.getAttribute('data-lang-el') !== lang;
+    });
+    document.querySelectorAll('.lang-toggle').forEach(function (btn) {
+      btn.textContent = lang === 'zh' ? 'EN' : '中文';
+      btn.setAttribute('aria-pressed', lang === 'zh' ? 'true' : 'false');
+      btn.setAttribute('title', lang === 'zh' ? 'Switch to English' : '切换到中文');
+    });
+  }
+  window.euclidSetLang = function (lang) {
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+    apply(lang);
+  };
+  document.addEventListener('click', function (ev) {
+    var btn = ev.target.closest && ev.target.closest('.lang-toggle');
+    if (!btn) return;
+    ev.preventDefault();
+    window.euclidSetLang(current() === 'zh' ? 'en' : 'zh');
+  });
+  apply(current());
+})();
+</script>
+</body>
+</html>

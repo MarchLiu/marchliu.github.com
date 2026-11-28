@@ -1,0 +1,11 @@
+{
+ "id": "prop XI.5",
+ "slug": "prop-XI-5",
+ "book": "XI",
+ "num": 5,
+ "title": "If a straight line be set up at right angles to three straight lines which meet one another, at their common point of section, the three straight lines are in one plane.",
+ "body_md": "If a straight line be set up at right angles to three straight lines which meet one another, at their common point of section, the three straight lines are in one plane.\n\nFor let a straight line $A B$ be set up at right angles to the three straight lines $B C, B D, B E$, at their point of meeting at $B$;\nI say that $B C, B D, B E$ are in one plane.\nFor suppose they are not, but, if possible, let $B D, B E$ be in the plane of reference and $B C$ in one more elevated;\nLet the plane through $A B, B C$ be\n\nproduced;\nit will thus make, as common section in the plane of reference, a straight line.\nLet it make $B F$.\nNow, since $A B$ is at right angles to each of the straight lines $B D, B E$,\ntherefore $A B$ is also at right angles to the plane through $B D, B E$.\n\nThus $A B$ will also make right angles with all the straight lines which meet it and are in the plane of reference.\nBut $B F$ which is in the plane of reference meets it;\nBut, by hypothesis, the angle $A B C$ is also right; therefore the angle $A B F$ is equal to the angle $A B C$.\nAnd they are in one plane :\nTherefore, if a straight line be set up at right angles to three straight lines, at their point of meeting, the three straight lines are in one plane.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

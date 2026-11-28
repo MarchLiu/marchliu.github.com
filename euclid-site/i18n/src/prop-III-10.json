@@ -1,0 +1,11 @@
+{
+ "id": "prop III.10",
+ "slug": "prop-III-10",
+ "book": "III",
+ "num": 10,
+ "title": "A circle does not cut a circle at more than two points.",
+ "body_md": "Euclid's Elements, Book III, Proposition 10\n\n- \n\n\n\n\n\n\n\n\nProposition 10\n\nA circle does not cut a circle at more than two points. \n\n\nFor, if possible, let the circle *ABC* cut the circle *DEF* at more points than two, namely *B, G, F,* and *H.*\n\n\n\n\nI.10\n\nI.11\n\nJoin *BH* and *BG,* and bisect them at the points *K* and *L.* Draw *KC* and *LM* from *K* and *L* at right angles to *BH* and *BG,* and carry them through to the points *A* and *E.*\n\nIII.1,Cor\n\nThen, since in the circle *ABC* a straight line *AC* cuts a straight line *BH* into two equal parts and at right angles, the center of the circle *ABC* lies on *AC.* Again, since in the same circle *ABC* a straight line *NO* cuts a straight line *BG* into two equal parts and at right angles, the center of the circle *ABC* lies on *NO.*>\n\n\nBut it was also proved to lie on *AC,* and the straight lines *AC* and *NO* meet at no point except at *P,* therefore the point *P* is the center of the circle *ABC.*\n\nIII.5\n\nSimilarly we can prove that *P* is also the center of the circle *DEF,* therefore the two circles *ABC* and *DEF* which cut one another have the same center *P,* which is impossible.\n\n\nTherefore *a circle does not cut a circle at more than two points.*\n\nQ.E.D.\n\n\n\nGuide\n\nThe figure is another impossible figure. Both curves are supposed to be circumferences of circles, but, of course, they cannot both be drawn as circles since the situation is proved not to occur. Although Euclid names four points where the circles meet, only three, *B, G,* and *H,* are used in the proof.\n\n\nThe proof actually shows that the two circles cannot *meet* in more than two points, where &ldquo;meet&rdquo; could be either cut or touch.\n\n\nHeath remarks that the lines bisecting *BG* and *BH* have not been shown to meet. In fact, they have, since the center of the circle *ABC* has been shown to be on both.\n\n\nThis proposition is used in III.24.",
+ "source": "heath-shelf",
+ "book3_numbering_note": true,
+ "x60_lemma": false
+}

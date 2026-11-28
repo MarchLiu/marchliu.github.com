@@ -1,0 +1,8 @@
+{
+ "slug": "prop-I-24",
+ "title_zh": "若两个三角形的两边分别等于两边，但等边所夹的一角大于另一角，则底边也大于底边。",
+ "body_zh_md": "若两个三角形的两边分别等于两边，但等边所夹的一角大于另一角，则底边也大于底边。\n\n设 $ABC$、$DEF$ 为两个三角形，两边 $AB$、$AC$ 分别等于两边 $DE$、$DF$，即 $AB$ 等于 $DE$、$AC$ 等于 $DF$，且 $A$ 处的角大于 $D$ 处的角；\n我说，底边 $BC$ 也大于底边 $EF$。\n因为，由于角 $BAC$ 大于角 $EDF$，在直线 $DE$ 及其上一点 $D$ 作角 $EDG$ 等于角 $BAC$；[I. 23]\n作 $DG$ 等于两直线 $AC$、$DF$ 中的任一条，并连接 $EG$、$FG$。\n\n那么，由于 $AB$ 等于 $DE$、$AC$ 等于 $DG$，两边 $BA$、$AC$ 分别等于两边 $ED$、$DG$；\n且角 $BAC$ 等于角 $EDG$；\n所以底边 $BC$ 等于底边 $EG$。[I. 4]\n再者，由于 $DF$ 等于 $DG$，\n角 $DGF$ 也等于角 $DFG$；[I. 5]\n所以角 $DFG$ 大于角 $EGF$。\n所以角 $EFG$ 更大于角 $EGF$。\n又，由于 $EFG$ 是一个三角形，其中角 $EFG$ 大于角 $EGF$，\n而大角对大边，[I. 19]\n所以边 $EG$ 也大于 $EF$。\n但 $EG$ 等于 $BC$。\n所以 $BC$ 也大于 $EF$。\n因此等等。\n\n证毕",
+ "translator": "agent-round2-batch-B01",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

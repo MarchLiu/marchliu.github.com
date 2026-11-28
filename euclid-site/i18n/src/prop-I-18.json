@@ -1,0 +1,11 @@
+{
+ "id": "prop I.18",
+ "slug": "prop-I-18",
+ "book": "I",
+ "num": 18,
+ "title": "In any triangle the greater side subtends the greater angle.",
+ "body_md": "In any triangle the greater side subtends the greater angle.\n\nFor let $A B C$ be a triangle having the side $A C$ greater than $A B$ ; \nI say that the angle $A B C$ is also greater than the angle $B C A$ . \nFor, since $A C$ is greater than $A B$ , let $A D$ be made equal to $A B$ [1. 3], and let $B D$ be joined. \nThen, since the angle $A D B$ is an exterior angle of the triangle $B C D$ , \nit is greater than the interior and opposite angle $D C B$ . [1. 16] \nBut the angle $A D B$ is equal to the angle $A B D$ , \nsince the side $A B$ is equal to $A D$ ; \ntherefore the angle $A B D$ is also greater than the angle $A C B$ ; \ntherefore the angle $A B C$ is much greater than the angle $A C B$ . \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

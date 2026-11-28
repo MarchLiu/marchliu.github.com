@@ -1,0 +1,8 @@
+{
+ "slug": "prop-IV-14",
+ "title_zh": "在已知的等边且等角五边形外作一个外接圆。",
+ "body_zh_md": "在已知的等边且等角五边形外作一个外接圆。\n\n设 $ABCDE$ 为已知的等边且等角五边形；\n于是要求在五边形 $ABCDE$ 外作一个外接圆。\n设角 $BCD$、$CDE$ 分别被直线 $CF$、$DF$ 二等分，并从两直线的交点 $F$ 向点 $B$、$A$、$E$ 连接直线 $FB$、$FA$、$FE$。\n那么按前面类似的方式可证角 $CBA$、$BAE$、$AED$ 也分别被直线 $FB$、$FA$、$FE$ 二等分。\n\n现在，由于角 $BCD$ 等于角 $CDE$，且角 $FCD$ 是角 $BCD$ 的一半，角 $CDF$ 是角 $CDE$ 的一半，所以角 $FCD$ 也等于角 $CDF$，\n所以边 $FC$ 也等于边 $FD$。[I. 6]\n同理可证直线 $FB$、$FA$、$FE$ 中的每一条也等于直线 $FC$、$FD$ 中的每一条；\n所以五条直线 $FA$、$FB$、$FC$、$FD$、$FE$ 彼此相等。\n所以以 $F$ 为圆心、以 $FA$、$FB$、$FC$、$FD$、$FE$ 之一为距离所作的圆也经过其余各点，即已外接于五边形。\n设外接圆已作出，即 $ABCDE$。\n\n所以已在已知的等边且等角五边形外作出了外接圆。\n\n作毕",
+ "translator": "agent-round-2-batch-B03",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

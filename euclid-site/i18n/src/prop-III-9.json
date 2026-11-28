@@ -1,0 +1,11 @@
+{
+ "id": "prop III.9",
+ "slug": "prop-III-9",
+ "book": "III",
+ "num": 9,
+ "title": "If a point be taken within a circle, and more than two equal straight lines fall from the point on the circle, the point taken is the centre of the circle.",
+ "body_md": "If a point be taken within a circle, and more than two equal straight lines fall from the point on the circle, the point taken is the centre of the circle.\n\nLet ABC be a circle and $D$ a point within it, and from $D$ let more than two equal straight \nlines, namely $DA, DB, DC,$ fall on the circle $ABC$ ; \nI say that the point $D$ is the centre of the circle $ABC$ . \nFor let $AB, BC$ be joined and bisected at the points $E, F,$ and let $ED, FD$ be joined and drawn through to the points $G, K, H, L$ . \nThen, since $AE$ is equal to $EB$ , and $ED$ is common, \nthe two sides $AE, ED$ are equal to the two sides $BE, ED$ ; and the base $DA$ is equal to the base $DB$ ; \ntherefore the angle $AED$ is equal to the angle $BED$ . \nTherefore each of the angles $AED, BED$ is right; \n[I. Def. 10] \ntherefore $GK$ cuts $AB$ into two equal parts and at right angles. \nAnd since, if in a circle a straight line cut a straight line into two equal parts and at right angles, the centre of the circle is on the cutting straight line, [III. 1, Por.] \nthe centre of the circle is on $GK$ .\n\nFor the same reason \nthe centre of the circle $A B C$ is also on $H L$ . \nAnd the straight lines $G K$ , $H L$ have no other point common but the point $D$ ; \ntherefore the point $D$ is the centre of the circle $A B C$ . \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": true,
+ "x60_lemma": false
+}

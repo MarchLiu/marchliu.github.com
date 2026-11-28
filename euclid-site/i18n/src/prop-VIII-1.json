@@ -1,0 +1,11 @@
+{
+ "id": "prop VIII.1",
+ "slug": "prop-VIII-1",
+ "book": "VIII",
+ "num": 1,
+ "title": "If there be as many numbers as we please in continued proportion, and the extremes of them be prime to one another, the numbers are the least of those which have the same ratio with them.",
+ "body_md": "If there be as many numbers as we please in continued proportion, and the extremes of them be prime to one another, the numbers are the least of those which have the same ratio with them.\n\nLet there be as many numbers as we please, $A, B, C, D,$ in continued proportion, \nand let the extremes of them $A, D$ be prime to one another; I say that $A, B, C, D$ are the least of those which have the same ratio with them. \nFor, if not, let $E, F, G, H$ be less than $A, B, C, D,$ and in the same ratio with them. \nNow, since $A, B, C, D$ are in the same ratio with $E, F, G, H,$ \nand the multitude of the numbers $A, B, C, D$ is equal to the multitude of the numbers $E, F, G, H,$ \ntherefore, ex aequali, \nas $A$ is to $D$ , so is $E$ to $H$ . [VII. 14] \nBut $A, D$ are prime, \nprimes are also least, \nand the least numbers measure those which have the same ratio the same number of times, the greater the greater and the less the less, that is, the antecedent the antecedent and the consequent the consequent. [VII. 20]\n\nTherefore $\\mathcal{A}$ measures $E$ , the greater the less: which is impossible. \nTherefore $E$ , $F$ , $G$ , $H$ which are less than $A$ , $B$ , $C$ , $D$ are not in the same ratio with them. \nTherefore $A$ , $B$ , $C$ , $D$ are the least of those which have the same ratio with them.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

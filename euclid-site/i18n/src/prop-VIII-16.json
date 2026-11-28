@@ -1,0 +1,11 @@
+{
+ "id": "prop VIII.16",
+ "slug": "prop-VIII-16",
+ "book": "VIII",
+ "num": 16,
+ "title": "If a square number do not measure a square number, neither will the side measure the side; and, if the side do not measure the side, neither will the square measure the square.",
+ "body_md": "If a square number do not measure a square number, neither will the side measure the side; and, if the side do not measure the side, neither will the square measure the square.\n\nLet $A$ , $B$ be square numbers, and let $C$ , $D$ be their sides; and let $A$ not measure $B$ ; \nI say that neither does $C$ measure $D$ . \nFor, if $C$ measures $D$ , $A$ will also measure $B$ . [VIII. 14] \nBut $A$ does not measure $B$ ; therefore neither will $C$ measure $D$ . \nAgain, let $C$ not measure $D$ ; \nI say that neither will $A$ measure $B$ . \nFor, if $A$ measures $B$ , $C$ will also measure $D$ . [VIII. 14] \nBut $C$ does not measure $D$ ; \ntherefore neither will $A$ measure $B$ .\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

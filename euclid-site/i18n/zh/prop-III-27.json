@@ -1,0 +1,9 @@
+{
+ "slug": "prop-III-27",
+ "title_zh": "在相等的圆内，立在相等圆周上的角彼此相等，无论它们立在圆心还是立在圆周上。",
+ "body_zh_md": "在相等的圆内，立在相等圆周上的角彼此相等，无论它们立在圆心还是立在圆周上。\n\n设在相等的圆 $ABC$、$DEF$ 内，在相等的圆周 $BC$、$EF$ 上，\n角 $BGC$、$EHF$ 立在圆心 $G$、$H$ 处，角 $BAC$、$EDF$ 立在圆周上；\n我说，角 $BGC$ 等于角 $EHF$，角 $BAC$ 等于角 $EDF$。\n因为若角 $BGC$ 与角 $EHF$ 不相等，则其中之一较大。\n设角 $BGC$ 较大；\n在直线 $BG$ 上、在其上的点 $G$ 处作角 $BGK$ 等于角 $EHF$。[I. 23]\n现在，立在圆心处的等角立在相等的圆周上；[III. 26]\n所以圆周 $BK$ 等于圆周 $EF$。\n但 $EF$ 等于 $BC$；\n所以 $BK$ 也等于 $BC$，小者等于大者：这是不可能的。\n所以角 $BGC$ 并非不等于角 $EHF$；\n所以它等于它。\n\n而 $A$ 处的角是角 $BGC$ 的一半，$D$ 处的角是角 $EHF$ 的一半；[III. 20]\n所以 $A$ 处的角也等于 $D$ 处的角。\n因此等等。\n\n证毕",
+ "translator": "agent-round2-batch-B02",
+ "source": "heath-shelf",
+ "glossary_version": 2,
+ "notes": "英文源末尾重复出现 \"Therefore etc.\"，译文只保留一处。"
+}

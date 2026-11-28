@@ -1,0 +1,11 @@
+{
+ "id": "prop V.16",
+ "slug": "prop-V-16",
+ "book": "V",
+ "num": 16,
+ "title": "If four magnitudes be proportional, they will also be proportional alternately.",
+ "body_md": "If four magnitudes be proportional, they will also be proportional alternately.\n\nLet $A$ , $B$ , $C$ , $D$ be four proportional magnitudes, so that, as $A$ is to $B$ , so is $C$ to $D$ ; I say that they will also be so alternately, that is, as $A$ is to $C$ , so is $B$ to $D$ . \nFor of $A$ , $B$ let equimultiples $E$ , $F$ be taken, and of $C$ , $D$ other, chance, equimultiples $G$ , $H$ . \nThen, since $E$ is the same multiple of $A$ that $F$ is of $B$ , and parts have the same ratio as the same multiples of them, [v. 15] \ntherefore, as $A$ is to $B$ , so is $E$ to $F$ . \nBut as $A$ is to $B$ , so is $C$ to $D$ ; therefore also, as $C$ is to $D$ , so is $E$ to $F$ . [v. 11] \nAgain, since $G$ , $H$ are equimultiples of $C$ , $D$ , therefore, as $C$ is to $D$ , so is $G$ to $H$ . [v. 15] \nBut, as $C$ is to $D$ , so is $E$ to $F$ ; therefore also, as $E$ is to $F$ , so is $G$ to $H$ . [v. 11] \nBut, if four magnitudes be proportional, and the first be greater than the third, \nthe second will also be greater than the fourth; if equal, equal; and if less, less. [v. 14] \nTherefore, if $E$ is in excess of $G$ , $F$ is also in excess of $H$ , if equal, equal, and if less, less.\n\nNow $E$ , $F$ are equimultiples of $A$ , $B$ , and $G$ , $H$ other, chance, equimultiples of $C$ , $D$ ; therefore, as $A$ is to $C$ , so is $B$ to $D$ . Therefore etc. \n[v. Def. 5]\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

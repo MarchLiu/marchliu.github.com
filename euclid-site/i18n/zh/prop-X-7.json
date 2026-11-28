@@ -1,0 +1,8 @@
+{
+ "slug": "prop-X-7",
+ "title_zh": "不可公度的量彼此之间的比，不如同一个数比一个数。",
+ "body_zh_md": "不可公度的量彼此之间的比，不如同一个数比一个数。\n\n设 A、B 为不可公度的量；\n\n我说，A 比 B 不如同一个数比一个数。\n\n因为，若 A 比 B 如同一个数比一个数，则 A 与 B 可公度。[X. 6]\n\n但它不是；\n\n所以 A 比 B 不如同一个数比一个数。\n\n因此等等。\n\n证毕",
+ "translator": "agent-29-batch-B07",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

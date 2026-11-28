@@ -1,0 +1,11 @@
+{
+ "id": "prop VII.1",
+ "slug": "prop-VII-1",
+ "book": "VII",
+ "num": 1,
+ "title": "Two unequal numbers being set out, and the less being continually subtracted in turn from the greater, if the number which is left never measures the one before it until an unit is left, the original numbers will be prime to one another.",
+ "body_md": "Two unequal numbers being set out, and the less being continually subtracted in turn from the greater, if the number which is left never measures the one before it until an unit is left, the original numbers will be prime to one another. \nFor, the less of two unequal numbers $AB$ , $CD$ being continually subtracted from the greater, let the number which is left never measure the one before it until an unit is left; \nbefore it until an unit is left; \nI say that $AB$ , $CD$ are prime to one another, that is, that an unit alone measures $AB$ , $CD$ . \nFor, if $AB$ , $CD$ are not prime to one another, some number will measure them.\n\nLet a number measure them, and let it be $E$ ; let $CD$ , measuring $BF$ , leave $FA$ less than itself, \nlet $AF$ , measuring $DG$ , leave $GC$ less than itself, and let $GC$ , measuring $FH$ , leave an unit $HA$ . \nSince, then, $E$ measures $CD$ , and $CD$ measures $BF$ , therefore $E$ also measures $BF$ . \nBut it also measures the whole $BA$ ; therefore it will also measure the remainder $AF$ . \nBut $AF$ measures $DG$ ; therefore $E$ also measures $DG$ .\n\nBut it also measures the whole $DC$ ; therefore it will also measure the remainder $CG$ . \nBut $CG$ measures $FH$ ; therefore $E$ also measures $FH$ . \nBut it also measures the whole $FA$ ; therefore it will also measure the remainder, the unit $AH$ , though it is a number: which is impossible. \nTherefore no number will measure the numbers $AB, CD$ ; therefore $AB, CD$ are prime to one another. [VII. Def. 12]\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

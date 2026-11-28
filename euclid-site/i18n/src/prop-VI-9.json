@@ -1,0 +1,11 @@
+{
+ "id": "prop VI.9",
+ "slug": "prop-VI-9",
+ "book": "VI",
+ "num": 9,
+ "title": "To cut off a prescribed part from a given straight line.",
+ "body_md": "Euclid's Elements, Book VI, Proposition 9\n\n\n- \n\n\n\n\n\n\n\n\nProposition 9\n\n\nTo cut off a prescribed part from a given straight line.\n\nLet *AB* be the given straight line.\n\n\n\n\n\nIt is required to cut off from *AB* a prescribed part.\n\n\nLet the third part be that prescribed.\n\nI.3\n\nDraw a straight line *AC* through from A containing with *AB* any angle. Take a point *D* random on *AC,* and make *DE* and *EC* equal to *AD.*\n\nI.31\n\nJoin *CB,* and draw *DF* through *D* parallel to it.\n\nVI.2\n\nThen, since *DF* is parallel to a side *CB* of the triangle *ABC,* therefore, proportionally, *AD* is to *DC* as *AF* is to *FB.*\n\n\nBut *DC* is double *AD,* therefore *FB* is also double *AF,* therefore *AB* is triple of *AF.*\n\n\nTherefore from the given straight line *AB* the prescribed third part *AF* has been cut off.\n\nQ.E.F.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

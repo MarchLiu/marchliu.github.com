@@ -1,0 +1,8 @@
+{
+ "slug": "prop-I-41",
+ "title_zh": "若平行四边形与三角形同底且在相同的平行线之间，则平行四边形是三角形的二倍。",
+ "body_zh_md": "若平行四边形与三角形同底且在相同的平行线之间，则平行四边形是三角形的二倍。\n\n因为，设平行四边形 $ABCD$ 与三角形 $EBC$ 有同底 $BC$，且在相同的平行线 $BC$、$AE$ 之间；\n我说，平行四边形 $ABCD$ 是三角形 $BEC$ 的二倍。\n因为，连接 $AC$。\n那么三角形 $ABC$ 等于三角形 $EBC$；\n因为它与 $EBC$ 在同底 $BC$ 上且在相同的平行线 $BC$、$AE$ 之间。[I. 37]\n但平行四边形 $ABCD$ 是三角形 $ABC$ 的二倍；\n因为对角线 $AC$ 平分它；[I. 34]\n所以平行四边形 $ABCD$ 也是三角形 $EBC$ 的二倍。\n因此等等。\n\n证毕",
+ "translator": "agent-round3-batch-B01",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

@@ -1,0 +1,11 @@
+{
+ "id": "prop VI.14",
+ "slug": "prop-VI-14",
+ "book": "VI",
+ "num": 14,
+ "title": "In equal and equiangular parallelograms the sides about the equal angles are reciprocally proportional; and equiangular parallelograms in which the sides about the equal angles are reciprocally proportional are equal.",
+ "body_md": "Euclid's Elements, Book VI, Proposition 14\n\n\n- \n\n\n\n\n\n\n\n\nProposition 14\n\nIn equal and equiangular parallelograms the sides about the equal angles are reciprocally proportional; and equiangular parallelograms in which the sides about the equal angles are reciprocally proportional are equal.\n\nI.14\n\nLet *AB* and *BC* be equal and equiangular parallelograms having the angles at *B* equal, and let *DB* and *BE* be placed in a straight line. Therefore *FB* and *BG* are also in a straight line.\n\n\nI say that, in *AB* and *BC,* the sides about the equal angles are reciprocally proportional, that is to say, *DB* is to *BE* as *BG* is to *BF.*\n\n\n\n\n\nI.31\n\nComplete the parallelogram *FE.*\n\nV.7\n\nThen since the parallelogram *AB* equals the parallelogram *BC,* and *FE* is another parallelogram, therefore *AB* is to *FE* as *BC* is to *FE.*\n\nVI.1\n\nV.11\n\nBut *AB* is to *FE* as *DB* is to *BE,* and *BC* is to *FE* as *BG* is to *BF.* Therefore *DB* is to *BE* as *BG* is to *BF.*\n\n\nTherefore in the parallelograms *AB* and *BC* the sides about the equal angles are reciprocally proportional.\n\n\n\n\nNext, let *DB* be to *BE* as *BG* is to *BF.*\n\n\nI say that the parallelogram *AB* equals the parallelogram *BC.*\n\nVI.1\n\nV.11\n\nSince *DB* is to *BE* as *BG* is to *BF,* while *DB* is to *BE* as the parallelogram *AB* is to the parallelogram *FE,* and, *BG* is to *BF* as the parallelogram *BC* is to the parallelogram *FE,* therefore also *AB* is to *FE* as *BC* is to *FE.*\n\nV.9\n\nTherefore the parallelogram *AB* equals the parallelogram *BC.*\n\n\nTherefore, *in equal and equiangular parallelograms the sides about the equal angles are reciprocally proportional; and equiangular parallelograms in which the sides about the equal angles are reciprocally proportional are equal.*\n\nQ.E.D.\n\n\nGuide\n\nThis proposition is used in the proofs of propositions VI.16, VI.30, and\nX.22.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

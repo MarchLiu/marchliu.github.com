@@ -1,0 +1,8 @@
+{
+ "slug": "prop-IV-3",
+ "title_zh": "在已知圆外作一个与已知三角形等角的外切三角形。",
+ "body_zh_md": "在已知圆外作一个与已知三角形等角的外切三角形。\n\n设 $ABC$ 为已知圆，$DEF$ 为已知三角形；\n于是要求在圆 $ABC$ 外作一个与三角形 $DEF$ 等角的外切三角形。\n将 $EF$ 两端延长到点 $G$、$H$，取圆 $ABC$ 的圆心 $K$，[III. 1]并任意作直线 $KB$ 横截圆周；在直线 $KB$ 上、在其上的点 $K$ 处作角 $BKA$ 等于角 $DEG$，作角 $BKC$ 等于角 $DFH$；[I. 23]并过点 $A$、$B$、$C$ 作 $LAM$、$MBN$、$NCL$ 与圆 $ABC$ 相切。[III. 16, 推论]\n现在，由于 $LM$、$MN$、$NL$ 在点 $A$、$B$、$C$ 处与圆 $ABC$ 相切，且已从圆心 $K$ 向点 $A$、$B$、$C$ 连接 $KA$、$KB$、$KC$，\n所以在点 $A$、$B$、$C$ 处的角都是直角。[III. 18]\n又，由于四边形 $AMBK$ 的四个角等于四个直角——因为 $AMBK$ 事实上可以分成两个三角形——\n且角 $KAM$、$KBM$ 是直角，\n所以其余的角 $AKB$、$AMB$ 等于两个直角。\n但角 $DEG$、$DEF$ 也等于两个直角；[I. 13]\n所以角 $AKB$、$AMB$ 等于角 $DEG$、$DEF$，\n其中角 $AKB$ 等于角 $DEG$；\n所以其余的角 $AMB$ 等于其余的角 $DEF$。\n同理可证角 $LNB$ 也等于角 $DFE$；\n所以其余的角 $MLN$ 等于角 $EDF$。[I. 32]\n所以三角形 $LMN$ 与三角形 $DEF$ 等角；且它已外切于圆 $ABC$。\n\n所以已在已知圆外作出了与已知三角形等角的外切三角形。\n\n作毕",
+ "translator": "agent-round-2-batch-B03",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

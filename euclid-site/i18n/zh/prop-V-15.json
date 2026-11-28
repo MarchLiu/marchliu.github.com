@@ -1,0 +1,8 @@
+{
+ "slug": "prop-V-15",
+ "title_zh": "部分与部分之比，如同它们的等倍量按相应次序之比。",
+ "body_zh_md": "部分与部分之比，如同它们的等倍量按相应次序之比。\n\n因为，设 $AB$ 是 $C$ 的若干倍，如同 $DE$ 是 $F$ 的同样倍数；\n我说，$C$ 比 $F$ 如同 $AB$ 比 $DE$。\n因为，由于 $AB$ 是 $C$ 的若干倍，如同 $DE$ 是 $F$ 的同样倍数，所以 $AB$ 中有多少个等于 $C$ 的量，$DE$ 中也有多少个等于 $F$ 的量。\n设 $AB$ 被分成等于 $C$ 的量 $AG$、$GH$、$HB$，\n$DE$ 被分成等于 $F$ 的量 $DK$、$KL$、$LE$；\n那么量 $AG$、$GH$、$HB$ 的个数等于量 $DK$、$KL$、$LE$ 的个数。\n而且，由于 $AG$、$GH$、$HB$ 彼此相等，$DK$、$KL$、$LE$ 也彼此相等，所以 $AG$ 比 $DK$ 如同 $GH$ 比 $KL$、如同 $HB$ 比 $LE$。\n[V. 7]\n所以，前项之一比后项之一，如同所有前项之和比所有后项之和；[V. 12]\n所以 $AG$ 比 $DK$ 如同 $AB$ 比 $DE$。\n\n但 $AG$ 等于 $C$，$DK$ 等于 $F$；\n所以 $C$ 比 $F$ 如同 $AB$ 比 $DE$。\n因此等等。\n\n证毕",
+ "translator": "agent-round-3-batch-B03",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

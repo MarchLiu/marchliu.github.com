@@ -1,0 +1,11 @@
+{
+ "id": "prop X.30",
+ "slug": "prop-X-30",
+ "book": "X",
+ "num": 30,
+ "title": "To find two rational straight lines commensurable in square only and such that the square on the greater is greater than the square on the less by the square on a straight line incommensurable in length with the greater.",
+ "body_md": "To find two rational (straight-lines which are)\ncommensurable in square only, such that the square on the greater\nis larger than the (the square on)  lesser by the (square) on (some\nstraight-line which is) incommensurable in length with the greater.\n\nLet the rational (straight-line) $AB$ be laid out, and the two square\nnumbers, $CE$ and $ED$, such that the sum of them, $CD$,\nis not square [Prop.~10.28~lem.~II].\nAnd let the semi-circle $AFB$ be drawn on $AB$. And let it\nbe contrived that as $DC$ (is) to $CE$, so the (square) on\n$BA$ (is) to the (square) on $AF$ [Prop.~10.6~corr].\nAnd let $FB$ be joined.\n\nSo, similarly to the (proposition) before this, we can show that $BA$ and\n$AF$ are rational (straight-lines which are) commensurable in square only.\nAnd since as $DC$ is to $CE$, so the (square) on $BA$ (is) to the (square)\non $AF$, thus, via conversion, as $CD$ (is) to $DE$, so the (square) on\n$AB$ (is) to the (square) on $BF$ [Props.~5.19~corr., 3.31, 1.47]. And\n$CD$ does not have to $DE$ the ratio which (some) square number\n(has) to (some) square number. Thus, the (square) on $AB$\ndoes not have to the (square) on $BF$ the ratio which (some)\nsquare number has to (some) square number either. Thus, $AB$ is\nincommensurable in length with $BF$ [Prop.~10.9].\nAnd the square on $AB$ is greater than the (square on) $AF$ by the\n(square) on $FB$  [Prop.~1.47], (which is) incommensurable (in length) with ($AB$).\n\nThus, $AB$ and $AF$ are rational (straight-lines which are) commensurable\nin square only, and the square on $AB$ is greater than (the square on) $AF$\nby the (square) on $FB$, (which is) incommensurable (in length) with\n $(AB)$.\n\n(Which is) the very thing it was required to show.",
+ "source": "fitzpatrick",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

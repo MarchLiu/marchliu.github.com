@@ -1,0 +1,11 @@
+{
+ "id": "prop IV.7",
+ "slug": "prop-IV-7",
+ "book": "IV",
+ "num": 7,
+ "title": "About a given circle to circumscribe a square.",
+ "body_md": "About a given circle to circumscribe a square.\n\nLet ABCD be the given circle; \nthus it is required to circumscribe a square about the circle ABCD. \nLet two diameters $AC$ , $BD$ of the circle $ABCD$ be drawn at right angles to one another, and through the points $A$ , $B$ , $C$ , $D$ let $FG$ , $GH$ , $HK$ , $KF$ be drawn touching the circle $ABCD$ . \nThen, since $FG$ touches the circle $ABCD$ , \nand $EA$ has been joined from the centre $E$ to the point of contact at $A$ , \ntherefore the angles at $A$ are right. \nFor the same reason \nthe angles at the points $B$ , $C$ , $D$ are also right. \nNow, since the angle $AEB$ is right, and the angle $EBG$ is also right, \ntherefore $GH$ is parallel to $AC$ .\n\nFor the same reason \nAC is also parallel to FK, \nso that GH is also parallel to FK. \n[1. 32] \nSimilarly we can prove that \neach of the straight lines GF, HK is parallel to BED. \nTherefore GK, GC, AK, FB, BK are parallelograms; \ntherefore GF is equal to HK, and GH to FK. [1. 34] \nAnd, since AC is equal to BD, \nand AC is also equal to each of the straight lines GH, FK, \nwhile BD is equal to each of the straight lines GF, HK, \n[1. 34] \ntherefore the quadrilateral FGHK is equilateral. \nI say next that it is also right- angled. \nFor, since GBEA is a parallelogram, \nand the angle AEB is right, \ntherefore the angle AGB is also right. \n[1. 34] \nSimilarly we can prove that \nthe angles at H, K, F are also right. \nTherefore FGHK is right- angled. \nBut it was also proved equilateral; \ntherefore it is a square; \nand it has been circumscribed about the circle ABCD. \nTherefore about the given circle a square has been circumscribed.\n\nQ. E. F.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

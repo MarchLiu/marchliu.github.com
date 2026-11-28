@@ -1,0 +1,11 @@
+{
+ "id": "prop III.1",
+ "slug": "prop-III-1",
+ "book": "III",
+ "num": 1,
+ "title": "To find the centre of a given circle.",
+ "body_md": "To find the centre of a given circle.\n\nLet ABC be the given circle; thus it is required to find the centre of the circle ABC. \nLet a straight line AB be drawn through it at random, and let it be bisected at the point $D$ from $D$ let $DC$ be drawn at right angles to $AB$ and let it be drawn through to $E$ ; let $CE$ be bisected at $F$ ; \nFor suppose it is not, but, if possible, let $G$ be the centre, \nand let $GA$ , $GD$ , $GB$ be joined. \nThen, since $AD$ is equal to $DB$ , and $DG$ is common, \nthe two sides $AD$ , $DG$ are equal to the two sides $BD$ , $DG$ respectively; \nand the base $GA$ is equal to the base $GB$ , for they are radii; \ntherefore the angle $ADG$ is equal to the angle $GDB$ . [1. 8] \nBut, when a straight line set up on a straight line makes the adjacent angles equal to one another, each of the equal angles is right; [1. Def. 10] \ntherefore the angle $GDB$ is right.\n\nBut the angle $FDB$ is also right; therefore the angle $FDB$ is equal to the angle $GDB$ , the greater to the less: which is impossible. \nTherefore $G$ is not the centre of the circle $ABC$ . \nSimilarly we can prove that neither is any other point except $F$ . \nTherefore the point $F$ is the centre of the circle $ABC$ . \nPORISM. From this it is manifest that, if in a circle a straight line cut a straight line into two equal parts and at right angles, the centre of the circle is on the cutting straight line.\n\nQ. E. F.",
+ "source": "heath-shelf",
+ "book3_numbering_note": true,
+ "x60_lemma": false
+}

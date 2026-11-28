@@ -1,0 +1,11 @@
+{
+ "id": "prop III.37",
+ "slug": "prop-III-37",
+ "book": "III",
+ "num": 37,
+ "title": "If a point be taken outside a circle and from the point there fall on the circle two straight lines, if one of them cut the circle, and the other fall on it, and if further the rectangle contained by the whole of the straight line which cuts",
+ "body_md": "If a point be taken outside a circle and from the point there fall on the circle two straight lines, if one of them cut the circle, and the other fall on it, and if further the rectangle contained by the whole of the straight line which cuts\n\nthe circle and the straight line intercepted on it outside between the point and the convex circumference be equal to the square on the straight line which falls on the circle, the straight line which falls on it will touch the circle.\n\nFor let a point $D$ be taken outside the circle $ABC$ ; \nfrom $D$ let the two straight lines $DCA, DB$ fall on the circle $ACB$ ; let $DCA$ cut the circle and $DB$ fall on it; and let the rectangle $AD$ , $DC$ be equal to the square on $DB$ . \nI say that $DB$ touches the circle $ABC$ . \nFor let $DE$ be drawn touching \n$ABC$ ; let the centre of the circle $ABC$ be taken, and let it be $F$ ; let $FE, FB, FD$ be joined. \nThus the angle $FED$ is right. \nNow, since $DE$ touches the circle $ABC$ , and $DCA$ cuts it, the rectangle $AD, DC$ is equal to the square on $DE$ . [III. 36] \nBut the rectangle $AD, DC$ was also equal to the square on $DB$ ; \ntherefore the square on $DE$ is equal to the square on $DB$ ; therefore $DE$ is equal to $DB$ . \nAnd $FE$ is equal to $FB$ ; \ntherefore the two sides $DE, EF$ are equal to the two sides $DB, BF$ ; \nand $FD$ is the common base of the triangles; \ntherefore the angle $DEF$ is equal to the angle $DBF$ . \n[I. 8] \nBut the angle $DEF$ is right; \ntherefore the angle $DBF$ is also right. \nAnd $FB$ produced is a diameter; \nand the straight line drawn at right angles to the diameter of a circle, from its extremity, touches the circle; [III. 16, Por.] \ntherefore $DB$ touches the circle. \nSimilarly this can be proved to be the case even if the centre be on $AC$ . \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": true,
+ "x60_lemma": false
+}

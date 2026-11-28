@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>prop XIII.11 | Euclid’s Elements (Heath)</title>
+<style>
+  :root {
+    --paper: #fbfaf7; --ink: #182230; --muted: #5f6b7a; --line: #d8d0c0;
+    --accent: #76520f; --accent-soft: #f1e4c3; --link: #174ea6; --panel: #fffdf8;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--paper); color: var(--ink); }
+  body {
+    margin: 0; font-family: ui-serif, Georgia, "Times New Roman", serif;
+    line-height: 1.62; font-size: 17px;
+  }
+  a { color: var(--link); text-underline-offset: 0.16em; }
+  a:hover { color: #0b3d91; }
+  :where(a, button):focus-visible { outline: 3px solid #b7791f; outline-offset: 3px; }
+  .site-header {
+    position: sticky; top: 0; z-index: 5; background: rgba(251,250,247,.96);
+    border-bottom: 1px solid var(--line); backdrop-filter: blur(4px);
+  }
+  .nav-inner {
+    max-width: 1040px; margin: 0 auto; padding: .75rem 1rem;
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  }
+  .home-link { font-weight: 700; text-decoration: none; }
+  .home-link:hover { text-decoration: underline; }
+  .book-chip {
+    color: var(--muted); font-size: .88rem; white-space: nowrap;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main { max-width: 1040px; margin: 0 auto; padding: 2rem 1rem 3rem; }
+  article > header {
+    border-bottom: 2px solid var(--line); margin-bottom: 1.4rem; padding-bottom: 1rem;
+  }
+  .kicker {
+    margin: 0 0 .3rem; color: var(--accent); font-size: .86rem; letter-spacing: .08em;
+    text-transform: uppercase; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  h1 { margin: 0 0 .65rem; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.12; }
+  h2 { margin: 1.7rem 0 .65rem; font-size: 1.35rem; line-height: 1.25; }
+  .enunciation {
+    margin: 0; font-size: clamp(1.1rem, 2vw, 1.35rem); line-height: 1.48; color: #263446;
+  }
+  .figure-card {
+    margin: 1.5rem 0 1.8rem; border: 1px solid var(--line); border-radius: 12px;
+    overflow: hidden; background: #fff; box-shadow: 0 2px 12px rgba(40,32,15,.06);
+  }
+  .figure-canvas {
+    background: #f8f5ee; display: grid; place-items: center; padding: .8rem;
+  }
+  .figure-canvas img, .figure-canvas svg {
+    display: block; max-width: 100%; height: auto; object-fit: contain;
+  }
+  .figure-canvas img { max-height: 520px; }
+  figcaption {
+    padding: .7rem .95rem; color: var(--muted); font-size: .88rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    border-top: 1px solid var(--line);
+  }
+  .prose {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+    padding: clamp(1rem, 2.5vw, 1.6rem);
+  }
+  .prose p { margin: 0 0 1rem; }
+  .prose p:last-child { margin-bottom: 0; }
+  .math { font-family: Georgia, "Times New Roman", serif; font-style: italic; white-space: nowrap; }
+  .qed { text-align: right; font-weight: 700; letter-spacing: .08em; }
+  .missing { color: #8a3b12; }
+  .link-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem;
+  }
+  .link-card {
+    border: 1px solid var(--line); border-radius: 12px; background: var(--panel); padding: 1rem;
+  }
+  .link-card h2 { margin-top: 0; font-size: 1.12rem; }
+  .link-card ul { margin: 0; padding-left: 1.25rem; columns: 2; column-gap: 1.8rem; }
+  .link-card li { break-inside: avoid; margin: .18rem 0; }
+  .empty-note, .caveat, .source-note {
+    color: var(--muted); font-size: .92rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .source-note {
+    margin: 0 0 1rem; padding: .75rem .9rem; border: 1px solid #dfc98f;
+    border-radius: 8px; background: #fff8df;
+  }
+  .caveat {
+    margin-top: 1.5rem; padding: .85rem 1rem; background: #f6f1e5;
+    border-left: 4px solid var(--accent-soft); border-radius: 6px;
+  }
+  footer {
+    max-width: 1040px; margin: 0 auto; padding: 0 1rem 2rem; color: var(--muted);
+    font-size: .86rem; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .bottom-nav { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+  @media (max-width: 720px) {
+    .link-grid { grid-template-columns: 1fr; }
+    .link-card ul { columns: 1; }
+    main { padding-top: 1.25rem; }
+  }
+
+  .lang-toggle {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: .82rem; font-weight: 700; padding: .28rem .7rem; cursor: pointer;
+    border: 1.5px solid var(--accent); border-radius: 999px; background: #fffdf5;
+    color: var(--accent); white-space: nowrap; min-width: 3.2rem;
+  }
+  .lang-toggle:hover { background: var(--accent-soft); }
+  .nav-right { display: flex; align-items: center; gap: .8rem; }
+  .zh-fallback-sep { border: none; border-top: 1px dashed var(--line); margin: 1rem 0; }
+  .translation-credit {
+    color: var(--muted); font-size: .85rem; margin-top: 1.2rem !important;
+    border-top: 1px solid var(--line); padding-top: .6rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  [data-lang-el][hidden] { display: none !important; }
+  div.prose[data-lang-el] { margin-top: 0; }
+  div.prose[data-lang-el="zh"] { background: #fdfbf4; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav-inner" aria-label="Primary">
+    <a class="home-link" href="index.html"><span data-lang-el="en">← Back to dependency graph</span><span data-lang-el="zh" hidden>← 返回依赖关系图</span></a>
+    <span class="nav-right">
+      <span class="book-chip"><span data-lang-el="en">Book XIII · Proposition 11</span><span data-lang-el="zh" hidden>卷 XIII · 命题 11</span></span>
+      <button class="lang-toggle" type="button" aria-pressed="false">中文</button>
+    </span>
+  </nav>
+</header>
+<main>
+  <article>
+    <header>
+      <p class="kicker"><span data-lang-el="en">Euclid’s Elements · Heath edition data</span><span data-lang-el="zh" hidden>欧几里得《几何原本》· Heath 版本数据</span></p>
+      <h1>prop XIII.11</h1>
+      <p class="enunciation"><span data-lang-el="en">If in a circle which has its diameter rational an equilateral pentagon be inscribed, the side of the pentagon is the irrational straight line called minor.</span><span data-lang-el="zh" hidden>若在直径为有理直线的圆内内接等边五边形，则五边形的边是称为小线的无理直线。</span></p>
+    </header>
+
+    <figure class="figure-card">
+      <div class="figure-canvas"><img src="figures/Euclid.XIII.11.fig.png" alt="Companion geometric diagram for prop XIII.11" width="1633" height="1525"></div>
+      <figcaption><span data-lang-el="en">Companion diagram extracted from the local <code>euclid-fitzpatrick</code> archive and matched by book/number. It is not a scan of Heath’s printed figure, and lettering/edition details may differ.</span><span data-lang-el="zh" hidden>本配图提取自本地 <code>euclid-fitzpatrick</code> 档案，按卷号/命题号匹配。它并非 Heath 印刷版原图的扫描件，字母标注与版本细节可能有差异。</span></figcaption>
+    </figure>
+
+    <section aria-labelledby="full-text-heading">
+      <h2 id="full-text-heading"><span data-lang-el="en">Full text</span><span data-lang-el="zh" hidden>全文</span></h2>
+      
+      <div class="prose" data-lang-el="en">
+<p>If in a circle which has its diameter rational an equilateral pentagon be inscribed, the side of the pentagon is the irrational straight line called minor.</p>
+<p>For in the circle <span class="math">ABCDE</span> which has its diameter rational let the equilateral pentagon <span class="math">ABCDE</span> be inscribed; I say that the side of the pentagon is the irrational straight line called minor. For let the centre of the circle, the point <span class="math">F</span>, be taken, let <span class="math">AF,FB</span> be joined and carried through to the points, <span class="math">G,H</span>, let <span class="math">AC</span> be joined, and let <span class="math">FK</span> be made a fourth part of <span class="math">AF</span>. Now <span class="math">AF</span> is rational; therefore <span class="math">FK</span> is also rational. But <span class="math">BF</span> is also rational; therefore the whole <span class="math">BK</span> is rational. And, since the circumference <span class="math">ACG</span> is equal to the circumference <span class="math">ADG</span>,</p>
+<p>And, if we join <span class="math">AD</span>, we conclude that the angles at <span class="math">L</span> are right, and <span class="math">CD</span> is double of <span class="math">CL</span>. For the same reason the angles at <span class="math">M</span> are also right, and <span class="math">AC</span> is double of <span class="math">CM</span>. Since then the angle <span class="math">ALC</span> is equal to the angle <span class="math">AMF</span>, and the angle <span class="math">LAC</span> is common to the two triangles <span class="math">ACL</span> and <span class="math">AMF</span>, therefore the remaining angle <span class="math">ACL</span> is equal to the remaining angle <span class="math">MFA</span>; [1. 32] therefore the triangle <span class="math">ACL</span> is equiangular with the triangle <span class="math">AMF</span>; therefore, proportionally, as <span class="math">LC</span> is to <span class="math">CA</span>, so is <span class="math">MF</span> to <span class="math">FA</span>. therefore, as the double of <span class="math">LC</span> is to <span class="math">CA</span>, so is the double of <span class="math">MF</span> to <span class="math">FA</span>. But, as the double of <span class="math">MF</span> is to <span class="math">FA</span>, so is <span class="math">MF</span> to the half of <span class="math">FA</span>; therefore also, as the double of <span class="math">LC</span> is to <span class="math">CA</span>, so is <span class="math">MF</span> to the half of <span class="math">FA</span>.</p>
+<p>And <span class="math">DC</span> is double of <span class="math">LC</span>, <span class="math">CM</span> is half of <span class="math">CA</span>, and <span class="math">FK</span> a fourth part of <span class="math">FA</span>; therefore, as <span class="math">DC</span> is to <span class="math">CM</span>, so is <span class="math">MF</span> to <span class="math">FK</span>. Componendo also, as the sum of <span class="math">DC</span>, <span class="math">CM</span> is to <span class="math">CM</span>, so is <span class="math">MK</span> to <span class="math">KF</span>; [v. 18] therefore also, as the square on the sum of <span class="math">DC</span>, <span class="math">CM</span> is to the square on <span class="math">CM</span>, so is the square on <span class="math">MK</span> to the square on <span class="math">KF</span>. And since, when the straight line subtending two sides of the pentagon, as <span class="math">AC</span>, is cut in extreme and mean ratio, the greater segment is equal to the side of the pentagon, that is, to <span class="math">DC</span>, [xiii. 8] and <span class="math">CM</span> is half of the whole <span class="math">AC</span>, But it was proved that, as the square on <span class="math">DC</span>, <span class="math">CM</span> taken as one straight line is to the square on <span class="math">CM</span>, so is the square on <span class="math">MK</span> to the square on <span class="math">KF</span>; for the diameter is rational; therefore <span class="math">MK</span> is rational. And, since <span class="math">BF</span> is quadruple of <span class="math">FK</span>, therefore <span class="math">BK</span> is five times <span class="math">KF</span>; And each of them is rational. Therefore <span class="math">BK</span>, <span class="math">KM</span> are rational straight lines commensurable in square only.</p>
+<p>But, if from a rational straight line there be subtracted a rational straight line which is commensurable with the whole in square only, the remainder is irrational, namely an apotome; therefore <span class="math">MB</span> is an apotome and <span class="math">MK</span> the annex to it. [x. 73] I say next that <span class="math">MB</span> is also a fourth apotome. Let the square on <span class="math">N</span> be equal to that by which the square on <span class="math">BK</span> is greater than the square on <span class="math">KM</span>; therefore the square on <span class="math">BK</span> is greater than the square on <span class="math">KM</span> by the square on <span class="math">N</span>. And, since <span class="math">KF</span> is commensurable with <span class="math">FB</span>, componendo also, <span class="math">KB</span> is commensurable with <span class="math">FB</span>. [x. 15] But <span class="math">BF</span> is commensurable with <span class="math">BH</span>; therefore <span class="math">BK</span> is also commensurable with <span class="math">BH</span>. [x. 12] And, since the square on <span class="math">BK</span> is five times the square on <span class="math">KM</span>, Therefore, convertedo, the square on <span class="math">BK</span> has to the square on <span class="math">N</span> the ratio which has to 4 [v. 19, Por.], and this is not the ratio which a square number has to a square number; therefore <span class="math">BK</span> is incommensurable with <span class="math">N</span>; [x. 9] therefore the square on <span class="math">BK</span> is greater than the square on <span class="math">KM</span> by the square on a straight line incommensurable with <span class="math">BK</span>. Since then the square on the whole <span class="math">BK</span> is greater than the square on the annex <span class="math">KM</span> by the square on a straight line incommensurable with <span class="math">BK</span>, therefore <span class="math">MB</span> is a fourth apotome. [x. Deff. 11. 4] and its square root is irrational, and is called minor. [x. 94]</p>
+<p class="qed">Q. E. D.</p>
+      </div>
+      <div class="prose" data-lang-el="zh" hidden>
+<p>若在直径为有理直线的圆内内接等边五边形，则五边形的边是称为小线的无理直线。</p>
+<p>因为在直径为有理直线的圆 <span class="math">ABCDE</span> 内，设等边五边形 <span class="math">ABCDE</span> 内接于其中； 我说，五边形的边是称为小线的无理直线。 因为，设取圆心，即点 <span class="math">F</span>，连接 <span class="math">AF</span>、<span class="math">FB</span> 并延长到点 <span class="math">G</span>、<span class="math">H</span>，连接 <span class="math">AC</span>，并使 <span class="math">FK</span> 为 <span class="math">AF</span> 的四分之一。 现在 <span class="math">AF</span> 是有理的；所以 <span class="math">FK</span> 也是有理的。 但 <span class="math">BF</span> 也是有理的；所以整个 <span class="math">BK</span> 是有理的。 又由于圆周 <span class="math">ACG</span> 等于圆周 <span class="math">ADG</span>，</p>
+<p>又若连接 <span class="math">AD</span>，可得 <span class="math">L</span> 处的角为直角，且 <span class="math">CD</span> 是 <span class="math">CL</span> 的二倍。 同理，<span class="math">M</span> 处的角也是直角，且 <span class="math">AC</span> 是 <span class="math">CM</span> 的二倍。 那么，由于角 <span class="math">ALC</span> 等于角 <span class="math">AMF</span>，而角 <span class="math">LAC</span> 为三角形 <span class="math">ACL</span> 与 <span class="math">AMF</span> 所共有，所以其余的角 <span class="math">ACL</span> 等于其余的角 <span class="math">MFA</span>；[I. 32] 所以三角形 <span class="math">ACL</span> 与三角形 <span class="math">AMF</span> 等角；所以，成比例地，<span class="math">LC</span> 比 <span class="math">CA</span> 如同 <span class="math">MF</span> 比 <span class="math">FA</span>。 所以，<span class="math">LC</span> 的二倍比 <span class="math">CA</span> 如同 <span class="math">MF</span> 的二倍比 <span class="math">FA</span>。 但 <span class="math">MF</span> 的二倍比 <span class="math">FA</span> 如同 <span class="math">MF</span> 比 <span class="math">FA</span> 的一半； 所以也有，<span class="math">LC</span> 的二倍比 <span class="math">CA</span> 如同 <span class="math">MF</span> 比 <span class="math">FA</span> 的一半。</p>
+<p>而 <span class="math">DC</span> 是 <span class="math">LC</span> 的二倍，<span class="math">CM</span> 是 <span class="math">CA</span> 的一半，<span class="math">FK</span> 是 <span class="math">FA</span> 的四分之一； 所以 <span class="math">DC</span> 比 <span class="math">CM</span> 如同 <span class="math">MF</span> 比 <span class="math">FK</span>。 合比地（componendo）也有，<span class="math">DC</span>、<span class="math">CM</span> 之和比 <span class="math">CM</span> 如同 <span class="math">MK</span> 比 <span class="math">KF</span>；[V. 18] 所以也有，<span class="math">DC</span>、<span class="math">CM</span> 之和上的正方形比 <span class="math">CM</span> 上的正方形，如同 <span class="math">MK</span> 上的正方形比 <span class="math">KF</span> 上的正方形。 又由于，当对着五边形两边的直线（如 <span class="math">AC</span>）被截成中外比时，其较大段等于五边形的边，即等于 <span class="math">DC</span>，[XIII. 8] 而 <span class="math">CM</span> 是整个 <span class="math">AC</span> 的一半， 但已证，把 <span class="math">DC</span>、<span class="math">CM</span> 作为一条直线上的正方形比 <span class="math">CM</span> 上的正方形，如同 <span class="math">MK</span> 上的正方形比 <span class="math">KF</span> 上的正方形； 因为直径是有理的； 所以 <span class="math">MK</span> 是有理的。 又由于 <span class="math">BF</span> 是 <span class="math">FK</span> 的四倍， 所以 <span class="math">BK</span> 是 <span class="math">KF</span> 的五倍； 且它们中的每一个都是有理的。 所以 <span class="math">BK</span>、<span class="math">KM</span> 是仅平方可公度的有理直线。</p>
+<p>但若从一条有理直线减去一条与整体仅平方可公度的有理直线，则余量是无理的，即余线；所以 <span class="math">MB</span> 是余线，而 <span class="math">MK</span> 是它的附加线。[X. 73] 我说，<span class="math">MB</span> 还是第四余线。 设 <span class="math">N</span> 上的正方形等于 <span class="math">BK</span> 上的正方形比 <span class="math">KM</span> 上的正方形所大的部分；所以 <span class="math">BK</span> 上的正方形比 <span class="math">KM</span> 上的正方形大一个 <span class="math">N</span> 上的正方形。 又由于 <span class="math">KF</span> 与 <span class="math">FB</span> 可公度，合比地，<span class="math">KB</span> 也与 <span class="math">FB</span> 可公度。[X. 15] 但 <span class="math">BF</span> 与 <span class="math">BH</span> 可公度；所以 <span class="math">BK</span> 也与 <span class="math">BH</span> 可公度。[X. 12] 又由于 <span class="math">BK</span> 上的正方形是 <span class="math">KM</span> 上正方形的五倍， 所以，换比地（convertendo），<span class="math">BK</span> 上的正方形比 <span class="math">N</span> 上的正方形为 5 比 4 的比，[V. 19, 推论] 而这不是平方数比平方数的比； 所以 <span class="math">BK</span> 与 <span class="math">N</span> 不可公度；[X. 9] 所以 <span class="math">BK</span> 上的正方形比 <span class="math">KM</span> 上的正方形大一个与 <span class="math">BK</span> 不可公度的直线上的正方形。 那么，由于整体 <span class="math">BK</span> 上的正方形比附加线 <span class="math">KM</span> 上的正方形大一个与 <span class="math">BK</span> 不可公度的直线上的正方形， 所以 <span class="math">MB</span> 是第四余线。 [X. 定义 III. 4] 且它的平方根是无理的，称为小线。[X. 94]</p>
+<p class="qed">证毕</p>
+<p class="translation-credit">中文译文为 AI 辅助翻译（依据 Heath/Fitzpatrick 英文文本），术语遵循全站统一术语表（i18n/glossary.md）。如有疑义请以英文原文为准。</p>
+      </div>
+    </section>
+
+    <div class="link-grid">
+      <section class="link-card" aria-labelledby="uses-heading">
+        <h2 id="uses-heading"><span data-lang-el="en">Uses / depends on</span><span data-lang-el="zh" hidden>使用 / 依赖于</span> (9)</h2>
+        <ul><li><a href="prop-I-32.html">prop I.32</a></li><li><a href="prop-V-18.html">prop V.18</a></li><li><a href="prop-X-9.html">prop X.9</a></li><li><a href="prop-X-12.html">prop X.12</a></li><li><a href="prop-X-15.html">prop X.15</a></li><li><a href="prop-X-73.html">prop X.73</a></li><li><a href="prop-X-94.html">prop X.94</a></li><li><a href="prop-XIII-1.html">prop XIII.1</a></li><li><a href="prop-XIII-8.html">prop XIII.8</a></li></ul>
+      </section>
+      <section class="link-card" aria-labelledby="usedby-heading">
+        <h2 id="usedby-heading"><span data-lang-el="en">Cited by</span><span data-lang-el="zh" hidden>被引用</span> (2)</h2>
+        <ul><li><a href="prop-XII-15.html">prop XII.15</a></li><li><a href="prop-XIII-16.html">prop XIII.16</a></li></ul>
+      </section>
+    </div>
+
+    <p class="caveat"><span data-lang-el="en">Static page generated from local hypatia shelf data; body source on this page: <strong>Heath shelf text</strong>. Known Heath-source imperfections are otherwise preserved, including the Book III numbering anomaly and the fact that X.60 is a lemma in the source entry.</span><span data-lang-el="zh" hidden>本静态页面由本地 hypatia 知识架数据生成；本页正文来源：<strong>Heath 知识架文本</strong>。已知的 Heath 源数据瑕疵均按原样保留，包括卷三编号错位问题，以及 X.60 在源数据中实为一条引理。</span></p>
+    <nav class="bottom-nav" aria-label="Secondary">
+      <a href="index.html"><span data-lang-el="en">← Back to dependency graph home</span><span data-lang-el="zh" hidden>← 返回依赖关系图首页</span></a>
+    </nav>
+  </article>
+</main>
+<footer>
+  <span data-lang-el="en">Figure type on this page: extracted companion figure. All links are relative and the site is intended to work directly from <code>file://</code>.</span><span data-lang-el="zh" hidden>本页附图类型：提取的配套插图。所有链接均为相对链接，本站设计为直接通过 <code>file://</code> 使用。</span>
+</footer>
+<script>
+(function () {
+  var KEY = 'euclid-lang';
+  function current() {
+    try { return localStorage.getItem(KEY) || 'en'; } catch (e) { return 'en'; }
+  }
+  function apply(lang) {
+    document.documentElement.setAttribute('data-lang', lang);
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    document.querySelectorAll('[data-lang-el]').forEach(function (el) {
+      el.hidden = el.getAttribute('data-lang-el') !== lang;
+    });
+    document.querySelectorAll('.lang-toggle').forEach(function (btn) {
+      btn.textContent = lang === 'zh' ? 'EN' : '中文';
+      btn.setAttribute('aria-pressed', lang === 'zh' ? 'true' : 'false');
+      btn.setAttribute('title', lang === 'zh' ? 'Switch to English' : '切换到中文');
+    });
+  }
+  window.euclidSetLang = function (lang) {
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+    apply(lang);
+  };
+  document.addEventListener('click', function (ev) {
+    var btn = ev.target.closest && ev.target.closest('.lang-toggle');
+    if (!btn) return;
+    ev.preventDefault();
+    window.euclidSetLang(current() === 'zh' ? 'en' : 'zh');
+  });
+  apply(current());
+})();
+</script>
+</body>
+</html>

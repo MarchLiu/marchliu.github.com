@@ -1,0 +1,11 @@
+{
+ "id": "prop III.20",
+ "slug": "prop-III-20",
+ "book": "III",
+ "num": 20,
+ "title": "In a circle the angle at the center is double the angle at the circumference when the angles have the same circumference as base.",
+ "body_md": "Euclid's Elements, Book III, Proposition 20\n\n- \n\n\n\n\n\n\n\n\nProposition 20\n\nIn a circle the angle at the center is double the angle at the circumference when the angles have the same circumference as base.\n\nLet *ABC* be a circle, let the angle *BEC* be an angle at its center, and the angle *BAC* an angle at the circumference, and let them have the same circumference *BC* as base.\n\n\n\n\n\nI say that the angle *BEC* is double the angle *BAC.*\n\n\nJoin *AE,* and draw it through to *F.*\n\nI.5\n\nThen, since *EA* equals *EB,* the angle *EAB* also equals the angle *EBA.* Therefore the sum of the angles the angles *EAB* and *EBA* is double the angle *EAB.*\n\nI.32\n\nBut the angle *BEF* equals the sum of the angles *EAB* and *EBA,* therefore the angle *BEF,* is also double the angle *EAB.*\n\n\nFor the same reason the angle *FEC* is also double the angle *EAC.* \n\n\nTherefore the whole angle *BEC* is double the whole angle *BAC.* \n\n\nAgain let another straight line be inflected, and let there be another angle *BDC.* Join *DE* and produced it to *G.* \n\n\nSimilarly then we can prove that the angle *GEC* is double the angle *EDC,* of which the angle *GEB* is double the angle *EDB.* Therefore the remaining angle *BEC* is double the angle *BDC.*\n\n\nTherefore *in a circle the angle at the center is double the angle at the circumference when the angles have the same circumference as base.*\n\nQ.E.D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": true,
+ "x60_lemma": false
+}

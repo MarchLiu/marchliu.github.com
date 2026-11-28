@@ -1,0 +1,11 @@
+{
+ "id": "prop II.3",
+ "slug": "prop-II-3",
+ "book": "II",
+ "num": 3,
+ "title": "If a straight line be cut at random, the rectangle contained by the whole and one of the segments is equal to the rectangle contained by the segments and the square on the aforesaid segment.",
+ "body_md": "If a straight line be cut at random, the rectangle contained by the whole and one of the segments is equal to the rectangle contained by the segments and the square on the aforesaid segment.\n\nFor let the straight line $AB$ be cut at random at $C$ ; I say that the rectangle contained by $AB$ , $BC$ is equal to the rectangle contained by $AC$ , $CB$ together with the square on $BC$ . \nFor let the square $CDEB$ be described on $CB$ ; [1. 46] \nlet $ED$ be drawn through to $F$ , \nand through $A$ let $AF$ be drawn parallel to either $CD$ or $BE$ . [1. 31] \nThen $AE$ is equal to $AD$ , $CE$ . \nNow $AE$ is the rectangle contained by $AB$ , $BC$ , for it is contained by $AB$ , $BE$ , and $BE$ is equal to $BC$ ; \n$AD$ is the rectangle $AC$ , $CB$ , for $DC$ is equal to $CB$ ; \nand $DB$ is the square on $CB$ . \nTherefore the rectangle contained by $AB$ , $BC$ is equal to the rectangle contained by $AC$ , $CB$ together with the square on $BC$ .Therefore etc. \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

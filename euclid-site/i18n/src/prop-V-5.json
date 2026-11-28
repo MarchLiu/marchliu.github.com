@@ -1,0 +1,11 @@
+{
+ "id": "prop V.5",
+ "slug": "prop-V-5",
+ "book": "V",
+ "num": 5,
+ "title": "If a magnitude be the same multiple of a magnitude that a part subtracted is of a part subtracted, the remainder will also be the same multiple of the remainder that the whole is of the whole.",
+ "body_md": "If a magnitude be the same multiple of a magnitude that a part subtracted is of a part subtracted, the remainder will also be the same multiple of the remainder that the whole is of the whole.\n\nFor let the magnitude AB be the same multiple of the magnitude CD that the part AE subtracted is of the part CF subtracted; I say that the remainder EB is also the same multiple of the remainder FD that the whole AB is of the whole CD. \nFor, whatever multiple AE is of CF, let EB be made that multiple of CG. \nThen, since AE is the same multiple of CF that EB is of GC, \ntherefore AE is the same multiple of CF that AB is of GF. \n[v.1] \nBut, by the assumption, AE is the same multiple of CF that AB is of CD. \nTherefore AB is the same multiple of each of the magnitudes GF, CD; \ntherefore GF is equal to CD. \nLet CF be subtracted from each; \ntherefore the remainder GC is equal to the remainder FD.\n\nAnd, since $AE$ is the same multiple of $CF$ that $EB$ is of $GC$ , and $GC$ is equal to $DF$ , \ntherefore $AE$ is the same multiple of $CF$ that $EB$ is of $FD$ . \nBut, by hypothesis, \n$AE$ is the same multiple of $CF$ that $AB$ is of $CD$ ; therefore $EB$ is the same multiple of $FD$ that $AB$ is of $CD$ . \nThat is, the remainder $EB$ will be the same multiple of the remainder $FD$ that the whole $AB$ is of the whole $CD$ . Therefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

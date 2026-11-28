@@ -1,0 +1,11 @@
+{
+ "id": "prop VI.10",
+ "slug": "prop-VI-10",
+ "book": "VI",
+ "num": 10,
+ "title": "To cut a given uncut straight line similarly to a given cut straight line.",
+ "body_md": "To cut a given uncut straight line similarly to a given cut straight line. Let AB be the given uncut straight line, and A C the straight line cut at the points D, E; and let them be so placed as\n\nD~C to contain any angle; let CB be joined, and through D, E let DF, EG be drawn parallel to BC, and through D let DHK be drawn parallel to AB. [I. 3 1] Therefore each of the figures A F FH, H B is a parallelogram; therefore DH is equal to FC and HK to GB. [1·34] Now, since the straight line HE has been drawn parallel to KC, one of the sides of the triangle DKC, therefore, proportionally, as CE is to ED, so is KH to HD. [VI. 2]\n\nBut KH is equal to BG, and HD to GF; therefore, as CE is to ED, so is BG to GF. Again, since F D has been drawn parallel to GE, one of the sides of the triangle AGE, therefore, proportionally, as ED is to DA, so is GFto FA. [VI. 2] But it was also proved that, as CE is to ED, so is BG to GF; therefore, as CE is to ED, so is BG to GF, and, as ED is to DA, so is GF to FA. Therefore the given uncut straight line AB has been cut similarly to the given cut straight line A C. Q. E. F.",
+ "source": "heath-pdf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

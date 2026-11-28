@@ -1,0 +1,11 @@
+{
+ "id": "prop VIII.17",
+ "slug": "prop-VIII-17",
+ "book": "VIII",
+ "num": 17,
+ "title": "If a cube number do not measure a cube number, neither will the side measure the side; and, if the side do not measure the side, neither will the cube measure the cube.",
+ "body_md": "If a cube number do not measure a cube number, neither will the side measure the side; and, if the side do not measure the side, neither will the cube measure the cube.\n\nFor let the cube number $A$ not measure the cube number $B$ , \nand let $C$ be the side of $A$ , and $D$ of $B$ ; \nI say that $C$ will not measure $D$ . \nFor, if $C$ measures $D$ , $A$ will also measure $B$ . \nBut $A$ does not measure $B$ ; therefore neither does $C$ measure $D$ . \nAgain, let $C$ not measure $D$ ; I say that neither will $A$ measure $B$ . \n[VIII. 15]\n\nFor, if $\\mathcal{A}$ measures $B$ , $C$ will also measure $D$ . \nBut $C$ does not measure $D$ ; \ntherefore neither will $\\mathcal{A}$ measure $B$ .\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

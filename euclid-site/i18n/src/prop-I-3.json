@@ -1,0 +1,11 @@
+{
+ "id": "prop I.3",
+ "slug": "prop-I-3",
+ "book": "I",
+ "num": 3,
+ "title": "Given two unequal straight lines, to cut off from the greater a straight line equal to the less.",
+ "body_md": "Given two unequal straight lines, to cut off from the greater a straight line equal to the less.\n\nLet $AB$ , $C$ be the two given unequal straight lines, and let $AB$ be the greater of them. \nThus it is required to cut off from $AB$ the greater a straight line equal to $C$ the less. \nAt the point $A$ let $AD$ be placed equal to the straight line $C$ ; [1. 2] \nand with centre $A$ and distance $AD$ let the circle $DEF$ be described. [Post. 3]\n\nNow, since the point $A$ is the centre of the circle $DEF$ , \n$AE$ is equal to $AD$ . [Def. 15] \nBut $C$ is also equal to $AD$ . \nTherefore each of the straight lines $AE$ , $C$ is equal to $AD$ ; so that $AE$ is also equal to $C$ . [C.N. 1] \nTherefore, given the two straight lines $AB$ , $C$ , from $AB$ the greater $AE$ has been cut off equal to $C$ the less. \n(Being) what it was required to do.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

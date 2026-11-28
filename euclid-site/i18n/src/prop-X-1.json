@@ -1,0 +1,11 @@
+{
+ "id": "prop X.1",
+ "slug": "prop-X-1",
+ "book": "X",
+ "num": 1,
+ "title": "Two unequal magnitudes being set out, if from the greater there be subtracted a magnitude greater than its half, and from that which is left a magnitude greater than its half, and if this process be repeated continually, there will be left some magnitude which will be less than the lesser magnitude set out.",
+ "body_md": "Two unequal magnitudes being set out, if from the greater there be subtracted a magnitude greater than its half, and from that which is left a magnitude greater than its half, and if this process be repeated continually, there will be left some magnitude which will be less than the lesser ma..!{nitude set O~tt. Let AB, C be two unequal magnitudes of which AB is the greater: c I say that, if from AB there be A ~ ~ B subtracted a magnitude greater D--±-~----±&--E than its half, and from that which is left a magnitude greater than its half, and if this process be repeated continually, there will be left some magnitude which will be less than the magnitude C. For C if multiplied will sometime be greater than AB. [cf. v. Def. 4] Let it be multiplied, and let DE be a multiple of C, and greater than A B; let DE be divided into the parts DF, FC, CE equal to C, from AB let there be subtracted BH greater than its half, and, from AH, HK g:reater than its half, and let this process be repeated continually until the divisions in AB are equal in multitude with the divisions in DE. Let, then, AK, KH, HB be divisions which are equal in multitude with DF, FC, CE. Now, since DE is greater than AB, and from DE there has been subtracted EC less than its half, and, from AB, BE greater than its half, therefore the remainder CD is greater than the remainder 1-1A. And, since GD is greater than H A, and there has been subtracted, from GD, the half GF, and, from HA, HK greater than its half, therefore the remainder DF is greater than the remainder AK. But DF is equal to C; therefore C is also greater than AK. Therefore AK is less than C. Therefore there is left of the magnitude AB the magnitude AI~ which is less than the lesser magnitude set out, namely C. Q. E. D.",
+ "source": "heath-pdf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

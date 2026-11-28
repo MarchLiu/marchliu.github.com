@@ -1,0 +1,9 @@
+{
+ "slug": "prop-XII-1",
+ "title_zh": "圆内接相似多边形彼此之比如同直径上的正方形之比。",
+ "body_zh_md": "圆内接相似多边形彼此之比如同直径上的正方形之比。\n\n设 ABC、FGH 为圆，ABCDE、FGHKL 为内接于它们的相似多边形，BM、GN 为圆的直径；我说，BM 上的正方形比 GN 上的正方形如同多边形 ABCDE 比多边形 FGHKL。\n连接 BE、AM、GL、FN。\n现在，由于多边形 ABCDE 相似于多边形 FGHKL，\n角 BAE 等于角 GFL，且 BA 比 AE 如同 GF 比 FL。\n[VI. 定义 1]\n这样，BAE、GFL 两个三角形有一角等于一角，即角 BAE 等于角 GFL，且夹等角的边成比例；所以三角形 ABE 与三角形 FGL 等角。\n所以，成比例地，$BM$ 比 $GN$ 如同 $BA$ 比 $GF$。[VI. 4]\n所以也有，BM 上的正方形比 GN 上的正方形如同多边形 $ABCDE$ 比多边形 $FGHKL$。\n因此等等。\n\n证毕",
+ "translator": "agent-batch-B11",
+ "source": "heath-shelf",
+ "glossary_version": 2,
+ "notes": "英文源中留有 Heath 扫描页眉混入“H. E. III.”（非正文内容），译文不予保留；[VI. Def. r] 中 r 为 OCR 对 1 的误识，已按数学上下文校正为定义 1。源文中间推理有省略跳跃（Heath 节略本），译文照原文直译保留原貌，不擅自补全。"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "prop XII.16",
+ "slug": "prop-XII-16",
+ "book": "XII",
+ "num": 16,
+ "title": "Given two circles about the same centre, to inscribe in the greater circle an equilateral polygon with an even number of sides which does not touch the lesser circle.",
+ "body_md": "There being two circles about the same center, to inscribe an equilateral and even-sided polygon in the\ngreater circle, not touching the lesser circle.\n\nLet $ABCD$ and $EFGH$ be the given two circles, about the same center, $K$. So, it is necessary\nto inscribe an equilateral and even-sided polygon in the greater circle $ABCD$, not touching circle $EFGH$.\n\nLet the straight-line $BKD$ be drawn through the center $K$. And let $GA$ be drawn, at right-angles to the\nstraight-line $BD$, through point $G$, and let it be drawn through to $C$. Thus, $AC$ touches  circle $EFGH$ [Prop.~3.16~corr.]. \nSo, (by) cutting circumference $BAD$ in half, and the half of it in half, and \ndoing this continually, we will (eventually) leave\na circumference less than $AD$ [Prop.~10.1]. Let it be left, and let it be $LD$. And let $LM$ be drawn, from $L$, \nperpendicular to $BD$, and let it be drawn through to $N$. And let $LD$ and $DN$ be joined. \nThus, $LD$ is equal to $DN$ [Props.~3.3, 1.4]. \nAnd since $LN$ is\nparallel to $AC$ [Prop.~1.28], and $AC$ touches circle $EFGH$, $LN$ thus does not touch circle $EFGH$. Thus,\neven more so, $LD$ and $DN$ do not touch circle $EFGH$. And if we continuously insert (straight-lines) equal to straight-line\n$LD$ into circle $ABCD$ [Prop.~4.1] then an equilateral and even-sided polygon, not touching\nthe lesser circle $EFGH$, will be inscribed in circle $ABCD$.\n\n(Which is) the very thing it was required to do.",
+ "source": "fitzpatrick",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

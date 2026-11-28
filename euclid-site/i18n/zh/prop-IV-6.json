@@ -1,0 +1,8 @@
+{
+ "slug": "prop-IV-6",
+ "title_zh": "在已知圆内作一个内接正方形。",
+ "body_zh_md": "在已知圆内作一个内接正方形。\n\n设 $ABCD$ 为已知圆；于是要求在圆 $ABCD$ 内作一个内接正方形。\n作圆 $ABCD$ 的两条直径 $AC$、$BD$ 彼此成直角，并连接 $AB$、$BC$、$CD$、$DA$。\n那么，由于 $BE$ 等于 $ED$——因为 $E$ 是圆心——\n且 $EA$ 公用并成直角，所以底 $AB$ 等于底 $AD$。[I. 4]\n同理，直线 $BC$、$CD$ 中的每一条也等于直线 $AB$、$AD$ 中的每一条；\n所以四边形 $ABCD$ 是等边的。\n我接着说，它也是直角的。\n因为，由于直线 $BD$ 是圆 $ABCD$ 的直径，\n所以 $BAD$ 是半圆；\n所以角 $BAD$ 是直角。[III. 31]\n同理，角 $ABC$、$BCD$、$CDA$ 中的每一个也是直角；\n所以四边形 $ABCD$ 是直角的。\n但已证它也是等边的；\n所以它是一个正方形；[I. 定义 22]且它已内接于圆 $ABCD$。\n\n所以已在已知圆内作出了内接正方形 $ABCD$。\n\n作毕",
+ "translator": "agent-round-2-batch-B03",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

@@ -1,0 +1,9 @@
+{
+ "slug": "prop-VI-22",
+ "title_zh": "若四条直线成比例，则在其上所作的相似且位置相似的直线形也成比例；反之，若在其上所作的相似且位置相似的直线形成比例，则这些直线本身也成比例。",
+ "body_zh_md": "若四条直线成比例，则在其上所作的相似且位置相似的直线形也成比例；反之，若在其上所作的相似且位置相似的直线形成比例，则这些直线本身也成比例。\n\n设四条直线 $AB$、$CD$、$EF$、$GH$ 成比例，即 $AB$ 比 $CD$ 如同 $EF$ 比 $GH$，并在 $AB$、$CD$ 上作相似且位置相似的直线形 $KAB$、$LCD$，在 $EF$、$GH$ 上作相似且位置相似的直线形 $MF$、$NH$；我说，$KAB$ 比 $LCD$ 如同 $MF$ 比 $NH$。\n因为取 $AB$、$CD$ 的第三比例项 $O$，又取 $EF$、$GH$ 的第三比例项 $P$。[VI. 11]\n\n那么，由于 $AB$ 比 $CD$ 如同 $EF$ 比 $GH$，且 $CD$ 比 $O$ 如同 $GH$ 比 $P$，因此按首末比（ex aequali），$AB$ 比 $O$ 如同 $EF$ 比 $P$。[V. 22]\n但 $AB$ 比 $O$ 如同 $KAB$ 比 $LCD$，且 $EF$ 比 $P$ 如同 $MF$ 比 $NH$；[VI. 19 推论]\n因此也有，$KAB$ 比 $LCD$ 如同 $MF$ 比 $NH$。[V. 11]\n其次，设 $MF$ 比 $NH$ 如同 $KAB$ 比 $LCD$；我说也有，$AB$ 比 $CD$ 如同 $EF$ 比 $GH$。\n因为如果 $EF$ 比 $GH$ 不如同 $AB$ 比 $CD$，\n设 $EF$ 比 $QR$ 如同 $AB$ 比 $CD$，[VI. 12] 并在 $QR$ 上作直线形 $SR$ 与 $MF$、$NH$ 中的任一个相似且位置相似。[VI. 18]\n那么，由于 $AB$ 比 $CD$ 如同 $EF$ 比 $QR$，且在 $AB$、$CD$ 上已作相似且位置相似的图形 $KAB$、$LCD$，在 $EF$、$QR$ 上已作相似且位置相似的图形 $MF$、$SR$，因此，$KAB$ 比 $LCD$ 如同 $MF$ 比 $SR$。\n但又由假设，\n$KAB$ 比 $LCD$ 如同 $MF$ 比 $NH$；\n因此也有，$MF$ 比 $SR$ 如同 $MF$ 比 $NH$。[V. 11]\n因此 $MF$ 对图形 $NH$、$SR$ 中的每一个有相同的比；\n因此 $NH$ 等于 $SR$。[V. 9]\n但它也与它相似且位置相似；因此 $GH$ 等于 $QR$。\n\n又，由于 $AB$ 比 $CD$ 如同 $EF$ 比 $QR$，而 $QR$ 等于 $GH$，因此，$AB$ 比 $CD$ 如同 $EF$ 比 $GH$。\n因此等等。\n\n证毕",
+ "translator": "agent-round1-batch-B04",
+ "source": "heath-shelf",
+ "glossary_version": 2,
+ "notes": "源文末 'Therefore etc.' 重复两次，系源站排版噪声，译文只计一次。"
+}

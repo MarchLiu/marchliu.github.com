@@ -1,0 +1,11 @@
+{
+ "id": "prop XIII.4",
+ "slug": "prop-XIII-4",
+ "book": "XIII",
+ "num": 4,
+ "title": "If a straight line be cut in extreme and mean ratio, the square on the whole and the square on the lesser segment together are triple of the square on the greater segment.",
+ "body_md": "If a straight line be cut in extreme and mean ratio, the square on the whole and the square on the lesser segment together are triple of the square on the greater segment.\n\nLet $A B$ be a straight line, let it be cut in extreme and mean ratio at $C$ and let $A C$ be the greater segment; I say that the squares on $A B$ , $B C$ are triple of the square on $C A$ . \nFor let the square $A D E B$ be described on $A B$ , and let the figure be drawn. \nSince then $A B$ has been cut in extreme and mean ratio at $C$ , \nand $A C$ is the greater segment, \n[vi. Def. 3, vi. 17] \nAnd $A K$ is the rectangle $A B$ , $B C$ , and $H G$ the square on $A C$ ; \ntherefore $A K$ is equal to $H G$ .\n\nAnd, since $AF$ is equal to $FE$ , \nlet $CK$ be added to each; \ntherefore $AK$ , $CE$ are double of $AK$ . \nBut $AK$ , $CE$ are the gnomon $LMN$ and the square $CK$ ; therefore the gnomon $LMN$ and the square $CK$ are double of $AK$ . \nBut, further, $AK$ was also proved equal to $HG$ ; therefore the gnomon $LMN$ and the squares $CK$ , $HG$ are triple of the square $HG$ . \nwhile $HG$ is the square on $AC$ .\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

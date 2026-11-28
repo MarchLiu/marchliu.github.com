@@ -1,0 +1,11 @@
+{
+ "id": "prop IX.32",
+ "slug": "prop-IX-32",
+ "book": "IX",
+ "num": 32,
+ "title": "Each of the numbers which are continually doubled beginning from a dyad is even- times even only.",
+ "body_md": "Each of the numbers which are continually doubled beginning from a dyad is even- times even only.\n\nFor let as many numbers as we please, $B$ , $C$ , $D$ , have been continually doubled beginning from the dyad $A$ ; \nI say that $B$ , $C$ , $D$ are even- times even only. \nNow that each of the \nnumbers $B$ , $C$ , $D$ is even- times even is manifest; for it is doubled from a dyad. \nI say that it is also even- times even only. \nFor let an unit be set out. \nSince then as many numbers as we please beginning from an unit are in continued proportion, \nand the number $A$ after the unit is prime, \ntherefore $D$ , the greatest of the numbers $A$ , $B$ , $C$ , $D$ , will not be measured by any other number except $A$ , $B$ , $C$ . [ix. 13] \nAnd each of the numbers $A$ , $B$ , $C$ is even; \ntherefore $D$ is even- times even only. \n[VII. Def. 8] \nSimilarly we can prove that each of the numbers $B$ , $C$ is even- times even only.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

@@ -1,0 +1,11 @@
+{
+ "id": "prop XI.20",
+ "slug": "prop-XI-20",
+ "book": "XI",
+ "num": 20,
+ "title": "If a solid angle be contained by three plane angles, any two, taken together in any manner, are greater than the remaining one.",
+ "body_md": "If a solid angle be contained by three plane angles, any two, taken together in any manner, are greater than the remaining one.\n\nFor let the solid angle at $A$ be contained by the three plane angles $B A C, C A D, D A B$;\nI say that any two of the angles $B A C, C A D, D A B$, taken together in any manner, are greater than the remaining one.\nIf now the angles $B A C, C A D$, $D A B$ are equal to one another,\n\n\nangle $B A E$ be constructed, in the plane through $B A, A C$, equal to the angle $D A B$;\nlet $A E$ be made equal to $A D$,\nand let $B E C$, drawn across through the point $E$, cut the straight lines $A B, A C$ at the points $B, C$;\nlet $D B, D C$ be joined.\nNow, since $D A$ is equal to $A E$,\nand $A B$ is common,\ntwo sides are equal to two sides ;\nAnd, since the two sides $B D, D C$ are greater than $B C$,\nand of these $D B$ was proved equal to $B E$,\nNow, since $D A$ is equal to $A E$,\nand $A C$ is common,\nSimilarly we can prove that the remaining angles also, taken together two and two, are greater than the remaining one.\nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

@@ -1,0 +1,11 @@
+{
+ "id": "prop IX.31",
+ "slug": "prop-IX-31",
+ "book": "IX",
+ "num": 31,
+ "title": "If an odd number be prime to any number, it will also be prime to the double of it.",
+ "body_md": "If an odd number be prime to any number, it will also be prime to the double of it.\n\nFor let the odd number $A$ be prime to any number $B$ , and let $C$ be double of $B$ ; \nI say that $A$ is prime to $C$ . \nFor, if they are not prime to one another, some number will measure them. \nH. E. II. \nA B C D\n\nLet a number measure them, and let it be $D$ . \nNow $A$ is odd; \ntherefore $D$ is also odd. \nAnd since $D$ which is odd measures $C$ , \nand $C$ is even, \ntherefore $[D]$ will measure the half of $C$ also. \nBut $B$ is half of $C$ ; \ntherefore $D$ measures $B$ . \nBut it also measures $A$ ; \ntherefore $D$ measures $A$ , $B$ which are prime to one another: which is impossible. \nTherefore $A$ cannot but be prime to $C$ . \nTherefore $A$ , $C$ are prime to one another.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

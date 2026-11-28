@@ -1,0 +1,8 @@
+{
+ "slug": "prop-VII-35",
+ "title_zh": "若两数量尽某数，则被它们量尽的最小数也将量尽该数。",
+ "body_zh_md": "若两数量尽某数，则被它们量尽的最小数也将量尽该数。\n\n因为，设两数 $A$、$B$ 量尽某数 $CD$，又设 $E$ 是它们量尽的最小数；\n我说，$E$ 也量尽 $CD$。\n因为，如果 $E$ 不量尽 $CD$，设 $E$ 量尽 $DF$ 后余下 $CF$，$CF$ 小于 $E$。\n现在，由于 $A$、$B$ 量尽 $E$，而 $E$ 量尽 $DF$，\n所以 $A$、$B$ 也将量尽 $DF$。\n但它们也量尽整个 $CD$：\n所以它们也将量尽余数 $CF$，而 $CF$ 小于 $E$：\n这是不可能的。\n所以 $E$ 不可能不量尽 $CD$；所以它量尽 $CD$。\n\n证毕",
+ "translator": "agent-round-1-batch-B05",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

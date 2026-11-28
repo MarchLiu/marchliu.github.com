@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>prop XII.17 | Euclid’s Elements (Heath)</title>
+<style>
+  :root {
+    --paper: #fbfaf7; --ink: #182230; --muted: #5f6b7a; --line: #d8d0c0;
+    --accent: #76520f; --accent-soft: #f1e4c3; --link: #174ea6; --panel: #fffdf8;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--paper); color: var(--ink); }
+  body {
+    margin: 0; font-family: ui-serif, Georgia, "Times New Roman", serif;
+    line-height: 1.62; font-size: 17px;
+  }
+  a { color: var(--link); text-underline-offset: 0.16em; }
+  a:hover { color: #0b3d91; }
+  :where(a, button):focus-visible { outline: 3px solid #b7791f; outline-offset: 3px; }
+  .site-header {
+    position: sticky; top: 0; z-index: 5; background: rgba(251,250,247,.96);
+    border-bottom: 1px solid var(--line); backdrop-filter: blur(4px);
+  }
+  .nav-inner {
+    max-width: 1040px; margin: 0 auto; padding: .75rem 1rem;
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  }
+  .home-link { font-weight: 700; text-decoration: none; }
+  .home-link:hover { text-decoration: underline; }
+  .book-chip {
+    color: var(--muted); font-size: .88rem; white-space: nowrap;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main { max-width: 1040px; margin: 0 auto; padding: 2rem 1rem 3rem; }
+  article > header {
+    border-bottom: 2px solid var(--line); margin-bottom: 1.4rem; padding-bottom: 1rem;
+  }
+  .kicker {
+    margin: 0 0 .3rem; color: var(--accent); font-size: .86rem; letter-spacing: .08em;
+    text-transform: uppercase; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  h1 { margin: 0 0 .65rem; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.12; }
+  h2 { margin: 1.7rem 0 .65rem; font-size: 1.35rem; line-height: 1.25; }
+  .enunciation {
+    margin: 0; font-size: clamp(1.1rem, 2vw, 1.35rem); line-height: 1.48; color: #263446;
+  }
+  .figure-card {
+    margin: 1.5rem 0 1.8rem; border: 1px solid var(--line); border-radius: 12px;
+    overflow: hidden; background: #fff; box-shadow: 0 2px 12px rgba(40,32,15,.06);
+  }
+  .figure-canvas {
+    background: #f8f5ee; display: grid; place-items: center; padding: .8rem;
+  }
+  .figure-canvas img, .figure-canvas svg {
+    display: block; max-width: 100%; height: auto; object-fit: contain;
+  }
+  .figure-canvas img { max-height: 520px; }
+  figcaption {
+    padding: .7rem .95rem; color: var(--muted); font-size: .88rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    border-top: 1px solid var(--line);
+  }
+  .prose {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+    padding: clamp(1rem, 2.5vw, 1.6rem);
+  }
+  .prose p { margin: 0 0 1rem; }
+  .prose p:last-child { margin-bottom: 0; }
+  .math { font-family: Georgia, "Times New Roman", serif; font-style: italic; white-space: nowrap; }
+  .qed { text-align: right; font-weight: 700; letter-spacing: .08em; }
+  .missing { color: #8a3b12; }
+  .link-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem;
+  }
+  .link-card {
+    border: 1px solid var(--line); border-radius: 12px; background: var(--panel); padding: 1rem;
+  }
+  .link-card h2 { margin-top: 0; font-size: 1.12rem; }
+  .link-card ul { margin: 0; padding-left: 1.25rem; columns: 2; column-gap: 1.8rem; }
+  .link-card li { break-inside: avoid; margin: .18rem 0; }
+  .empty-note, .caveat, .source-note {
+    color: var(--muted); font-size: .92rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .source-note {
+    margin: 0 0 1rem; padding: .75rem .9rem; border: 1px solid #dfc98f;
+    border-radius: 8px; background: #fff8df;
+  }
+  .caveat {
+    margin-top: 1.5rem; padding: .85rem 1rem; background: #f6f1e5;
+    border-left: 4px solid var(--accent-soft); border-radius: 6px;
+  }
+  footer {
+    max-width: 1040px; margin: 0 auto; padding: 0 1rem 2rem; color: var(--muted);
+    font-size: .86rem; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .bottom-nav { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+  @media (max-width: 720px) {
+    .link-grid { grid-template-columns: 1fr; }
+    .link-card ul { columns: 1; }
+    main { padding-top: 1.25rem; }
+  }
+
+  .lang-toggle {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: .82rem; font-weight: 700; padding: .28rem .7rem; cursor: pointer;
+    border: 1.5px solid var(--accent); border-radius: 999px; background: #fffdf5;
+    color: var(--accent); white-space: nowrap; min-width: 3.2rem;
+  }
+  .lang-toggle:hover { background: var(--accent-soft); }
+  .nav-right { display: flex; align-items: center; gap: .8rem; }
+  .zh-fallback-sep { border: none; border-top: 1px dashed var(--line); margin: 1rem 0; }
+  .translation-credit {
+    color: var(--muted); font-size: .85rem; margin-top: 1.2rem !important;
+    border-top: 1px solid var(--line); padding-top: .6rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  [data-lang-el][hidden] { display: none !important; }
+  div.prose[data-lang-el] { margin-top: 0; }
+  div.prose[data-lang-el="zh"] { background: #fdfbf4; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav-inner" aria-label="Primary">
+    <a class="home-link" href="index.html"><span data-lang-el="en">← Back to dependency graph</span><span data-lang-el="zh" hidden>← 返回依赖关系图</span></a>
+    <span class="nav-right">
+      <span class="book-chip"><span data-lang-el="en">Book XII · Proposition 17</span><span data-lang-el="zh" hidden>卷 XII · 命题 17</span></span>
+      <button class="lang-toggle" type="button" aria-pressed="false">中文</button>
+    </span>
+  </nav>
+</header>
+<main>
+  <article>
+    <header>
+      <p class="kicker"><span data-lang-el="en">Euclid’s Elements · Heath edition data</span><span data-lang-el="zh" hidden>欧几里得《几何原本》· Heath 版本数据</span></p>
+      <h1>prop XII.17</h1>
+      <p class="enunciation"><span data-lang-el="en">Given two spheres about the same centre, to inscribe in the greater sphere a polyhedral solid which does not touch the lesser sphere at its surface.</span><span data-lang-el="zh" hidden>已知两个同心的球，求在较大的球内内接一个多面立体，使它不与较小的球在其表面相切。</span></p>
+    </header>
+
+    <figure class="figure-card">
+      <div class="figure-canvas"><img src="figures/Euclid.XII.17.fig.png" alt="Companion geometric diagram for prop XII.17" width="1554" height="1563"></div>
+      <figcaption><span data-lang-el="en">Companion diagram extracted from the local <code>euclid-fitzpatrick</code> archive and matched by book/number. It is not a scan of Heath’s printed figure, and lettering/edition details may differ.</span><span data-lang-el="zh" hidden>本配图提取自本地 <code>euclid-fitzpatrick</code> 档案，按卷号/命题号匹配。它并非 Heath 印刷版原图的扫描件，字母标注与版本细节可能有差异。</span></figcaption>
+    </figure>
+
+    <section aria-labelledby="full-text-heading">
+      <h2 id="full-text-heading"><span data-lang-el="en">Full text (recovered from Heath scan)</span><span data-lang-el="zh" hidden>全文（恢复自 Heath 扫描版）</span></h2>
+      <p class="source-note" data-lang-el="en"><strong>Text provenance — truncated shelf row recovered from the Heath scan.</strong> The local Heath shelf row for this proposition is truncated in the middle of the proof in the source data itself. The text below is therefore <em>not</em> taken from that row: it was extracted by OCR from the text layer of the locally held scan of Heath&rsquo;s Cambridge edition (vol. 3, the same printing the shelf transcribes), then mechanically cleaned of page furniture and the most systematic recognition errors. It is Heath&rsquo;s wording, but as scan OCR it still carries residual recognition noise — especially in the italic enunciation (e.g. misread letters) — and a few figure-letter intrusions; one dropped word in XII.15 is restored in square brackets. Where certainty matters, consult the printed scan. The complete Fitzpatrick translation in the local companion shelf covers the same proposition if a clean modern reading is preferred.</p><p class="source-note" data-lang-el="zh" hidden><strong>文本出处——截断的知识架条目已自 Heath 扫描版恢复。</strong>本条命题的本地 Heath 知识架条目在源数据本身中即在证明中途被截断。因此下面的文本<em>并非</em>取自该条目：它是从本地保存的 Heath 剑桥版扫描件（第 3 卷，与知识架转录的为同一印本）的文本层经 OCR 提取，再经机械清理去除页眉页脚等版面杂物与最系统的识别错误。文本确为 Heath 的措辞，但作为扫描 OCR 仍带有残余识别噪声——尤其在斜体命题陈述中（如字母误识）——并有少量附图字母混入；XII.15 中脱落的一个词已用方括号补出。凡需确证之处请查阅印刷扫描件。本地配套知识架中完整的 Fitzpatrick 英译本覆盖同一命题，如需清晰现代的英文读本可选用。</p>
+      <div class="prose" data-lang-el="en">
+<p>Given two spheres about the same centre, to inscribe in the greater sphere a polyhedral solid which does not touch the lesser sphere at its surface. Let two spheres be conceived about the same centre A; thus it is required to inscribe in the greater sphere a polyhedral solid which does not touch the lesser sphere at its surface. o</p>
+<p>Let the spheres be cut by any plane through the centre; then the sections will be circles, inasmuch as the sphere was produced by the diameter remaining fixed and the semicircle being carried round it; [Xl. "Def. 14] hence, in whatever position we conceive the semicircle to be, the plane carried through it will produce a circle on the circumference of the sphere. And it is manifest that this circle is the greatest possible,</p>
+<p>inasmuch as the diameter of the sphere, which is of course the diameter both of the semicircle and of the circle, is greater than all the straight lines drawn across in the circle or the sphere. Let then BCDE be the circle in the greater sphere, and FGH the circle in the lesser sphere; let two diameters in them, BD, CE, be drawn at right angles to one another; then, given the two circles BCDE, FGH about the same centre, let there be inscribed in the greater circle BCDE an equilateral polygon with an even number of sides which does not touch the lesser circle FGU, let BK, KL, LM, ME be its sides in the quadrant BE, let KA be joined and carried through to N, let A 0 be set up from the point A at right angles to the plane of the circle BeDE, and let it meet the surface of the sphere at 0, and through A 0 and each of the straight lines BD. K N let planes be carried; they will then make greatest circles on the surface of the sphere, for the reason stated. Let them make such, and in them let BOD, KON be the semicircles on BD, KN. Now, since OA is at right angles to the plane of the circle therefore all the planes through OA are also at right angles to the plane of the circle BCDE; [Xl. 18] hence the semicircles BOD, KON are also at right angles to the plane of the circle BCDE. And, since the semicircles BED, BOD, KON are equal, for they are on the equal diameters BD, KN, therefore the quadrants BE, BO, KO are also equal to one another. Therefore there are as many straight lines in the quadrants BO, KG -equal to the straight lines BK, KL, LM, ME as there are sides of the polygon in the quadrant BE. Let them be inscribed, and let them be BP, PQ, QR, RO and KS, ST, TU, UO, let SP, TQ, UR be joined,</p>
+<p>and from P, S let perpendiculars be drawn to the plane of the these will fall on BD, KN, the common sections of the planes, inasmuch as the planes of BOD, KON are also at right angles to the plane of the circle BCDE. [ef. XI. Def. 4] Let them so fall, and let them be P V, S W, and let WV be joined.</p>
+<p>Now since, in the equal semicircles BOD, KON, equal straight lines BP, KS have been cut off, and the perpendiculars P V, S W have been drawn,. therefore P V is equal to S"t-v, and B V to KW. [III. Z7, I. z6] But the whole BA is also equal to the whole KA; therefore the remainder VA is also equal to the remainder WA; therefore, as B V is to V A, so is KW to WA; therefore WV is parallel to KB. [VI. z] And, since each of the straight lines P V, 5 VI/" is at right angles to the plane of the circle BCDE, therefore P V is parallel to S W [XI. 6] But it was also proved equal to it; therefore WV, SP are also equal and parallel. [1·33] And, since W V is' parallel to SP, while WV is parallel to KB, therefore SP is also parallel to KB. [Xl. 9] And BP, KS join their extremities; therefore the quadrilateral KBPS is in one plane, inasmuch as, if two straight lines be parallel, and points be taken at random on each of them, the straight line joining the points is in the same plane with the parallels. [Xl. 7] For the same reason each of the quadrilaterals SPQ T, TQR Uis also in one plane. But the triangle UR 0 is also in one plane. [XI. 2] If then we conceive straight lines joined from the points P, S, Q, T, R, U to A, there will be constructed a certain polyhedral solid figure between the circumferences BO, KO, consisting of pyramids of which the quadrilaterals KBPS, SPQT, TQRU and the triangle URO are the bases and the point A the vertex. And, if we make the same construction in the case of each of the sides KL, LM,.lifE as in the case of BK, and further in the case of the remaining three quadrants, there will be constructed a certain polyhedral figure inscribed in the sphere and contained by pyramids, of which the said quadrilaterals and the triangle URO, and the others corresponding to them, are the bases and the point A the vertex.</p>
+<p>I say that the said polyhedron will not touch the lesser sphere at the surface-on which the circle FGHis. Let AX be drawn from the point A perpendicular to the plane of the quadrilateral KBPS, and let it meet the plane at let XB, XK be joined. Then, since AX is at right angles to the plane of the quadrilateral KBP S, therefore it is also at right angles to all the straight lines which meet it and are in the plane of the quadrilateral. [XI. Def. 3J Therefore AX is at right angles to each of the straight lines BX, XK. And, since AB is equal to AK, the square on AB is also equal to the square on AK And the squares on AX, XB are equal to the square on AB, for the angle at X is right; [ 1. 47J and the squares on AX, XK are equal to the square on AK. [id.J Therefore the squares on AX, XB are equal to the squares on AX, XK. Let the square on AX be subtracted from each; therefore the remainder, the square on BX, is equal to the remainder, the square on XK; therefore BX is equal to XK</p>
+<p>Similarly we can prove that the straight lines joined from X to P, S are equal to each of the straight lines BX,</p>
+<p>Therefore the circle described with centre X and distance one of the straight lines XB, XK will pass through P, S also, and KBPS will be a quadrilateral in a circle. Now, since KB is greater than WV, while WV is equal to SP, therefore KB is greater than SP. But KB is equal to each of the straight lines KS, BP; therefore each of the straight lines KS, BP is greater than SP. And, since KBPS is a quadrilateral in a circle, and KB, BP, KS are equal, and PS less, and BX is the radius of the circle, therefore the square on KB is greater than double of the square on BX. Let KZ be drawn from K perpendicular to B V. Then, since BD is less than double of DZ, and, as BD is to DZ, so is the rectangle DB, BZ to the rectangle DZ, ZB, if a square be described upon BZ and the parallelogram On ZD be completed, then the rectangle DB, BZ is also less than double of the rectangle DZ, ZB. And, if KD be joined, the rectangle DB, BZ is equal to the square on BK, and the rectangle DZ, ZB equal to the square on KZ; lIIl. 31, VI. 8 and Par.] therefore the square on KB is less than double of the square onKZ. But the square on KB is greater than double of the square onBX; therefore the square on KZ is greater than the square on BX. And, since BA is equal to KA, the square on BA is equal to the square on AK. And the squares on BX, XA are equal to the square on BA, and the squares on KZ, ZA equal to the square on KA; [I. 47] therefore the squares on BX, XA are equal to the squares on</p>
+<p>and of thes~ the square on KZ is greater than the square on BX; therefore the remainder, the square on ZA, is less than the square on XA. Therefore AX is greater than AZ; therefore AX is much greater than A G. And AX is the perpendicular on one base of the polyhedron, and A G on the surface of the lesser sphere; hence the polyhedron will not touch the lesser sphere on its surface. Therefore, given two spheres about the same centre, a polyhedral solid has been inscribed in the greater sphere which does not touch the lesser sphere at its surface. Q. E. F.</p>
+      </div>
+      <div class="prose" data-lang-el="zh" hidden>
+<p>已知两个同心的球，求在较大的球内内接一个多面立体，使它不与较小的球在其表面相切。</p>
+<p>设设想两个球同心，圆心为 <span class="math">A</span>；于是要求在较大的球内内接一个多面立体，使它不与较小的球在其表面相切。</p>
+<p>设两球被过球心的任意平面所截；则截面为圆，因为球就是由直径保持固定、半圆绕它旋转一周所产生的；[XI. 定义 14] 因此，无论设想半圆处于什么位置，过它所作的平面都在球面上产生一个圆。且显然这个圆是可能中最大的，</p>
+<p>因为球的直径——它当然既是半圆的直径也是圆的直径——大于在圆或球内所引的一切直线。于是，设 <span class="math">BCDE</span> 为较大球内的圆，<span class="math">FGH</span> 为较小球内的圆；在它们内作两条彼此成直角的直径 <span class="math">BD</span>、<span class="math">CE</span>；那么，已知同心的两圆 <span class="math">BCDE</span>、<span class="math">FGH</span>，设在较大的圆 <span class="math">BCDE</span> 内内接一个等边且边数为偶数的多边形，使它不与较小的圆 <span class="math">FGH</span> 相切；[XII. 16] 设 <span class="math">BK</span>、<span class="math">KL</span>、<span class="math">LM</span>、<span class="math">ME</span> 为它在象限 <span class="math">BE</span> 内的各边，连接 <span class="math">KA</span> 并延长到 <span class="math">N</span>；从点 <span class="math">A</span> 立起 <span class="math">AO</span> 与圆 <span class="math">BCDE</span> 所在平面成直角，并设它与球面交于 <span class="math">O</span>；再过 <span class="math">AO</span> 与直线 <span class="math">BD</span>、<span class="math">KN</span> 中的每一条作平面；则按前述理由，它们将在球面上作出最大的圆。设它们已作出这样的圆，并设在它们之内，<span class="math">BOD</span>、<span class="math">KON</span> 分别为 <span class="math">BD</span>、<span class="math">KN</span> 上的半圆。现在，由于 <span class="math">OA</span> 与圆 <span class="math">BCDE</span> 所在平面成直角，所以过 <span class="math">OA</span> 的一切平面也都与圆 <span class="math">BCDE</span> 所在平面成直角；[XI. 18] 因此半圆 <span class="math">BOD</span>、<span class="math">KON</span> 也与圆 <span class="math">BCDE</span> 所在平面成直角。又由于半圆 <span class="math">BED</span>、<span class="math">BOD</span>、<span class="math">KON</span> 相等——因为它们在相等的直径 <span class="math">BD</span>、<span class="math">KN</span> 上——所以象限 <span class="math">BE</span>、<span class="math">BO</span>、<span class="math">KO</span> 也彼此相等。所以在象限 <span class="math">BO</span>、<span class="math">KO</span> 内，等于直线 <span class="math">BK</span>、<span class="math">KL</span>、<span class="math">LM</span>、<span class="math">ME</span> 的直线的条数，与象限 <span class="math">BE</span> 内多边形的边数一样多。设它们已经内接，且为 <span class="math">BP</span>、<span class="math">PQ</span>、<span class="math">QR</span>、<span class="math">RO</span> 与 <span class="math">KS</span>、<span class="math">ST</span>、<span class="math">TU</span>、<span class="math">UO</span>；连接 <span class="math">SP</span>、<span class="math">TQ</span>、<span class="math">UR</span>；</p>
+<p>又从 <span class="math">P</span>、<span class="math">S</span> 向圆 <span class="math">BCDE</span> 所在平面作垂线；它们将落在 <span class="math">BD</span>、<span class="math">KN</span>——即诸平面的交线——上，因为平面 <span class="math">BOD</span>、<span class="math">KON</span> 也与圆 <span class="math">BCDE</span> 所在平面成直角。[XI. 定义 4] 设它们如此落下，且为 <span class="math">PV</span>、<span class="math">SW</span>；并连接 <span class="math">WV</span>。</p>
+<p>现在，由于在相等的半圆 <span class="math">BOD</span>、<span class="math">KON</span> 中截出了相等的直线 <span class="math">BP</span>、<span class="math">KS</span>，且已作垂线 <span class="math">PV</span>、<span class="math">SW</span>，所以 <span class="math">PV</span> 等于 <span class="math">SW</span>，<span class="math">BV</span> 等于 <span class="math">KW</span>。[III. 27, I. 26] 但整个 <span class="math">BA</span> 也等于整个 <span class="math">KA</span>；所以余量 <span class="math">VA</span> 也等于余量 <span class="math">WA</span>；所以 <span class="math">BV</span> 比 <span class="math">VA</span> 如同 <span class="math">KW</span> 比 <span class="math">WA</span>；所以 <span class="math">WV</span> 平行于 <span class="math">KB</span>。[VI. 2] 又由于直线 <span class="math">PV</span>、<span class="math">SW</span> 中的每一条都与圆 <span class="math">BCDE</span> 所在平面成直角，所以 <span class="math">PV</span> 平行于 <span class="math">SW</span>。[XI. 6] 但已证它也等于它；所以 <span class="math">WV</span>、<span class="math">SP</span> 也相等且平行。[I. 33] 又由于 <span class="math">WV</span> 平行于 <span class="math">SP</span>，而 <span class="math">WV</span> 平行于 <span class="math">KB</span>，所以 <span class="math">SP</span> 也平行于 <span class="math">KB</span>。[XI. 9] 且 <span class="math">BP</span>、<span class="math">KS</span> 连接它们的端点；所以四边形 <span class="math">KBPS</span> 在一个平面内，因为若两条直线平行，在每一条上各任取一点，则连接这两点的直线与那两条平行线在同一平面内。[XI. 7] 同理，四边形 <span class="math">SPQT</span>、<span class="math">TQRU</span> 中的每一个也都在一个平面内。而三角形 <span class="math">URO</span> 也在一个平面内。[XI. 2] 于是，若设想从点 <span class="math">P</span>、<span class="math">S</span>、<span class="math">Q</span>、<span class="math">T</span>、<span class="math">R</span>、<span class="math">U</span> 向 <span class="math">A</span> 连接直线，则在圆周 <span class="math">BO</span>、<span class="math">KO</span> 之间将构成一个多面立体图形，它由若干棱锥组成，四边形 <span class="math">KBPS</span>、<span class="math">SPQT</span>、<span class="math">TQRU</span> 与三角形 <span class="math">URO</span> 为这些棱锥的底，点 <span class="math">A</span> 为顶点。又若对边 <span class="math">KL</span>、<span class="math">LM</span>、<span class="math">ME</span> 中的每一条都如 <span class="math">BK</span> 那样作同样的作图，并进一步对其余三个象限也如此作图，则将构成一个内接于球的多面图形，它由若干棱锥围成，上述四边形与三角形 <span class="math">URO</span> 以及其他与它们对应的图形为这些棱锥的底，点 <span class="math">A</span> 为顶点。</p>
+<p>我说，上述多面体将不与较小的球在圆 <span class="math">FGH</span> 所在的那个表面上相切。设从点 <span class="math">A</span> 作 <span class="math">AX</span> 垂直于四边形 <span class="math">KBPS</span> 所在平面，并设它与该平面交于 <span class="math">X</span>；连接 <span class="math">XB</span>、<span class="math">XK</span>。那么，由于 <span class="math">AX</span> 与四边形 <span class="math">KBPS</span> 所在平面成直角，所以它也与平面内一切与它相交的直线成直角。[XI. 定义 3] 所以 <span class="math">AX</span> 与直线 <span class="math">BX</span>、<span class="math">XK</span> 中的每一条都成直角。又由于 <span class="math">AB</span> 等于 <span class="math">AK</span>，所以 <span class="math">AB</span> 上的正方形也等于 <span class="math">AK</span> 上的正方形。而 <span class="math">AX</span>、<span class="math">XB</span> 上的正方形等于 <span class="math">AB</span> 上的正方形，因为 <span class="math">X</span> 处的角为直角；[I. 47] 且 <span class="math">AX</span>、<span class="math">XK</span> 上的正方形等于 <span class="math">AK</span> 上的正方形。[同前] 所以 <span class="math">AX</span>、<span class="math">XB</span> 上的正方形等于 <span class="math">AX</span>、<span class="math">XK</span> 上的正方形。从各边减去 <span class="math">AX</span> 上的正方形；所以余量——<span class="math">BX</span> 上的正方形——等于余量——<span class="math">XK</span> 上的正方形；所以 <span class="math">BX</span> 等于 <span class="math">XK</span>。</p>
+<p>类似地可以证明，从 <span class="math">X</span> 连接到 <span class="math">P</span>、<span class="math">S</span> 的直线等于直线 <span class="math">BX</span>、<span class="math">XK</span> 中的每一条。</p>
+<p>所以，以 <span class="math">X</span> 为圆心、以直线 <span class="math">XB</span>、<span class="math">XK</span> 之一为距离所作的圆也将经过 <span class="math">P</span>、<span class="math">S</span>，于是 <span class="math">KBPS</span> 是圆内接四边形。现在，由于 <span class="math">KB</span> 大于 <span class="math">WV</span>，而 <span class="math">WV</span> 等于 <span class="math">SP</span>，所以 <span class="math">KB</span> 大于 <span class="math">SP</span>。但 <span class="math">KB</span> 等于直线 <span class="math">KS</span>、<span class="math">BP</span> 中的每一条；所以直线 <span class="math">KS</span>、<span class="math">BP</span> 中的每一条都大于 <span class="math">SP</span>。又由于 <span class="math">KBPS</span> 是圆内接四边形，且 <span class="math">KB</span>、<span class="math">BP</span>、<span class="math">KS</span> 相等，<span class="math">PS</span> 较小，而 <span class="math">BX</span> 是该圆的半径，所以 <span class="math">KB</span> 上的正方形大于 <span class="math">BX</span> 上正方形的二倍。设从 <span class="math">K</span> 作 <span class="math">KZ</span> 垂直于 <span class="math">BV</span>。那么，由于 <span class="math">BD</span> 小于 <span class="math">DZ</span> 的二倍，且 <span class="math">BD</span> 比 <span class="math">DZ</span> 如同矩形 <span class="math">DB</span>、<span class="math">BZ</span> 比矩形 <span class="math">DZ</span>、<span class="math">ZB</span>，若在 <span class="math">BZ</span> 上作正方形并补成 <span class="math">ZD</span> 上的平行四边形，则矩形 <span class="math">DB</span>、<span class="math">BZ</span> 也小于矩形 <span class="math">DZ</span>、<span class="math">ZB</span> 的二倍。又若连接 <span class="math">KD</span>，则矩形 <span class="math">DB</span>、<span class="math">BZ</span> 等于 <span class="math">BK</span> 上的正方形，矩形 <span class="math">DZ</span>、<span class="math">ZB</span> 等于 <span class="math">KZ</span> 上的正方形；[III. 31, VI. 8, 推论] 所以 <span class="math">KB</span> 上的正方形小于 <span class="math">KZ</span> 上正方形的二倍。但 <span class="math">KB</span> 上的正方形大于 <span class="math">BX</span> 上正方形的二倍；所以 <span class="math">KZ</span> 上的正方形大于 <span class="math">BX</span> 上的正方形。又由于 <span class="math">BA</span> 等于 <span class="math">KA</span>，所以 <span class="math">BA</span> 上的正方形等于 <span class="math">AK</span> 上的正方形。而 <span class="math">BX</span>、<span class="math">XA</span> 上的正方形等于 <span class="math">BA</span> 上的正方形，<span class="math">KZ</span>、<span class="math">ZA</span> 上的正方形等于 <span class="math">KA</span> 上的正方形；[I. 47] 所以 <span class="math">BX</span>、<span class="math">XA</span> 上的正方形等于 <span class="math">KZ</span>、<span class="math">ZA</span> 上的正方形；</p>
+<p>而其中 <span class="math">KZ</span> 上的正方形大于 <span class="math">BX</span> 上的正方形；所以余量——<span class="math">ZA</span> 上的正方形——小于 <span class="math">XA</span> 上的正方形。所以 <span class="math">AX</span> 大于 <span class="math">AZ</span>；所以 <span class="math">AX</span> 远大于 <span class="math">AG</span>。而 <span class="math">AX</span> 在多面体的一个底上的垂线，<span class="math">AG</span> 在较小球的表面上；因此多面体将不与较小的球在其表面相切。所以，已知两个同心的球，已在较大的球内内接了一个多面立体，它不与较小的球在其表面相切。</p>
+<p class="qed">作毕</p>
+<p class="translation-credit">中文译文为 AI 辅助翻译（依据 Heath/Fitzpatrick 英文文本），术语遵循全站统一术语表（i18n/glossary.md）。如有疑义请以英文原文为准。</p>
+      </div>
+    </section>
+
+    <div class="link-grid">
+      <section class="link-card" aria-labelledby="uses-heading">
+        <h2 id="uses-heading"><span data-lang-el="en">Uses / depends on</span><span data-lang-el="zh" hidden>使用 / 依赖于</span> (14)</h2>
+        <ul><li><a href="prop-I-26.html">prop I.26</a></li><li><a href="prop-I-33.html">prop I.33</a></li><li><a href="prop-I-47.html">prop I.47</a></li><li><a href="prop-III-27.html">prop III.27</a></li><li><a href="prop-III-31.html">prop III.31</a></li><li><a href="prop-V-12.html">prop V.12</a></li><li><a href="prop-VI-2.html">prop VI.2</a></li><li><a href="prop-VI-8.html">prop VI.8</a></li><li><a href="prop-XI-2.html">prop XI.2</a></li><li><a href="prop-XI-6.html">prop XI.6</a></li><li><a href="prop-XI-7.html">prop XI.7</a></li><li><a href="prop-XI-9.html">prop XI.9</a></li><li><a href="prop-XI-11.html">prop XI.11</a></li><li><a href="prop-XI-18.html">prop XI.18</a></li></ul>
+      </section>
+      <section class="link-card" aria-labelledby="usedby-heading">
+        <h2 id="usedby-heading"><span data-lang-el="en">Cited by</span><span data-lang-el="zh" hidden>被引用</span> (1)</h2>
+        <ul><li><a href="prop-XII-18.html">prop XII.18</a></li></ul>
+      </section>
+    </div>
+
+    <p class="caveat"><span data-lang-el="en">Static page generated from local hypatia shelf data; body source on this page: <strong>Heath scan PDF text (vol. 3)</strong>. Known Heath-source imperfections are otherwise preserved, including the Book III numbering anomaly and the fact that X.60 is a lemma in the source entry.</span><span data-lang-el="zh" hidden>本静态页面由本地 hypatia 知识架数据生成；本页正文来源：<strong>Heath 扫描版 PDF 文本（第 3 卷）</strong>。已知的 Heath 源数据瑕疵均按原样保留，包括卷三编号错位问题，以及 X.60 在源数据中实为一条引理。</span></p>
+    <nav class="bottom-nav" aria-label="Secondary">
+      <a href="index.html"><span data-lang-el="en">← Back to dependency graph home</span><span data-lang-el="zh" hidden>← 返回依赖关系图首页</span></a>
+    </nav>
+  </article>
+</main>
+<footer>
+  <span data-lang-el="en">Figure type on this page: extracted companion figure. All links are relative and the site is intended to work directly from <code>file://</code>.</span><span data-lang-el="zh" hidden>本页附图类型：提取的配套插图。所有链接均为相对链接，本站设计为直接通过 <code>file://</code> 使用。</span>
+</footer>
+<script>
+(function () {
+  var KEY = 'euclid-lang';
+  function current() {
+    try { return localStorage.getItem(KEY) || 'en'; } catch (e) { return 'en'; }
+  }
+  function apply(lang) {
+    document.documentElement.setAttribute('data-lang', lang);
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    document.querySelectorAll('[data-lang-el]').forEach(function (el) {
+      el.hidden = el.getAttribute('data-lang-el') !== lang;
+    });
+    document.querySelectorAll('.lang-toggle').forEach(function (btn) {
+      btn.textContent = lang === 'zh' ? 'EN' : '中文';
+      btn.setAttribute('aria-pressed', lang === 'zh' ? 'true' : 'false');
+      btn.setAttribute('title', lang === 'zh' ? 'Switch to English' : '切换到中文');
+    });
+  }
+  window.euclidSetLang = function (lang) {
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+    apply(lang);
+  };
+  document.addEventListener('click', function (ev) {
+    var btn = ev.target.closest && ev.target.closest('.lang-toggle');
+    if (!btn) return;
+    ev.preventDefault();
+    window.euclidSetLang(current() === 'zh' ? 'en' : 'zh');
+  });
+  apply(current());
+})();
+</script>
+</body>
+</html>

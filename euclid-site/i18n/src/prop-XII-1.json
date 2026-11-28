@@ -1,0 +1,11 @@
+{
+ "id": "prop XII.1",
+ "slug": "prop-XII-1",
+ "book": "XII",
+ "num": 1,
+ "title": "Similar polygons inscribed in circles are to one another as the squares on the diameters.",
+ "body_md": "Similar polygons inscribed in circles are to one another as the squares on the diameters.\n\nLet ABC, FGH be circles, let ABCDE, FGHKL be similar polygons inscribed in them, and let BM, GN be diameters of the circles; I say that, as the square on BM is to the square on GN, so is the polygon ABCDE to the polygon FGHKL. \nFor let BE, AM, GL, FN be joined. \nNow, since the polygon ABCDE is similar to the polygon FGHKL, \nthe angle BAE is equal to the angle GFL, and, as BA is to AE, so is GF to FL. \n[VI. Def. r] \nThus BAE, GFL are two triangles which have one angle equal to one angle, namely the angle BAE to the angle GFL, and the sides about the equal angles proportional; therefore the triangle ABE is equiangular with the triangle FGL. \nH. E. III.\n\nTherefore, proportionally, as $BM$ is to $GN$, so is $BA$ to $GF$. [VI. 4] \ntherefore also, as the square on $BM$ is to the square on $GN$, so is the polygon $ABCDE$ to the polygon $FGHKL$. \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

@@ -1,0 +1,11 @@
+{
+ "id": "prop XI.32",
+ "slug": "prop-XI-32",
+ "book": "XI",
+ "num": 32,
+ "title": "Parallelepipedal solids which are of the same height are to one another as their bases.",
+ "body_md": "Parallelepipedal solids which are of the same height are to one another as their bases.\n\nLet $AB$ , $CD$ be parallelepipedal solids of the same height; I say that the parallelepipedal solids $AB$ , $CD$ are to one another as their bases, that is, that, as the base $AE$ is to the base $CF$ , so is the solid $AB$ to the solid $CD$ . \nFor let $FH$ equal to $AE$ be applied to $FG$ , [I. 45] and on $FH$ as base, and with the same height as that of $CD$ , let the parallelepipedal solid $GK$ be completed. \nAnd, since the parallelepipedal solid $CK$ is cut by the plane $DG$ which is parallel to opposite planes, therefore, as the base $CF$ is to the base $FH$ , so is the solid $CD$ to the solid $DH$ . [XI. 25] \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

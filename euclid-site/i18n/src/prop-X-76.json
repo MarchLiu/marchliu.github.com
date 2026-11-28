@@ -1,0 +1,11 @@
+{
+ "id": "prop X.76",
+ "slug": "prop-X-76",
+ "book": "X",
+ "num": 76,
+ "title": "If from a straight line there be subtracted a straight line which is incommensurable in square with the whole and which with the whole makes the squares on them added together rational, but the rectangle contained by them medial, the remainder is irrational; and let it be called minor.",
+ "body_md": "If from a straight line there be subtracted a straight line which is incommensurable in square with the whole and which with the whole makes the squares on them added together rational, but the rectangle contained by them medial, the remainder is irrational; and let it be called minor.\n\nFor from the straight line $A B$ let there be subtracted the straight line $B C$ which is incommensurable in square with the whole and fulfils the given conditions.\nI say that the remainder $A C$ is the irrational straight line called minor.\nFor, since the sum of the squares on $A B, B C$ is rational, while twice the rectangle $A B, B C$ is medial, therefore the squares on $A B, B C$ are incommensurable with twice the rectangle $A B, B C$;\nand, convertendo, the squares on $A B, B C$ are incommensurable with the remainder, the square on $A C$.\ntherefore $A C$ is irrational.\nAnd let it be called minor.\n\n$x, y$ are here of the form found in $\\mathrm{x} .33$, viz.\n$$\\frac{\\rho}{\\sqrt{2}} \\sqrt{\\frac{1}{\\mathrm{I}}+\\frac{k}{\\sqrt{1+k^{2}}}}, \\quad \\frac{\\rho}{\\sqrt{2}} \\sqrt{\\frac{1-\\frac{k}{\\sqrt{1+k^{2}}}}{\\sqrt{1+k^{2}}}}$$\nBy hypothesis $\\left(x^{2}+y^{2}\\right)$ is a rational, $x y$ a medial, area.\nTherefore $\\quad\\left(x^{2}+y^{2}\\right) \\cup 2 x y$,\nwhence $\\quad(x-y)^{2} \\cup\\left(x^{2}+y^{2}\\right)$.\nTherefore $(x-y)^{2}$, and consequently $(x-y)$, is irrational.\nThe minor (irrational) straight line is thus of the form\n$$\\frac{\\rho}{\\sqrt{2}} \\sqrt{\\frac{1}{I+\\frac{k}{\\sqrt{1+k^{2}}}}}-\\frac{\\rho}{\\sqrt{2}} \\sqrt{\\frac{1-\\frac{k}{k}}{\\sqrt{1+k^{2}}}}$$",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

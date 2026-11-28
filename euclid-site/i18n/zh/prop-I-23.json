@@ -1,0 +1,8 @@
+{
+ "slug": "prop-I-23",
+ "title_zh": "在一条已知直线及其上一点作一个等于已知直线角的直线角。",
+ "body_zh_md": "在一条已知直线及其上一点作一个等于已知直线角的直线角。\n\n设 $AB$ 为已知直线，$A$ 为其上一点，角 $DCE$ 为已知的直线角；\n于是要求在已知直线 $AB$ 及其上一点 $A$ 作一个等于已知直线角 $DCE$ 的直线角。\n在直线 $CD$、$CE$ 上分别任取点 $D$、$E$；连接 $DE$，并用分别等于三条直线 $CD$、$DE$、$CE$ 的三条直线作三角形 $AFG$，使得 $CD$ 等于 $AF$、$CE$ 等于 $AG$，且 $DE$ 等于 $FG$。[I. 22]\n\n那么，由于两边 $DC$、$CE$ 分别等于两边 $FA$、$AG$，\n且底边 $DE$ 等于底边 $FG$，\n所以角 $DCE$ 等于角 $FAG$。[I. 8]\n\n所以已在已知直线 $AB$ 及其上一点 $A$ 作出了等于已知直线角 $DCE$ 的直线角 $FAG$。\n\n作毕",
+ "translator": "agent-round2-batch-B01",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

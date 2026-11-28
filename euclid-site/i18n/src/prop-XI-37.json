@@ -1,0 +1,11 @@
+{
+ "id": "prop XI.37",
+ "slug": "prop-XI-37",
+ "book": "XI",
+ "num": 37,
+ "title": "If four straight lines be proportional, the parallelepipedal solids on them which are similar and similarly described will also be proportional; and, if the parallelepipedal solids on them which are similar and similarly described be proportional, the straight lines will themselves also be proportional.",
+ "body_md": "If four straight lines be proportional, the parallelepipedal solids on them which are similar and similarly described will also be proportional; and, if the parallelepipedal solids on them which are similar and similarly described be proportional, the straight lines will themselves also be proportional.\n\nLet $AB, CD, EF, GH$ be four straight lines in proportion, so that, as $AB$ is to $CD$ , so is $EF$ to $GH$ ; \nand let there be described on $AB, CD, EF, GH$ the similar and similarly situated parallelepipedal solids $KA, LC, ME, NG$ ; \nI say that, as $KA$ is to $LC$ , so is $ME$ to $NG$ . \nFor, since the parallelepipedal solid $KA$ is similar to $LC$ , therefore $KA$ has to $LC$ the ratio triplicate of that which $AB$ has to $CD$ . [XI. 33]\n\nFor the same reason $ME$ also has to $NG$ the ratio triplicate of that which $EF$ has to $GH$ . [id.] \nAnd, as $AB$ is to $CD$ , so is $EF$ to $GH$ . \nTherefore also, as $AK$ is to $LC$ , so is $ME$ to $NG$ . \nNext, as the solid $AK$ is to the solid $LC$ , so let the solid $ME$ be to the solid $NG$ ; \nI say that, as the straight line $AB$ is to $CD$ , so is $EF$ to $GH$ . \nFor since, again, $KA$ has to $LC$ the ratio triplicate of that which $AB$ has to $CD$ , [xi. 33] \nand $ME$ also has to $NG$ the ratio triplicate of that which $EF$ has to $GH$ , [id.] \nand, as $KA$ is to $LC$ , so is $ME$ to $NG$ , \ntherefore also, as $AB$ is to $CD$ , so is $EF$ to $GH$ . \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

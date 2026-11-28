@@ -1,0 +1,11 @@
+{
+ "id": "prop VI.21",
+ "slug": "prop-VI-21",
+ "book": "VI",
+ "num": 21,
+ "title": "Figures which are similar to the same rectilinear figure are also similar to one another.",
+ "body_md": "Figures which are similar to the same rectilinear figure are also similar to one another.\n\nFor let each of the rectilineal figures $A$ , $B$ be similar to $C$ ; I say that $A$ is also similar to $B$ .\n\nFor, since $A$ is similar to $C$ , it is equiangular with it and has the sides about the equal angles proportional. [vi. Def. 1] \nAgain, since $B$ is similar to $C$ , it is equiangular with it and has the sides about the equal angles proportional. \nTherefore each of the figures $A$ , $B$ is equiangular with $C$ and with $C$ has the sides about the equal angles proportional; \ntherefore $A$ is similar to $B$ .\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

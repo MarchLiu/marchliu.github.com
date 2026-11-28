@@ -1,0 +1,11 @@
+{
+ "id": "prop X.60",
+ "slug": "prop-X-60",
+ "book": "X",
+ "num": 60,
+ "title": "Lemma accompanying this proposition (enunciation stored as lemma text in source data).",
+ "body_md": "Euclid's Elements, Book X, Proposition 60\n\n- \n\nProposition 60\n\nLemma.\n\nIf a straight line is cut into unequal parts, then the sum of the squares on the unequal parts is greater than twice the rectangle contained by the unequal parts.\n\nLet *AB* be a straight line, and let it be cut into unequal parts at *C*, and let *AC* be the greater.\n\nI say that the sum of the squares on *AC* and *CB* is greater than twice the rectangle *AC* by *CB*.\n\nBisect *AB* at *D*.\n\nII.5\n\nSince a straight line is cut into equal parts at *D* and into unequal parts at *C*, therefore the rectangle *AC* by *CB* together with the square on *CD* equals the square on *AD*, so that the rectangle *AC* by *CB* is less than the square on *AD*. Therefore twice the rectangle *AC* by *CB* is less than double the square on *AD*.\n\nII.9\n\nBut the sum of the squares on *AC* and *CB* is double the sum of the squares on *AD* and *DC*, therefore the sum of the squares on *AC* and *CB* is greater than twice the rectangle *AC* by *CB*.\n\nQ.E.D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": true
+}

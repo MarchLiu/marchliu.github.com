@@ -1,0 +1,8 @@
+{
+ "slug": "prop-III-5",
+ "title_zh": "若两圆相交，则它们不会有同一个圆心。",
+ "body_zh_md": "若两圆相交，则它们不会有同一个圆心。\n\n设圆 $ABC$、$CDG$ 在点 $B$、$C$ 处相交；\n我说，它们不会有同一个圆心。\n因为如果可能，设共同的圆心为 $E$；\n连接 $EC$，并任意作直线 $EFG$ 穿过两圆。\n那么，由于点 $E$ 是圆 $ABC$ 的圆心，\n$EC$ 等于 $EF$。[I. 定义 15]\n再者，由于点 $E$ 是圆 $CDG$ 的圆心，\n$EC$ 等于 $EG$。\n但已证 $EC$ 也等于 $EF$；\n所以 $EF$ 也等于 $EG$，小者等于大者：这是不可能的。\n所以点 $E$ 不是圆 $ABC$、$CDG$ 的圆心。\n因此等等。\n\n证毕",
+ "translator": "agent-round2-batch-B02",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

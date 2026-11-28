@@ -1,0 +1,11 @@
+{
+ "id": "prop XI.15",
+ "slug": "prop-XI-15",
+ "book": "XI",
+ "num": 15,
+ "title": "If two straight lines meeting one another be parallel to two straight lines meeting one another, not being in the same plane, the planes through them are parallel.",
+ "body_md": "If two straight lines meeting one another be parallel to two straight lines meeting one another, not being in the same plane, the planes through them are parallel.\n\nFor let the two straight lines $A B, B C$ meeting one another be parallel to the two straight lines $D E, E F$ meeting one another, not being in the same plane;\nI say that the planes produced through $A B, B C$ and $D E, E F$ will not meet one another.\nFor let $B G$ be drawn from the point $B$ perpendicular to the plane through $\\overline{D E}, E F[\\mathrm{X} . \\mathrm{II}],$ and let it meet the plane at the point $G$;\nthrough $G$ let $G H$ be drawn parallel to $E D$, and $G K$ parallel to $E F$.\nNow, since $B G$ is at right angles to the plane through $D E, E F$,\ntherefore it will also make right angles with all the straight lines which meet it and are in the plane through $D E, E F$.\n[ $\\mathrm{xI}$. Def. \nBut each of the straight lines $G H, G K$ meets it and is in the plane through $D E, \\vec{E} F$;\ntherefore each of the angles $B G H, B G K$ is right.\nAnd, since $B A$ is parallel to $G H$,\ntherefore $G B$ is at right angles to $B A$.\nFor the same reason\n$G B$ is also at right angles to $B C$.\nSince then the straight line $G B$ is set up at right angles to the two straight lines $B A, B C$ which cut one another, therefore $G B$ is also at right angles to the plane through $B A, B C$.\n\nBut planes to which the same straight line is at right angles are parallel ;\nTherefore, if two straight lines meeting one another be parallel to two straight lines meeting one another, not in the same plane, the planes through them are parallel.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

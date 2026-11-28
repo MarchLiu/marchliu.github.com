@@ -1,0 +1,11 @@
+{
+ "id": "prop IX.5",
+ "slug": "prop-IX-5",
+ "book": "IX",
+ "num": 5,
+ "title": "If a cube number by multiplying any number make a cube number, the multiplied number will also be cube.",
+ "body_md": "If a cube number by multiplying any number make a cube number, the multiplied number will also be cube.\n\nFor let the cube number $A$ by multiplying any number $B$ make the cube number $C$ ; \nI say that $B$ is cube. \nFor let $A$ by multiplying itself make $D$ ; \ntherefore $D$ is cube. [IX. 3] \nA B C D\n\nNow, since $A$ by multiplying itself has made $D$ , and by multiplying $B$ has made $C$ , \ntherefore, as $A$ is to $B$ , so is $D$ to $C$ . \nAnd since $D$ , $C$ are cube, they are similar solid numbers. \nTherefore two mean proportional numbers fall between $D$ , $C$ . [viii. 19] \nAnd, as $D$ is to $C$ , so is $A$ to $B$ ; \ntherefore two mean proportional numbers fall between $A$ , $B$ also. [viii. 8] \nAnd $A$ is cube; \ntherefore $B$ is also cube. \n[viii. 23] \nIf the product $a^3 b$ is a cube number, $b$ is cube. \nBy ix. 3, the product $a^3 \\cdot a^3$ is a cube. \nAnd $a^3 \\cdot a^3 : a^3 b = a^3 : b$ . \nThe first two terms are cubes, and therefore \"similar solids\"; therefore there are two mean proportional between them. [viii. 19] \nTherefore there are two mean proportional between $a^3$ , $b$ . [viii. 8] \nAnd $a^3$ is a cube: \ntherefore $b$ is a cube number. \n[viii. 23]",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

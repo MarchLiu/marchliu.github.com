@@ -1,0 +1,11 @@
+{
+ "id": "prop V.2",
+ "slug": "prop-V-2",
+ "book": "V",
+ "num": 2,
+ "title": "If a first magnitude be the same multiple of a second that a third is of a fourth, and a fifth also be the same multiple of the second that a sixth is of the fourth, the sum of the first and fifth will also be the same multiple of the second that the sum of the third and sixth is of the fourth.",
+ "body_md": "If a first magnitude be the same multiple of a second that a third is of a fourth, and a fifth also be the same multiple of the second that a sixth is of the fourth, the sum of the first and fifth will also be the same multiple of the second that the sum of the third and sixth is of the fourth.\n\nLet a first magnitude, $AB$ , be the same multiple of a second, $C$ , that a third, $DE$ , \nis of a fourth, $F$ , and let a fifth, $BG$ , also be the same multiple of the second, $C$ , that a sixth, $EH$ , is of the fourth $F$ ; \nI say that the sum of the first and fifth, $AG$ , will be the same multiple of the second, $C$ , that the sum of the third and sixth, $DH$ , is of the fourth, $F$ . \nfirst and fifth, $AG$ , will be the same multiple of the second, $C$ , that the sum of the third and sixth, $DH$ , is \nFor, since $AB$ is the same multiple of $C$ that $DE$ is of $F$ , therefore, as many magnitudes as there are in $AB$ equal to $C$ , so many also are there in $DE$ equal to $F$ . \nFor the same reason also, as many as there are in $BG$ equal to $C$ , so many are there also in $EH$ equal to $F$ ;\n\ntherefore, as many as there are in the whole $AG$ equal to $C$ , so many also are there in the whole $DH$ equal to $F$ . \nTherefore, whatever multiple $AG$ is of $C$ , that multiple also is $DH$ of $F$ . \nTherefore the sum of the first and fifth, $AG$ , is the same multiple of the second, $C$ , that the sum of the third and sixth, $DH$ , is of the fourth, $F$ . \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

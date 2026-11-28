@@ -1,0 +1,11 @@
+{
+ "id": "prop VII.5",
+ "slug": "prop-VII-5",
+ "book": "VII",
+ "num": 5,
+ "title": "If a number be a part of a number, and another be the same part of another, the sum will also be the same part of the sum that the one is of the one.",
+ "body_md": "If a number be a part of a number, and another be the same part of another, the sum will also be the same part of the sum that the one is of the one.\n\nFor let the number $A$ be a part of $B C$ and another, $D$ , the same part of another $E F$ that $A$ is of $B C$ . I say that the sum of $A$ , $D$ is also the same part of the sum of $B C$ , $E F$ that $A$ is of $B C$ . \nFor since, whatever part $A$ is of $B C$ , $D$ is also the same part of $E F$ , \ntherefore, as many numbers as there are in $B C$ equal to $A$ , so many numbers are there also in $E F$ equal to $D$ . \nLet $B C$ be divided into the numbers equal to $A$ , namely $B G$ , $G C$ , \nand $E F$ into the numbers equal to $D$ , namely $E H$ , $H F$ ; \nthen the multitude of $B G$ , $G C$ will be equal to the multitude of $E H$ , $H F$ . \nAnd, since $B G$ is equal to $A$ , and $E H$ to $D$ , therefore $B G$ , $E H$ are also equal to $A$ , $D$ . \nFor the same reason \n$G C$ , $H F$ are also equal to $A$ , $D$ . \nTherefore, as many numbers as there are in $B C$ equal to $A$ , so many are there also in $B C$ , $E F$ equal to $A$ , $D$ . \nTherefore, whatever multiple $B C$ is of $A$ , the same multiple also is the sum of $B C$ , $E F$ of the sum of $A$ , $D$ . \nTherefore, whatever part $A$ is of $B C$ , the same part also is the sum of $A$ , $D$ of the sum of $B C$ , $E F$ .\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

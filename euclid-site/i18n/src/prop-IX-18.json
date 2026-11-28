@@ -1,0 +1,11 @@
+{
+ "id": "prop IX.18",
+ "slug": "prop-IX-18",
+ "book": "IX",
+ "num": 18,
+ "title": "Given two numbers, to investigate whether it is possible to find a third proportional to them.",
+ "body_md": "Given two numbers, to investigate whether it is possible to find a third proportional to them.\n\nLet $A, B$ be the given two numbers, and let it be required to investigate whether it is possible to find a third proportional to them. \nNow $A, B$ are either prime to one another or not. \nAnd, if they are prime to one another, it has been proved that it is impossible to find a third proportional to them.\n\nNext, let $A$ , $B$ not be prime to one another, and let $B$ by multiplying itself make $C$ . \nThen $A$ either measures $C$ or does not measure it. \nFirst, let it measure it according to $D$ ; therefore $A$ by multiplying $D$ has made $C$ . \nBut, further, $B$ has also by multiplying itself made $C$ ; therefore the product of $A$ , $D$ is equal to the square on $B$ . \nTherefore, as $A$ is to $B$ , so is $B$ to $D$ ; [VII. 19] therefore a third proportional number $D$ has been found to $A$ , $B$ . \nNext, let $A$ not measure $C$ ; I say that it is impossible to find a third proportional number to $A$ , $B$ . \nFor, if possible, let $D$ , such third proportional, have been found. \nTherefore the product of $A$ , $D$ is equal to the square on $B$ . \nBut the square on $B$ is $C$ ; \ntherefore the product of $A$ , $D$ is equal to $C$ . \nHence $A$ by multiplying $D$ has made $C$ ; therefore $A$ measures $C$ according to $D$ . \nBut, by hypothesis, it also does not measure it: which is absurd. \nTherefore it is not possible to find a third proportional number to $A$ , $B$ when $A$ does not measure $C$ .\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

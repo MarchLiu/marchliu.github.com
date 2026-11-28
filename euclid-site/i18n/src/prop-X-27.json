@@ -1,0 +1,11 @@
+{
+ "id": "prop X.27",
+ "slug": "prop-X-27",
+ "book": "X",
+ "num": 27,
+ "title": "To find medial straight lines commensurable in square only which contain a rational rectangle.",
+ "body_md": "*To find medial straight lines commensurable in square only which contain a rational rectangle.* \n\nLet two rational straight lines $A, B$ commensurable in square only be set out; \nlet $C$ be taken a mean proportional between $A, B$, [vi. 13] \nand let it be contrived that, \nas $A$ is to $B$, so is $C$ to $D$. [vi. 12] \n\nThen, since $A, B$ are rational and commensurable in square only, \nthe rectangle $A, B$, that is, the square on $C$ [vi. 17], is medial. [x. 21] \nTherefore $C$ is medial. \n\nAnd since, as $A$ is to $B$, so is $C$ to $D$, \nand $A, B$ are commensurable in square only, \ntherefore $C, D$ are also commensurable in square only. [x. 11] \nAnd $C$ is medial; \ntherefore $D$ is also medial. [x. 23, addition] \n\nTherefore $C, D$ are medial and commensurable in square only. \n\nI say that they also contain a rational rectangle.\n\nFor since, as $A$ is to $B$, so is $C$ to $D$, \ntherefore, alternately, as $A$ is to $C$, so is $B$ to $D$. [v. 16] \nBut, as $A$ is to $C$, so is $C$ to $B$; \ntherefore also, as $C$ is to $B$, so is $B$ to $D$;\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

@@ -1,0 +1,8 @@
+{
+ "slug": "prop-III-15",
+ "title_zh": "圆内的直线中以直径为最大，其余的直线中靠近圆心的总大于较远的。",
+ "body_zh_md": "圆内的直线中以直径为最大，其余的直线中靠近圆心的总大于较远的。\n\n设 $ABCD$ 为一个圆，$AD$ 为它的直径，$E$ 为圆心；\n设 $BC$ 靠近直径 $AD$，$FG$ 较远；\n我说，$AD$ 最大，且 $BC$ 大于 $FG$。\n因为从圆心 $E$ 作 $EH$、$EK$ 分别垂直于 $BC$、$FG$。\n那么，由于 $BC$ 靠近圆心而 $FG$ 较远，\n$EK$ 大于 $EH$。[III. 定义 5]\n使 $EL$ 等于 $EH$，\n过 $L$ 作 $LM$ 垂直于 $EK$ 并延长到 $N$，\n连接 $ME$、$EN$、$FE$、$EG$。\n那么，由于 $EH$ 等于 $EL$，\n$BC$ 也等于 $MN$。[III. 14]\n再者，由于 $AE$ 等于 $EM$，$ED$ 等于 $EN$，\n$AD$ 等于 $ME$、$EN$ 之和。\n\n但 $ME$、$EN$ 之和大于 $MN$，\n而 $MN$ 等于 $BC$；\n所以 $AD$ 大于 $BC$。\n又由于两边 $ME$、$EN$ 等于两边 $FE$、$EG$，\n而角 $MEN$ 大于角 $FEG$，\n所以底边 $MN$ 大于底边 $FG$。[I. 24]\n但已证 $MN$ 等于 $BC$。\n所以直径 $AD$ 最大，且 $BC$ 大于 $FG$。\n因此等等。\n\n证毕",
+ "translator": "agent-round2-batch-B02",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

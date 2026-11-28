@@ -1,0 +1,11 @@
+{
+ "id": "prop IX.14",
+ "slug": "prop-IX-14",
+ "book": "IX",
+ "num": 14,
+ "title": "If a number be the least that is measured by prime numbers, it will not be measured by any other prime number except those originally measuring it.",
+ "body_md": "If a number be the least that is measured by prime numbers, it will not be measured by any other prime number except those originally measuring it.\n\nFor let the number $\\mathcal{A}$ be the least that is measured by the prime numbers $B$ , $C$ , $D$ ;\n\nI say that $A$ will not be measured by any other prime number except $B, C, D$ . \nFor, if possible, let it be measured by the prime number $E$ , and let $E$ not be the same with any one of the numbers $B, C, D$ . \nNow, since $E$ measures $A$ , let it measure it according to $F$ ; \ntherefore $E$ by multiplying $F$ has made $A$ . \nAnd $A$ is measured by the prime numbers $B, C, D$ . \nBut, if two numbers by multiplying one another make some number, and any prime number measure the product, it will also measure one of the original numbers; [VII. 30] \ntherefore $B, C, D$ will measure one of the numbers $E, F$ . \nNow they will not measure $E$ ; \nfor $E$ is prime and not the same with any one of the numbers $B, C, D$ . \nTherefore they will measure $F$ , which is less than $A$ : which is impossible, for $A$ is by hypothesis the least number measured by $B, C, D$ . \nTherefore no prime number will measure $A$ except $B, C, D$ .\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

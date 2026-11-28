@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>prop IV.13 | Euclid’s Elements (Heath)</title>
+<style>
+  :root {
+    --paper: #fbfaf7; --ink: #182230; --muted: #5f6b7a; --line: #d8d0c0;
+    --accent: #76520f; --accent-soft: #f1e4c3; --link: #174ea6; --panel: #fffdf8;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--paper); color: var(--ink); }
+  body {
+    margin: 0; font-family: ui-serif, Georgia, "Times New Roman", serif;
+    line-height: 1.62; font-size: 17px;
+  }
+  a { color: var(--link); text-underline-offset: 0.16em; }
+  a:hover { color: #0b3d91; }
+  :where(a, button):focus-visible { outline: 3px solid #b7791f; outline-offset: 3px; }
+  .site-header {
+    position: sticky; top: 0; z-index: 5; background: rgba(251,250,247,.96);
+    border-bottom: 1px solid var(--line); backdrop-filter: blur(4px);
+  }
+  .nav-inner {
+    max-width: 1040px; margin: 0 auto; padding: .75rem 1rem;
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  }
+  .home-link { font-weight: 700; text-decoration: none; }
+  .home-link:hover { text-decoration: underline; }
+  .book-chip {
+    color: var(--muted); font-size: .88rem; white-space: nowrap;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main { max-width: 1040px; margin: 0 auto; padding: 2rem 1rem 3rem; }
+  article > header {
+    border-bottom: 2px solid var(--line); margin-bottom: 1.4rem; padding-bottom: 1rem;
+  }
+  .kicker {
+    margin: 0 0 .3rem; color: var(--accent); font-size: .86rem; letter-spacing: .08em;
+    text-transform: uppercase; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  h1 { margin: 0 0 .65rem; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.12; }
+  h2 { margin: 1.7rem 0 .65rem; font-size: 1.35rem; line-height: 1.25; }
+  .enunciation {
+    margin: 0; font-size: clamp(1.1rem, 2vw, 1.35rem); line-height: 1.48; color: #263446;
+  }
+  .figure-card {
+    margin: 1.5rem 0 1.8rem; border: 1px solid var(--line); border-radius: 12px;
+    overflow: hidden; background: #fff; box-shadow: 0 2px 12px rgba(40,32,15,.06);
+  }
+  .figure-canvas {
+    background: #f8f5ee; display: grid; place-items: center; padding: .8rem;
+  }
+  .figure-canvas img, .figure-canvas svg {
+    display: block; max-width: 100%; height: auto; object-fit: contain;
+  }
+  .figure-canvas img { max-height: 520px; }
+  figcaption {
+    padding: .7rem .95rem; color: var(--muted); font-size: .88rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    border-top: 1px solid var(--line);
+  }
+  .prose {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+    padding: clamp(1rem, 2.5vw, 1.6rem);
+  }
+  .prose p { margin: 0 0 1rem; }
+  .prose p:last-child { margin-bottom: 0; }
+  .math { font-family: Georgia, "Times New Roman", serif; font-style: italic; white-space: nowrap; }
+  .qed { text-align: right; font-weight: 700; letter-spacing: .08em; }
+  .missing { color: #8a3b12; }
+  .link-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem;
+  }
+  .link-card {
+    border: 1px solid var(--line); border-radius: 12px; background: var(--panel); padding: 1rem;
+  }
+  .link-card h2 { margin-top: 0; font-size: 1.12rem; }
+  .link-card ul { margin: 0; padding-left: 1.25rem; columns: 2; column-gap: 1.8rem; }
+  .link-card li { break-inside: avoid; margin: .18rem 0; }
+  .empty-note, .caveat, .source-note {
+    color: var(--muted); font-size: .92rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .source-note {
+    margin: 0 0 1rem; padding: .75rem .9rem; border: 1px solid #dfc98f;
+    border-radius: 8px; background: #fff8df;
+  }
+  .caveat {
+    margin-top: 1.5rem; padding: .85rem 1rem; background: #f6f1e5;
+    border-left: 4px solid var(--accent-soft); border-radius: 6px;
+  }
+  footer {
+    max-width: 1040px; margin: 0 auto; padding: 0 1rem 2rem; color: var(--muted);
+    font-size: .86rem; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .bottom-nav { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+  @media (max-width: 720px) {
+    .link-grid { grid-template-columns: 1fr; }
+    .link-card ul { columns: 1; }
+    main { padding-top: 1.25rem; }
+  }
+
+  .lang-toggle {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: .82rem; font-weight: 700; padding: .28rem .7rem; cursor: pointer;
+    border: 1.5px solid var(--accent); border-radius: 999px; background: #fffdf5;
+    color: var(--accent); white-space: nowrap; min-width: 3.2rem;
+  }
+  .lang-toggle:hover { background: var(--accent-soft); }
+  .nav-right { display: flex; align-items: center; gap: .8rem; }
+  .zh-fallback-sep { border: none; border-top: 1px dashed var(--line); margin: 1rem 0; }
+  .translation-credit {
+    color: var(--muted); font-size: .85rem; margin-top: 1.2rem !important;
+    border-top: 1px solid var(--line); padding-top: .6rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  [data-lang-el][hidden] { display: none !important; }
+  div.prose[data-lang-el] { margin-top: 0; }
+  div.prose[data-lang-el="zh"] { background: #fdfbf4; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav-inner" aria-label="Primary">
+    <a class="home-link" href="index.html"><span data-lang-el="en">← Back to dependency graph</span><span data-lang-el="zh" hidden>← 返回依赖关系图</span></a>
+    <span class="nav-right">
+      <span class="book-chip"><span data-lang-el="en">Book IV · Proposition 13</span><span data-lang-el="zh" hidden>卷 IV · 命题 13</span></span>
+      <button class="lang-toggle" type="button" aria-pressed="false">中文</button>
+    </span>
+  </nav>
+</header>
+<main>
+  <article>
+    <header>
+      <p class="kicker"><span data-lang-el="en">Euclid’s Elements · Heath edition data</span><span data-lang-el="zh" hidden>欧几里得《几何原本》· Heath 版本数据</span></p>
+      <h1>prop IV.13</h1>
+      <p class="enunciation"><span data-lang-el="en">In a given pentagon, which is equilateral and equiangular, to inscribe a circle.</span><span data-lang-el="zh" hidden>在已知的等边且等角五边形内作一个内切圆。</span></p>
+    </header>
+
+    <figure class="figure-card">
+      <div class="figure-canvas"><img src="figures/Euclid.IV.13.fig.png" alt="Companion geometric diagram for prop IV.13" width="1258" height="1242"></div>
+      <figcaption><span data-lang-el="en">Companion diagram extracted from the local <code>euclid-fitzpatrick</code> archive and matched by book/number. It is not a scan of Heath’s printed figure, and lettering/edition details may differ.</span><span data-lang-el="zh" hidden>本配图提取自本地 <code>euclid-fitzpatrick</code> 档案，按卷号/命题号匹配。它并非 Heath 印刷版原图的扫描件，字母标注与版本细节可能有差异。</span></figcaption>
+    </figure>
+
+    <section aria-labelledby="full-text-heading">
+      <h2 id="full-text-heading"><span data-lang-el="en">Full text</span><span data-lang-el="zh" hidden>全文</span></h2>
+      
+      <div class="prose" data-lang-el="en">
+<p>In a given pentagon, which is equilateral and equiangular, to inscribe a circle.</p>
+<p>Let <span class="math">ABCDE</span> be the given equilateral and equiangular pentagon; thus it is required to inscribe a circle in the pentagon <span class="math">ABCDE</span>. For let the angles <span class="math">BCD</span>, <span class="math">CDE</span> be bisected by the straight lines <span class="math">CF</span>, <span class="math">DF</span> respectively; and from the point <span class="math">F</span>, at</p>
+<p>which the straight lines <span class="math">CF, DF</span> meet one another, let the straight lines <span class="math">FB, FA, FE</span> be joined. Then, since <span class="math">BC</span> is equal to <span class="math">CD</span>, and <span class="math">CF</span> common, the two sides <span class="math">BC, CF</span> are equal to the two sides <span class="math">DC, CF</span>; and the angle <span class="math">BCF</span> is equal to the angle <span class="math">DCF</span>; therefore the base <span class="math">BF</span> is equal to the base <span class="math">DF</span>, and the triangle <span class="math">BCF</span> is equal to the triangle <span class="math">DCF</span>, and the remaining angles will be equal to the remaining angles, namely those which the equal sides subtend. [1. 4] Therefore the angle <span class="math">CBF</span> is equal to the angle <span class="math">CDF</span>. And, since the angle <span class="math">CDE</span> is double of the angle <span class="math">CDF</span>, and the angle <span class="math">CDE</span> is equal to the angle <span class="math">ABC</span>, while the angle <span class="math">CDF</span> is equal to the angle <span class="math">CBF</span>; therefore the angle <span class="math">CBA</span> is also double of the angle <span class="math">CBF</span>; therefore the angle <span class="math">ABF</span> is equal to the angle <span class="math">FBC</span>; therefore the angle <span class="math">ABC</span> has been bisected by the straight line <span class="math">BF</span>. Similarly it can be proved that the angles <span class="math">BAE, AED</span> have also been bisected by the straight lines <span class="math">FA, FE</span> respectively. Now let <span class="math">FG, FH, FK, FL, FM</span> be drawn from the point <span class="math">F</span> perpendicular to the straight lines <span class="math">AB, BC, CD, DE, EA</span>. Then, since the angle <span class="math">HCF</span> is equal to the angle <span class="math">KCF</span>, and the right angle <span class="math">FHC</span> is also equal to the angle <span class="math">FKC</span>, <span class="math">FHC, FKC</span> are two triangles having two angles equal to two angles and one side equal to one side, namely <span class="math">FC</span> which is common to them and subtends one of the equal angles; therefore they will also have the remaining sides equal to the remaining sides; [1. 26] therefore the perpendicular <span class="math">FH</span> is equal to the perpendicular <span class="math">FK</span>. Similarly it can be proved that each of the straight lines <span class="math">FL, FM, FG</span> is also equal to each of the straight lines <span class="math">FH, FK</span>;</p>
+<p>therefore the five straight lines <span class="math">FG, FH, FK, FL, FM</span> are equal to one another. Therefore the circle described with centre <span class="math">F</span> and distance one of the straight lines <span class="math">FG, FH, FK, FL, FM</span> will pass also through the remaining points; and it will touch the straight lines <span class="math">AB, BC, CD, DE, EA,</span> because the angles at the points <span class="math">G, H, K, L, M</span> are right. For, if it does not touch them, but cuts them, it will result that the straight line drawn at right angles to the diameter of the circle from its extremity falls within the circle: which was proved absurd. [III. 16] Therefore the circle described with centre <span class="math">F</span> and distance one of the straight lines <span class="math">FG, FH, FK, FL, FM</span> will not cut the straight lines <span class="math">AB, BC, CD, DE, EA;</span> therefore it will touch them. Let it be described, as <span class="math">GHKLM</span>. Therefore in the given pentagon, which is equilateral and equiangular, a circle has been inscribed.</p>
+<p class="qed">Q. E. F.</p>
+      </div>
+      <div class="prose" data-lang-el="zh" hidden>
+<p>在已知的等边且等角五边形内作一个内切圆。</p>
+<p>设 <span class="math">ABCDE</span> 为已知的等边且等角五边形；于是要求在五边形 <span class="math">ABCDE</span> 内作一个内切圆。 设角 <span class="math">BCD</span>、<span class="math">CDE</span> 分别被直线 <span class="math">CF</span>、<span class="math">DF</span> 二等分；并从直线 <span class="math">CF</span>、<span class="math">DF</span> 的交点 <span class="math">F</span> 连接直线 <span class="math">FB</span>、<span class="math">FA</span>、<span class="math">FE</span>。 那么，由于 <span class="math">BC</span> 等于 <span class="math">CD</span>，且 <span class="math">CF</span> 公用，所以两边 <span class="math">BC</span>、<span class="math">CF</span> 等于两边 <span class="math">DC</span>、<span class="math">CF</span>；且角 <span class="math">BCF</span> 等于角 <span class="math">DCF</span>； 所以底 <span class="math">BF</span> 等于底 <span class="math">DF</span>，三角形 <span class="math">BCF</span> 等于三角形 <span class="math">DCF</span>， 其余的角也等于其余的角，即等边所对的角。[I. 4] 所以角 <span class="math">CBF</span> 等于角 <span class="math">CDF</span>。 又，由于角 <span class="math">CDE</span> 是角 <span class="math">CDF</span> 的二倍，而角 <span class="math">CDE</span> 等于角 <span class="math">ABC</span>，角 <span class="math">CDF</span> 等于角 <span class="math">CBF</span>；所以角 <span class="math">CBA</span> 也是角 <span class="math">CBF</span> 的二倍； 所以角 <span class="math">ABF</span> 等于角 <span class="math">FBC</span>；所以角 <span class="math">ABC</span> 已被直线 <span class="math">BF</span> 二等分。 同理可证角 <span class="math">BAE</span>、<span class="math">AED</span> 也分别被直线 <span class="math">FA</span>、<span class="math">FE</span> 二等分。 现在从点 <span class="math">F</span> 向直线 <span class="math">AB</span>、<span class="math">BC</span>、<span class="math">CD</span>、<span class="math">DE</span>、<span class="math">EA</span> 作垂线 <span class="math">FG</span>、<span class="math">FH</span>、<span class="math">FK</span>、<span class="math">FL</span>、<span class="math">FM</span>。 那么，由于角 <span class="math">HCF</span> 等于角 <span class="math">KCF</span>，且直角 <span class="math">FHC</span> 也等于角 <span class="math">FKC</span>，所以 <span class="math">FHC</span>、<span class="math">FKC</span> 是两个三角形，有两角等于两角、且一边等于一边，即它们公用的、对等角之一的 <span class="math">FC</span>；所以它们其余的边也等于其余的边；[I. 26] 所以垂线 <span class="math">FH</span> 等于垂线 <span class="math">FK</span>。 同理可证直线 <span class="math">FL</span>、<span class="math">FM</span>、<span class="math">FG</span> 中的每一条也等于直线 <span class="math">FH</span>、<span class="math">FK</span> 中的每一条；</p>
+<p>所以五条直线 <span class="math">FG</span>、<span class="math">FH</span>、<span class="math">FK</span>、<span class="math">FL</span>、<span class="math">FM</span> 彼此相等。 所以以 <span class="math">F</span> 为圆心、以 <span class="math">FG</span>、<span class="math">FH</span>、<span class="math">FK</span>、<span class="math">FL</span>、<span class="math">FM</span> 之一为距离所作的圆也经过其余各点； 且它与直线 <span class="math">AB</span>、<span class="math">BC</span>、<span class="math">CD</span>、<span class="math">DE</span>、<span class="math">EA</span> 相切，因为在点 <span class="math">G</span>、<span class="math">H</span>、<span class="math">K</span>、<span class="math">L</span>、<span class="math">M</span> 处的角是直角。 因为，若它不与它们相切而与它们相交， 则从直径端点所作与直径成直角的直线将落在圆内：这已被证明是荒谬的。[III. 16] 所以以 <span class="math">F</span> 为圆心、以 <span class="math">FG</span>、<span class="math">FH</span>、<span class="math">FK</span>、<span class="math">FL</span>、<span class="math">FM</span> 之一为距离所作的圆不与直线 <span class="math">AB</span>、<span class="math">BC</span>、<span class="math">CD</span>、<span class="math">DE</span>、<span class="math">EA</span> 相交； 所以它与它们相切。 设圆已作出，即 <span class="math">GHKLM</span>。</p>
+<p>所以已在已知的等边且等角五边形内作出了内切圆。</p>
+<p class="qed">作毕</p>
+<p class="translation-credit">中文译文为 AI 辅助翻译（依据 Heath/Fitzpatrick 英文文本），术语遵循全站统一术语表（i18n/glossary.md）。如有疑义请以英文原文为准。</p>
+      </div>
+    </section>
+
+    <div class="link-grid">
+      <section class="link-card" aria-labelledby="uses-heading">
+        <h2 id="uses-heading"><span data-lang-el="en">Uses / depends on</span><span data-lang-el="zh" hidden>使用 / 依赖于</span> (3)</h2>
+        <ul><li><a href="prop-I-4.html">prop I.4</a></li><li><a href="prop-I-26.html">prop I.26</a></li><li><a href="prop-III-16.html">prop III.16</a></li></ul>
+      </section>
+      <section class="link-card" aria-labelledby="usedby-heading">
+        <h2 id="usedby-heading"><span data-lang-el="en">Cited by</span><span data-lang-el="zh" hidden>被引用</span> (1)</h2>
+        <ul><li><a href="prop-IV-4.html">prop IV.4</a></li></ul>
+      </section>
+    </div>
+
+    <p class="caveat"><span data-lang-el="en">Static page generated from local hypatia shelf data; body source on this page: <strong>Heath shelf text</strong>. Known Heath-source imperfections are otherwise preserved, including the Book III numbering anomaly and the fact that X.60 is a lemma in the source entry.</span><span data-lang-el="zh" hidden>本静态页面由本地 hypatia 知识架数据生成；本页正文来源：<strong>Heath 知识架文本</strong>。已知的 Heath 源数据瑕疵均按原样保留，包括卷三编号错位问题，以及 X.60 在源数据中实为一条引理。</span></p>
+    <nav class="bottom-nav" aria-label="Secondary">
+      <a href="index.html"><span data-lang-el="en">← Back to dependency graph home</span><span data-lang-el="zh" hidden>← 返回依赖关系图首页</span></a>
+    </nav>
+  </article>
+</main>
+<footer>
+  <span data-lang-el="en">Figure type on this page: extracted companion figure. All links are relative and the site is intended to work directly from <code>file://</code>.</span><span data-lang-el="zh" hidden>本页附图类型：提取的配套插图。所有链接均为相对链接，本站设计为直接通过 <code>file://</code> 使用。</span>
+</footer>
+<script>
+(function () {
+  var KEY = 'euclid-lang';
+  function current() {
+    try { return localStorage.getItem(KEY) || 'en'; } catch (e) { return 'en'; }
+  }
+  function apply(lang) {
+    document.documentElement.setAttribute('data-lang', lang);
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    document.querySelectorAll('[data-lang-el]').forEach(function (el) {
+      el.hidden = el.getAttribute('data-lang-el') !== lang;
+    });
+    document.querySelectorAll('.lang-toggle').forEach(function (btn) {
+      btn.textContent = lang === 'zh' ? 'EN' : '中文';
+      btn.setAttribute('aria-pressed', lang === 'zh' ? 'true' : 'false');
+      btn.setAttribute('title', lang === 'zh' ? 'Switch to English' : '切换到中文');
+    });
+  }
+  window.euclidSetLang = function (lang) {
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+    apply(lang);
+  };
+  document.addEventListener('click', function (ev) {
+    var btn = ev.target.closest && ev.target.closest('.lang-toggle');
+    if (!btn) return;
+    ev.preventDefault();
+    window.euclidSetLang(current() === 'zh' ? 'en' : 'zh');
+  });
+  apply(current());
+})();
+</script>
+</body>
+</html>

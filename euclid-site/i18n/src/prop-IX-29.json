@@ -1,0 +1,11 @@
+{
+ "id": "prop IX.29",
+ "slug": "prop-IX-29",
+ "book": "IX",
+ "num": 29,
+ "title": "If an odd number by multiplying an odd number make some number, the product will be odd.",
+ "body_md": "If an odd number by multiplying an odd number make some number, the product will be odd.\n\nFor let the odd number $A$ by multiplying the odd number $B$ make $C$ ; \nI say that $C$ is odd. \nFor, since $A$ by multiplying $B$ has made $C$ , \nA B C\n\ntherefore $C$ is made up of as many numbers equal to $B$ as there are units in $A$ . [VII. Def. 15] \nAnd each of the numbers $A, B$ is odd; therefore $C$ is made up of odd numbers the multitude of which is odd. \nThus $C$ is odd. \n[IX. 23]\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

@@ -1,0 +1,11 @@
+{
+ "id": "prop VII.13",
+ "slug": "prop-VII-13",
+ "book": "VII",
+ "num": 13,
+ "title": "If four numbers be proportional, they will also be proportional alternately.",
+ "body_md": "If four numbers be proportional, they will also be proportional alternately.\n\nLet the four numbers $A, B, C, D$ be proportional, so that, as $A$ is to $B$ , so is $C$ to $D$ ; \nI say that they will also be proportional alternately, so that, as $A$ is to $C$ , so will $B$ be to $D$ . \nFor since, as $A$ is to $B$ , so is $C$ to $D$ , therefore, whatever part or parts $\\mathcal{A}$ is of $B$ , the same part or the same parts is $C$ of $D$ also. \n[VII. Def. 20] \nTherefore, alternately, whatever part or parts $A$ is of $C$ , the same part or the same parts is $B$ of $D$ also. \nTherefore, as $A$ is to $C$ , so is $B$ to $D$ . \nIf then, alternately, \n$a:b = c:d,$ $a:c = b:d.$ \nThe proposition corresponds to v. 16 for magnitudes, and the proof consists in connecting VII. Def. 20 with the result of VII. 10.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

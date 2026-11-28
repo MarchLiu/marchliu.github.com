@@ -1,0 +1,11 @@
+{
+ "id": "prop I.19",
+ "slug": "prop-I-19",
+ "book": "I",
+ "num": 19,
+ "title": "In any triangle the greater angle is subtended by the greater side.",
+ "body_md": "In any triangle the greater angle is subtended by the greater side.\n\nLet $ABC$ be a triangle having the angle $ABC$ greater than the angle $BCA$ ; \nI say that the side $AC$ is also greater than the side $AB$ . \nFor, if not, $AC$ is either equal to $AB$ or less. \nNow $AC$ is not equal to $AB$ ; \nfor then the angle $ABC$ would also have been equal to the angle $ACB$ ; \nbut it is not; \ntherefore $AC$ is not equal to $AB$ . \nNeither is $AC$ less than $AB$ , \nfor then the angle $ABC$ would also have been less than the angle $ACB$ ; \nbut it is not; \ntherefore $AC$ is not less than $AB$ . \nAnd it was proved that it is not equal either. \nTherefore $AC$ is greater than $AB$ . \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

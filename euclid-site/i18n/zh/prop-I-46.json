@@ -1,0 +1,8 @@
+{
+ "slug": "prop-I-46",
+ "title_zh": "在一条已知直线上作一个正方形。",
+ "body_zh_md": "在一条已知直线上作一个正方形。\n\n设 $AB$ 为已知直线；于是要求在直线 $AB$ 上作一个正方形。\n从直线 $AB$ 上的点 $A$ 作 $AC$ 与直线 $AB$ 成直角，[I. 11]\n并取 $AD$ 等于 $AB$；\n过点 $D$ 作 $DE$ 平行于 $AB$，\n过点 $B$ 作 $BE$ 平行于 $AD$。\n\n所以 $ADEB$ 是平行四边形；\n所以 $AB$ 等于 $DE$，$AD$ 等于 $BE$。[I. 34]\n但 $AB$ 等于 $AD$；\n所以四条直线 $BA$、$AD$、$DE$、$EB$ 彼此相等；\n所以平行四边形 $ADEB$ 是等边的。\n我又说，它也是直角的。\n因为，由于直线 $AD$ 落在平行线 $AB$、$DE$ 上，\n角 $BAD$、$ADE$ 之和等于两直角。[I. 29]\n但角 $BAD$ 是直角；\n所以角 $ADE$ 也是直角。\n而在平行四边形面中，对边与对角彼此相等；[I. 34]\n所以对角 $ABE$、$BED$ 中的每一个也是直角。\n所以 $ADEB$ 是直角的。\n又已证它是等边的。\n所以它是正方形；且它已在直线 $AB$ 上作出。\n\n作毕",
+ "translator": "agent-round3-batch-B01",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

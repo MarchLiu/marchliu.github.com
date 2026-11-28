@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>prop XII.3 | Euclid’s Elements (Heath)</title>
+<style>
+  :root {
+    --paper: #fbfaf7; --ink: #182230; --muted: #5f6b7a; --line: #d8d0c0;
+    --accent: #76520f; --accent-soft: #f1e4c3; --link: #174ea6; --panel: #fffdf8;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--paper); color: var(--ink); }
+  body {
+    margin: 0; font-family: ui-serif, Georgia, "Times New Roman", serif;
+    line-height: 1.62; font-size: 17px;
+  }
+  a { color: var(--link); text-underline-offset: 0.16em; }
+  a:hover { color: #0b3d91; }
+  :where(a, button):focus-visible { outline: 3px solid #b7791f; outline-offset: 3px; }
+  .site-header {
+    position: sticky; top: 0; z-index: 5; background: rgba(251,250,247,.96);
+    border-bottom: 1px solid var(--line); backdrop-filter: blur(4px);
+  }
+  .nav-inner {
+    max-width: 1040px; margin: 0 auto; padding: .75rem 1rem;
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  }
+  .home-link { font-weight: 700; text-decoration: none; }
+  .home-link:hover { text-decoration: underline; }
+  .book-chip {
+    color: var(--muted); font-size: .88rem; white-space: nowrap;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main { max-width: 1040px; margin: 0 auto; padding: 2rem 1rem 3rem; }
+  article > header {
+    border-bottom: 2px solid var(--line); margin-bottom: 1.4rem; padding-bottom: 1rem;
+  }
+  .kicker {
+    margin: 0 0 .3rem; color: var(--accent); font-size: .86rem; letter-spacing: .08em;
+    text-transform: uppercase; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  h1 { margin: 0 0 .65rem; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.12; }
+  h2 { margin: 1.7rem 0 .65rem; font-size: 1.35rem; line-height: 1.25; }
+  .enunciation {
+    margin: 0; font-size: clamp(1.1rem, 2vw, 1.35rem); line-height: 1.48; color: #263446;
+  }
+  .figure-card {
+    margin: 1.5rem 0 1.8rem; border: 1px solid var(--line); border-radius: 12px;
+    overflow: hidden; background: #fff; box-shadow: 0 2px 12px rgba(40,32,15,.06);
+  }
+  .figure-canvas {
+    background: #f8f5ee; display: grid; place-items: center; padding: .8rem;
+  }
+  .figure-canvas img, .figure-canvas svg {
+    display: block; max-width: 100%; height: auto; object-fit: contain;
+  }
+  .figure-canvas img { max-height: 520px; }
+  figcaption {
+    padding: .7rem .95rem; color: var(--muted); font-size: .88rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    border-top: 1px solid var(--line);
+  }
+  .prose {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+    padding: clamp(1rem, 2.5vw, 1.6rem);
+  }
+  .prose p { margin: 0 0 1rem; }
+  .prose p:last-child { margin-bottom: 0; }
+  .math { font-family: Georgia, "Times New Roman", serif; font-style: italic; white-space: nowrap; }
+  .qed { text-align: right; font-weight: 700; letter-spacing: .08em; }
+  .missing { color: #8a3b12; }
+  .link-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem;
+  }
+  .link-card {
+    border: 1px solid var(--line); border-radius: 12px; background: var(--panel); padding: 1rem;
+  }
+  .link-card h2 { margin-top: 0; font-size: 1.12rem; }
+  .link-card ul { margin: 0; padding-left: 1.25rem; columns: 2; column-gap: 1.8rem; }
+  .link-card li { break-inside: avoid; margin: .18rem 0; }
+  .empty-note, .caveat, .source-note {
+    color: var(--muted); font-size: .92rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .source-note {
+    margin: 0 0 1rem; padding: .75rem .9rem; border: 1px solid #dfc98f;
+    border-radius: 8px; background: #fff8df;
+  }
+  .caveat {
+    margin-top: 1.5rem; padding: .85rem 1rem; background: #f6f1e5;
+    border-left: 4px solid var(--accent-soft); border-radius: 6px;
+  }
+  footer {
+    max-width: 1040px; margin: 0 auto; padding: 0 1rem 2rem; color: var(--muted);
+    font-size: .86rem; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .bottom-nav { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+  @media (max-width: 720px) {
+    .link-grid { grid-template-columns: 1fr; }
+    .link-card ul { columns: 1; }
+    main { padding-top: 1.25rem; }
+  }
+
+  .lang-toggle {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: .82rem; font-weight: 700; padding: .28rem .7rem; cursor: pointer;
+    border: 1.5px solid var(--accent); border-radius: 999px; background: #fffdf5;
+    color: var(--accent); white-space: nowrap; min-width: 3.2rem;
+  }
+  .lang-toggle:hover { background: var(--accent-soft); }
+  .nav-right { display: flex; align-items: center; gap: .8rem; }
+  .zh-fallback-sep { border: none; border-top: 1px dashed var(--line); margin: 1rem 0; }
+  .translation-credit {
+    color: var(--muted); font-size: .85rem; margin-top: 1.2rem !important;
+    border-top: 1px solid var(--line); padding-top: .6rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  [data-lang-el][hidden] { display: none !important; }
+  div.prose[data-lang-el] { margin-top: 0; }
+  div.prose[data-lang-el="zh"] { background: #fdfbf4; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav-inner" aria-label="Primary">
+    <a class="home-link" href="index.html"><span data-lang-el="en">← Back to dependency graph</span><span data-lang-el="zh" hidden>← 返回依赖关系图</span></a>
+    <span class="nav-right">
+      <span class="book-chip"><span data-lang-el="en">Book XII · Proposition 3</span><span data-lang-el="zh" hidden>卷 XII · 命题 3</span></span>
+      <button class="lang-toggle" type="button" aria-pressed="false">中文</button>
+    </span>
+  </nav>
+</header>
+<main>
+  <article>
+    <header>
+      <p class="kicker"><span data-lang-el="en">Euclid’s Elements · Heath edition data</span><span data-lang-el="zh" hidden>欧几里得《几何原本》· Heath 版本数据</span></p>
+      <h1>prop XII.3</h1>
+      <p class="enunciation"><span data-lang-el="en">Any pyramid which has a triangular base is divided into two pyramids equal and similar to one another, similar to the whole and having triangular bases, and into two equal prisms; and the two prisms are greater than the half of the whole pyramid.</span><span data-lang-el="zh" hidden>任何一个以三角形为底的棱锥，都被分为两个彼此相等且相似、与整体相似并以三角形为底的棱锥，以及两个相等的棱柱；且两个棱柱大于整个棱锥的一半。</span></p>
+    </header>
+
+    <figure class="figure-card">
+      <div class="figure-canvas"><img src="figures/Euclid.XII.3.fig.png" alt="Companion geometric diagram for prop XII.3" width="983" height="1100"></div>
+      <figcaption><span data-lang-el="en">Companion diagram extracted from the local <code>euclid-fitzpatrick</code> archive and matched by book/number. It is not a scan of Heath’s printed figure, and lettering/edition details may differ.</span><span data-lang-el="zh" hidden>本配图提取自本地 <code>euclid-fitzpatrick</code> 档案，按卷号/命题号匹配。它并非 Heath 印刷版原图的扫描件，字母标注与版本细节可能有差异。</span></figcaption>
+    </figure>
+
+    <section aria-labelledby="full-text-heading">
+      <h2 id="full-text-heading"><span data-lang-el="en">Full text</span><span data-lang-el="zh" hidden>全文</span></h2>
+      
+      <div class="prose" data-lang-el="en">
+<p>Any pyramid which has a triangular base is divided into two pyramids equal and similar to one another, similar to the whole and having triangular bases, and into two equal prisms; and the two prisms are greater than the half of the whole pyramid.</p>
+<p>Let there be a pyramid of which the triangle <span class="math">ABC</span> is the base and the point <span class="math">D</span> the vertex; I say that the pyramid <span class="math">ABCD</span> is divided into two pyramids equal to one another, having triangular bases and similar to the whole pyramid, and into two equal prisms; and the two prisms are greater than the half of the whole pyramid. For let <span class="math">AB, BC, CA, AD, DB, DE</span> be bisected at the points <span class="math">E, F, G, H, K, L</span>, and let <span class="math">HE, EG, GH, HK, KL, LH, KF, FG</span> be joined. Since <span class="math">AE</span> is equal to <span class="math">EB</span>, and <span class="math">AH</span> to <span class="math">DH</span>, therefore <span class="math">EH</span> is parallel to <span class="math">DB</span>.</p>
+<p>For the same reason <span class="math">HK</span> is also parallel to <span class="math">AB</span>. Therefore <span class="math">HEBK</span> is a parallelogram; therefore <span class="math">HK</span> is equal to <span class="math">EB</span>. But <span class="math">EB</span> is equal to <span class="math">EA</span>; therefore <span class="math">AE</span> is also equal to <span class="math">HK</span>. But <span class="math">AH</span> is also equal to <span class="math">HD</span>; For the same reason the triangle <span class="math">AHG</span> is also equal and similar to the triangle <span class="math">HLD</span>. Now, since two straight lines <span class="math">EH</span>, <span class="math">HG</span> meeting one another are parallel to two straight lines <span class="math">KD</span>, <span class="math">DL</span> meeting one another, and are not in the same plane, they will contain equal angles. And, since the two straight lines <span class="math">EH</span>, <span class="math">HG</span> are equal to the two <span class="math">KD</span>, <span class="math">DL</span> respectively, For the same reason the triangle <span class="math">AEG</span> is also equal and similar to the triangle <span class="math">HKL</span>. And, since <span class="math">HK</span> has been drawn parallel to <span class="math">AB</span>, one of the sides of the triangle <span class="math">ADB</span>,</p>
+<p>the triangle <span class="math">ADB</span> is equiangular to the triangle <span class="math">DHK</span>, [1. 29] and they have their sides proportional; For the same reason the triangle <span class="math">DBC</span> is also similar to the triangle <span class="math">DKL</span>, and the triangle <span class="math">ADC</span> to the triangle <span class="math">DLH</span>. Now, since the two straight lines <span class="math">BA</span>, <span class="math">AC</span> meeting one another are parallel to the two straight lines <span class="math">KH</span>, <span class="math">HL</span> meeting one another, not in the same plane, they will contain equal angles. [xi. 10] And, as <span class="math">BA</span> is to <span class="math">AC</span>, so is <span class="math">KH</span> to <span class="math">HL</span>; Therefore also the pyramid of which the triangle <span class="math">ABC</span> is the base and the point <span class="math">D</span> the vertex is similar to the pyramid of which the triangle <span class="math">HKL</span> is the base and the point <span class="math">D</span> the vertex. Therefore each of the pyramids <span class="math">AEGH</span>, <span class="math">HKLD</span> is similar to the whole pyramid <span class="math">ABCD</span>. Next, since <span class="math">BF</span> is equal to <span class="math">FC</span>, the parallelogram <span class="math">EBFG</span> is double of the triangle <span class="math">GFC</span>. And since, if there be two prisms of equal height, and one have a parallelogram as base, and the other a triangle, and if the parallelogram be double of the triangle, the prisms are equal, [xi. 39] And it is manifest that each of the prisms, namely that in which the parallelogram <span class="math">EBFG</span> is the base and the straight line <span class="math">HK</span> is its opposite, and that in which the triangle <span class="math">GFC</span> is the base and the triangle <span class="math">HKL</span> its opposite, is greater than each of the pyramids of which the triangles <span class="math">AEG</span>, <span class="math">HKL</span> are the bases and the points <span class="math">H</span>, <span class="math">D</span> the vertices,</p>
+<p>inasmuch as, if we join the straight lines <span class="math">EF, EK</span>, the prism in which the parallelogram <span class="math">EBFG</span> is the base and the straight line <span class="math">HK</span> its opposite is greater than the pyramid of which the triangle <span class="math">EBF</span> is the base and the point <span class="math">K</span> the vertex. Hence also the prism in which the parallelogram <span class="math">EBFG</span> is the base and the straight line <span class="math">HK</span> its opposite is greater than the pyramid of which the triangle <span class="math">AEG</span> is the base and the point <span class="math">H</span> the vertex.</p>
+<p class="qed">Q. E. D.</p>
+      </div>
+      <div class="prose" data-lang-el="zh" hidden>
+<p>任何一个以三角形为底的棱锥，都被分为两个彼此相等且相似、与整体相似并以三角形为底的棱锥，以及两个相等的棱柱；且两个棱柱大于整个棱锥的一半。</p>
+<p>设有一棱锥，三角形 <span class="math">ABC</span> 为其底，点 <span class="math">D</span> 为顶点； 我说，棱锥 <span class="math">ABCD</span> 被分为两个彼此相等、以三角形为底且与整个棱锥相似的棱锥，以及两个相等的棱柱；且两个棱柱大于整个棱锥的一半。 因为设 <span class="math">AB, BC, CA, AD, DB, DC</span> 在点 <span class="math">E, F, G, H, K, L</span> 处被二等分，并连接 <span class="math">HE, EG, GH, HK, KL, LH, KF, FG</span>。 由于 <span class="math">AE</span> 等于 <span class="math">EB</span>，<span class="math">AH</span> 等于 <span class="math">DH</span>，所以 <span class="math">EH</span> 平行于 <span class="math">DB</span>。</p>
+<p>同理 <span class="math">HK</span> 也平行于 <span class="math">AB</span>。 所以 <span class="math">HEBK</span> 是平行四边形；所以 <span class="math">HK</span> 等于 <span class="math">EB</span>。 但 <span class="math">EB</span> 等于 <span class="math">EA</span>；所以 <span class="math">AE</span> 也等于 <span class="math">HK</span>。 而 <span class="math">AH</span> 也等于 <span class="math">HD</span>； 同理，三角形 <span class="math">AHG</span> 也与三角形 <span class="math">HLD</span> 相等且相似。 现在，由于相交的两直线 <span class="math">EH</span>、<span class="math">HG</span> 平行于相交的两直线 <span class="math">KD</span>、<span class="math">DL</span>，且不在同一平面内，它们将夹出相等的角。 又由于两直线 <span class="math">EH</span>、<span class="math">HG</span> 分别等于两直线 <span class="math">KD</span>、<span class="math">DL</span>， 同理，三角形 <span class="math">AEG</span> 也与三角形 <span class="math">HKL</span> 相等且相似。 又由于 <span class="math">HK</span> 是平行于三角形 <span class="math">ADB</span> 的一边 <span class="math">AB</span> 而作出的，</p>
+<p>所以三角形 <span class="math">ADB</span> 与三角形 <span class="math">DHK</span> 等角，[I. 29] 且它们的边成比例； 同理， 三角形 <span class="math">DBC</span> 也与三角形 <span class="math">DKL</span> 相似，三角形 <span class="math">ADC</span> 与三角形 <span class="math">DLH</span> 相似。 现在，由于相交的两直线 <span class="math">BA</span>、<span class="math">AC</span> 平行于不在同一平面内的相交两直线 <span class="math">KH</span>、<span class="math">HL</span>，它们将夹出相等的角。[XI. 10] 且，BA 比 AC 如同 KH 比 HL； 所以也有，以三角形 <span class="math">ABC</span> 为底、点 <span class="math">D</span> 为顶点的棱锥与以三角形 <span class="math">HKL</span> 为底、点 <span class="math">D</span> 为顶点的棱锥相似。 所以棱锥 <span class="math">AEGH</span>、<span class="math">HKLD</span> 中的每一个都与整个棱锥 <span class="math">ABCD</span> 相似。 其次，由于 <span class="math">BF</span> 等于 <span class="math">FC</span>，平行四边形 <span class="math">EBFG</span> 是三角形 <span class="math">GFC</span> 的二倍。 又由于，若有两个等高的棱柱，一个以平行四边形为底，另一个以三角形为底，且平行四边形是三角形的二倍，则两棱柱相等，[XI. 39] 又显然，两个棱柱——即以平行四边形 <span class="math">EBFG</span> 为底、直线 <span class="math">HK</span> 为其对面的那个，和以三角形 <span class="math">GFC</span> 为底、三角形 <span class="math">HKL</span> 为其对面的那个——中的每一个，都大于以三角形 <span class="math">AEG</span>、<span class="math">HKL</span> 为底、点 <span class="math">H</span>、<span class="math">D</span> 为顶点的两个棱锥中的每一个，</p>
+<p>因为，若连接直线 <span class="math">EF, EK</span>，则以平行四边形 <span class="math">EBFG</span> 为底、直线 <span class="math">HK</span> 为对面的棱柱，大于以三角形 <span class="math">EBF</span> 为底、点 <span class="math">K</span> 为顶点的棱锥。 因此也有，以平行四边形 <span class="math">EBFG</span> 为底、直线 <span class="math">HK</span> 为对面的棱柱，大于以三角形 <span class="math">AEG</span> 为底、点 <span class="math">H</span> 为顶点的棱锥。</p>
+<p class="qed">证毕</p>
+<p class="translation-credit">中文译文为 AI 辅助翻译（依据 Heath/Fitzpatrick 英文文本），术语遵循全站统一术语表（i18n/glossary.md）。如有疑义请以英文原文为准。</p>
+      </div>
+    </section>
+
+    <div class="link-grid">
+      <section class="link-card" aria-labelledby="uses-heading">
+        <h2 id="uses-heading"><span data-lang-el="en">Uses / depends on</span><span data-lang-el="zh" hidden>使用 / 依赖于</span> (6)</h2>
+        <ul><li><a href="prop-I-4.html">prop I.4</a></li><li><a href="prop-I-29.html">prop I.29</a></li><li><a href="prop-I-34.html">prop I.34</a></li><li><a href="prop-VI-2.html">prop VI.2</a></li><li><a href="prop-XI-10.html">prop XI.10</a></li><li><a href="prop-XI-39.html">prop XI.39</a></li></ul>
+      </section>
+      <section class="link-card" aria-labelledby="usedby-heading">
+        <h2 id="usedby-heading"><span data-lang-el="en">Cited by</span><span data-lang-el="zh" hidden>被引用</span> (2)</h2>
+        <ul><li><a href="prop-XII-4.html">prop XII.4</a></li><li><a href="prop-XII-5.html">prop XII.5</a></li></ul>
+      </section>
+    </div>
+
+    <p class="caveat"><span data-lang-el="en">Static page generated from local hypatia shelf data; body source on this page: <strong>Heath shelf text</strong>. Known Heath-source imperfections are otherwise preserved, including the Book III numbering anomaly and the fact that X.60 is a lemma in the source entry.</span><span data-lang-el="zh" hidden>本静态页面由本地 hypatia 知识架数据生成；本页正文来源：<strong>Heath 知识架文本</strong>。已知的 Heath 源数据瑕疵均按原样保留，包括卷三编号错位问题，以及 X.60 在源数据中实为一条引理。</span></p>
+    <nav class="bottom-nav" aria-label="Secondary">
+      <a href="index.html"><span data-lang-el="en">← Back to dependency graph home</span><span data-lang-el="zh" hidden>← 返回依赖关系图首页</span></a>
+    </nav>
+  </article>
+</main>
+<footer>
+  <span data-lang-el="en">Figure type on this page: extracted companion figure. All links are relative and the site is intended to work directly from <code>file://</code>.</span><span data-lang-el="zh" hidden>本页附图类型：提取的配套插图。所有链接均为相对链接，本站设计为直接通过 <code>file://</code> 使用。</span>
+</footer>
+<script>
+(function () {
+  var KEY = 'euclid-lang';
+  function current() {
+    try { return localStorage.getItem(KEY) || 'en'; } catch (e) { return 'en'; }
+  }
+  function apply(lang) {
+    document.documentElement.setAttribute('data-lang', lang);
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    document.querySelectorAll('[data-lang-el]').forEach(function (el) {
+      el.hidden = el.getAttribute('data-lang-el') !== lang;
+    });
+    document.querySelectorAll('.lang-toggle').forEach(function (btn) {
+      btn.textContent = lang === 'zh' ? 'EN' : '中文';
+      btn.setAttribute('aria-pressed', lang === 'zh' ? 'true' : 'false');
+      btn.setAttribute('title', lang === 'zh' ? 'Switch to English' : '切换到中文');
+    });
+  }
+  window.euclidSetLang = function (lang) {
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+    apply(lang);
+  };
+  document.addEventListener('click', function (ev) {
+    var btn = ev.target.closest && ev.target.closest('.lang-toggle');
+    if (!btn) return;
+    ev.preventDefault();
+    window.euclidSetLang(current() === 'zh' ? 'en' : 'zh');
+  });
+  apply(current());
+})();
+</script>
+</body>
+</html>

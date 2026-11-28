@@ -1,0 +1,11 @@
+{
+ "id": "prop X.68",
+ "slug": "prop-X-68",
+ "book": "X",
+ "num": 68,
+ "title": "} A straight line commensurable with a major straight line is itself also major.",
+ "body_md": "}\nA straight line commensurable with a major straight line is itself also major.\n\nLet $A B$ be major, and let $C D$ be commensurable with $A B$; I say that $C D$ is major.\nLet $A B$ be divided at $E$;\ntherefore $A E, E B$ are straight lines incommensurable in square which make the sum of the squares on them rational, but the rectangle contained by them medial.\nLet the same construction be made as before.\nThen since, as $A B$ is to $C D$, so is $A E$ to $C F$, and $E B$ to $F D$,\ntherefore also, as $A E$ is to $C F$, so is $E B$ to $F D$.\nBut $A B$ is commensurable with $C D$;\ntherefore $A E, E B$ are also commensurable with $C F, F D$ respectively.\nAnd since, as $A E$ is to $C F$, so is $E B$to $F D$,\nalternately also,\nas $A E$ is to $E B$, so is $C F$ to $F D$;\ntherefore also, componendo,\nas $A B$ is to $B E$, so is $C D$ to $D F$;\ntherefore also, as the square on $A B$ is to the square on $B E$, so is the square on $C D$ to the square on $D F$.\nSimilarly we can prove that, as the square on $A B$ is to the square on $A E$, so also is the square on $C D$ to the square on $C F$.\nTherefore also, as the square on $A B$ is to the squares on $A E, E B$, so is the square on $C D$ to the squares on $C F, F D$; therefore also, alternately, as the square on $A B$ is to the square on $C D$, so are the squares on $A E, E B$ to the squares on $C F, F D$.\n\nSimilarly also twice the rectangle $A E, E B$ is commensurable with twice the rectangle $C F, F D$.\nAnd twice the rectangle $A E, E B$ is medial ; therefore twice the rectangle $C F, F D$ is also medial.\n[ x. 23, Por.]\nTherefore $C F, F D$ are straight lines incommensurable in square which make, at the same time, the sum of the squares on them rational, but the rectangle contained by them medial; therefore the whole $C D$ is the irrational straight line called major.\n[ x. 39]\nTherefore a straight line commensurable with the major straight line is major.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

@@ -1,0 +1,8 @@
+{
+ "slug": "prop-I-18",
+ "title_zh": "在任意三角形中，大边对大角。",
+ "body_zh_md": "在任意三角形中，大边对大角。\n\n因为，设 $ABC$ 为一个三角形，其中边 $AC$ 大于 $AB$；\n我说，角 $ABC$ 也大于角 $BCA$。\n因为，由于 $AC$ 大于 $AB$，作 $AD$ 等于 $AB$，[I. 3]\n并连接 $BD$。\n那么，由于角 $ADB$ 是三角形 $BCD$ 的外角，\n它大于内对角 $DCB$。[I. 16]\n但角 $ADB$ 等于角 $ABD$，\n因为边 $AB$ 等于 $AD$；\n所以角 $ABD$ 也大于角 $ACB$；\n所以角 $ABC$ 更大于角 $ACB$。\n因此等等。\n\n证毕",
+ "translator": "agent-round2-batch-B01",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

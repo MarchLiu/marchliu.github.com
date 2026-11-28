@@ -1,0 +1,11 @@
+{
+ "id": "prop X.42",
+ "slug": "prop-X-42",
+ "book": "X",
+ "num": 42,
+ "title": "A binomial straight line is divided into its terms at one point only.",
+ "body_md": "A binomial straight line is divided into its terms at one poz'nt only. Let AB be a binomial straight line divided into its terms at C; therefore A C, CB are rational A o c B straight lines commensurable in I say that AB is not divided at another point into two rational straight lines commensurable in square only. For, if possible, let it be divided at D also, so that AD, DB are also rational straight lines commensurable in square only. I t is then manifest that A C is not the same with DB. F or, if possible, let it be so. Then AD will also be the same as CB, and, as A C is to CB, so will BD be to DA;. thus AB will be divided at D also in the same way as by the division at C: which is contrary to the hypothesis. Therefore A C is not the same with DB. F or this reason also the points C, D are not equidistant from the point of bisection. Therefore that by which the squares on A C, CB differ from the squares on AD, DB is also that by which twice the rectangle AD, DB differs from twice the rectangle because both the squares on A C, CB together with twice the rectangle AC, CB, and the squares on AD, DB together with twice the rectangle AD, DB, are equal to the square But the squares on A C, CB differ from the squares on AD, DB by a rational area, for both are rational; therefore twice the rectangle AD, DB also differs from twice the rectangle A C, CB by a rational area,. though they are medial [x. 21]: which is absurd, for a medial area does not exceed a medial Therefore a binomial straight line is not divided at different points; therefore it is divided at one point only. Q. E. D.",
+ "source": "heath-pdf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

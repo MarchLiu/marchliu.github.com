@@ -1,0 +1,11 @@
+{
+ "id": "prop III.3",
+ "slug": "prop-III-3",
+ "book": "III",
+ "num": 3,
+ "title": "If in a circle a straight line through the centre bisect a straight line not through the centre, it also cuts it at right angles; and if it cut it at right angles, it also bisects it.",
+ "body_md": "If in a circle a straight line through the centre bisect a straight line not through the centre, it also cuts it at right angles; and if it cut it at right angles, it also bisects it.\n\nLet ABC be a circle, and in. it let a straight line CDthrough the centre bisect a straight line AB not through the centre at the point $F$ \nI say that it also cuts it at right angles. \nFor let the centre of the circle ABC be taken, and let it be $E$ ; let $EA$ , $EB$ be joined. \nThen, since $AF$ is equal to $FB$ , \nand $FE$ is common, \ntwo sides are equal to two sides; \nand the base $EA$ is equal to the base $EB$ ; \ntherefore the angle $AFE$ is equal to the angle $BFE$ . [I. 8] \nBut, when a straight line set up on a straight line makes the adjacent angles equal to one another, each of the equal angles is right; [I. Def. 10] \ntherefore each of the angles $AFE$ , $BFE$ is right. \nTherefore $CD$ , which is through the centre, and bisects $AB$ which is not through the centre, also cuts it at right angles. \nAgain, let $CD$ cut $AB$ at right angles; \nI say that it also bisects it, that is, that $AF$ is equal to $FB$ .\n\nFor, with the same construction, \nsince $E A$ is equal to $E B$ \nthe angle $E A F$ is also equal to the angle $E B F$ . [1. 5] \nBut the right angle $A F E$ is equal to the right angle $B F E$ , 30 therefore $E A F$ , $E B F$ are two triangles having two angles equal to two angles and one side equal to one side, namely $E F$ , which is common to them, and subtends one of the equal angles; \ntherefore they will also have the remaining sides equal to the remaining sides; [1. 26] \ntherefore $A F$ is equal to $F B$ . \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": true,
+ "x60_lemma": false
+}

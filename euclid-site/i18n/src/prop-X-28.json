@@ -1,0 +1,11 @@
+{
+ "id": "prop X.28",
+ "slug": "prop-X-28",
+ "book": "X",
+ "num": 28,
+ "title": "Let the rational straight lines $A, B, C$ commensurable in square only be set out; let $D$ be taken a mean proportional between $A, B$, [vi. 13] and let it be contrived that, as $B$ is to $C$, so is $D$ to $E$. [vi. 12]",
+ "body_md": "Let the rational straight lines $A, B, C$ commensurable in square only be set out; \nlet $D$ be taken a mean proportional between $A, B$, [vi. 13] \nand let it be contrived that, \nas $B$ is to $C$, so is $D$ to $E$. [vi. 12] \n\nA———— \nB—————— D—————— \nC———————— E———————— \n\nSince $A, B$ are rational straight lines commensurable in square only, \nis medial. [x. 21]\n\nFor since, as B is to C, so is D to E,\n therefore, alternately, as B is to D, so is C to E. [v. 16]\n But, as B is to D, so is D to A ;\n therefore also, as D is to A, so is C to E;\n Therefore medial straight lines commensurable in square only have been found which contain a medial rectangle. (\n\nQ. E. D.).",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

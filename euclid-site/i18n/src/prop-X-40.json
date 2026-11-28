@@ -1,0 +1,11 @@
+{
+ "id": "prop X.40",
+ "slug": "prop-X-40",
+ "book": "X",
+ "num": 40,
+ "title": "If two straight lines incommensurable in square which make the sum of the squares on them medial, but the rectangle contained by them rational, be added together, the whole straight line is irrational; and let it be called the side of a rational plus a medial area.",
+ "body_md": "If two straight-lines (which are) incommensurable\nin square, making the sum of the squares on them medial, \nand the (rectangle contained) by them rational, are added together then the whole straight-line\nis irrational---let it be called the square-root of a rational plus a medial (area).\n\nFor let the two straight-lines, $AB$ and $BC$, incommensurable\nin square, (and) fulfilling the prescribed (conditions), be laid down together [Prop.~10.34]. I say that $AC$ is irrational.\n\nFor since the sum of the (squares) on $AB$ and $BC$ is medial,\nand twice the (rectangle contained) by $AB$ and $BC$ (is) rational, \nthe sum of the (squares) on $AB$ and $BC$ is thus incommensurable\nwith twice the (rectangle contained) by $AB$ and $BC$. Hence, the (square)\non $AC$ is also incommensurable with twice the (rectangle contained)\nby $AB$ and $BC$ [Prop.~10.16]. And twice the\n(rectangle contained) by $AB$ and $BC$ (is) rational. The (square) on\n$AC$ (is) thus irrational. Thus, $AC$ (is) irrational [Def.~10.4]---let it be called\nthe square-root of a rational plus a medial (area).\n(Which is) the very thing it\nwas required to show.",
+ "source": "fitzpatrick",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

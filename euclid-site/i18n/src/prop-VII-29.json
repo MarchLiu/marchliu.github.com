@@ -1,0 +1,11 @@
+{
+ "id": "prop VII.29",
+ "slug": "prop-VII-29",
+ "book": "VII",
+ "num": 29,
+ "title": "Any prime number is prime to any number which it does not measure.",
+ "body_md": "Any prime number is prime to any number which it does not measure.\n\nLet $A$ be a prime number, and let it not measure $B$ ; I say that $B$ , $A$ are prime to one another. \nFor, if $B$ , $A$ are not prime to one another, some number will measure them. \nLet $C$ measure them. \nSince $C$ measures $B$ , \nand $A$ does not measure $B$ , \ntherefore $C$ is not the same with $A$ . \nNow, since $C$ measures $B$ , $A$ , \ntherefore it also measures $A$ which is prime, though it is not the same with it: \nwhich is impossible.\n\nTherefore no number will measure $B, A$. Therefore $A, B$ are prime to one another.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

@@ -1,0 +1,11 @@
+{
+ "id": "prop VII.8",
+ "slug": "prop-VII-8",
+ "book": "VII",
+ "num": 8,
+ "title": "If a number be the same parts of a number that a number subtracted is of a number subtracted, the remainder will also be the same parts of the remainder that the whole is of the whole.",
+ "body_md": "If a number be the same parts of a number that a number subtracted is of a number subtracted, the remainder will also be the same parts of the remainder that the whole is of the whole.\n\nFor let the number $AB$ be the same parts of the number $CD$ that $AE$ subtracted is of $CF$ \nsubtracted; \nI say that the remainder $EB$ is also the same parts of the remainder $FD$ that the whole $AB$ is of the whole $CD$ . \nFor let $GH$ be made equal to $AB$ . \nTherefore, whatever parts $GH$ is of $CD$ , the same parts also is $AE$ of $CF$ . \nLet $GH$ be divided into the parts of $CD$ , namely $GK$ , $KH$ , and $AE$ into the parts of $CF$ , namely $AL$ , $LE$ ; \nthus the multitude of $GK$ , $KH$ will be equal to the multitude of $AL$ , $LE$ .\n\nNow since, whatever part $GK$ is of $CD$ , the same part also is $AL$ of $CF$ , \nwhile $CD$ is greater than $CF$ , \ntherefore $GK$ is also greater than $AL$ . \nLet $GM$ be made equal to $AL$ . \nTherefore, whatever part $GK$ is of $CD$ , the same part also is $GM$ of $CF$ ; \ntherefore also the remainder $MK$ is the same part of the remainder $FD$ that the whole $GK$ is of the whole $CD$ . [vii. 7] \nAgain, since, whatever part $KH$ is of $CD$ , the same part also is $EL$ of $CF$ , \nwhile $CD$ is greater than $CF$ , \ntherefore $HK$ is also greater than $EL$ . \nLet $KN$ be made equal to $EL$ . \nTherefore, whatever part $KH$ is of $CD$ , the same part also is $KN$ of $CF$ ; \ntherefore also the remainder $NH$ is the same part of the remainder $FD$ that the whole $KH$ is of the whole $CD$ . \n[VII. 7] \nBut the remainder $MK$ was also proved to be the same part of the remainder $FD$ that the whole $GK$ is of the whole $CD$ ; \ntherefore also the sum of $MK$ , $NH$ is the same parts of $DF$ that the whole $HG$ is of the whole $CD$ . \nBut the sum of $MK$ , $NH$ is equal to $EB$ , and $HG$ is equal to $BA$ ; \ntherefore the remainder $EB$ is the same parts of the remainder $FD$ that the whole $AB$ is of the whole $CD$ .\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

@@ -1,0 +1,11 @@
+{
+ "id": "prop XII.7",
+ "slug": "prop-XII-7",
+ "book": "XII",
+ "num": 7,
+ "title": "Any prism which has a triangular base is divided into three pyramids equal to one another which have triangular bases.",
+ "body_md": "Any prism which has a triangular base is divided into three pyramids equal to one another which have triangular bases.\n\nLet there be a prism in which the triangle ABC is the base and DEF its opposite; \nI say that the prism ABCDEF is divided into three pyramids equal to one another, which have triangular bases. \nFor let BD, EC, CD be joined. \nSince ABED is a parallelogram, and BD is its diameter, \ntherefore also the pyramid of which the triangle ABD is the base and the point C the vertex is equal to the pyramid of which the triangle DEB is the base and the point C the vertex. [x11. 5] \nfor they are contained by the same planes. \nAgain, since FCBE is a parallelogram, and CE is its diameter, \nthe triangle CEF is equal to the triangle CBE. [1. 34] \nTherefore also the pyramid of which the triangle BCE is the base and the point D the vertex is equal to the pyramid of which the triangle ECF is the base and the point D the vertex. [x11. 5] \n\ntherefore also the pyramid of which the triangle $CEF$ is the base and the point $D$ the vertex is equal to the pyramid of which the triangle $ABD$ is the base and the point $C$ the vertex; \nAnd, since the pyramid of which the triangle $ABD$ is the base and the point $C$ the vertex is the same with the pyramid of which the triangle $CAB$ is the base and the point $D$ the vertex, \nfor they are contained by the same planes, \nPORISM. From this it is manifest that any pyramid is a third part of the prism which has the same base with it and equal height.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

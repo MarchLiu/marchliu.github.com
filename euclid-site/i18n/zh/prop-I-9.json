@@ -1,0 +1,8 @@
+{
+ "slug": "prop-I-9",
+ "title_zh": "平分一个已知的直线角。",
+ "body_zh_md": "平分一个已知的直线角。\n\n设角 $BAC$ 为已知的直线角。\n于是要求平分它。\n在 $AB$ 上任取一点 $D$；从 $AC$ 上截取 $AE$ 等于 $AD$；[I. 3]\n连接 $DE$，并在 $DE$ 上作等边三角形 $DEF$；连接 $AF$。\n我说，角 $BAC$ 已被直线 $AF$ 平分。\n因为，由于 $AD$ 等于 $AE$，且 $AF$ 公用，\n两边 $DA$、$AF$ 分别等于两边 $EA$、$AF$。\n而底边 $DF$ 等于底边 $EF$；\n所以角 $DAF$ 等于角 $EAF$。\n[I. 8]\n\n所以已知的直线角 $BAC$ 已被直线 $AF$ 平分。\n\n作毕",
+ "translator": "agent-round2-batch-B01",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

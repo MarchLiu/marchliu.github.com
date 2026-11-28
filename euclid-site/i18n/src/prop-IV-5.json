@@ -1,0 +1,11 @@
+{
+ "id": "prop IV.5",
+ "slug": "prop-IV-5",
+ "book": "IV",
+ "num": 5,
+ "title": "About a given triangle to circumscribe a circle.",
+ "body_md": "About a given triangle to circumscribe a circle.\n\nLet $ABC$ be the given triangle; \nthus it is required to circumscribe a circle about the given triangle $ABC$ . \nLet the straight lines $AB$ , $AC$ be bisected at the points $D$ , $E$ [i. 10], and from the points $D$ , $E$ let $DF$ , $EF$ be drawn at right angles to $AB$ , $AC$ ; \nthey will then meet within the triangle $ABC$ , or on the straight line $BC$ , or outside $BC$ .\n\nFirst let them meet within at $F$ , and let $FB$ , $FC$ , $FA$ be joined. \nThen, since $AD$ is equal to $DB$ , and $DF$ is common and at right angles, therefore the base $AF$ is equal to the base $FB$. \n[1.4] \nSimilarly we can prove that \nso that $FB$ is also equal to $FC$ ; \ntherefore the three straight lines $FA$ , $FB$ , $FC$ are equal to one another. \nTherefore the circle described with centre $F$ and distance one of the straight lines $FA$ , $FB$ , $FC$ will pass also through the remaining points, and the circle will have been circumscribed about the triangle $ABC$ . \nLet it be circumscribed, as $ABC$ . \nNext, let $DF$ , $EF$ meet on the straight line $BC$ at $F$ , as is the case in the second figure; and let $AF$ be joined. \nThen, similarly, we shall prove that the point $F$ is the centre of the circle circumscribed about the triangle $ABC$ . \nAgain, let $DF$ , $EF$ meet outside the triangle $ABC$ at $F$ , as is the case in the third figure, and let $AF$ , $BF$ , $CF$ be joined. \nThen again, since $AD$ is equal to $DB$ , \nand $DF$ is common and at right angles, \ntherefore the base $AF$ is equal to the base $BF$ . \n[1.4] \nSimilarly we can prove that \n$CF$ is also equal to $AF$ ; so that $BF$ is also equal to $FC$ ; \ntherefore the circle described with centre $F$ and distance one of the straight lines $FA$ , $FB$ , $FC$ will pass also through the remaining points, \nTherefore about the given triangle a circle has been circumscribed.\n\nQ. E. F.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

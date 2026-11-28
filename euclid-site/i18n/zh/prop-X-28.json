@@ -1,0 +1,9 @@
+{
+ "slug": "prop-X-28",
+ "title_zh": "求作两条仅平方可公度的中项线，使它们所夹的矩形是中项面。",
+ "body_zh_md": "求作两条仅平方可公度的中项线，使它们所夹的矩形是中项面。\n\n设取出仅平方可公度的有理直线 A、B、C；取 D 为 A、B 之间的比例中项，[VI. 13]并设已做到使 B 比 C 如同 D 比 E。[VI. 12]\n\nA————\nB—————— D——————\nC———————— E————————\n\n由于 A、B 是仅平方可公度的有理直线，（矩形 A、B——即 D 上的正方形——）是中项面。[X. 21]\n\n因为，由于 B 比 C 如同 D 比 E，\n所以，更比，B 比 D 如同 C 比 E。[V. 16]\n但 B 比 D 如同 D 比 A；\n所以也有，D 比 A 如同 C 比 E；\n于是已求出仅平方可公度的中项线，且它们所夹的矩形是中项面。\n\n证毕",
+ "translator": "agent-29-batch-B07",
+ "source": "heath-shelf",
+ "glossary_version": 2,
+ "notes": "英文源为 Heath 扫描版 OCR 文本，残缺严重：enunciation（命题陈述）在源正文中整体缺失，译文按 Heath 原书补回并作为首段；源文\"Since A, B are rational straight lines commensurable in square only, is medial\"缺主语，按数学上下文补\"矩形 A、B——即 D 上的正方形\"；结尾 OCR 噪声\"( Q. E. D.).\"的括号错位已按规范整理为\"证毕\"独立成段。"
+}

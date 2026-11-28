@@ -1,0 +1,11 @@
+{
+ "id": "prop IV.1",
+ "slug": "prop-IV-1",
+ "book": "IV",
+ "num": 1,
+ "title": "To fit a straight line into a given circle equal to a given straight line which is not greater than the diameter of the circle.",
+ "body_md": "Euclid's Elements, Book IV, Proposition 1\n\n- \n\n\n\n\n\n\n\n\nProposition 1\n\n\nTo fit a straight line into a given circle equal to a given straight line which is not greater than the diameter of the circle.\n\nLet *ABC* be the given circle, and *D* the given straight line not greater than the diameter of the circle\n\n\nIt is required to fit a straight line into the circle *ABC* equal to the straight line *D.*\n\n\n\n\n\n\n\n\n\nDraw a diameter *BC* of the circle *ABC.*\n\n\nIf *BC* equals *D,* then that which was proposed is done, for *BC* has been fitted into the circle *ABC* equal to the straight line *D.*\n\nI.3\n\nBut, if *BC* is greater than *D,* make *CE* equal to *D,* describe the circle *EAF* with center *C* and radius *CE,* and join *CA.*\n\n\nThen, since the point *C* is the center of the circle *EAF, CA* equals *CE.*\n\n\nBut *CE* equals *D,* therefore *D* also equals *CA.*\n\nIV.Def.7\n\nTherefore *CA* has been fitted into the given circle *ABC* equal to the given straight line *D.*\n\nQ.E.F.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

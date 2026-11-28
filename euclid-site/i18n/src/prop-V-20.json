@@ -1,0 +1,11 @@
+{
+ "id": "prop V.20",
+ "slug": "prop-V-20",
+ "book": "V",
+ "num": 20,
+ "title": "If there be three magnitudes, and others equal to them in multitude, which taken two and two are in the same ratio, and if ex aequali the first be greater than the third, the fourth will also be greater than the sixth; if equal, equal; and, if less, less.",
+ "body_md": "If there be three magnitudes, and others equal to them in multitude, which taken two and two are in the same ratio, and if ex aequali the first be greater than the third, the fourth will also be greater than the sixth; if equal, equal; and, if less, less.\n\nLet there be three magnitudes $A, B, C,$ and others $D, E, F$ equal to them in multitude, which taken two and two are in the same ratio, so that, \nas $A$ is to $B$ , so is $D$ to $E$ , \nand as $B$ is to $C$ , so is $E$ to $F$ ; \nand let $A$ be greater than $C$ ex aequali ; \nI say that $D$ will also be greater than $F$ ; if $A$ is equal to $C$ , equal ; and, if less, less. \nFor, since $A$ is greater than $C$ , \nand $B$ is some other magnitude, \nand the greater has to the same a greater ratio than the less has, [v. 8] \ntherefore $A$ has to $B$ a greater ratio than $C$ has to $B$ . \nBut, as $A$ is to $B$ , so is $D$ to $E$ , \nand, as $C$ is to $B$ , inversely, so is $F$ to $E$ ; \ntherefore $D$ has also to $E$ a greater ratio than $F$ has to $E$ . [v. 13] \nBut, of magnitudes which have a ratio to the same, that which has a greater ratio is greater ; [v. 10] \ntherefore $D$ is greater than $F$ . \nSimilarly we can prove that, if $A$ be equal to $C$ , $D$ will also be equal to $F$ ; and if less, less. \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

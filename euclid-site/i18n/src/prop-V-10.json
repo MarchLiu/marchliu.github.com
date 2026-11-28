@@ -1,0 +1,11 @@
+{
+ "id": "prop V.10",
+ "slug": "prop-V-10",
+ "book": "V",
+ "num": 10,
+ "title": "Of magnitudes which have a ratio to the same, that which has a greater ratio is greater; and that to which the same has a greater ratio is less.",
+ "body_md": "Of magnitudes which have a ratio to the same, that which has a greater ratio is greater; and that to which the same has a greater ratio is less.\n\nFor let $A$ have to $C$ a greater ratio than $B$ has to $C$ ; I say that $A$ is greater than $B$ . \nA B C \nFor, if not, $A$ is either equal to $B$ or less. \nNow $A$ is not equal to $B$ ; \nfor in that case each of the magnitudes $A$ , $B$ would have had the same ratio to $C$ ; [v. 7] \nbut they have not; \ntherefore $A$ is not equal to $B$ . \nNor again is $A$ less than $B$ ; \nfor in that case $A$ would have had to $C$ a less ratio than $B$ has to $C$ ; [v. 8] \nbut it has not; \ntherefore $A$ is not less than $B$ . \nBut it was proved not to be equal either; \ntherefore $A$ is greater than $B$ . \nAgain, let $C$ have to $B$ a greater ratio than $C$ has to $A$ ; I say that $B$ is less than $A$ . \nFor, if not, it is either equal or greater. \nNow $B$ is not equal to $A$ ; \nfor in that case $C$ would have had the same ratio to each of the magnitudes $A$ , $B$ ; [v. 7] \nbut it has not; \ntherefore $A$ is not equal to $B$ .\n\nNor again is $B$ greater than $A$ ; for in that case $C$ would have had to $B$ a less ratio than it has to $A$ ; [v. 8] \nbut it has not; \ntherefore $B$ is not greater than $A$ . \nBut it was proved that it is not equal either; \ntherefore $B$ is less than $A$ . \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

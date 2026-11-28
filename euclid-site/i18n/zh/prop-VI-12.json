@@ -1,0 +1,8 @@
+{
+ "slug": "prop-VI-12",
+ "title_zh": "求作三条已知直线的第四比例项。",
+ "body_zh_md": "求作三条已知直线的第四比例项。\n\n设 $A$、$B$、$C$ 为三条已知直线；于是要求作 $A$、$B$、$C$ 的第四比例项。\n设两直线 $DE$、$DF$ 夹任意角 $EDF$；\n使 $DG$ 等于 $A$，$GE$ 等于 $B$，且还有 $DH$ 等于 $C$；\n连接 $GH$，并过 $E$ 作 $EF$ 平行于它。[I. 31]\n那么，由于 $GH$ 平行于三角形 $DEF$ 的一边 $EF$，\n因此，$DG$ 比 $GE$ 如同 $DH$ 比 $HF$。[VI. 2]\n但 $DG$ 等于 $A$，$GE$ 等于 $B$，$DH$ 等于 $C$；因此，$A$ 比 $B$ 如同 $C$ 比 $HF$。\n因此已求出三条已知直线 $A$、$B$、$C$ 的第四比例项 $HF$。\n\n作毕",
+ "translator": "agent-round1-batch-B04",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

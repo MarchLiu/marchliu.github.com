@@ -1,0 +1,11 @@
+{
+ "id": "prop IX.23",
+ "slug": "prop-IX-23",
+ "book": "IX",
+ "num": 23,
+ "title": "If as many odd numbers as we please be added together, and their multitude be odd, the whole will also be odd.",
+ "body_md": "If as many odd numbers as we please be added together, and their multitude be odd, the whole will also be odd.\n\nFor let as many odd numbers as we please, $AB, BC, CD,$ the multitude of which is odd, \nbe added together; \nI say that the whole $AD$ is also odd. \nLet the unit $DE$ be subtracted from $CD$ ; therefore the remainder $CE$ is even. \n[vii. Def. 7] \nBut $CA$ is also even; therefore the whole $AE$ is also even. \n[ix. 22] \n[ix. 21] \nAnd $DE$ is an unit. \nTherefore $AD$ is odd. \n[vi. Def. 7] \n[vi. Def. 7]\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

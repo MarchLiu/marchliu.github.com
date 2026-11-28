@@ -1,0 +1,11 @@
+{
+ "id": "prop I.36",
+ "slug": "prop-I-36",
+ "book": "I",
+ "num": 36,
+ "title": "Parallelograms which are on equal bases and in the same parallels are equal to one another.",
+ "body_md": "Parallelograms which are on equal bases and in the same parallels are equal to one another.\n\nLet $ABCD$ , $EFGH$ be parallelograms which are on equal bases $BC$ , $FG$ and in the same parallels $AH$ , $BG$ ; \nI say that the parallelogram $ABCD$ is equal to $EFGH$ . \nFor let $BE$ , $CH$ be joined. \nThen, since $BC$ is equal to $FG$ , \nwhile $FG$ is equal to $EH$ , \n$BC$ is also equal to $EH$ . [C. N. 1] \nBut they are also parallel. \nAnd $EB$ , $HC$ join them; \nbut straight lines joining equal and parallel straight lines (at the extremities which are) in the same directions (respectively) are equal and parallel. [1. 33] \nTherefore $EBCH$ is a parallelogram. [1. 34] \nAnd it is equal to $ABCD$ ; \nfor it has the same base $BC$ with it, and is in the same parallels $BC$ , $AH$ with it. [1. 35] \nFor the same reason also $EFGH$ is equal to the same $EBCH$ ; [1. 35] \nso that the parallelogram $ABCD$ is also equal to $EFGH$ . \n[C. N. 1] \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

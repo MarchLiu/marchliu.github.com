@@ -1,0 +1,11 @@
+{
+ "id": "prop I.34",
+ "slug": "prop-I-34",
+ "book": "I",
+ "num": 34,
+ "title": "In parallelogrammic areas the opposite sides and angles equal one another, and the diameter bisects the areas.",
+ "body_md": "Euclid's Elements, Book I, Proposition 34\n- \n\n\n\n\n\n\n\n\nProposition 34\n\nIn parallelogrammic areas the opposite sides and angles equal one another, and the diameter bisects the areas.\n\nLet *ACDB* be a parallelogrammic area, and *BC* its diameter.\n\n\nI say that the opposite sides and angles of the parallelogram *ACDB* equal one another, and the diameter *BC* bisects it.\n\n\n\n\n\nI.29\n\nSince *AB* is parallel to *CD,* and the straight line *BC* falls upon them, therefore the alternate angles *ABC* and *BCD* equal one another.\n\nI.29\n\nAgain, since *AC* is parallel to *BD,* and *BC* falls upon them, therefore the alternate angles *ACB* and *CBD* equal one another.\n\nI.26\n\nTherefore *ABC* and *DCB* are two triangles having the two angles *ABC* and *BCA* equal to the two angles *DCB* and *CBD* respectively, and one side equal to one side, namely that adjoining the equal angles and common to both of them, *BC.* Therefore they also have the remaining sides equal to the remaining sides respectively, and the remaining angle to the remaining angle. Therefore the side *AB* equals *CD,* and *AC* equals *BD,* and further the angle *BAC* equals the angle *CDB.*\n\nC.N.2\n\nSince the angle *ABC* equals the angle *BCD,* and the angle *CBD* equals the angle *ACB,* therefore the whole angle *ABD* equals the whole angle *ACD.*\n\n\nAnd the angle *BAC* was also proved equal to the angle *CDB.*\n\n\nTherefore in parallelogrammic areas the opposite sides and angles equal one another.\n\n\nI say, next, that the diameter also bisects the areas.\n\nI.4\n\nSince *AB* equals *CD,* and *BC* is common, the two sides *AB* and *BC* equal the two sides *DC* and *CB* respectively, and the angle *ABC* equals the angle *BCD.* Therefore the base *AC* also equals *DB,* and the triangle *ABC* equals the triangle *DCB.*\n\n\nTherefore the diameter *BC* bisects the parallelogram *ACDB.*\n\n\nTherefore *in parallelogrammic areas the opposite sides and angles equal one another, and the diameter bisects the areas.*\n\nQ.E.D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

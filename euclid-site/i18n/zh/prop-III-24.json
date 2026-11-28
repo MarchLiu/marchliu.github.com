@@ -1,0 +1,9 @@
+{
+ "slug": "prop-III-24",
+ "title_zh": "相等直线上的相似弓形彼此相等。",
+ "body_zh_md": "相等直线上的相似弓形彼此相等。\n\n设 $AEB$、$CFD$ 为相等直线 $AB$、$CD$ 上的相似弓形。\n我说，弓形 $AEB$ 等于弓形 $CFD$。\n因为若把弓形 $AEB$ 叠合到 $CFD$ 上，\n把点 $A$ 放在 $C$ 上、直线 $AB$ 放在 $CD$ 上，\n则点 $B$ 与点 $D$ 重合，因为 $AB$ 等于 $CD$；\n而 $AB$ 与 $CD$ 重合时，弓形 $AEB$ 也与 $CFD$ 重合。\n因为若直线 $AB$ 与 $CD$ 重合而弓形 $AEB$ 不与 $CFD$ 重合，\n则它或者落在其内，或者落在其外，或者如 $CGD$ 那样与它相错，\n于是一个圆与另一个圆的交点多于两个：这是不可能的。[III. 23][III. 10]\n所以若把直线 $AB$ 叠合到 $CD$ 上，弓形 $AEB$ 不会不与 $CFD$ 重合；\n所以它与它重合，并与它相等。[公理 4]\n\n所以相等直线上的相似弓形彼此相等。\n\n证毕",
+ "translator": "agent-round2-batch-B02",
+ "source": "heath-shelf",
+ "glossary_version": 2,
+ "notes": "英文源虽标记 heath-shelf，实文本为 Fitzpatrick 现代英文体式（导航冗余行已略去）；\"cuts across it\" 按数学语境译“与它相错”（即一弓形斜跨过另一弓形）。"
+}

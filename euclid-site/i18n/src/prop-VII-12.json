@@ -1,0 +1,11 @@
+{
+ "id": "prop VII.12",
+ "slug": "prop-VII-12",
+ "book": "VII",
+ "num": 12,
+ "title": "If there be as many numbers as we please in proportion, then, as one of the antecedents is to one of the consequents, so are all the antecedents to all the consequents.",
+ "body_md": "If there be as many numbers as we please in proportion, then, as one of the antecedents is to one of the consequents, so are all the antecedents to all the consequents.\n\nLet $A$ , $B$ , $C$ , $D$ be as many numbers as we please in proportion, so that, \nas $A$ is to $B$ , so is $C$ to $D$ ; \nI say that, as $A$ is to $B$ , so are $A$ , $C$ to $B$ , $D$ . \nFor since, as $A$ is to $B$ , so is $C$ to $D$ , whatever part or parts $A$ is of $B$ , the same part or parts is $C$ of $D$ also. \nTherefore also the sum of $A$ , $C$ is the same part or the same parts of the sum of $B$ , $D$ that $A$ is of $B$ . \nTherefore, as $A$ is to $B$ , so are $A$ , $C$ to $B$ , $D$ . [vii. Def. 20] \nIf $a: a' = b: b' = c: c' = \\ldots ,$ \nthen each ratio is equal to $(a + b + c + \\ldots): (a' + b' + c' + \\ldots)$ . \nThe proposition corresponds to v. 12, and the enunciation is word for word the same with that of v. 12 except that $\\alpha \\mu \\phi \\mu \\delta s$ takes the place of $\\mu \\epsilon \\gamma \\epsilon \\delta \\delta s$ . \nAgain the proof merely connects the arithmetical definition of proportion (vii. Def. 20) with the results of vii. 5, 6, which are quoted as true for any number of numbers, and not merely for two numbers as in the enunciations of vii. 5, 6.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

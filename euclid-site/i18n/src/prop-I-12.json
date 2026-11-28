@@ -1,0 +1,11 @@
+{
+ "id": "prop I.12",
+ "slug": "prop-I-12",
+ "book": "I",
+ "num": 12,
+ "title": "To a given infinite straight line, from a given point which is not on it, to draw a perpendicular straight line.",
+ "body_md": "To a given infinite straight line, from a given point which is not on it, to draw a perpendicular straight line.\n\nLet $AB$ be the given infinite straight line, and $C$ the given point which is not on it;\nthus it is required to draw to the given infinite straight \nline $A B$ , from the given point $C$ which is not on it, a perpendicular straight line. \nFor let a point $D$ be taken at random on the other side of the straight line $A B$ , and with centre $C$ and distance $C D$ let the circle $E F G$ be described ; [Post. 3] \nlet the straight line $E G$ be bisected at $H$ , [1. 10] and let the straight lines $C G$ , $C H$ , $C E$ be joined. \n[Post. 1] \nI say that $C H$ has been drawn perpendicular to the given infinite straight line $A B$ from the given point $C$ which is not on it. \nFor, since $G H$ is equal to $H E$ , and $H C$ is common, the two sides $G H$ , $H C$ are equal to the two sides $E H$ , $H C$ respectively; and the base $C G$ is equal to the base $C E$ ; therefore the angle $C H G$ is equal to the angle $E H C$ . [1. 8] \nAnd they are adjacent angles. \nBut, when a straight line set up on a straight line makes the adjacent angles equal to one another, each of the equal angles is right, and the straight line standing on the other is called a perpendicular to that on which it stands. [Def. 10] \nTherefore $C H$ has been drawn perpendicular to the given infinite straight line $A B$ from the given point $C$ which is not on it.\n\nQ. E. F.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

@@ -1,0 +1,11 @@
+{
+ "id": "prop XIII.1",
+ "slug": "prop-XIII-1",
+ "book": "XIII",
+ "num": 1,
+ "title": "If a straight line be cut in extreme and mean ratio, the square on the greater segment added to the half of the whole is five times the square on the half.",
+ "body_md": "If a straight line be cut in extreme and mean ratio, the square on the greater segment added to the half of the whole is five times the square on the half.\n\nFor let the straight line $AB$ be cut in extreme and mean ratio at the point $C$ , \nand let $AC$ be the greater segment; let the straight line $AD$ be produced in a straight line with $CA$ , and let $AD$ be made half of $AB$ ; I say that the square on $CD$ is five times the square on $AD$ . \nFor let the squares $AE$ , $DF$ be described on $AB$ , $DC$ , and let the figure in $DF$ be drawn; let $FC$ be carried through to $G$ . \nNow, since $AB$ has been cut in extreme and mean ratio at $C$ , therefore the rectangle $AB$ , $BC$ is equal to the square on $AC$ . \n[vi. Def. 3, vi. 17] \nAnd $CE$ is the rectangle $AB$ , $BC$ , and $FH$ the square on $AC$ ; therefore $CE$ is equal to $FH$ . \nAnd, since $BA$ is double of $AD$ , while $BA$ is equal to $KA$ , and $AD$ to $AH$ , therefore $KA$ is also double of $AH$ . \nBut, as $KA$ is to $AH$ , so is $CK$ to $CH$ ; therefore $CK$ is double of $CH$ . \nBut $LH$ , $HC$ are also double of $CH$ . \nTherefore $KC$ is equal to $LH$ , $HC$ .\n\nBut $C E$ was also proved equal to $H F$ ; therefore the whole square $A E$ is equal to the gnomon $M N O$ . \nAnd, since $B A$ is double of $A D$ , the square on $B A$ is quadruple of the square on $A D$ , that is, $A E$ is quadruple of $D H$ . \nBut $A E$ is equal to the gnomon $M N O$ ; therefore the gnomon $M N O$ is also quadruple of $A P$ ; therefore the whole $D F$ is five times $A P$ . \nAnd $D F$ is the square on $D C$ , and $A P$ the square on $D A$ ; therefore the square on $C D$ is five times the square on $D A$ . \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

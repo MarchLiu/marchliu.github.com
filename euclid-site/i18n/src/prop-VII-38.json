@@ -1,0 +1,11 @@
+{
+ "id": "prop VII.38",
+ "slug": "prop-VII-38",
+ "book": "VII",
+ "num": 38,
+ "title": "If a number have any part whatever, it will be measured by a number called by the same name as the part.",
+ "body_md": "If a number have any part whatever, it will be measured by a number called by the same name as the part.\n\nFor let the number $A$ have any part whatever, $B$ , and let $C$ be a number called by the same name as the part $B$ ; \nI say that $C$ measures $A$ . \nFor, since $B$ is a part of $A$ called by the same name as $C$ , \nand the unit $D$ is also a part of $C$ called by the same name as it, \ntherefore, whatever part the unit $D$ is of the number $C$ , the same part is $B$ of $A$ also; \ntherefore the unit $D$ measures the number $C$ the same number of times that $B$ measures $A$ .\n\nTherefore, alternately, the unit $D$ measures the number $B$ the same number of times that $C$ measures $\\mathcal{A}$ . [VII. 15] \nTherefore $C$ measures $\\mathcal{A}$ .\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

@@ -1,0 +1,11 @@
+{
+ "id": "prop VIII.5",
+ "slug": "prop-VIII-5",
+ "book": "VIII",
+ "num": 5,
+ "title": "Plane numbers have to one another the ratio compounded of the ratios of their sides.",
+ "body_md": "Plane numbers have to one another the ratio compounded of the ratios of their sides.\n\nLet $A$ , $B$ be plane numbers, and let the numbers $C$ , $D$ be the sides of $A$ , and $E$ , $F$ of $B$ ; \nI say that $A$ has to $B$ the ratio compounded of the ratios of the sides. \nFor, the ratios being given which $C$ has to $E$ and $D$ to $F$ , let the least numbers $G$ , $H$ , $K$ that are continuously in the ratios $C$ : $E$ , $D$ : $F$ be taken, so that, \nas $C$ is to $E$ , so is $G$ to $H$ , \nand, as $D$ is to $F$ , so is $H$ to $K$ . \nAnd let $D$ by multiplying $E$ make $L$ . \nNow, since $D$ by multiplying $C$ has made $A$ , and by multiplying $E$ has made $L$ , \ntherefore, as $C$ is to $E$ , so is $A$ to $L$ . \n[VII. 17] \nBut, as $C$ is to $E$ , so is $G$ to $H$ ; \ntherefore also, as $G$ is to $H$ , so is $A$ to $L$ . \nAgain, since $E$ by multiplying $D$ has made $L$ , and further by multiplying $F$ has made $B$ , \ntherefore, as $D$ is to $F$ , so is $L$ to $B$ . \n[VII. 17] \nBut, as $D$ is to $F$ , so is $H$ to $K$ ; \ntherefore also, as $H$ is to $K$ , so is $L$ to $B$ . \nBut it was also proved that, \nas $G$ is to $H$ , so is $A$ to $L$ ; \ntherefore, ex aequali, \nas $G$ is to $K$ , so is $A$ to $B$ . \n[VII. 14] \nBut $G$ has to $K$ the ratio compounded of the ratios of the sides; \ntherefore $A$ also has to $B$ the ratio compounded of the ratios of the sides.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

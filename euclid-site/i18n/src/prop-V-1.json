@@ -1,0 +1,11 @@
+{
+ "id": "prop V.1",
+ "slug": "prop-V-1",
+ "book": "V",
+ "num": 1,
+ "title": "If there be any number of magnitudes whatever which are, respectively, equimultiples of any magnitudes equal in multitude, then, whatever multiple one of the magnitudes is of one, that multiple also will all be of all.",
+ "body_md": "If there be any number of magnitudes whatever which are, respectively, equimultiples of any magnitudes equal in multitude, then, whatever multiple one of the magnitudes is of one, that multiple also will all be of all.\n\nLet any number of magnitudes whatever $AB$ , $CD$ be respectively equimultiples of any magnitudes $E$ , $F$ equal in multitude; \nI say that, whatever multiple $AB$ is of $E$ , that multiple will $AB$ , $CD$ also be of $E$ , $F$ . \nFor, since $AB$ is the same multiple of $E$ that $CD$ is of $F$ , as many magnitudes as there are in $AB$ equal to $E$ , so many also are there in $CD$ equal to $F$ . \nLet $AB$ be divided into the magnitudes $AG$ , $GB$ equal to $E$ , \nand $CD$ into $CH$ , $HD$ equal to $F$ ; \nthen the multitude of the magnitudes $AG$ , $GB$ will be equal to the multitude of the magnitudes $CH$ , $HD$ . \nNow, since $AG$ is equal to $E$ , and $CH$ to $F$ , therefore $AG$ is equal to $E$ , and $AG$ , $CH$ to $E$ , $F$ . \nFor the same reason \n$GB$ is equal to $E$ , and $GB$ , $HD$ to $E$ , $F$ ; therefore, as many magnitudes as there are in $AB$ equal to $E$ , so many also are there in $AB$ , $CD$ equal to $E$ , $F$ ;\n\ntherefore, whatever multiple $AB$ is of $E$ , that multiple will $AB$ , $CD$ also be of $E$ , $F$ . \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

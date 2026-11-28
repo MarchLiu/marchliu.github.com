@@ -1,0 +1,11 @@
+{
+ "id": "prop IV.6",
+ "slug": "prop-IV-6",
+ "book": "IV",
+ "num": 6,
+ "title": "In a given circle to inscribe a square.",
+ "body_md": "In a given circle to inscribe a square.\n\nLet ABCD be the given circle; thus it is required to inscribe a square in the circle ABCD. \nLet two diameters AC, BD of the circle ABCD be drawn at right angles to one another, and let AB, BC, CD, DA be joined. \nThen, since BE is equal to ED, for E is the centre, \nand EA is common and at right angles, therefore the base AB is equal to the base AD. [1. 4] \nFor the same reason \neach of the straight lines BC, CD is also equal to each of the straight lines AB, AD; \ntherefore the quadrilateral ABCD is equilateral. \nI say next that it is also right- angled. \nFor, since the straight line BD is a diameter of the circle ABCD, \ntherefore BAD is a semicircle; \ntherefore the angle BAD is right. \n[111. 31] \nFor the same reason \neach of the angles ABC, BCD, CDA is also right; \ntherefore the quadrilateral ABCD is right- angled. \nBut it was also proved equilateral; \ntherefore it is a square; [I. Def. 22] and it has been inscribed in the circle ABCD. \nTherefore in the given circle the square ABCD has been inscribed.\n\nQ. E. F.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

@@ -1,0 +1,11 @@
+{
+ "id": "prop IX.24",
+ "slug": "prop-IX-24",
+ "book": "IX",
+ "num": 24,
+ "title": "If from an even number an even number be subtracted, the remainder will be even.",
+ "body_md": "If from an even number an even number be subtracted, the remainder will be even.\n\nFor from the even number $AB$ let the even number $BC$ be subtracted: \nI say that the remainder $CA$ is even. \nFor, since $AB$ is even, it has a half part. [vii. Def. 6]\n\nFor the same reason $BC$ also has a half part; so that the remainder $[CA$ also has a half part, and] $AC$ is therefore even.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

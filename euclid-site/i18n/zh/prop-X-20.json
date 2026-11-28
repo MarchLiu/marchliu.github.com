@@ -1,0 +1,8 @@
+{
+ "slug": "prop-X-20",
+ "title_zh": "若一个有理面贴放于一条有理直线，则它所产生的宽是一条有理直线，且与它所贴放的直线长度可公度。",
+ "body_zh_md": "若一个有理面贴放于一条有理直线，则它所产生的宽是一条有理直线，且与它所贴放的直线长度可公度。\n\n因为，设有理面 AC 贴放于有理直线 AB，产生宽 BC；\n我说，BC 是有理的，且与 BA 长度可公度。\n\n因为，在 AB 上作正方形 AD；所以 AD 是有理的。[X. 定义 4]\n\n但 AC 也是有理的；所以 DA 与 AC 可公度。\n\n而 DA 比 AC 如同 DB 比 BC。[VI. 1][X. 11]\n\n所以 DB 也与 BC 可公度；而 DB 等于 BA；所以 AB 也与 BC 可公度。\n\n但 AB 是有理的；所以 BC 也是有理的，且与 AB 长度可公度。\n\n因此等等。\n\n这是上一命题的逆命题。若 ρ 是一条有理直线，则任何有理面形如 kρ²。若把它\"贴放\"于 ρ，则宽为 kρ，与 ρ 长度可公度，因而是有理的。若把这个面贴放于另一条有理直线 σ，也会得到同样的结果。此时的宽为\n\n$$ \\frac{k\\rho^2}{\\sigma} = \\frac{k\\rho^2}{\\sigma^2} \\cdot \\sigma = \\frac{m}{n} k \\cdot \\sigma $$\n\n即 kσ，比如说。",
+ "translator": "agent-29-batch-B07",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

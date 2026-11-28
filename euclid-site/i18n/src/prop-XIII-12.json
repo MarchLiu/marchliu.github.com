@@ -1,0 +1,11 @@
+{
+ "id": "prop XIII.12",
+ "slug": "prop-XIII-12",
+ "book": "XIII",
+ "num": 12,
+ "title": "If an equilateral triangle be inscribed in a circle, the square on the side of the triangle is triple of the square on the radius of the circle.",
+ "body_md": "If an equilateral triangle be inscribed in a circle, the square on the side of the triangle is triple of the square on the radius of the circle.\n\nLet ABC be a circle, and let the equilateral triangle ABC be inscribed in it; I say that the square on one side of the triangle ABC is triple of the square on the radius of the circle. \nFor let the centre $D$ of the circle ABC be taken, let $AD$ be joined and carried through to $E$ and let $BE$ be joined. \nThen, since the triangle ABC is equilateral, \nAnd, since $AE$ is double of $DE$ , the square on $AE$ is quadruple of the square on $ED$ , that is, of the square on $BE$ . \nTherefore, separando, the square on $AB$ is triple of the square on $BE$ . \nBut $BE$ is equal to $DE$ ; therefore the square on $AB$ is triple of the square on $DE$ .\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

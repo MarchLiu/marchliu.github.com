@@ -1,0 +1,11 @@
+{
+ "id": "prop III.5",
+ "slug": "prop-III-5",
+ "book": "III",
+ "num": 5,
+ "title": "If two circles cut one another, they will not have the same centre.",
+ "body_md": "If two circles cut one another, they will not have the same centre.\n\nFor let the circles ABC, CDG cut one another at the points $B, C$ ; \nI say that they will not have the same centre. \nFor, if possible, let it be $E$ ; let $EC$ be joined, and let $EFG$ be drawn through at random. \nThen, since the point $E$ is the centre of the circle ABC, \n$EC$ is equal to $EF$ . [I. Def. 15] \nAgain, since the point $E$ is the centre of the circle CDG, $EC$ is equal to $EG$ . \nBut $EC$ was proved equal to $EF$ also; \ntherefore $EF$ is also equal to $EG$ , the less to the greater: which is impossible. \nTherefore the point $E$ is not the centre of the circles $ABC, CDG$ . \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": true,
+ "x60_lemma": false
+}

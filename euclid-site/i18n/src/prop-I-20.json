@@ -1,0 +1,11 @@
+{
+ "id": "prop I.20",
+ "slug": "prop-I-20",
+ "book": "I",
+ "num": 20,
+ "title": "In any triangle two sides taken together in any manner are greater than the remaining one.",
+ "body_md": "In any triangle two sides taken together in any manner are greater than the remaining one.\n\nFor let ABC be a triangle; \nI say that in the triangle ABC two sides taken together in any manner are greater than the remaining one, namely \nBA, AC greater than BC, AB, BC greater than AC, BC, CA greater than AB. \nFor let BA be drawn through to the point D, let DA be made equal to CA, and let DC be joined. \nThen, since DA is equal to AC, the angle ADC is also equal to the angle ACD; [1. 5] \ntherefore the angle BCD is greater than the angle ADC. [C. N. 5] \nAnd, since DCB is a triangle having the angle BCD greater than the angle BDC, \nand the greater angle is subtended by the greater side, [1. 19] therefore DB is greater than BC.\n\nBut $DA$ is equal to $AC$ ; \ntherefore $BA$ , $AC$ are greater than $BC$ . \nSimilarly we can prove that $AB$ , $BC$ are also greater than $CA$ , and $BC$ , $CA$ than $AB$ . \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

@@ -1,0 +1,8 @@
+{
+ "slug": "prop-I-6",
+ "title_zh": "若在一个三角形中两角彼此相等，则等角所对的边也彼此相等。",
+ "body_zh_md": "若在一个三角形中两角彼此相等，则等角所对的边也彼此相等。\n\n设 $ABC$ 为一个三角形，角 $ABC$ 等于角 $ACB$；\n我说，边 $AB$ 也等于边 $AC$。\n因为，若 $AB$ 不等于 $AC$，则其中之一较大。\n设 $AB$ 较大；从较大的 $AB$ 上截取 $DB$ 等于较小的 $AC$；\n连接 $DC$。\n那么，由于 $DB$ 等于 $AC$，且 $BC$ 公用，\n两边 $DB$、$BC$ 分别等于两边 $AC$、$CB$；\n且角 $DBC$ 等于角 $ACB$；\n所以底边 $DC$ 等于底边 $AB$，\n三角形 $DBC$ 将等于三角形 $ACB$，\n即小的等于大的：\n这是荒谬的。\n所以 $AB$ 并非不等于 $AC$；\n所以它等于 $AC$。\n因此等等。\n\n证毕",
+ "translator": "agent-round2-batch-B01",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

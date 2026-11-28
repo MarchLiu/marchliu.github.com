@@ -1,0 +1,11 @@
+{
+ "id": "prop IX.33",
+ "slug": "prop-IX-33",
+ "book": "IX",
+ "num": 33,
+ "title": "If a number have its half odd, it is even- times odd only.",
+ "body_md": "If a number have its half odd, it is even- times odd only.\n\nFor let the number $A$ have its half odd; I say that $A$ is even- times odd only. \nNow that it is even- times odd is manifest; for the half of it, being odd, measures it an even number of times. \nI say next that it is also even- times odd only. \nFor, if $A$ is even- times even also, \nit will be measured by an even number according to an even number; [VII. Def. 8] \nso that the half of it will also be measured by an even number though it is odd: \nwhich is absurd. \nTherefore $A$ is even- times odd only.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

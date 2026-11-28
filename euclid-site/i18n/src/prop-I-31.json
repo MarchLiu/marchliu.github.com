@@ -1,0 +1,11 @@
+{
+ "id": "prop I.31",
+ "slug": "prop-I-31",
+ "book": "I",
+ "num": 31,
+ "title": "Through a given point to draw a straight line parallel to a given straight line.",
+ "body_md": "Through a given point to draw a straight line parallel to a given straight line.\n\nLet $A$ be the given point, and $BC$ the given straight line; \nthus it is required to draw through the point $A$ a straight line parallel to the straight line $BC$ .\n\nlet a point $D$ be taken at random on $BC$ , and let $AD$ be \njoined; on the straight line $DA$ , and at the point $A$ on it, let the angle $DAE$ be constructed equal to the angle $ADC$ [1.23]; and let the straight line $AF$ be produced in a straight line with $EA$ . \nThen, since the straight line $AD$ falling on the two straight lines $BC$ , $EF$ has made the alternate angles $EAD$ , $ADC$ equal to one another, \ntherefore $EAF$ is parallel to $BC$ . \nTherefore through the given point $A$ the straight line $EAF$ has been drawn parallel to the given straight line $BC$ .\n\nQ. E. F.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

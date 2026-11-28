@@ -1,0 +1,11 @@
+{
+ "id": "prop XI.18",
+ "slug": "prop-XI-18",
+ "book": "XI",
+ "num": 18,
+ "title": "If a straight line be at right angles to any plane, all the planes through it will also be at right angles to the same plane.",
+ "body_md": "If a straight line be at right angles to any plane, all the planes through it will also be at right angles to the same plane.\n\nFor let any straight line $A B$ be at right angles to the plane of reference;\nI say that all the planes through $A B$ are also at right angles to the plane of reference.\nFor let the plane $D E$ be drawn through $A B$,\nlet $C E$ be the common section of the plane $D E$ and the plane of reference,\nlet a point $F$ be taken at random on $C E$,\nand from $F$ let $F G$ be drawn in the plane $D E$ at right angles to $C E$.\nNow, since $A B$ is at right angles to the plane of reference,\n\n$A B$ is also at right angles to all the straight lines which meet it and are in the plane of reference; so that it is also at right angles to $C E$; therefore the angle $A B F$ is right.\nBut $A B$ is at right angles to the plane of reference; therefore $F G$ is also at right angles to the plane of reference.\nNow a plane is at right angles to a plane, when the straight lines drawn, in one of the planes, at right angles to the common section of the planes are at right angles to the remaining plane.\nAnd $F G$, drawn in one of the planes $D E$ at right angles to $C E$, the common section of the planes, was proved to be at right angles to the plane of reference; therefore the plane $D E$ is at right angles to the plane of reference.\nSimilarly also it can be proved that all the planes through $A B$ are at right angles to the plane of reference.\nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

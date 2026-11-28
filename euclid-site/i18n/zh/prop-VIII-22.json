@@ -1,0 +1,8 @@
+{
+ "slug": "prop-VIII-22",
+ "title_zh": "若三个数成连比例，且第一个是平方数，则第三个也是平方数。",
+ "body_zh_md": "若三个数成连比例，且第一个是平方数，则第三个也是平方数。\n\n设 $A, B, C$ 是成连比例的三个数，且第一个数 $A$ 是平方数；\n我说，第三个数 $C$ 也是平方数。\n因为，由于在 $A, C$ 之间有一个比例中项数 $B$，\n所以 $A, C$ 是相似平面数。\n但 $A$ 是平方数；所以 $C$ 也是平方数。[VIII. 20]\n\n证毕",
+ "translator": "agent-round-2-batch-B06",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

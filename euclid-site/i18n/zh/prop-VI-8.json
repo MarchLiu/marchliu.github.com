@@ -1,0 +1,9 @@
+{
+ "slug": "prop-VI-8",
+ "title_zh": "若在直角三角形中从直角向底边作垂线，则垂线两旁的两个三角形既与整体相似，也彼此相似。",
+ "body_zh_md": "若在直角三角形中从直角向底边作垂线，则垂线两旁的两个三角形既与整体相似，也彼此相似。\n\n设 $ABC$ 为一直角三角形，角 $BAC$ 为直角，并从 $A$ 作 $AD$ 垂直于 $BC$；\n我说，三角形 $ABD$、$ADC$ 中的每一个都与整体 $ABC$ 相似，且它们彼此相似。\n\n因为，由于角 $BAC$ 等于角 $ADB$——因为各自都是直角——\n且 $B$ 处角为两个三角形 $ABC$ 与 $ABD$ 所共有，因此其余的角 $ACB$ 等于其余的角 $BAD$；[I. 32] 因此三角形 $ABC$ 与三角形 $ABD$ 等角。\n因此，在三角形 $ABC$ 中对直角的边 $BC$ 比在三角形 $ABD$ 中对直角的边 $BA$，如同在三角形 $ABC$ 中对 $C$ 处角的边 $AB$ 本身比在三角形 $ABD$ 中对等角 $BAD$ 的边 $BD$，且也如同 $AC$ 比对两个三角形共有的 $B$ 处角的边 $AD$。[VI. 4]\n因此三角形 $ABC$ 既与三角形 $ABD$ 等角，又使夹等角的边成比例。\n因此三角形 $ABC$ 与三角形 $ABD$ 相似。[VI. 定义 1]\n类似地我们可以证明\n三角形 $ABC$ 也与三角形 $ADC$ 相似；因此三角形 $ABD$、$ADC$ 中的每一个都与整体 $ABC$ 相似。\n其次我说，三角形 $ABD$、$ADC$ 也彼此相似。\n因为，由于直角 $BDA$ 等于直角 $ADC$，\n且又已证角 $BAD$ 等于 $C$ 处角，\n因此其余的 $B$ 处角也等于其余的角 $DAC$；[I. 32]\n因此三角形 $ABD$ 与三角形 $ADC$ 等角。\n因此，在三角形 $ABD$ 中对角 $BAD$ 的边 $BD$ 比在三角形 $ADC$ 中对等于角 $BAD$ 的 $C$ 处角的边 $DA$，如同在三角形 $ABD$ 中对 $B$ 处角的边 $AD$ 本身比在三角形 $ADC$ 中对等于 $B$ 处角的角 $DAC$ 的边 $DC$，且也如同 $BA$ 比 $AC$，因为它们对直角。\n因此三角形 $ABD$ 与三角形 $ADC$ 相似。\n\n因此等等。\n\n证毕\n\n推论：由此显然，若在直角三角形中从直角向底边作垂线，则此垂线是底边两段的比例中项；又，底边的每一段是斜边与垂线同侧一段的比例中项。",
+ "translator": "agent-round1-batch-B04",
+ "source": "heath-shelf",
+ "glossary_version": 2,
+ "notes": "英文源在 'equal' 处断裂并混入 VI.9 的文本（源文件拼接瑕疵）。译文按 Heath 通行本补全 VI.8 结尾（'so also is BA to AC, for they subtend the right angles' 及 'Therefore the triangle ABD is similar to the triangle ADC. Therefore etc.'），并附 Heath 本推论（porism）的译文：垂线是底边两段的比例中项，且每一段是斜边与其同侧一段的比例中项。"
+}

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>prop IV.12 | Euclid’s Elements (Heath)</title>
+<style>
+  :root {
+    --paper: #fbfaf7; --ink: #182230; --muted: #5f6b7a; --line: #d8d0c0;
+    --accent: #76520f; --accent-soft: #f1e4c3; --link: #174ea6; --panel: #fffdf8;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--paper); color: var(--ink); }
+  body {
+    margin: 0; font-family: ui-serif, Georgia, "Times New Roman", serif;
+    line-height: 1.62; font-size: 17px;
+  }
+  a { color: var(--link); text-underline-offset: 0.16em; }
+  a:hover { color: #0b3d91; }
+  :where(a, button):focus-visible { outline: 3px solid #b7791f; outline-offset: 3px; }
+  .site-header {
+    position: sticky; top: 0; z-index: 5; background: rgba(251,250,247,.96);
+    border-bottom: 1px solid var(--line); backdrop-filter: blur(4px);
+  }
+  .nav-inner {
+    max-width: 1040px; margin: 0 auto; padding: .75rem 1rem;
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  }
+  .home-link { font-weight: 700; text-decoration: none; }
+  .home-link:hover { text-decoration: underline; }
+  .book-chip {
+    color: var(--muted); font-size: .88rem; white-space: nowrap;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main { max-width: 1040px; margin: 0 auto; padding: 2rem 1rem 3rem; }
+  article > header {
+    border-bottom: 2px solid var(--line); margin-bottom: 1.4rem; padding-bottom: 1rem;
+  }
+  .kicker {
+    margin: 0 0 .3rem; color: var(--accent); font-size: .86rem; letter-spacing: .08em;
+    text-transform: uppercase; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  h1 { margin: 0 0 .65rem; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.12; }
+  h2 { margin: 1.7rem 0 .65rem; font-size: 1.35rem; line-height: 1.25; }
+  .enunciation {
+    margin: 0; font-size: clamp(1.1rem, 2vw, 1.35rem); line-height: 1.48; color: #263446;
+  }
+  .figure-card {
+    margin: 1.5rem 0 1.8rem; border: 1px solid var(--line); border-radius: 12px;
+    overflow: hidden; background: #fff; box-shadow: 0 2px 12px rgba(40,32,15,.06);
+  }
+  .figure-canvas {
+    background: #f8f5ee; display: grid; place-items: center; padding: .8rem;
+  }
+  .figure-canvas img, .figure-canvas svg {
+    display: block; max-width: 100%; height: auto; object-fit: contain;
+  }
+  .figure-canvas img { max-height: 520px; }
+  figcaption {
+    padding: .7rem .95rem; color: var(--muted); font-size: .88rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    border-top: 1px solid var(--line);
+  }
+  .prose {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+    padding: clamp(1rem, 2.5vw, 1.6rem);
+  }
+  .prose p { margin: 0 0 1rem; }
+  .prose p:last-child { margin-bottom: 0; }
+  .math { font-family: Georgia, "Times New Roman", serif; font-style: italic; white-space: nowrap; }
+  .qed { text-align: right; font-weight: 700; letter-spacing: .08em; }
+  .missing { color: #8a3b12; }
+  .link-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem;
+  }
+  .link-card {
+    border: 1px solid var(--line); border-radius: 12px; background: var(--panel); padding: 1rem;
+  }
+  .link-card h2 { margin-top: 0; font-size: 1.12rem; }
+  .link-card ul { margin: 0; padding-left: 1.25rem; columns: 2; column-gap: 1.8rem; }
+  .link-card li { break-inside: avoid; margin: .18rem 0; }
+  .empty-note, .caveat, .source-note {
+    color: var(--muted); font-size: .92rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .source-note {
+    margin: 0 0 1rem; padding: .75rem .9rem; border: 1px solid #dfc98f;
+    border-radius: 8px; background: #fff8df;
+  }
+  .caveat {
+    margin-top: 1.5rem; padding: .85rem 1rem; background: #f6f1e5;
+    border-left: 4px solid var(--accent-soft); border-radius: 6px;
+  }
+  footer {
+    max-width: 1040px; margin: 0 auto; padding: 0 1rem 2rem; color: var(--muted);
+    font-size: .86rem; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .bottom-nav { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+  @media (max-width: 720px) {
+    .link-grid { grid-template-columns: 1fr; }
+    .link-card ul { columns: 1; }
+    main { padding-top: 1.25rem; }
+  }
+
+  .lang-toggle {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: .82rem; font-weight: 700; padding: .28rem .7rem; cursor: pointer;
+    border: 1.5px solid var(--accent); border-radius: 999px; background: #fffdf5;
+    color: var(--accent); white-space: nowrap; min-width: 3.2rem;
+  }
+  .lang-toggle:hover { background: var(--accent-soft); }
+  .nav-right { display: flex; align-items: center; gap: .8rem; }
+  .zh-fallback-sep { border: none; border-top: 1px dashed var(--line); margin: 1rem 0; }
+  .translation-credit {
+    color: var(--muted); font-size: .85rem; margin-top: 1.2rem !important;
+    border-top: 1px solid var(--line); padding-top: .6rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  [data-lang-el][hidden] { display: none !important; }
+  div.prose[data-lang-el] { margin-top: 0; }
+  div.prose[data-lang-el="zh"] { background: #fdfbf4; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav-inner" aria-label="Primary">
+    <a class="home-link" href="index.html"><span data-lang-el="en">← Back to dependency graph</span><span data-lang-el="zh" hidden>← 返回依赖关系图</span></a>
+    <span class="nav-right">
+      <span class="book-chip"><span data-lang-el="en">Book IV · Proposition 12</span><span data-lang-el="zh" hidden>卷 IV · 命题 12</span></span>
+      <button class="lang-toggle" type="button" aria-pressed="false">中文</button>
+    </span>
+  </nav>
+</header>
+<main>
+  <article>
+    <header>
+      <p class="kicker"><span data-lang-el="en">Euclid’s Elements · Heath edition data</span><span data-lang-el="zh" hidden>欧几里得《几何原本》· Heath 版本数据</span></p>
+      <h1>prop IV.12</h1>
+      <p class="enunciation"><span data-lang-el="en">About a given circle to circumscribe an equilateral and equiangular pentagon.</span><span data-lang-el="zh" hidden>在已知圆外作一个等边且等角的外切五边形。</span></p>
+    </header>
+
+    <figure class="figure-card">
+      <div class="figure-canvas"><img src="figures/Euclid.IV.12.fig.png" alt="Companion geometric diagram for prop IV.12" width="1288" height="1242"></div>
+      <figcaption><span data-lang-el="en">Companion diagram extracted from the local <code>euclid-fitzpatrick</code> archive and matched by book/number. It is not a scan of Heath’s printed figure, and lettering/edition details may differ.</span><span data-lang-el="zh" hidden>本配图提取自本地 <code>euclid-fitzpatrick</code> 档案，按卷号/命题号匹配。它并非 Heath 印刷版原图的扫描件，字母标注与版本细节可能有差异。</span></figcaption>
+    </figure>
+
+    <section aria-labelledby="full-text-heading">
+      <h2 id="full-text-heading"><span data-lang-el="en">Full text</span><span data-lang-el="zh" hidden>全文</span></h2>
+      
+      <div class="prose" data-lang-el="en">
+<p>About a given circle to circumscribe an equilateral and equiangular pentagon.</p>
+<p>Let <span class="math">ABCDE</span> be the given circle; thus it is required to circumscribe an equilateral and equiangular pentagon about the circle <span class="math">ABCDE</span>. Let <span class="math">A, B, C, D, E</span> be conceived to be the angular points of the inscribed pentagon, so that the circumferences <span class="math">AB, BC, CD, DE, EA</span> are equal; [IV. 11] through <span class="math">A, B, C, D, E</span> let <span class="math">GH, HK, KL, LM, MG</span> be drawn touching the circle; [III. 16, Por.] let the centre <span class="math">F</span> of the circle <span class="math">ABCDE</span> be taken [III. 1], and let <span class="math">FB, FK, FC, FL, FD</span> be joined. Then, since the straight line <span class="math">KL</span> touches the circle <span class="math">ABCDE</span> at <span class="math">C</span>, and <span class="math">FC</span> has been joined from the centre <span class="math">F</span> to the point of contact at <span class="math">C</span>, therefore <span class="math">FC</span> is perpendicular to <span class="math">KL</span>; therefore each of the angles at <span class="math">C</span> is right. For the same reason the angles at the points <span class="math">B, D</span> are also right.</p>
+<p>And, since the angle <span class="math">FCK</span> is right, therefore the square on <span class="math">FK</span> is equal to the squares on <span class="math">FC, CK</span>. For the same reason [1. 47] the square on <span class="math">FK</span> is also equal to the squares on <span class="math">FB, BK</span>; so that the squares on <span class="math">FC, CK</span> are equal to the squares on <span class="math">FB, BK</span>, of which the square on <span class="math">FC</span> is equal to the square on <span class="math">FB</span>; therefore the square on <span class="math">CK</span> which remains is equal to the square on <span class="math">BK</span>. Therefore <span class="math">BK</span> is equal to <span class="math">CK</span>. And, since <span class="math">FB</span> is equal to <span class="math">FC</span>, and <span class="math">FK</span> common, the two sides <span class="math">BF, FK</span> are equal to the two sides <span class="math">CF, FK</span>; and the base <span class="math">BK</span> equal to the base <span class="math">CK</span>; therefore the angle <span class="math">BFK</span> is equal to the angle <span class="math">KFC</span>, [1. 8] and the angle <span class="math">BKF</span> to the angle <span class="math">FKC</span>. Therefore the angle <span class="math">BFC</span> is double of the angle <span class="math">KFC</span>, and the angle <span class="math">BKC</span> of the angle <span class="math">FKC</span>. For the same reason the angle <span class="math">CFD</span> is also double of the angle <span class="math">CFL</span>, and the angle <span class="math">DLC</span> of the angle <span class="math">FLC</span>. Now, since the circumference <span class="math">BC</span> is equal to <span class="math">CD</span>, the angle <span class="math">BFC</span> is also equal to the angle <span class="math">CFD</span>. [11. 27] And the angle <span class="math">BFC</span> is double of the angle <span class="math">KFC</span>, and the angle <span class="math">DFC</span> of the angle <span class="math">LFC</span>; therefore the angle <span class="math">KFC</span> is also equal to the angle <span class="math">LFC</span>. But the angle <span class="math">FCK</span> is also equal to the angle <span class="math">FCL</span>; therefore <span class="math">FKC</span>, <span class="math">FLC</span> are two triangles having two angles equal to two angles and one side equal to one side, namely <span class="math">FC</span> which is common to them; therefore they will also have the remaining sides equal to the remaining sides, and the remaining angle to the remaining angle; [1. 26] therefore the straight line <span class="math">KC</span> is equal to <span class="math">CL</span>, and the angle <span class="math">FKC</span> to the angle <span class="math">FLC</span>. And, since <span class="math">KC</span> is equal to <span class="math">CL</span>, therefore <span class="math">KL</span> is double of <span class="math">KC</span>.</p>
+<p>For the same reason it can be proved that <span class="math">HK</span> is also double of <span class="math">BK</span>. And <span class="math">BK</span> is equal to <span class="math">KC</span>; therefore <span class="math">HK</span> is also equal to <span class="math">KL</span>. Similarly each of the straight lines <span class="math">HG</span>, <span class="math">GM</span>, <span class="math">ML</span> can also be proved equal to each of the straight lines <span class="math">HK</span>, <span class="math">KL</span>; therefore the pentagon <span class="math">GHKLM</span> is equilateral. I say next that it is also equiangular. For, since the angle <span class="math">FKC</span> is equal to the angle <span class="math">FLC</span>, and the angle <span class="math">HKL</span> was proved double of the angle <span class="math">FKC</span>, and the angle <span class="math">KLM</span> double of the angle <span class="math">FLC</span>. therefore the angle <span class="math">HKL</span> is also equal to the angle <span class="math">KLM</span>. Similarly each of the angles <span class="math">KHG</span>, <span class="math">HGM</span>, <span class="math">GML</span> can also be proved equal to each of the angles <span class="math">HKL</span>, <span class="math">KLM</span>; therefore the five angles <span class="math">GHK</span>, <span class="math">HKL</span>, <span class="math">KLM</span>, <span class="math">LMG</span>, <span class="math">MGH</span> are equal to one another. Therefore the pentagon <span class="math">GHKLM</span> is equiangular. And it was also proved equilateral; and it has been circumscribed about the circle <span class="math">ABCDE</span>.</p>
+<p class="qed">Q. E. F.</p>
+      </div>
+      <div class="prose" data-lang-el="zh" hidden>
+<p>在已知圆外作一个等边且等角的外切五边形。</p>
+<p>设 <span class="math">ABCDE</span> 为已知圆；于是要求在圆 <span class="math">ABCDE</span> 外作一个等边且等角的外切五边形。 设想 <span class="math">A</span>、<span class="math">B</span>、<span class="math">C</span>、<span class="math">D</span>、<span class="math">E</span> 为内接五边形的各顶点，使圆周 <span class="math">AB</span>、<span class="math">BC</span>、<span class="math">CD</span>、<span class="math">DE</span>、<span class="math">EA</span> 相等；[IV. 11]过 <span class="math">A</span>、<span class="math">B</span>、<span class="math">C</span>、<span class="math">D</span>、<span class="math">E</span> 作 <span class="math">GH</span>、<span class="math">HK</span>、<span class="math">KL</span>、<span class="math">LM</span>、<span class="math">MG</span> 与圆相切；[III. 16, 推论] 取圆 <span class="math">ABCDE</span> 的圆心 <span class="math">F</span>，[III. 1]并连接 <span class="math">FB</span>、<span class="math">FK</span>、<span class="math">FC</span>、<span class="math">FL</span>、<span class="math">FD</span>。 那么，由于直线 <span class="math">KL</span> 在 <span class="math">C</span> 处与圆 <span class="math">ABCDE</span> 相切， 且已从圆心 <span class="math">F</span> 向切点 <span class="math">C</span> 连接 <span class="math">FC</span>， 所以 <span class="math">FC</span> 垂直于 <span class="math">KL</span>； 所以在 <span class="math">C</span> 处的每个角都是直角。 同理，在点 <span class="math">B</span>、<span class="math">D</span> 处的角也是直角。</p>
+<p>又，由于角 <span class="math">FCK</span> 是直角，所以 <span class="math">FK</span> 上的正方形等于 <span class="math">FC</span>、<span class="math">CK</span> 上的正方形（之和）。[I. 47] 同理，<span class="math">FK</span> 上的正方形也等于 <span class="math">FB</span>、<span class="math">BK</span> 上的正方形（之和）；[I. 47] 所以 <span class="math">FC</span>、<span class="math">CK</span> 上的正方形（之和）等于 <span class="math">FB</span>、<span class="math">BK</span> 上的正方形（之和）， 其中 <span class="math">FC</span> 上的正方形等于 <span class="math">FB</span> 上的正方形；所以余下的 <span class="math">CK</span> 上的正方形等于 <span class="math">BK</span> 上的正方形。 所以 <span class="math">BK</span> 等于 <span class="math">CK</span>。 又，由于 <span class="math">FB</span> 等于 <span class="math">FC</span>，且 <span class="math">FK</span> 公用， 所以两边 <span class="math">BF</span>、<span class="math">FK</span> 等于两边 <span class="math">CF</span>、<span class="math">FK</span>；且底 <span class="math">BK</span> 等于底 <span class="math">CK</span>； 所以角 <span class="math">BFK</span> 等于角 <span class="math">KFC</span>，[I. 8]角 <span class="math">BKF</span> 等于角 <span class="math">FKC</span>。 所以角 <span class="math">BFC</span> 是角 <span class="math">KFC</span> 的二倍， 角 <span class="math">BKC</span> 是角 <span class="math">FKC</span> 的二倍。 同理，角 <span class="math">CFD</span> 也是角 <span class="math">CFL</span> 的二倍， 角 <span class="math">DLC</span> 是角 <span class="math">FLC</span> 的二倍。 现在，由于圆周 <span class="math">BC</span> 等于 <span class="math">CD</span>，所以角 <span class="math">BFC</span> 也等于角 <span class="math">CFD</span>。[III. 27] 而角 <span class="math">BFC</span> 是角 <span class="math">KFC</span> 的二倍，角 <span class="math">DFC</span> 是角 <span class="math">LFC</span> 的二倍； 所以角 <span class="math">KFC</span> 也等于角 <span class="math">LFC</span>。 但角 <span class="math">FCK</span> 也等于角 <span class="math">FCL</span>； 所以 <span class="math">FKC</span>、<span class="math">FLC</span> 是两个三角形，有两角等于两角、且一边等于一边，即它们公用的 <span class="math">FC</span>； 所以它们其余的边也等于其余的边，其余的角等于其余的角；[I. 26] 所以直线 <span class="math">KC</span> 等于 <span class="math">CL</span>，角 <span class="math">FKC</span> 等于角 <span class="math">FLC</span>。 又，由于 <span class="math">KC</span> 等于 <span class="math">CL</span>，所以 <span class="math">KL</span> 是 <span class="math">KC</span> 的二倍。</p>
+<p>同理可证 <span class="math">HK</span> 也是 <span class="math">BK</span> 的二倍。 而 <span class="math">BK</span> 等于 <span class="math">KC</span>； 所以 <span class="math">HK</span> 也等于 <span class="math">KL</span>。 同理可证直线 <span class="math">HG</span>、<span class="math">GM</span>、<span class="math">ML</span> 中的每一条也等于直线 <span class="math">HK</span>、<span class="math">KL</span> 中的每一条；所以五边形 <span class="math">GHKLM</span> 是等边的。 我接着说，它也是等角的。 因为，由于角 <span class="math">FKC</span> 等于角 <span class="math">FLC</span>，且已证角 <span class="math">HKL</span> 是角 <span class="math">FKC</span> 的二倍， 角 <span class="math">KLM</span> 是角 <span class="math">FLC</span> 的二倍， 所以角 <span class="math">HKL</span> 也等于角 <span class="math">KLM</span>。 同理可证角 <span class="math">KHG</span>、<span class="math">HGM</span>、<span class="math">GML</span> 中的每一个也等于角 <span class="math">HKL</span>、<span class="math">KLM</span> 中的每一个；所以五个角 <span class="math">GHK</span>、<span class="math">HKL</span>、<span class="math">KLM</span>、<span class="math">LMG</span>、<span class="math">MGH</span> 彼此相等。 所以五边形 <span class="math">GHKLM</span> 是等角的。 且已证它也是等边的；它已外切于圆 <span class="math">ABCDE</span>。</p>
+<p class="qed">作毕</p>
+<p class="translation-credit">中文译文为 AI 辅助翻译（依据 Heath/Fitzpatrick 英文文本），术语遵循全站统一术语表（i18n/glossary.md）。如有疑义请以英文原文为准。</p>
+      </div>
+    </section>
+
+    <div class="link-grid">
+      <section class="link-card" aria-labelledby="uses-heading">
+        <h2 id="uses-heading"><span data-lang-el="en">Uses / depends on</span><span data-lang-el="zh" hidden>使用 / 依赖于</span> (7)</h2>
+        <ul><li><a href="prop-I-8.html">prop I.8</a></li><li><a href="prop-I-26.html">prop I.26</a></li><li><a href="prop-I-47.html">prop I.47</a></li><li><a href="prop-III-1.html">prop III.1</a></li><li><a href="prop-III-18.html">prop III.18</a></li><li><a href="prop-III-27.html">prop III.27</a></li><li><a href="prop-IV-11.html">prop IV.11</a></li></ul>
+      </section>
+      <section class="link-card" aria-labelledby="usedby-heading">
+        <h2 id="usedby-heading"><span data-lang-el="en">Cited by</span><span data-lang-el="zh" hidden>被引用</span> (0)</h2>
+        <p class="empty-note"><span data-lang-el="en">None recorded in the extracted dependency graph.</span><span data-lang-el="zh" hidden>在已提取的依赖关系图中没有记录。</span></p>
+      </section>
+    </div>
+
+    <p class="caveat"><span data-lang-el="en">Static page generated from local hypatia shelf data; body source on this page: <strong>Heath shelf text</strong>. Known Heath-source imperfections are otherwise preserved, including the Book III numbering anomaly and the fact that X.60 is a lemma in the source entry.</span><span data-lang-el="zh" hidden>本静态页面由本地 hypatia 知识架数据生成；本页正文来源：<strong>Heath 知识架文本</strong>。已知的 Heath 源数据瑕疵均按原样保留，包括卷三编号错位问题，以及 X.60 在源数据中实为一条引理。</span></p>
+    <nav class="bottom-nav" aria-label="Secondary">
+      <a href="index.html"><span data-lang-el="en">← Back to dependency graph home</span><span data-lang-el="zh" hidden>← 返回依赖关系图首页</span></a>
+    </nav>
+  </article>
+</main>
+<footer>
+  <span data-lang-el="en">Figure type on this page: extracted companion figure. All links are relative and the site is intended to work directly from <code>file://</code>.</span><span data-lang-el="zh" hidden>本页附图类型：提取的配套插图。所有链接均为相对链接，本站设计为直接通过 <code>file://</code> 使用。</span>
+</footer>
+<script>
+(function () {
+  var KEY = 'euclid-lang';
+  function current() {
+    try { return localStorage.getItem(KEY) || 'en'; } catch (e) { return 'en'; }
+  }
+  function apply(lang) {
+    document.documentElement.setAttribute('data-lang', lang);
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    document.querySelectorAll('[data-lang-el]').forEach(function (el) {
+      el.hidden = el.getAttribute('data-lang-el') !== lang;
+    });
+    document.querySelectorAll('.lang-toggle').forEach(function (btn) {
+      btn.textContent = lang === 'zh' ? 'EN' : '中文';
+      btn.setAttribute('aria-pressed', lang === 'zh' ? 'true' : 'false');
+      btn.setAttribute('title', lang === 'zh' ? 'Switch to English' : '切换到中文');
+    });
+  }
+  window.euclidSetLang = function (lang) {
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+    apply(lang);
+  };
+  document.addEventListener('click', function (ev) {
+    var btn = ev.target.closest && ev.target.closest('.lang-toggle');
+    if (!btn) return;
+    ev.preventDefault();
+    window.euclidSetLang(current() === 'zh' ? 'en' : 'zh');
+  });
+  apply(current());
+})();
+</script>
+</body>
+</html>

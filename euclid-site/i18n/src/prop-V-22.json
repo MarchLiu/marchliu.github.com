@@ -1,0 +1,11 @@
+{
+ "id": "prop V.22",
+ "slug": "prop-V-22",
+ "book": "V",
+ "num": 22,
+ "title": "If there be any number of magnitudes whatever, and others equal to them in multitude, which taken two and two together are in the same ratio, they will also be in the same ratio ex aequali.",
+ "body_md": "If there be any number of magnitudes whatever, and others equal to them in multitude, which taken two and two together are in the same ratio, they will also be in the same ratio ex aequali.\n\nLet there be any number of magnitudes $A$ , $B$ , $C$ , and others $D$ , $E$ , $F$ equal to them in multitude, which taken two and two together are in the same ratio, so that, \nas $A$ is to $B$ , so is $D$ to $E$ , \nand, as $B$ is to $C$ , so is $E$ to $F$ ; \nI say that they will also be in the same ratio ex aequali, \n<that is, as $A$ is to $C$ , so is $D$ to $F$ >.\n\nFor of $A$ , $D$ let equimultiples $G$ , $H$ be taken, and of $B$ , $E$ other, chance, equimultiples $K$ , $L$ ; and, further, of $C$ , $F$ other, chance, equimultiples $M$ , $N$ . \nThen, since, as $A$ is to $B$ , so is $D$ to $E$ , and of $A$ , $D$ equimultiples $G$ , $H$ have been taken, and of $B$ , $E$ other, chance, equimultiples $K$ , $L$ , \ntherefore, as $G$ is to $K$ , so is $H$ to $L$ . \nFor the same reason also, \nas $K$ is to $M$ , so is $L$ to $N$ . \nSince, then, there are three magnitudes $G$ , $K$ , $M$ , and others $H$ , $L$ , $N$ equal to them in multitude, which taken two and two together are in the same ratio, \ntherefore, ex aequali, if $G$ is in excess of $M$ , $H$ is also in excess of $N$ ; \nif equal, equal; and if less, less. \n[v. 20] \nAnd $G$ , $H$ are equimultiples of $A$ , $D$ , \nand $M$ , $N$ other, chance, equimultiples of $C$ , $F$ . \nTherefore, as $A$ is to $C$ , so is $D$ to $F$ . \nTherefore etc. \n[v. Def. 5]\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

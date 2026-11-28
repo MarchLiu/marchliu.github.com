@@ -1,0 +1,11 @@
+{
+ "id": "prop X.20",
+ "slug": "prop-X-20",
+ "book": "X",
+ "num": 20,
+ "title": "If a rational area be applied to a rational straight line, it produces as breadth a straight line rational and commensurable in length with the straight line to which it is applied.",
+ "body_md": "If a rational area be applied to a rational straight line, it produces as breadth a straight line rational and commensurable in length with the straight line to which it is applied.\n\nFor let the rational area $ AC $ be applied to $ AB $, a straight line once more rational in any of the aforesaid ways, producing $ BC $ as breadth; \nI say that $ BC $ is rational and commensurable in length with $ BA $. \n\nFor on $ AB $ let the square $ AD $ be described; therefore $ AD $ is rational. [x. Def. 4] \n\nBut $ AC $ is also rational; therefore $ DA $ is commensurable with $ AC $. \n\nAnd, as $ DA $ is to $ AC $, so is $ DB $ to $ BC $. [vi. 1] [x. 11] \n\nTherefore $ DB $ is also commensurable with $ BC $; and $ DB $ is equal to $ BA $; therefore $ AB $ is also commensurable with $ BC $. \n\nBut $ AB $ is rational; therefore $ BC $ is also rational and commensurable in length with $ AB $. \n\nTherefore etc. \n\nThe converse of the last. If $ \\rho $ is a rational straight line, any rational area is of the form $ k\\rho^2 $. If this be “applied” to $ \\rho $, the breadth is $ k\\rho $ commensurable in length with $ \\rho $ and therefore rational. We should reach the same result if we applied the area to another rational straight line $ \\sigma $. The breadth is then \n$$ \\frac{k\\rho^2}{\\sigma} = \\frac{k\\rho^2}{\\sigma^2} \\cdot \\sigma = \\frac{m}{n} k \\cdot \\sigma $$ \nor $ k\\sigma $, say.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

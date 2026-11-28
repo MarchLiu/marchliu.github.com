@@ -1,0 +1,9 @@
+{
+ "slug": "prop-III-22",
+ "title_zh": "圆内四边形的对角之和等于两直角。",
+ "body_zh_md": "圆内四边形的对角之和等于两直角。\n\n设 $ABCD$ 为一个圆，$ABCD$ 为圆内的一个四边形。\n我说，其对角之和等于两直角。\n连接 $AC$、$BD$。\n那么，由于在任何三角形中三角之和等于两直角，[I. 32]\n三角形 $ABC$ 的三角 $CAB$、$ABC$、$BCA$ 之和等于两直角。\n但角 $CAB$ 等于角 $BDC$，因为它们在同一弓形 $BADC$ 内；[III. 21]\n而角 $ACB$ 等于角 $ADB$，因为它们在同一弓形 $ADCB$ 内；\n所以整个角 $ADC$ 等于角 $BAC$ 与 $ACB$ 之和。\n在两边各加上角 $ABC$。\n所以角 $ABC$、$BAC$、$ACB$ 之和等于角 $ABC$ 与 $ADC$ 之和。\n但角 $ABC$、$BAC$、$ACB$ 之和等于两直角；\n所以角 $ABC$ 与 $ADC$ 之和也等于两直角。\n同理可证，角 $BAD$ 与 $DCB$ 之和也等于两直角。\n\n所以圆内四边形的对角之和等于两直角。\n\n证毕",
+ "translator": "agent-round2-batch-B02",
+ "source": "heath-shelf",
+ "glossary_version": 2,
+ "notes": "英文源虽标记 heath-shelf，实文本为 Fitzpatrick 现代英文体式（导航冗余行已略去）。"
+}

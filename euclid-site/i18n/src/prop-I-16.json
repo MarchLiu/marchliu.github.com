@@ -1,0 +1,11 @@
+{
+ "id": "prop I.16",
+ "slug": "prop-I-16",
+ "book": "I",
+ "num": 16,
+ "title": "In any triangle, if one of the sides be produced, the exterior angle is greater than either of the interior and opposite angles.",
+ "body_md": "In any triangle, if one of the sides be produced, the exterior angle is greater than either of the interior and opposite angles.\n\nLet $A B C$ be a triangle, and let one side of it $B C$ be produced to $D$ ; \nI say that the exterior angle $A C D$ is greater than either of the interior and opposite angles \nCBA, BAC. \nLet $A C$ be bisected at $E$ [1. 10], and let $B E$ be joined and produced in a straight line to $F$ ; \nlet $E F$ be made equal to $B E$ [1. 3], let $F C$ be joined [Post. 1], and let $A C$ be drawn through to $G$ [Post. 2]. \nThen, since $A E$ is equal to $E C$ , 15 and $B E$ to $E F$ , \nthe two sides $A E$ , $E B$ are equal to the two sides $C E$ , $E F$ respectively; \nand the angle $A E B$ is equal to the angle $F E C$ , \nfor they are vertical angles. [1. 15] \nTherefore the base $A B$ is equal to the base $F C$ , and the triangle $A B E$ is equal to the triangle $C F E$ , and the remaining angles are equal to the remaining angles respectively, namely those which the equal sides subtend; [1. 4] therefore the angle $B A E$ is equal to the angle $E C F$ .\nBut the angle ECD is greater than the angle ECF; [C. N. 5] \ntherefore the angle ACD is greater than the angle BAE. \nSimilarly also, if BC be bisected, the angle BCG, that is,\nthe angle ACD [1. 15], can be proved greater than the angle\nABC as well. \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

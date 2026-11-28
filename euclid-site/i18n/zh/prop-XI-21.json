@@ -1,0 +1,9 @@
+{
+ "slug": "prop-XI-21",
+ "title_zh": "任何立体角都由小于四直角的诸平面角所夹。",
+ "body_zh_md": "任何立体角都由小于四直角的诸平面角所夹。\n\n设在 $A$ 处的立体角由平面角 $BAC$、$CAD$、$DAB$ 所夹；\n我说，角 $BAC$、$CAD$、$DAB$ 之和小于四直角。\n因为，在直线 $AB$、$AC$、$AD$ 上分别任意取点 $B$、$C$、$D$，\n并连接 $BC$、$CD$、$DB$。\n\n现在，由于在 $B$ 处的立体角由三个平面角 $CBA$、$ABD$、$CBD$ 所夹，\n其中任意两角之和大于其余一角；[XI. 20]\n〔所以角 $CBA$、$ABD$ 之和大于角 $CBD$。〕\n同理，\n角 $BCA$、$ACD$ 之和也大于角 $BCD$，\n角 $CDA$、$ADB$ 之和也大于角 $CDB$；\n〔所以六个角 $CBA$、$ABD$、$BCA$、$ACD$、$CDA$、$ADB$ 之和大于三个角 $CBD$、$BCD$、$CDB$ 之和。\n但三个角 $CBD$、$BCD$、$CDB$ 之和等于两直角；[I. 32]\n所以六个角 $ABC$、$BCA$、$ACD$、$CDA$、$ADB$、$DBA$ 之和大于两直角。〕\n\n又，由于三角形 $ABC$、$ACD$、$ADB$ 各自的三内角之和都等于两直角，\n〔所以这三个三角形的九个角，即角 $CBA$、$ACB$、$BAC$、$ACD$、$CDA$、$CAD$、$ADB$、$DBA$、$DAB$ 之和等于六直角；〕\n而其中六个角 $ABC$、$BCA$、$ACD$、$CDA$、$ADB$、$DBA$ 之和大于两直角；\n〔所以其余三个角 $BAC$、$CAD$、$DAB$ 之和小于四直角。〕\n因此等等。\n\n证毕",
+ "translator": "agent-round1-batch-B10",
+ "source": "heath-shelf",
+ "glossary_version": 2,
+ "notes": "源文多处整段脱漏（I. 32 的运用与最终推理），按 Heath 原文数学逻辑以〔〕补出；引文 [XI. 20]、[I. 32] 按上下文补全。"
+}

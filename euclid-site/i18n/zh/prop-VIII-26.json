@@ -1,0 +1,8 @@
+{
+ "slug": "prop-VIII-26",
+ "title_zh": "相似平面数彼此之间的比等于一个平方数比一个平方数。",
+ "body_zh_md": "相似平面数彼此之间的比等于一个平方数比一个平方数。\n\n设 $A, B$ 是相似平面数；\n我说，$A$ 比 $B$ 等于一个平方数比一个平方数。\n因为，由于 $A, B$ 是相似平面数，所以在 $A, B$ 之间落有一个比例中项数。[VIII. 18]\n\n设它为 $C$；\n并取与 $A, C, B$ 有相同比的数中最小的数 $D, E, F$；[VII. 33 或 VIII. 2]\n所以其两外项 $D, F$ 是平方数。[VIII. 2，推论]\n而由于 $D$ 比 $F$ 如同 $A$ 比 $B$，且 $D, F$ 是平方数，\n所以 $A$ 比 $B$ 等于一个平方数比一个平方数。\n\n证毕",
+ "translator": "agent-round-2-batch-B06",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

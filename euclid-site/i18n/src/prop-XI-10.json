@@ -1,0 +1,11 @@
+{
+ "id": "prop XI.10",
+ "slug": "prop-XI-10",
+ "book": "XI",
+ "num": 10,
+ "title": "If two straight lines meeting one another are parallel to two straight lines meeting one another not in the same plane, then they contain equal angles.",
+ "body_md": "Euclid's Elements, Book XI, Proposition 10\n\n- \n\n\n\n\n\n\n\n\n\nProposition 10\n\n\nIf two straight lines meeting one another are parallel to two straight lines meeting one another not in the same plane, then they contain equal angles.\n\nLet the two straight lines *AB* and *BC* meeting one another be parallel to the two straight lines *DE* and *EF* meeting one another not in the same plane.\n\n\nI say that the angle *ABC* equals the angle *DEF.*\n\n\n\n\nI.3\n\nCut *BA, BC, ED,* and *EF* off equal to one another, and join *AD, CF, BE, AC,* and *DF.*\n\nI.33\n\nNow, since *BA* equals and is parallel to *ED,* therefore *AD* also equals and is parallel to *BE.* For the same reason *CF* also equals and is parallel to *BE.*\n\nXI.9\n\nTherefore each of the straight lines *AD* and *CF* equals and is parallel to *BE.* But straight lines which are parallel to the same straight line and are not in the same plane with it are parallel to one another, therefore *AD* is parallel and equal to *CF.*\n\nI.33\n\nAnd *AC* and *DF* join them, therefore *AC* also equals and is parallel to *DF.*\n\nI.8\n\nNow, since the two sides *AB* and *BC* equal the two sides *DE* and *EF,* and the base *AC* equals the base *DF,* therefore the angle *ABC* equals the angle *DEF.*\n\n\nTherefore, *if two straight lines meeting one another are parallel to two straight lines meeting one another not in the same plane, then they contain equal angles.*\n\nQ.E.D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

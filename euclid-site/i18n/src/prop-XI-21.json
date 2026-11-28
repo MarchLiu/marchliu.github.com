@@ -1,0 +1,11 @@
+{
+ "id": "prop XI.21",
+ "slug": "prop-XI-21",
+ "book": "XI",
+ "num": 21,
+ "title": "Any solid angle is contained by plane angles less than four right angles.",
+ "body_md": "Any solid angle is contained by plane angles less than four right angles.\n\nLet the angle at $A$ be a solid angle contained by the plane angles $B A C, \\bar{C} A D, D A B$;\nI say that the angles $B A C, C A D$,\n$D A B$ are less than four right angles.\nFor let points $B, C, D$ be taken at random on the straight lines $A B$,\n$A C, A D$ respectively,\nand let $B C, C D, D B$ be joined.\n\nNow, since the solid angle at $B$ is contained by the three plane angles $C B A, A B D, \\bar{C} B D$,\nany two are greater than the remaining one ;\n[ $\\underline{\\text { xI. } 20)}$\nFor the same reason\nthe angles $B C A, A C D$ are also greater than the angle $B C D$, and the angles $C D A, A D B$ are greater than the angle $C D B$;\n$A D B$ are greater than the three angles $C B D, B C D, C D B$.\n\nAnd, since the three angles of each of the triangles $A B C$, $A C D, A D B$ are equal to two right angles,\nand of them the six angles $A B C, B C A, A C D, C D A, A D B$, $D B A$ are greater than two right angles;\nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

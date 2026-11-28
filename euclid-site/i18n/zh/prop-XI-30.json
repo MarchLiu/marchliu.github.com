@@ -1,0 +1,9 @@
+{
+ "slug": "prop-XI-30",
+ "title_zh": "同底同高、但竖起各边的端点不在同一直线上的平行六面体，彼此相等。",
+ "body_zh_md": "同底同高、但竖起各边的端点不在同一直线上的平行六面体，彼此相等。\n\n设 $CM$、$CN$ 为同底 $AB$、同高的平行六面体，\n并设它们竖起各边的端点，即 $AF$、$AG$、$LM$、$LN$、$CD$、$CE$、$BH$、$BK$，不在同一直线上；\n我说，立体 $CM$ 等于立体 $CN$。\n因为，延长 $NK$、$DH$ 使它们相交于 $R$，\n再延长 $FM$、$GE$ 至 $P$、$Q$；\n连接 $AO$、$LP$、$CQ$、$BR$。\n〔于是，以平行四边形 $ACBL$ 为底、$FDHM$ 为对面的立体 $CM$，等于以平行四边形 $ACBL$ 为底、$OQRP$ 为对面的立体 $CP$；〕\n因为它们同底 $ACBL$、同高，且竖起各边的端点，即 $AF$、$AO$、$LM$、$LP$、$CD$、$CQ$、$BH$、$BR$，在同一直线 $FP$、$DR$ 上。[XI. 29]\n〔再者，以平行四边形 $ACBL$ 为底、$OQRP$ 为对面的立体 $CP$，等于以平行四边形 $ACBL$ 为底、$GEKN$ 为对面的立体 $CN$；〕\n因为它们同样同底 $ACBL$、同高，且竖起各边的端点，即 $AG$、$AO$、$CE$、$CQ$、$LN$、$LP$、$BK$、$BR$，在同一直线 $GQ$、$NR$ 上。\n因此立体 $CM$ 也等于立体 $CN$。\n因此等等。\n\n证毕",
+ "translator": "agent-round1-batch-B10",
+ "source": "heath-shelf",
+ "glossary_version": 2,
+ "notes": "源文两处 'for they are…' 前脱漏所断定的立体相等关系，按 Heath 原文数学逻辑以〔〕补出。"
+}

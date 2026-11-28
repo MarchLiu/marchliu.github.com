@@ -1,0 +1,11 @@
+{
+ "id": "prop XI.28",
+ "slug": "prop-XI-28",
+ "book": "XI",
+ "num": 28,
+ "title": "If a parallelepipedal solid be cut by a plane through the diagonals of the opposite planes, the solid will be bisected by the plane.",
+ "body_md": "If a parallelepipedal solid be cut by a plane through the diagonals of the opposite planes, the solid will be bisected by the plane.\n\nFor let the parallelepipedal solid $AB$ be cut by the plane $CDEF$ through the diagonals $CF, DE$ of \nopposite planes; \nI say that the solid $AB$ will be bisected by the plane $CDEF$ . \nFor, since the triangle $CGF$ is equal to the triangle $CFB$ , and $ADE$ to $DEH$ , \n\nfor they are contained by planes equal both in multitude and in magnitude. [xi. Def. 10] \nHence the whole solid $AB$ is bisected by the plane $CDEF$ .\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

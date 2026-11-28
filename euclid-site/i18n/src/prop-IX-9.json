@@ -1,0 +1,11 @@
+{
+ "id": "prop IX.9",
+ "slug": "prop-IX-9",
+ "book": "IX",
+ "num": 9,
+ "title": "If as many numbers as we please beginning from an unit be in continued proportion, and the number after the unit be square, all the rest will also be square. And, if the number after the unit be cube, all the rest will also be cube.",
+ "body_md": "If as many numbers as we please beginning from an unit be in continued proportion, and the number after the unit be square, all the rest will also be square. And, if the number after the unit be cube, all the rest will also be cube.\n\nLet there be as many numbers as we please, $A, B, C, D,$ $E, F,$ beginning from an unit and in con \ntinued proportion, and let $A$ , the number after the unit, be square; \nI say that all the rest will also be square. \nNow it has been proved that $B$ , the third from the unit, is square, as are also all those which leave out one; [ix. 8] \nI say that all the rest are also square. \nFor, since $A, B, C$ are in continued proportion, and $A$ is square, \ntherefore $C$ is also square. \n[VII. 22] \nAgain, since $B, C, D$ are in continued proportion, and $B$ is square, \n$D$ is also square. \n[VII. 22] \nSimilarly we can prove that all the rest are also square. \nNext, let $A$ be cube; \nI say that all the rest are also cube. \nNow it has been proved that $C$ , the fourth from the unit, is cube, as also are all those which leave out two; [ix. 8] I say that all the rest are also cube. \nFor, since, as the unit is to $A$ , so is $A$ to $B$ , therefore the unit measures $A$ the same number of times as $A$ measures $B$ . \nBut the unit measures $A$ according to the units in it; therefore $A$ also measures $B$ according to the units in itself; therefore $A$ by multiplying itself has made $B$ .\n\nAnd $A$ is cube. \nBut, if a cube number by multiplying itself make some number, the product is cube. [IX. 3] \nTherefore $B$ is also cube. \nAnd, since the four numbers $A, B, C, D$ are in continued proportion, \nand $A$ is cube, \n$D$ also is cube. \n[VIII. 23] \nFor the same reason \n$E$ is also cube, and similarly all the rest are cube.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

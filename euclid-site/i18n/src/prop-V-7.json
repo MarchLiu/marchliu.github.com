@@ -1,0 +1,11 @@
+{
+ "id": "prop V.7",
+ "slug": "prop-V-7",
+ "book": "V",
+ "num": 7,
+ "title": "Equal magnitudes have to the same the same ratio, as also has the same to equal magnitudes.",
+ "body_md": "Equal magnitudes have to the same the same ratio, as also has the same to equal magnitudes.\n\nLet $A$ , $B$ be equal magnitudes and $C$ any other, chance, magnitude; \nI say that each of the magnitudes $A$ , $B$ has the same ratio to $C$ , and $C$ has the same ratio to each of the magnitudes $A$ , $B$ . \nFor let equimultiples $D$ , $E$ of $A$ , $B$ be taken, and of $C$ another, chance, multiple $F$ . \nThen, since $D$ is the same multiple of $A$ that $E$ is of $B$ , while $A$ is equal to $B$ , \ntherefore $D$ is equal to $E$ . \nBut $F$ is another, chance, magnitude.\n\nIf therefore $D$ is in excess of $F$ , $E$ is also in excess of $F$ , if equal to it, equal; and, if less, less. \nAnd $D$ , $E$ are equimultiples of $A$ , $B$ , while $F$ is another, chance, multiple of $C$ ; \ntherefore, as $A$ is to $C$ , so is $B$ to $C$ . \n[v. Def. 5] \nI say next that $C$ also has the same ratio to each of the magnitudes $A$ , $B$ . \nFor, with the same construction, we can prove similarly that $D$ is equal to $E$ ; \nand $F$ is some other magnitude. \nIf therefore $F$ is in excess of $D$ , it is also in excess of $E$ , if equal, equal; and, if less, less. \nAnd $F$ is a multiple of $C$ , while $D$ , $E$ are other, chance, equimultiples of $A$ , $B$ ; \ntherefore, as $C$ is to $A$ , so is $C$ to $B$ . \n[v. Def. 5] \nTherefore etc. \nPORISM. From this it is manifest that, if any magnitudes are proportional, they will also be proportional inversely.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

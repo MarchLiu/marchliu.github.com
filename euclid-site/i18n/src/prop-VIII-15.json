@@ -1,0 +1,11 @@
+{
+ "id": "prop VIII.15",
+ "slug": "prop-VIII-15",
+ "book": "VIII",
+ "num": 15,
+ "title": "If a cube number measure a cube number, the side will also measure the side; and, if the side measure the side, the cube will also measure the cube.",
+ "body_md": "If a cube number measure a cube number, the side will also measure the side; and, if the side measure the side, the cube will also measure the cube.\n\nFor let the cube number $A$ measure the cube $B$ , and let $C$ be the side of $A$ and $D$ of $B$ ; \nI say that $C$ measures $D$ .\n\nFor let $C$ by multiplying itself make $E$ , and let $D$ by multiplying itself make $G$ ; further, let $C$ by multiplying $D$ make $F$ , and let $C$ , $D$ by multiplying $F$ make $H$ , $K$ respectively. \nNow it is manifest that $E$ , $F$ , $G$ and $A$ , $H$ , $K$ , $B$ are continuously proportional in the ratio of $C$ to $D$ . [viii. 11, 12] \nAnd, since $A$ , $H$ , $K$ , $B$ are continuously proportional, and $A$ measures $B$ , \ntherefore it also measures $H$ . \nAnd, as $A$ is to $H$ , so is $C$ to $D$ ; therefore $C$ also measures $D$ . \nNext, let $C$ measure $D$ ; \nI say that $A$ will also measure $B$ . \nFor, with the same construction, we can prove in a similar manner that $A$ , $H$ , $K$ , $B$ are continuously proportional in the ratio of $C$ to $D$ . \nAnd, since $C$ measures $D$ , and, as $C$ is to $D$ , so is $A$ to $H$ , therefore $A$ also measures $H$ , so that $A$ measures $B$ also.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

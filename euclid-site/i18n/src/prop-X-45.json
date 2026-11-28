@@ -1,0 +1,11 @@
+{
+ "id": "prop X.45",
+ "slug": "prop-X-45",
+ "book": "X",
+ "num": 45,
+ "title": "A major straight line is divided at one and the same point only.",
+ "body_md": "A major straight line is divided at one and the same point only.\n\nLet AB be a major straight line divided at C, so that AC, CB are incommensurable in square and make the sum of the squares on AC, CB rational, but the rectangle AC, CB medial ; [x. 39]\n\nI say that AB is not so divided at another point.\n\nFor, if possible, let it be divided at D also, so that AD, DB are also incommensurable in square and make the sum of the squares on AD, DB rational, but the rectangle contained by them medial.\n\nThen, since that by which the squares on AC, CB differ from the squares on AD, DB is also that by which twice the rectangle AD, DB differs from twice the rectangle AC, CB, while the squares on AC, CB exceed the squares on AD, DB by a rational area—for both are rational—therefore twice the rectangle AD, DB also exceeds twice the rectangle AC, CB by a rational area, though they are medial : which is impossible.\n\nTherefore a major straight line is not divided at different points ; therefore it is only divided at one and the same point.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

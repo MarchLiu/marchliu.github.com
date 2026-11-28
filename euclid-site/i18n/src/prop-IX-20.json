@@ -1,0 +1,11 @@
+{
+ "id": "prop IX.20",
+ "slug": "prop-IX-20",
+ "book": "IX",
+ "num": 20,
+ "title": "Prime numbers are more than any assigned multitude of prime numbers.",
+ "body_md": "Prime numbers are more than any assigned multitude of prime numbers.\n\nLet $A$ , $B$ , $C$ be the assigned prime numbers; \nI say that there are more prime numbers than $A$ , $B$ , $C$ . \nFor let the least number measured by $A$ , $B$ , $C$ be taken, \nand let it be $DE$ ; \nlet the unit $DF$ be added to $DE$ . \nThen $EF$ is either prime or not. \nFirst, let it be prime; \nthen the prime numbers $A$ , $B$ , $C$ , $EF$ have been found which are more than $A$ , $B$ , $C$ . \nNext, let $EF$ not be prime; \ntherefore it is measured by some prime number. \n[VII. 31] \nLet it be measured by the prime number $G$ . \nI say that $G$ is not the same with any of the numbers $A$ , $B$ , $C$ . \nFor, if possible, let it be so. \nNow $A$ , $B$ , $C$ measure $DE$ ; \ntherefore $G$ also will measure $DE$ . \nBut it also measures $EF$ . \nTherefore $G$ , being a number, will measure the remainder, the unit $DF$ : \nwhich is absurd. \nTherefore $G$ is not the same with any one of the numbers $A$ , $B$ , $C$ . \nAnd by hypothesis it is prime. \nTherefore the prime numbers $A$ , $B$ , $C$ , $G$ have been found which are more than the assigned multitude of $A$ , $B$ , $C$ .\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

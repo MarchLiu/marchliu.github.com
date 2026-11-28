@@ -1,0 +1,11 @@
+{
+ "id": "prop III.26",
+ "slug": "prop-III-26",
+ "book": "III",
+ "num": 26,
+ "title": "In equal circles equal angles stand on equal circumferences, whether they stand at the centres or at the circumferences.",
+ "body_md": "In equal circles equal angles stand on equal circumferences, whether they stand at the centres or at the circumferences.\n\nLet ABC, DEF be equal circles, and in them let there be equal angles, namely at the centres the angles BGC, EHF, and at the circumferences the angles BAC, EDF; I say that the circumference BKC is equal to the circumference ELF. \nFor let BC, EF be joined. \nNow, since the circles ABC, DEF are equal, \nthe radii are equal. \nThus the two straight lines BG, GC are equal to the two straight lines EH, HF; \nand the angle at G is equal to the angle at H; \ntherefore the base BC is equal to the base EF. [1. 4] \nAnd, since the angle at A is equal to the angle at D, \nthe segment BAC is similar to the segment EDF; \n[III. Def. 11] \nand they are upon equal straight lines. \nBut similar segments of circles on equal straight lines are equal to one another; [III. 24] \ntherefore the segment BAC is equal to EDF. \nBut the whole circle ABC is also equal to the whole circle DEF; \ntherefore the circumference BKC which remains is equal to the circumference ELF. \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": true,
+ "x60_lemma": false
+}

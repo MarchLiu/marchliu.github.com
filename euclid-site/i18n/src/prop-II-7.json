@@ -1,0 +1,11 @@
+{
+ "id": "prop II.7",
+ "slug": "prop-II-7",
+ "book": "II",
+ "num": 7,
+ "title": "If a straight line be cut at random, the square on the whole and that on one of the segments both together are equal to twice the rectangle contained by the whole and the 'said segment and the square on the remaining segment.",
+ "body_md": "If a straight line be cut at random, the square on the whole and that on one of the segments both together are equal to twice the rectangle contained by the whole and the 'said segment and the square on the remaining segment.\n\nFor let a straight line $AB$ be cut at random at the point $C$ ; \nI say that the squares on $AB, BC$ are equal to twice the rectangle contained by $AB, BC$ and the square on $CA$ . \nFor let the square $ADEB$ be described on $AB$ , [I. 46] and let the figure be drawn. \nThen, since $AG$ is equal to $GE$ , [I. 43] let $CF$ be added to each; \ntherefore the whole $AF$ is equal to the whole $CE$ . \nTherefore $AF, CE$ are double of $AF$ . \nBut $AF, CE$ are the gnomon $KLM$ and the square $CF$ ; therefore the gnomon $KLM$ and the square $CF$ are double of $AF$ .\n\nBut twice the rectangle $AB, BC$ is also double of $AF$ ; for $BF$ is equal to $BC$ ; \ntherefore the gnomon $KLM$ and the square $CF$ are equal to twice the rectangle $AB, BC$ . \nLet $DG$ , which is the square on $AC$ , be added to each ; therefore the gnomon $KLM$ and the squares $BG, GD$ are equal to twice the rectangle contained by $AB, BC$ and the square on $AC$ . \nBut the gnomon $KLM$ and the squares $BG, GD$ are the whole $ADEB$ and $CF$ , \nwhich are squares described on $AB, BC$ ; \ntherefore the squares on $AB, BC$ are equal to twice the rectangle contained by $AB, BC$ together with the square on $AC$ . \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

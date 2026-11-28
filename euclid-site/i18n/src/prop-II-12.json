@@ -1,0 +1,11 @@
+{
+ "id": "prop II.12",
+ "slug": "prop-II-12",
+ "book": "II",
+ "num": 12,
+ "title": "In obtuse- angled triangles the square on the side subtending the obtuse angle is greater than the squares on the sides containing the obtuse angle by twice the rectangle contained by one of the sides about the obtuse angle, namely that on which the",
+ "body_md": "In obtuse- angled triangles the square on the side subtending the obtuse angle is greater than the squares on the sides containing the obtuse angle by twice the rectangle contained by one of the sides about the obtuse angle, namely that on which the\n\nperpendicular falls, and the straight line cut off outside by the perpendicular towards the obtuse angle.\n\nLet $ABC$ be an obtuse- angled triangle having the angle $BAC$ obtuse, and let $BD$ be drawn from the point $B$ perpendicular to $CA$ produced; \nI say that the square on $BC$ is greater than the squares on $BA$ , $AC$ by twice the rectangle contained by $CA$ , $AD$ . \nFor, since the straight line $CD$ has been cut at random at the point $A$ , the square on $DC$ is equal to the squares on $CA$ , $AD$ and twice the rectangle contained by $CA$ , $AD$ . [11. 4] \nLet the square on $DB$ be added to each; \ntherefore the squares on $CD$ , $DB$ are equal to the squares on $CA$ , $AD$ , $DB$ and twice the rectangle $CA$ , $AD$ . \nBut the square on $CB$ is equal to the squares on $CD$ , $DB$ , for the angle at $D$ is right; [1. 47] \nand the square on $AB$ is equal to the squares on $AD$ , $DB$ ; [1. 47] \ntherefore the square on $CB$ is equal to the squares on $CA$ , $AB$ and twice the rectangle contained by $CA$ , $AD$ ; \nso that the square on $CB$ is greater than the squares on $CA$ , $AB$ by twice the rectangle contained by $CA$ , $AD$ . \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

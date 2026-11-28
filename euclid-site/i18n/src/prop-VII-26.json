@@ -1,0 +1,11 @@
+{
+ "id": "prop VII.26",
+ "slug": "prop-VII-26",
+ "book": "VII",
+ "num": 26,
+ "title": "If two numbers be prime to two numbers, both to each, their products also will be prime to one another.",
+ "body_md": "If two numbers be prime to two numbers, both to each, their products also will be prime to one another.\n\nFor let the two numbers $\\mathcal{A}$ , $B$ be prime to the two numbers $C$ , $D$ , both to each, and let $\\mathcal{A}$ by multiplying $B$ make $E$ , and let $C$ by multiplying $D$ make $F$ ; \nmake $E$ , and let $C$ by multiplying $D$ make $F$ ; \nI say that $E$ , $F$ are prime to one another. \nFor, since each of the numbers $\\mathcal{A}$ , $B$ is prime to $C$ , therefore the product of $\\mathcal{A}$ , $B$ will also be prime to $C$ . [VII. 24] \nBut the product of $\\mathcal{A}$ , $B$ is $E$ ; therefore $E$ , $C$ are prime to one another. \nFor the same reason $E$ , $D$ are also prime to one another. \nTherefore each of the numbers $C$ , $D$ is prime to $E$ . \nTherefore the product of $C$ , $D$ will also be prime to $E$ . \n[VII. 24] \nBut the product of $C$ , $D$ is $F$ . \nTherefore $E$ , $F$ are prime to one another.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

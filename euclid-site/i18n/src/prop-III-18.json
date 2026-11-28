@@ -1,0 +1,11 @@
+{
+ "id": "prop III.18",
+ "slug": "prop-III-18",
+ "book": "III",
+ "num": 18,
+ "title": "If a straight line touch a circle, and a straight line be joined from the centre to the point of contact, the straight line so joined will be perpendicular to the tangent.",
+ "body_md": "If a straight line touch a circle, and a straight line be joined from the centre to the point of contact, the straight line so joined will be perpendicular to the tangent.\n\nFor let a straight line DE touch the circle ABC at the point C, let the centre F of the \ncircle ABC be taken, and let FC be joined from F to C; I say that FC is perpendicular to DE. \nFor, if not, let FG be drawn from F perpendicular to DE. \nThen, since the angle FGC is right, \nthe angle FCG is acute; [1. 17] and the greater angle is subtended by the greater side; \n[1. 19] \ntherefore FC is greater than FG. \nBut FC is equal to FB; \ntherefore FB is also greater than FG, \nthe less than the greater: which is impossible. \nTherefore FG is not perpendicular to DE. \nSimilarly we can prove that neither is any other straight line except FC; \ntherefore FC is perpendicular to DE. \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": true,
+ "x60_lemma": false
+}

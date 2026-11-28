@@ -1,0 +1,11 @@
+{
+ "id": "prop I.38",
+ "slug": "prop-I-38",
+ "book": "I",
+ "num": 38,
+ "title": "Triangles which are on equal bases and in the same parallels are equal to one another.",
+ "body_md": "Triangles which are on equal bases and in the same parallels are equal to one another.\n\nLet ABC, DEF be triangles on equal bases BC, EF and in the same parallels BF, AD; \nI say that the triangle ABC is equal to the triangle DEF. \nFor let AD be produced in both directions to G, H; \nthrough B let BG be drawn parallel to CA, [1. 31] \nand through F let FH be drawn parallel to DE. \nThen each of the figures GBCA, DEFH is a parallelogram; \nand GBCA is equal to DEFH;\n\nfor they are on equal bases $BC$ , $EF$ and in the same parallels $BF$ , $GH$ . [1. 36] \nMoreover the triangle $ABC$ is half of the parallelogram $GBCA$ ; for the diameter $AB$ bisects it. [1. 34] \nAnd the triangle $FED$ is half of the parallelogram $DEFH$ ; for the diameter $DF$ bisects it. [1. 34] \n[But the halves of equal things are equal to one another.] \nTherefore the triangle $ABC$ is equal to the triangle $DEF$ . \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

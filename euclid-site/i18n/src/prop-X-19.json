@@ -1,0 +1,11 @@
+{
+ "id": "prop X.19",
+ "slug": "prop-X-19",
+ "book": "X",
+ "num": 19,
+ "title": "The rectangle contained by rational straight lines commensurable in length is rational.",
+ "body_md": "The rectangle contained by rational straight lines commensurable in length is rational. For let the rectangle A C be contained by the rational straight lines AB, BC commensurable in\n\nI say that A C is rational. For on AB let the square AD be described; therefore AD is rational. [x. DeL 4] And, since A B is commensurable ill length with BC, while AB is equal to BD, therefore BD is commensurable in length with BC. Therefore DA is commensurable with A C. [x. r r J But DA is rational; Therefore etc.",
+ "source": "heath-pdf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

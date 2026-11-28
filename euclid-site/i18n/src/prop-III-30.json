@@ -1,0 +1,11 @@
+{
+ "id": "prop III.30",
+ "slug": "prop-III-30",
+ "book": "III",
+ "num": 30,
+ "title": "To bisect a given circumference.",
+ "body_md": "To bisect a given circumference.\n\nLet $A D B$ be the given circumference; thus it is required to bisect the circumference $A D B$ . \nLet $A B$ be joined and bisected at $C$ ; from the point $C$ let $C D$ be drawn at right angles to the straight line $A B$ and let $A D$ , $D B$ be joined. \nThen, since $A C$ is equal to $C B$ , and $C D$ is common, \nthe two sides $A C$ , $C D$ are equal to the two sides $B C$ , $C D$ ; and the angle $A C D$ is equal to the angle $B C D$ , for each is right; \ntherefore the base $A D$ is equal to the base $D B$ . [I. 4] \nBut equal straight lines cut off equal circumferences, the greater equal to the greater, and the less to the less; [III. 28] \nand each of the circumferences $A D$ , $D B$ is less than a semicircle; \ntherefore the circumference $A D$ is equal to the circumference $D B$ . \nTherefore the given circumference has been bisected at the point $D$ .\n\nQ. E. F.",
+ "source": "heath-shelf",
+ "book3_numbering_note": true,
+ "x60_lemma": false
+}

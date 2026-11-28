@@ -1,0 +1,11 @@
+{
+ "id": "prop IV.11",
+ "slug": "prop-IV-11",
+ "book": "IV",
+ "num": 11,
+ "title": "In a given circle to inscribe an equilateral and equiangular pentagon.",
+ "body_md": "In a given circle to inscribe an equilateral and equiangular pentagon.\n\nLet $ABCDE$ be the given circle; thus it is required to inscribe in the circle $ABCDE$ an equilateral and equiangular pentagon. \nLet the isosceles triangle $FGH$ be set out having each of the angles at $G$ , $H$ double of the angle at $F$ ; \n[iv. 10] let there be inscribed in the circle $ABCDE$ the triangle $ACD$ equiangular with the triangle $FGH$ , so \nthat the angle $CAD$ is equal to the angle at $F$ and the angles at $G$ , $H$ respectively equal to the angles $ACD$ , $CDA$ ; [iv. 2] therefore each of the angles $ACD$ , $CDA$ is also double of the angle $CAD$ . \nNow let the angles $ACD$ , $CDA$ be bisected respectively by the straight lines $CE$ , $DB$ [i. 9], and let $AB$ , $BC$ , $DE$ , $EA$ be joined. \nThen, since each of the angles $ACD$ , $CDA$ is double of the angle $CAD$ , \nand they have been bisected by the straight lines $CE$ , $DB$ ,\n\ntherefore the five angles $DAC, ACE, ECD, CDB, BDA$ are equal to one another. \nBut equal angles stand on equal circumferences; [III. 26] therefore the five circumferences $AB, BC, CD, DE, EA$ are equal to one another. \nBut equal circumferences are subtended by equal straight lines; [III. 29] \ntherefore the five straight lines $AB, BC, CD, DE, EA$ are equal to one another; \ntherefore the pentagon $ABCDE$ is equilateral. \nI say next that it is also equiangular. \nFor, since the circumference $AB$ is equal to the circumference $DE$ , let $BCD$ be added to each; \ntherefore the whole circumference $ABCD$ is equal to the whole circumference $EDCB$ . \nAnd the angle $AED$ stands on the circumference $ABCD$ , and the angle $BAE$ on the circumference $EDCB$ ; \ntherefore the angle $BAE$ is also equal to the angle $AED$ . [III. 27] \nFor the same reason \neach of the angles $ABC, BCD, CDE$ is also equal to each of the angles $BAE, AED$ ; \ntherefore the pentagon $ABCDE$ is equiangular. \nBut it was also proved equilateral; \ntherefore in the given circle an equilateral and equiangular pentagon has been inscribed.\n\nQ. E. F.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>prop X.99 | Euclid’s Elements (Heath)</title>
+<style>
+  :root {
+    --paper: #fbfaf7; --ink: #182230; --muted: #5f6b7a; --line: #d8d0c0;
+    --accent: #76520f; --accent-soft: #f1e4c3; --link: #174ea6; --panel: #fffdf8;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--paper); color: var(--ink); }
+  body {
+    margin: 0; font-family: ui-serif, Georgia, "Times New Roman", serif;
+    line-height: 1.62; font-size: 17px;
+  }
+  a { color: var(--link); text-underline-offset: 0.16em; }
+  a:hover { color: #0b3d91; }
+  :where(a, button):focus-visible { outline: 3px solid #b7791f; outline-offset: 3px; }
+  .site-header {
+    position: sticky; top: 0; z-index: 5; background: rgba(251,250,247,.96);
+    border-bottom: 1px solid var(--line); backdrop-filter: blur(4px);
+  }
+  .nav-inner {
+    max-width: 1040px; margin: 0 auto; padding: .75rem 1rem;
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  }
+  .home-link { font-weight: 700; text-decoration: none; }
+  .home-link:hover { text-decoration: underline; }
+  .book-chip {
+    color: var(--muted); font-size: .88rem; white-space: nowrap;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main { max-width: 1040px; margin: 0 auto; padding: 2rem 1rem 3rem; }
+  article > header {
+    border-bottom: 2px solid var(--line); margin-bottom: 1.4rem; padding-bottom: 1rem;
+  }
+  .kicker {
+    margin: 0 0 .3rem; color: var(--accent); font-size: .86rem; letter-spacing: .08em;
+    text-transform: uppercase; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  h1 { margin: 0 0 .65rem; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.12; }
+  h2 { margin: 1.7rem 0 .65rem; font-size: 1.35rem; line-height: 1.25; }
+  .enunciation {
+    margin: 0; font-size: clamp(1.1rem, 2vw, 1.35rem); line-height: 1.48; color: #263446;
+  }
+  .figure-card {
+    margin: 1.5rem 0 1.8rem; border: 1px solid var(--line); border-radius: 12px;
+    overflow: hidden; background: #fff; box-shadow: 0 2px 12px rgba(40,32,15,.06);
+  }
+  .figure-canvas {
+    background: #f8f5ee; display: grid; place-items: center; padding: .8rem;
+  }
+  .figure-canvas img, .figure-canvas svg {
+    display: block; max-width: 100%; height: auto; object-fit: contain;
+  }
+  .figure-canvas img { max-height: 520px; }
+  figcaption {
+    padding: .7rem .95rem; color: var(--muted); font-size: .88rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    border-top: 1px solid var(--line);
+  }
+  .prose {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+    padding: clamp(1rem, 2.5vw, 1.6rem);
+  }
+  .prose p { margin: 0 0 1rem; }
+  .prose p:last-child { margin-bottom: 0; }
+  .math { font-family: Georgia, "Times New Roman", serif; font-style: italic; white-space: nowrap; }
+  .qed { text-align: right; font-weight: 700; letter-spacing: .08em; }
+  .missing { color: #8a3b12; }
+  .link-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem;
+  }
+  .link-card {
+    border: 1px solid var(--line); border-radius: 12px; background: var(--panel); padding: 1rem;
+  }
+  .link-card h2 { margin-top: 0; font-size: 1.12rem; }
+  .link-card ul { margin: 0; padding-left: 1.25rem; columns: 2; column-gap: 1.8rem; }
+  .link-card li { break-inside: avoid; margin: .18rem 0; }
+  .empty-note, .caveat, .source-note {
+    color: var(--muted); font-size: .92rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .source-note {
+    margin: 0 0 1rem; padding: .75rem .9rem; border: 1px solid #dfc98f;
+    border-radius: 8px; background: #fff8df;
+  }
+  .caveat {
+    margin-top: 1.5rem; padding: .85rem 1rem; background: #f6f1e5;
+    border-left: 4px solid var(--accent-soft); border-radius: 6px;
+  }
+  footer {
+    max-width: 1040px; margin: 0 auto; padding: 0 1rem 2rem; color: var(--muted);
+    font-size: .86rem; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .bottom-nav { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+  @media (max-width: 720px) {
+    .link-grid { grid-template-columns: 1fr; }
+    .link-card ul { columns: 1; }
+    main { padding-top: 1.25rem; }
+  }
+
+  .lang-toggle {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: .82rem; font-weight: 700; padding: .28rem .7rem; cursor: pointer;
+    border: 1.5px solid var(--accent); border-radius: 999px; background: #fffdf5;
+    color: var(--accent); white-space: nowrap; min-width: 3.2rem;
+  }
+  .lang-toggle:hover { background: var(--accent-soft); }
+  .nav-right { display: flex; align-items: center; gap: .8rem; }
+  .zh-fallback-sep { border: none; border-top: 1px dashed var(--line); margin: 1rem 0; }
+  .translation-credit {
+    color: var(--muted); font-size: .85rem; margin-top: 1.2rem !important;
+    border-top: 1px solid var(--line); padding-top: .6rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  [data-lang-el][hidden] { display: none !important; }
+  div.prose[data-lang-el] { margin-top: 0; }
+  div.prose[data-lang-el="zh"] { background: #fdfbf4; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav-inner" aria-label="Primary">
+    <a class="home-link" href="index.html"><span data-lang-el="en">← Back to dependency graph</span><span data-lang-el="zh" hidden>← 返回依赖关系图</span></a>
+    <span class="nav-right">
+      <span class="book-chip"><span data-lang-el="en">Book X · Proposition 99</span><span data-lang-el="zh" hidden>卷 X · 命题 99</span></span>
+      <button class="lang-toggle" type="button" aria-pressed="false">中文</button>
+    </span>
+  </nav>
+</header>
+<main>
+  <article>
+    <header>
+      <p class="kicker"><span data-lang-el="en">Euclid’s Elements · Heath edition data</span><span data-lang-el="zh" hidden>欧几里得《几何原本》· Heath 版本数据</span></p>
+      <h1>prop X.99</h1>
+      <p class="enunciation"><span data-lang-el="en">The square on a second apotome of a medial straight line applied to a rational straight line produces as breadth a third apotome.</span><span data-lang-el="zh" hidden>中项线的第二余线上的正方形贴于一条有理直线，产生作为宽的第三余线。</span></p>
+    </header>
+
+    <figure class="figure-card">
+      <div class="figure-canvas"><svg role="img" aria-labelledby="fig-title fig-desc" viewBox="0 0 640 340" xmlns="http://www.w3.org/2000/svg">
+  <title id="fig-title">Program-generated schematic for prop X.99</title>
+  <desc id="fig-desc">Approximate parallelogram schematic using lettered points A, B, C, D, E, F, G, H extracted from the proposition text. It is not metrically accurate.</desc>
+  <rect width="640" height="340" fill="#f8f5ee"/>
+  <polygon points="210,80 510,80 430,280 130,280" fill="none" stroke="#52606d" stroke-width="2.4" stroke-linejoin="round"/>
+  <line x1="210.0" y1="80.0" x2="510.0" y2="80.0" stroke="#2f62c9" stroke-width="1.5" opacity="0.36"/><line x1="210.0" y1="80.0" x2="280.0" y2="280.0" stroke="#2f62c9" stroke-width="1.5" opacity="0.36"/><line x1="510.0" y1="80.0" x2="280.0" y2="280.0" stroke="#2f62c9" stroke-width="1.5" opacity="0.36"/><line x1="430.0" y1="280.0" x2="130.0" y2="280.0" stroke="#2f62c9" stroke-width="1.5" opacity="0.36"/><line x1="430.0" y1="280.0" x2="360.0" y2="80.0" stroke="#2f62c9" stroke-width="1.5" opacity="0.36"/><line x1="430.0" y1="280.0" x2="470.0" y2="180.0" stroke="#2f62c9" stroke-width="1.5" opacity="0.36"/><line x1="430.0" y1="280.0" x2="170.0" y2="180.0" stroke="#2f62c9" stroke-width="1.5" opacity="0.36"/><line x1="360.0" y1="80.0" x2="470.0" y2="180.0" stroke="#2f62c9" stroke-width="1.5" opacity="0.36"/>
+  <circle cx="210.0" cy="80.0" r="4.2" fill="#111827"/><text x="210.0" y="102.0" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#111827">A</text><circle cx="510.0" cy="80.0" r="4.2" fill="#111827"/><text x="510.0" y="102.0" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#111827">B</text><circle cx="430.0" cy="280.0" r="4.2" fill="#111827"/><text x="430.0" y="271.0" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#111827">C</text><circle cx="130.0" cy="280.0" r="4.2" fill="#111827"/><text x="130.0" y="271.0" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#111827">D</text><circle cx="360.0" cy="80.0" r="4.2" fill="#111827"/><text x="360.0" y="102.0" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#111827">E</text><circle cx="470.0" cy="180.0" r="4.2" fill="#111827"/><text x="470.0" y="171.0" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#111827">F</text><circle cx="280.0" cy="280.0" r="4.2" fill="#111827"/><text x="280.0" y="271.0" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#111827">G</text><circle cx="170.0" cy="180.0" r="4.2" fill="#111827"/><text x="170.0" y="171.0" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#111827">H</text>
+  <text x="320" y="326" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#6b7280">schematic letter layout — not to scale</text>
+</svg></div>
+      <figcaption><span data-lang-el="en">Program-generated schematic reconstructed only from lettered points and construction words in the proposition text. It is not Heath’s or Fitzpatrick’s original figure and is not metrically accurate.</span><span data-lang-el="zh" hidden>本示意图由程序仅根据命题文本中的字母点与作图用词重建生成。它不是 Heath 或 Fitzpatrick 的原图，尺寸也不精确。</span></figcaption>
+    </figure>
+
+    <section aria-labelledby="full-text-heading">
+      <h2 id="full-text-heading"><span data-lang-el="en">Full text</span><span data-lang-el="zh" hidden>全文</span></h2>
+      
+      <div class="prose" data-lang-el="en">
+<p>The square on a second apotome of a medial straight line applied to a rational straight line produces as breadth a third apotome.</p>
+<p>Let <span class="math">AB</span> be a second apotome of a medial straight line, and <span class="math">CD</span> rational, and to <span class="math">CD</span> let there be applied <span class="math">CE</span> equal to the square on <span class="math">AB</span>, producing <span class="math">CF</span> as breadth; I say that <span class="math">CF</span> is a third apotome.</p>
+<p>For let <span class="math">BG</span> be the annex to <span class="math">AB</span>; therefore <span class="math">AG, GB</span> are medial straight lines commensurable in square only which contain a medial rectangle. [x. Let <span class="math">CH</span> equal to the square on <span class="math">AG</span> be applied to <span class="math">CD</span>, producing <span class="math">CK</span> as breadth, and let <span class="math">KL</span> equal to the square on <span class="math">BG</span> be applied to <span class="math">KH</span>, producing <span class="math">KM</span> as breadth; therefore <span class="math">CL</span> is also medial. [x. I5 and 23, Por.] And it is applied to the rational straight line <span class="math">CD</span>, producing <span class="math">CM</span> as breadth; therefore <span class="math">CM</span> is rational and incommensurable in length with <span class="math">CD</span>. Now, since the whole <span class="math">CL</span> is equal to the squares on <span class="math">AG</span>, <span class="math">GB</span>, and, in these, <span class="math">CE</span> is equal to the square on <span class="math">AB</span>, therefore the remainder <span class="math">LF</span> is equal to twice the rectangle <span class="math">AG, GB</span>. Let then <span class="math">FM</span> be bisected at the point <span class="math">N</span>, and let <span class="math">NO</span> be drawn parallel to <span class="math">CD</span>; therefore each of the rectangles <span class="math">FO, NL</span> is equal to the rectangle <span class="math">AG, GB</span>.</p>
+<p>therefore <span class="math">FL</span> is also medial. And it is applied to the rational straight line <span class="math">EF</span>, producing <span class="math">FM</span> as breadth; therefore <span class="math">FM</span> is also rational and incommensurable in length with <span class="math">CD</span>. And, since <span class="math">AG, GB</span> are commensurable in square only, therefore <span class="math">AG</span> is incommensurable in length with <span class="math">GB</span>; and twice the rectangle <span class="math">AG, GB</span> with the rectangle <span class="math">AG, GB</span>; But <span class="math">CL</span> is equal to the squares on <span class="math">AG, GB</span>, and <span class="math">FL</span> is equal to twice the rectangle <span class="math">AG, GB</span>; therefore <span class="math">CL</span> is also incommensurable with <span class="math">FL</span>. But, as <span class="math">CL</span> is to <span class="math">FL</span>, so is <span class="math">CM</span> to <span class="math">FM</span>; therefore <span class="math">CM</span> is incommensurable in length with <span class="math">FM</span>. And both are rational; therefore <span class="math">CM, MF</span> are rational straight lines commensurable in square only; therefore <span class="math">CF</span> is an apotome. I say next that it is also a third apotome. For, since the square on <span class="math">AG</span> is commensurable with the square on <span class="math">GB</span>, therefore <span class="math">CH</span> is also commensurable with <span class="math">KL</span>, so that <span class="math">CK</span> is also commensurable with <span class="math">KM</span>. And, since the rectangle <span class="math">AG, GB</span> is a mean proportional between the squares on <span class="math">AG, GB</span>, and <span class="math">CH</span> is equal to the square on <span class="math">AG</span>, <span class="math">KL</span> equal to the square on <span class="math">GB</span>, and <span class="math">NL</span> equal to the rectangle <span class="math">AG, GB</span>, therefore <span class="math">NL</span> is also a mean proportional between <span class="math">CH, KL</span>; therefore, as <span class="math">CH</span> is to <span class="math">NL</span>, so is <span class="math">NL</span> to <span class="math">KL</span>.</p>
+<p>But, as <span class="math">CH</span> is to <span class="math">NL</span>, so is <span class="math">CK</span> to <span class="math">NM</span>, and, as <span class="math">NL</span> is to <span class="math">KL</span>, so is <span class="math">NM</span> to <span class="math">KM</span>; therefore, as <span class="math">CK</span> is to <span class="math">MN</span>, so is <span class="math">MN</span> to <span class="math">KM</span>; Since then <span class="math">CM, MF</span> are two unequal straight lines, and a parallelogram equal to the fourth part of the square on <span class="math">FM</span> and deficient by a square figure has been applied to <span class="math">CM</span>, and divides it into commensurable parts, therefore the square on <span class="math">CM</span> is greater than the square on <span class="math">MF</span> by the square on a straight line commensurable with <span class="math">CM</span>. And neither of the straight lines <span class="math">CM, MF</span> is commensurable in length with the rational straight line <span class="math">CD</span> set out; therefore <span class="math">CF</span> is a third apotome. [ <span class="math">\mathrm{x}</span>. Deff. III. Therefore etc.</p>
+<p class="qed">Q. E. D.</p>
+      </div>
+      <div class="prose" data-lang-el="zh" hidden>
+<p>中项线的第二余线上的正方形贴于一条有理直线，产生作为宽的第三余线。</p>
+<p>设 <span class="math">AB</span> 为中项线的第二余线，<span class="math">CD</span> 为有理直线， 并把等于 <span class="math">AB</span> 上正方形的 <span class="math">CE</span> 贴于 <span class="math">CD</span>，产生 <span class="math">CF</span> 作为宽； 我说，<span class="math">CF</span> 是第三余线。</p>
+<p>因为，设 <span class="math">BG</span> 为 <span class="math">AB</span> 的附加线； 所以 <span class="math">AG</span>、<span class="math">GB</span> 是仅平方可公度且所夹矩形为中项的中项线。[X. 75] 把等于 <span class="math">AG</span> 上正方形的 <span class="math">CH</span> 贴于 <span class="math">CD</span>，产生 <span class="math">CK</span> 作为宽， 再把等于 <span class="math">BG</span> 上正方形的 <span class="math">KL</span> 贴于 <span class="math">KH</span>，产生 <span class="math">KM</span> 作为宽； 所以整体 <span class="math">CL</span> 等于 <span class="math">AG</span>、<span class="math">GB</span> 上的正方形之和； 所以 <span class="math">CL</span> 也是中项的。[X. 15 和 23，推论] 而它贴于有理直线 <span class="math">CD</span>，产生 <span class="math">CM</span> 作为宽； 所以 <span class="math">CM</span> 是有理的，且与 <span class="math">CD</span> 长度不可公度。[X. 22]</p>
+<p>那么，由于整体 <span class="math">CL</span> 等于 <span class="math">AG</span>、<span class="math">GB</span> 上的正方形之和，且其中 <span class="math">CE</span> 等于 <span class="math">AB</span> 上的正方形， 所以余量 <span class="math">LF</span> 等于二倍矩形 <span class="math">AG</span>、<span class="math">GB</span>。[II. 7] 于是在点 <span class="math">N</span> 处平分 <span class="math">FM</span>，并作 <span class="math">NO</span> 平行于 <span class="math">CD</span>； 所以矩形 <span class="math">FO</span>、<span class="math">NL</span> 各自等于矩形 <span class="math">AG</span>、<span class="math">GB</span>。 而二倍矩形 <span class="math">AG</span>、<span class="math">GB</span> 是中项的； 所以 <span class="math">FL</span> 也是中项的。 而它贴于有理直线 <span class="math">EF</span>，产生 <span class="math">FM</span> 作为宽； 所以 <span class="math">FM</span> 也是有理的，且与 <span class="math">CD</span> 长度不可公度。[X. 22] 又，由于 <span class="math">AG</span>、<span class="math">GB</span> 仅平方可公度，所以 <span class="math">AG</span> 与 <span class="math">GB</span> 长度不可公度； 所以 <span class="math">AG</span> 上的正方形与矩形 <span class="math">AG</span>、<span class="math">GB</span> 不可公度。[X. 11] 而 <span class="math">AG</span>、<span class="math">GB</span> 上的正方形之和与 <span class="math">AG</span> 上的正方形可公度，[X. 15] 且二倍矩形 <span class="math">AG</span>、<span class="math">GB</span> 与矩形 <span class="math">AG</span>、<span class="math">GB</span> 可公度；[X. 6] 所以 <span class="math">AG</span>、<span class="math">GB</span> 上的正方形之和与二倍矩形 <span class="math">AG</span>、<span class="math">GB</span> 不可公度。[X. 13] 而 <span class="math">CL</span> 等于 <span class="math">AG</span>、<span class="math">GB</span> 上的正方形之和，<span class="math">FL</span> 等于二倍矩形 <span class="math">AG</span>、<span class="math">GB</span>； 所以 <span class="math">CL</span> 也与 <span class="math">FL</span> 不可公度。 而 <span class="math">CL</span> 比 <span class="math">FL</span> 如同 <span class="math">CM</span> 比 <span class="math">FM</span>；[VI. 1] 所以 <span class="math">CM</span> 与 <span class="math">FM</span> 长度不可公度。[X. 11] 而两者都是有理的； 所以 <span class="math">CM</span>、<span class="math">MF</span> 是仅平方可公度的有理直线； 所以 <span class="math">CF</span> 是余线。[X. 73]</p>
+<p>我又说，它还是第三余线。</p>
+<p>因为，由于 <span class="math">AG</span> 上的正方形与 <span class="math">GB</span> 上的正方形可公度， 所以 <span class="math">CH</span> 也与 <span class="math">KL</span> 可公度， 于是 <span class="math">CK</span> 也与 <span class="math">KM</span> 可公度。[VI. 1，X. 11] 又，由于矩形 <span class="math">AG</span>、<span class="math">GB</span> 是 <span class="math">AG</span>、<span class="math">GB</span> 上的正方形之间的比例中项， 且 <span class="math">CH</span> 等于 <span class="math">AG</span> 上的正方形， <span class="math">KL</span> 等于 <span class="math">GB</span> 上的正方形， <span class="math">NL</span> 等于矩形 <span class="math">AG</span>、<span class="math">GB</span>， 所以 <span class="math">NL</span> 也是 <span class="math">CH</span>、<span class="math">KL</span> 之间的比例中项； 所以 <span class="math">CH</span> 比 <span class="math">NL</span> 如同 <span class="math">NL</span> 比 <span class="math">KL</span>。 而 <span class="math">CH</span> 比 <span class="math">NL</span> 如同 <span class="math">CK</span> 比 <span class="math">NM</span>， 且 <span class="math">NL</span> 比 <span class="math">KL</span> 如同 <span class="math">NM</span> 比 <span class="math">KM</span>；[VI. 1] 所以 <span class="math">CK</span> 比 <span class="math">MN</span> 如同 <span class="math">MN</span> 比 <span class="math">KM</span>；[V. 11] 所以矩形 <span class="math">CK</span>、<span class="math">KM</span> 等于 <span class="math">MN</span> 上的正方形，即 <span class="math">FM</span> 上正方形的四分之一。[VI. 17]</p>
+<p>那么，由于 <span class="math">CM</span>、<span class="math">MF</span> 是两条不相等的直线，且等于 <span class="math">FM</span> 上正方形四分之一且亏缺一个正方形的平行四边形已贴于 <span class="math">CM</span>，并把它分成可公度的两段， 所以 <span class="math">CM</span> 上的正方形大于 <span class="math">MF</span> 上的正方形，其差为一条与 <span class="math">CM</span> 可公度的直线上的正方形。[X. 17] 而直线 <span class="math">CM</span>、<span class="math">MF</span> 无一与所设的有理直线 <span class="math">CD</span> 长度可公度； 所以 <span class="math">CF</span> 是第三余线。[X. 定义 III. 3]</p>
+<p>因此等等。</p>
+<p class="qed">证毕</p>
+<p class="translation-credit">中文译文为 AI 辅助翻译（依据 Heath/Fitzpatrick 英文文本），术语遵循全站统一术语表（i18n/glossary.md）。如有疑义请以英文原文为准。</p>
+      </div>
+    </section>
+
+    <div class="link-grid">
+      <section class="link-card" aria-labelledby="uses-heading">
+        <h2 id="uses-heading"><span data-lang-el="en">Uses / depends on</span><span data-lang-el="zh" hidden>使用 / 依赖于</span> (10)</h2>
+        <ul><li><a href="prop-II-7.html">prop II.7</a></li><li><a href="prop-V-11.html">prop V.11</a></li><li><a href="prop-VI-1.html">prop VI.1</a></li><li><a href="prop-X-11.html">prop X.11</a></li><li><a href="prop-X-13.html">prop X.13</a></li><li><a href="prop-X-15.html">prop X.15</a></li><li><a href="prop-X-17.html">prop X.17</a></li><li><a href="prop-X-22.html">prop X.22</a></li><li><a href="prop-X-73.html">prop X.73</a></li><li><a href="prop-X-75.html">prop X.75</a></li></ul>
+      </section>
+      <section class="link-card" aria-labelledby="usedby-heading">
+        <h2 id="usedby-heading"><span data-lang-el="en">Cited by</span><span data-lang-el="zh" hidden>被引用</span> (0)</h2>
+        <p class="empty-note"><span data-lang-el="en">None recorded in the extracted dependency graph.</span><span data-lang-el="zh" hidden>在已提取的依赖关系图中没有记录。</span></p>
+      </section>
+    </div>
+
+    <p class="caveat"><span data-lang-el="en">Static page generated from local hypatia shelf data; body source on this page: <strong>Heath shelf text</strong>. Known Heath-source imperfections are otherwise preserved, including the Book III numbering anomaly and the fact that X.60 is a lemma in the source entry.</span><span data-lang-el="zh" hidden>本静态页面由本地 hypatia 知识架数据生成；本页正文来源：<strong>Heath 知识架文本</strong>。已知的 Heath 源数据瑕疵均按原样保留，包括卷三编号错位问题，以及 X.60 在源数据中实为一条引理。</span></p>
+    <nav class="bottom-nav" aria-label="Secondary">
+      <a href="index.html"><span data-lang-el="en">← Back to dependency graph home</span><span data-lang-el="zh" hidden>← 返回依赖关系图首页</span></a>
+    </nav>
+  </article>
+</main>
+<footer>
+  <span data-lang-el="en">Figure type on this page: program-generated schematic. All links are relative and the site is intended to work directly from <code>file://</code>.</span><span data-lang-el="zh" hidden>本页附图类型：程序生成示意图。所有链接均为相对链接，本站设计为直接通过 <code>file://</code> 使用。</span>
+</footer>
+<script>
+(function () {
+  var KEY = 'euclid-lang';
+  function current() {
+    try { return localStorage.getItem(KEY) || 'en'; } catch (e) { return 'en'; }
+  }
+  function apply(lang) {
+    document.documentElement.setAttribute('data-lang', lang);
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    document.querySelectorAll('[data-lang-el]').forEach(function (el) {
+      el.hidden = el.getAttribute('data-lang-el') !== lang;
+    });
+    document.querySelectorAll('.lang-toggle').forEach(function (btn) {
+      btn.textContent = lang === 'zh' ? 'EN' : '中文';
+      btn.setAttribute('aria-pressed', lang === 'zh' ? 'true' : 'false');
+      btn.setAttribute('title', lang === 'zh' ? 'Switch to English' : '切换到中文');
+    });
+  }
+  window.euclidSetLang = function (lang) {
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+    apply(lang);
+  };
+  document.addEventListener('click', function (ev) {
+    var btn = ev.target.closest && ev.target.closest('.lang-toggle');
+    if (!btn) return;
+    ev.preventDefault();
+    window.euclidSetLang(current() === 'zh' ? 'en' : 'zh');
+  });
+  apply(current());
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+ "id": "prop VIII.11",
+ "slug": "prop-VIII-11",
+ "book": "VIII",
+ "num": 11,
+ "title": "Between two square numbers there is one mean proportional number, and the square has to the square the ratio duplicate of that which the side has to the side.",
+ "body_md": "Between two square numbers there is one mean proportional number, and the square has to the square the ratio duplicate of that which the side has to the side.\n\nLet $A, B$ be square numbers, and let $C$ be the side of $A$ , and $D$ of $B$ ; I say that between $A, B$ there is one mean proportional number, and $A$ has to $B$ the ratio duplicate of that which $C$ has to $D$ . \nFor let $C$ by multiplying $D$ make $E$ . \nNow, since $A$ is a square and $C$ is its side, \ntherefore $C$ by multiplying itself has made $A$ . \nFor the same reason also $D$ by multiplying itself has made $B$ . \nSince then $C$ by multiplying the numbers $C, D$ has made $A, E$ respectively, \ntherefore, as $C$ is to $D$ , so is $A$ to $E$ . \nFor the same reason also, \nas $C$ is to $D$ , so is $E$ to $B$ . \nTherefore also, as $A$ is to $E$ , so is $E$ to $B$ . \nTherefore between $A, B$ there is one mean proportional number. \nI say next that $A$ also has to $B$ the ratio duplicate of that which $C$ has to $D$ . \nFor, since $A, E, B$ are three numbers in proportion, therefore $A$ has to $B$ the ratio duplicate of that which $A$ has to $E$ . [v. Def. 9] \nBut, as $A$ is to $E$ , so is $C$ to $D$ . \nTherefore $A$ has to $B$ the ratio duplicate of that which the side $C$ has to $D$ .\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

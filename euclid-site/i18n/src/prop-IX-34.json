@@ -1,0 +1,11 @@
+{
+ "id": "prop IX.34",
+ "slug": "prop-IX-34",
+ "book": "IX",
+ "num": 34,
+ "title": "If a number neither be one of those which are continually doubled from a dyad, nor have its half odd, it is both even- times even and even- times odd.",
+ "body_md": "If a number neither be one of those which are continually doubled from a dyad, nor have its half odd, it is both even- times even and even- times odd.\n\nFor let the number $A$ neither be one of those doubled from a dyad, nor have its half odd; \nI say that $A$ is both even- times even and even- times odd. \nNow that $A$ is even- times even is manifest; for it has not its half odd. \n[VII. Def. 8] \nI say next that it is also even- times odd. \nFor, if we bisect $A$ , then bisect its half, and do this continually, we shall come upon some odd number which will measure $A$ according to an even number. \nFor, if not, we shall come upon a dyad, and $A$ will be among those which are doubled from a dyad: which is contrary to the hypothesis.\n\nThus $\\mathcal{A}$ is even- times odd. \nBut it was also proved even- times even. \nTherefore $\\mathcal{A}$ is both even- times even and even- times odd.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

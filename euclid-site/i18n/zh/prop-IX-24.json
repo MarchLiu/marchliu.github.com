@@ -1,0 +1,8 @@
+{
+ "slug": "prop-IX-24",
+ "title_zh": "若从偶数中减去偶数，则其余数是偶数。",
+ "body_zh_md": "若从偶数中减去偶数，则其余数是偶数。\n\n因为，设从偶数 $AB$ 中减去偶数 $BC$：\n我说，余数 $CA$ 是偶数。\n因为，由于 $AB$ 是偶数，它有一个一半的部分。[VII. 定义 6]\n\n同理 $BC$ 也有一个一半的部分；因此余数［$CA$ 也有一个一半的部分，而且］$AC$ 是偶数。\n\n证毕",
+ "translator": "agent-round-2-batch-B06",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

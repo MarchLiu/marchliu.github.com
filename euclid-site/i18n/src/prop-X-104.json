@@ -1,0 +1,11 @@
+{
+ "id": "prop X.104",
+ "slug": "prop-X-104",
+ "book": "X",
+ "num": 104,
+ "title": "A straight line commensurable with an apotome of a medial straight line is an apotome of a medial straight line and the same in order.",
+ "body_md": "A straight line commensurable with an apotome of a medial straight line is an apotome of a medial straight line and the same in order.\n\nLet $A B$ be an opotome of a medial straight line, and let $C D$ be commensurable in length with $A B$;\nI say that $C D$ is also an apotome of a\nA $B$\nC\np\nF\nmedial straight line and the same in order with $A B$.\nFor, since $A B$ is an apotome of a medial straight line, let $E B$ be the annex to it.\nTherefore $A E, E B$ are medial straight lines commensurable in square only.\nLet it be contrived that, as $A B$ is to $C D$, so is $B E$ to $D F$;\ntherefore $A E$ is also commensurable with $C F$, and $B E$ with $D F$.\nBut $A E, E B$ are medial straight lines commensurable in square only;\ntherefore $C F, F D$ are also medial straight lines $[x .23]$ commensurable in square only;\ntherefore $C D$ is an apotome of a medial straight line. $[x .74,$\n\nI say next that it is also the same in order with $A B$.\nSince, as $A E$ is to $E B$, so is $C F$ to $F D$,\ntherefore also, as the square on $A E$ is to the rectangle $A E$, $E B$, so is the square on $C F$ to the rectangle $C F, F D$.\nTherefore, if the rectangle $A E, E B$ is rational, the rectangle $C F, F D$ will also be rational, $[x$. Def. 4$]$ and if the rectangle $A E, E B$ is medial, the rectangle $C F, F D$ is also medial.\nTherefore $C D$ is an apoptome of a medial straight line and the same in order with $A B$.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

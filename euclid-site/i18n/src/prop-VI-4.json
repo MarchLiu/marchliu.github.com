@@ -1,0 +1,11 @@
+{
+ "id": "prop VI.4",
+ "slug": "prop-VI-4",
+ "book": "VI",
+ "num": 4,
+ "title": "In equiangular triangles the sides about the equal angles are proportional, and those are corresponding sides which subtend the equal angles.",
+ "body_md": "In equiangular triangles the sides about the equal angles are proportional, and those are corresponding sides which subtend the equal angles.\n\nLet ABC, DCE be equiangular triangles having the \nangle ABC equal to the angle DCE, the angle BAC to the angle CDE, and further the angle ACB to the angle CED; \nI say that in the triangles ABC, DCE the sides about the equal angles are proportional, and those are corresponding sides which subtend the equal angles. \nFor let BC be placed in a straight line with CE. \nThen, since the angles ABC, ACB are less than two right angles, [1. 17] \nand the angle ACB is equal to the angle DEC, \ntherefore the angles ABC, DEC are less than two right angles; \ntherefore BA, ED, when produced, will meet. [1. Post. 5] \nLet them be produced and meet at F. \nNow, since the angle DCE is equal to the angle ABC, \nBF is parallel to CD. [1. 28] \nAgain, since the angle ACB is equal to the angle DEC, \nAC is parallel to FE. [1. 28] \nTherefore FACD is a parallelogram; therefore FA is equal to DC, and AC to FD. [1. 34] \nAnd, since AC has been drawn parallel to FE, one side of the triangle FBE, \ntherefore, as BA is to AF, so is BC to CE. [vi. 2] \nBut AF is equal to CD; \ntherefore, as BA is to CD, so is BC to CE, and alternately, as AB is to BC, so is DC to CE. [vi. 16] \nAgain, since CD is parallel to BF, therefore, as BC is to CE, so is FD to DE. [vi. 2] \nBut FD is equal to AC; \ntherefore, as BC is to CE, so is AC to DE, and alternately, as BC is to CA, so is CE to ED. [vi. 16]\n\nSince then it was proved that, as $AB$ is to $BC$ , so is $DC$ to $CE$ , and, as $BC$ is to $CA$ , so is $CE$ to $ED$ ; therefore, ex aequali, as $BA$ is to $AC$ , so is $CD$ to $DE$ . [v. 22] Therefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

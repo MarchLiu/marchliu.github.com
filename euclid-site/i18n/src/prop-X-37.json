@@ -1,0 +1,11 @@
+{
+ "id": "prop X.37",
+ "slug": "prop-X-37",
+ "book": "X",
+ "num": 37,
+ "title": "If two medial straight lines commensurable in square only and containing a rational rectangle be added together, the whole is irrational; and let it be called a first bimedial straight line.",
+ "body_md": "If two medial (straight-lines), commensurable in square only, which contain a rational (area), are added together then\nthe whole (straight-line) is irrational---let it be called a first bimedial (straight-line).\n\nFor let the  two medial (straight-lines), $AB$ and $BC$, \ncommensurable in square only, (and) containing a rational (area), be laid down together. I say that the\nwhole (straight-line), $AC$, is irrational.\n\nFor since $AB$ is incommensurable in length with $BC$, (the sum of)\nthe (squares) on $AB$ and $BC$ is thus also incommensurable with twice\nthe (rectangle contained) by $AB$ and $BC$ [see previous proposition].\nAnd, via composition, (the sum of) the (squares)  on $AB$ and $BC$,\nplus twice the (rectangle contained) by $AB$ and $BC$---that is, \nthe (square) on $AC$ [Prop.~2.4]---is incommensurable with the (rectangle contained) by $AB$ and $BC$\n[Prop.~10.16]. And the (rectangle contained) by\n$AB$ and $BC$ (is) rational---for $AB$ and $BC$ were assumed to\nenclose a rational (area). Thus, the (square) on $AC$ (is) irrational. Thus, $AC$ (is) irrational [Def.~10.4]---let it be called\na first bimedial (straight-line).\n\n(Which is) the very thing it was required to show.",
+ "source": "fitzpatrick",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

@@ -1,0 +1,11 @@
+{
+ "id": "prop III.12",
+ "slug": "prop-III-12",
+ "book": "III",
+ "num": 12,
+ "title": "If two circles touch one another externally, then the straight line joining their centers passes through the point of contact.",
+ "body_md": "Euclid's Elements, Book III, Proposition 12\n\n- \n\n\n\n\n\n\n\n\nProposition 12\n\nIf two circles touch one another externally, then the straight line joining their centers passes through the point of contact.\n\nIII.1\n\nLet the two circles *ABC* and *ADE* touch one another externally at the point *A.* Take the center *F* of *ABC,* and the center *G* of *ADE.*\n\n\n\n\n\nI say that the straight line joined from *F* to *G* passes through the point of contact at *A.*\n\n\nFor suppose it does not, but, if possible, let it pass as *FCDG.* Join *AF* and *AG.* \n\n\nThen, since the point *F* is the center of the circle *ABC, FA* equals *FC.* \n\n\nAgain, since the point *G* is the center of the circle *ADE, GA* equals GD.\n\nI.20\n\nBut *FA* was also proved equal to *FC,* therefore *FA* and *AG* equal *FC* and *GD,* so that the whole *FG* is greater than *FA* and *AG,* but it is also less, which is impossible.\n\n\nTherefore the straight line joined from *F* to *G* does not fail to pass through the point of contact at *A,* therefore it passes through it.\n\n\nTherefore *if two circles touch one another externally, then the straight line joining their centers passes through the point of contact.*\n\nQ.E.D.\n\n\n\nGuide\n\nThis proposition was probably added to the *Elements* after Euclid, perhaps by Heron or a later commentator.\n\n\nThis proposition is not used in the rest of the *Elements.*",
+ "source": "heath-shelf",
+ "book3_numbering_note": true,
+ "x60_lemma": false
+}

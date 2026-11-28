@@ -1,0 +1,9 @@
+{
+ "slug": "prop-IV-10",
+ "title_zh": "作一个等腰三角形，使其底边上的每个角都是顶角的二倍。",
+ "body_zh_md": "作一个等腰三角形，使其底边上的每个角都是顶角的二倍。\n\n任取一条直线 $AB$，设它在点 $C$ 被截断，使矩形 $AB$、$BC$ 等于 $CA$ 上的正方形；[II. 11]\n以 $A$ 为圆心、$AB$ 为距离作圆 $BDE$，\n并在圆 $BDE$ 内作直线 $BD$ 等于直线 $AC$——它不大于圆 $BDE$ 的直径。[IV. 1]\n连接 $AD$、$DC$，并在三角形 $ACD$ 外作外接圆 $ACD$。[IV. 5]\n那么，由于矩形 $AB$、$BC$ 等于 $AC$ 上的正方形，\n且 $AC$ 等于 $BD$，\n所以矩形 $AB$、$BC$ 等于 $BD$ 上的正方形。\n又，由于在圆 $ACD$ 外取了点 $B$，\n且从 $B$ 有两条直线 $BA$、$BD$ 落在圆 $ACD$ 上，其中一条与圆相交，另一条落在圆上，\n而矩形 $AB$、$BC$ 等于 $BD$ 上的正方形，\n所以 $BD$ 与圆 $ACD$ 相切。[III. 37]\n于是，由于 $BD$ 与圆相切，且从切点 $D$ 作了 $DC$ 横截圆周，\n所以角 $BDC$ 等于圆内交错弓形上的角 $DAC$。[III. 32]\n于是，由于角 $BDC$ 等于角 $DAC$，给两边各加上角 $CDA$；\n所以整个角 $BDA$ 等于两角 $CDA$、$DAC$。\n\n但外角 $BCD$ 等于角 $CDA$、$DAC$；[I. 32]\n所以角 $BDA$ 也等于角 $BCD$。\n但角 $BDA$ 等于角 $CBD$，因为边 $AD$ 也等于 $AB$；[I. 5]\n所以角 $DBA$ 也等于角 $BCD$。\n所以三个角 $BDA$、$DBA$、$BCD$ 彼此相等。\n又，由于角 $DBC$ 等于角 $BCD$，\n所以边 $BD$ 也等于边 $DC$。[I. 6]\n但按假设 $BD$ 等于 $CA$；\n所以 $CA$ 也等于 $CD$，\n所以角 $CDA$ 也等于角 $DAC$；[I. 5]\n所以角 $CDA$、$DAC$ 是角 $DAC$ 的二倍。\n但角 $BCD$ 等于角 $CDA$、$DAC$；所以角 $BCD$ 也是角 $CAD$ 的二倍。\n但角 $BCD$ 等于角 $BDA$、$DBA$ 中的每一个；\n\n所以等腰三角形 $ABD$ 已作出，其底 $DB$ 上的每个角都是顶角的二倍。\n\n作毕",
+ "translator": "agent-round-2-batch-B03",
+ "source": "heath-shelf",
+ "glossary_version": 2,
+ "notes": "源文 OCR 将引用编号误作 11. 11/iv. 1 等，按上下文校正为 II. 11/IV. 1 等罗马编号。"
+}

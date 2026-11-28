@@ -1,0 +1,11 @@
+{
+ "id": "prop XI.19",
+ "slug": "prop-XI-19",
+ "book": "XI",
+ "num": 19,
+ "title": "If two planes which cut one another be at right angles to any plane, their common section will also be at right angles to the same plane.",
+ "body_md": "If two planes which cut one another be at right angles to any plane, their common section will also be at right angles to the same plane.\n\nFor let the two planes $A B, B C$ be at right angles to the plane of reference, and let $B D$ be their common section ; I say that $B D$ is at right angles to the plane of reference.\nFor suppose it is not, and from the point $D$ let $D E$ be drawn in the plane $A B$ at right angles to the straight line $A D$, and $D F$ in the plane $B C$ at right angles to $C D$.\nNow, since the plane $A B$ is at right angles to the plane of reference, and $D E$ has been drawn in the plane $A B$ at right angles to $A D$, their common section, therefore $D E$ is at right angles to the plane of reference.\n\nSimilarly we can prove that\n$D F$ is also at right angles to the plane of reference.\nTherefore from the same point $D$ two straight lines have been set up at right angles to the plane of reference on the same side:\n$\\left[\\mathrm{X}_{\\mathrm{I}, \\mathrm{I}_{3}}\\right]$\nTherefore no straight line except the common section $D B$ of the planes $A B, B C$ can be set up from the point $D$ at right angles to the plane of reference.\nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

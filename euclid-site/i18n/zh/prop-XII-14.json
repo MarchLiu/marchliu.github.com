@@ -1,0 +1,8 @@
+{
+ "slug": "prop-XII-14",
+ "title_zh": "在相等底上的圆锥与圆柱彼此之比如同其高之比。",
+ "body_zh_md": "在相等底上的圆锥与圆柱彼此之比如同其高之比。\n\n因为，设 $EB$、$FD$ 是在相等的底——圆 $AB$、$CD$——上的圆柱；\n\n我说，圆柱 $EB$ 比圆柱 $FD$ 如同轴 $GH$ 比轴 $KL$。\n\n因为，设轴 $KL$ 延长至点 $N$，\n\n使 $LN$ 等于轴 $GH$，\n\n并设想以 $LN$ 为轴作圆柱 $CM$。\n\n那么，由于圆柱 $EB$、$CM$ 同高，它们彼此之比如同其底之比。[XII. 11]\n\n又由于圆柱 $FM$ 被平行于其两底面的平面 $CD$ 所截，所以圆柱 $CM$ 比圆柱 $FD$ 如同轴 $LN$ 比轴 $KL$。[XII. 13]\n\n但圆柱 $EB$ 比圆柱 $FD$ 如同圆锥 $ABG$ 比圆锥 $CDK$。[XII. 10]\n\n所以也有，轴 $GH$ 比轴 $KL$ 如同圆锥 $ABG$ 比圆锥 $CDK$，且如同圆柱 $EB$ 比圆柱 $FD$。\n\n证毕",
+ "translator": "agent-41-batch-B11",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

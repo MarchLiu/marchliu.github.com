@@ -1,0 +1,11 @@
+{
+ "id": "prop III.31",
+ "slug": "prop-III-31",
+ "book": "III",
+ "num": 31,
+ "title": "In a circle the angle in the semicircle is right, that in a greater segment less than a right angle, and that in a less segment greater than a right angle; and further the angle of the greater segment is greater than a right angle, and the angle of the less segment less than a right angle.",
+ "body_md": "In a circle the angle in the semicircle is right, that in a greater segment less than a right angle, and that in a less segment greater than a right angle; and further the angle of the greater segment is greater than a right angle, and the angle of the less segment less than a right angle.\n\ncircle, that is, that the angle $FBD$ is equal to the angle constructed in the segment $BAD$, and the angle $EBD$ is equal to the angle constructed in the segment $DCB$.\n\nFor let $BA$ be drawn from $B$ at right angles to $EF$, \nlet a point $C$ be taken at random on the circumference $BD$, \nand let $AD, DC, CB$ be joined. \nThen, since a straight line $EF$ touches the circle $ABCD$ at $B$, and $BA$ has been drawn from the point of contact at right angles to the tangent, \nof contact at right angles to the tangent, \nthe centre of the circle $ABCD$ is on $BA$. \nTherefore $BA$ is a diameter of the circle $ABCD$; \ntherefore the angle $ADB$, being an angle in a semicircle, is right. [III. 31] \nTherefore the remaining angles $BAD, ABD$ are equal to one right angle. [I. 32] \nBut the angle $ABF$ is also right; \ntherefore the angle $ABF$ is equal to the angles $BAD, ABD$. \nLet the angle $ABD$ be subtracted from each; \ntherefore the angle $DBF$ which remains is equal to the angle $BAD$ in the alternate segment of the circle. \nNext, since $ABCD$ is a quadrilateral in a circle, \nits opposite angles are equal to two right angles. [III. 22] \nBut the angles $DBF, DBE$ are also equal to two right angles; \ntherefore the angles $DBF, DBE$ are equal to the angles $BAD, BCD$, \nof which the angle $BAD$ was proved equal to the angle $DBF$; \ntherefore the angle $DBE$ which remains is equal to the angle $DCB$ in the alternate segment $DCB$ of the circle. \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": true,
+ "x60_lemma": false
+}

@@ -1,0 +1,11 @@
+{
+ "id": "prop XI.17",
+ "slug": "prop-XI-17",
+ "book": "XI",
+ "num": 17,
+ "title": "If two straight lines be cut by parallel planes, they will be cut in the same ratios.",
+ "body_md": "If two straight lines be cut by parallel planes, they will be cut in the same ratios.\n\nFor let the two straight lines $A B, C D$ be cut by the parallel planes $G H, K L, M N$ at the points $A, E, B$ and $C$, $F, D$;\nI say that, as the straight line $A E$ is to $E B$, so is $C F$ to $F D$.\nFor let $A C, B D, A D$ be joined,\nlet $A D$ meet the plane $K L$ at the point $O$,\nand let $E O, O F$ be joined.\n\nNow, since the two parallel planes $K L, M N$ are cut by the plane $E B D O$,\ntheir common sections $E O, B D$ are parallel. $\\quad[\\mathrm{xI}, \\mathrm{I} \\overline{6}]$\nFor the same reason, since the two parallel planes $G H$, $K L$ are cut by the plane $A O F C$,\ntheir common sections $A C, O F$ are parallel.\nAnd, since the straight line $E O$ has been drawn parallel to $B D$, one of the sides of the triangle $A B D$,\ntherefore, proportionally, as $A E$ is to $E B$, so is $A O$ to $O D$.\n[vi. 2]\nAgain, since the straight line $O F$ has been drawn parallel to $A C$, one of the sides of the triangle $A D C$,\nproportionally, as $A O$ is to $O D$, so is $C F$ to $F D$.\nBut it was also proved that, as $A O$ is to $O D$, so is $A E$ to $E B$;\ntherefore also, as $A E$ is to $E B$, so is $C F$ to $F D$.\nTherefore etc.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

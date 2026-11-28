@@ -1,0 +1,11 @@
+{
+ "id": "prop X.47",
+ "slug": "prop-X-47",
+ "book": "X",
+ "num": 47,
+ "title": "The side of the sum of two medial areas is divided at one point only.",
+ "body_md": "The side of the sum oj' two medial areas is divided at one point only. Let AB be divided at C, so that A C,. CB are incommensurable in square and make the sum of the squares on A C, 7- 2 CB medial, and the rectangle A C, CB medial and also incommensurable with the sum of the squares on them; I say that AB is not divided at another point so as to fulfil the given conditions.\n\no c\n\nF or, if possible, let it be divided at D, so that again A C is of course not the same as BD, but A C is supposed greater; let a rational straight line EF be set out, and let there be applied to EF the rectangle EG equal to the squares on AC, CB, and the rectangle HK equal to twice the rectangle AC, CB; therefore the whole EK is equal to the square on AB. Ln. 4] Again, let EL, equal to the squares on AD, DB, be applied toEF; therefore the remainder, twice the rectangle AD, DB, is equal to the remainder MK. And since, by hypothesis, the sum of the squares on A C~ CB is medial, therefore EG is also medial. And it is applied to the rational straight line l!..\"F; therefore HE is rational and incommensurable in length with For the same reason HN is also rational and incommensurable in length with i1.: And, since the sum of the squares on A C, CB is incommensurable with twice the rectangle A C, CB, therefore EG is also incommensurable with GN, so that EH is also incommensurable with HN. [VI. I, x. II] And they are rational j\n\ntherefore EN, HN are rational straight lines commensurab in square only; therefore EN is a binomial straight line divided at H. [x. 36] Similarly we can prove that it is also divided at M. And EH is not the same with MN; therefore a binomial has been divided at different points: Therefore a side of the sum of two medial areas is not divided at different points; therefore it is divided at one point only.",
+ "source": "heath-pdf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

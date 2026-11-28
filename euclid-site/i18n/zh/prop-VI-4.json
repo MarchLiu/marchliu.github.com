@@ -1,0 +1,8 @@
+{
+ "slug": "prop-VI-4",
+ "title_zh": "在等角的三角形中，夹等角的边成比例，且对等角的边为对应边。",
+ "body_zh_md": "在等角的三角形中，夹等角的边成比例，且对等角的边为对应边。\n\n设 $ABC$、$DCE$ 为等角的三角形，角 $ABC$ 等于角 $DCE$，角 $BAC$ 等于角 $CDE$，且还有角 $ACB$ 等于角 $CED$；\n我说，在三角形 $ABC$、$DCE$ 中，夹等角的边成比例，且对等角的边为对应边。\n因为将 $BC$ 与 $CE$ 置于一条直线上。\n那么，由于角 $ABC$、$ACB$ 之和小于两直角，[I. 17]\n且角 $ACB$ 等于角 $DEC$，\n因此角 $ABC$、$DEC$ 之和小于两直角；\n因此 $BA$、$ED$ 延长后必相交。[I. 公设 5]\n将它们延长并相交于 $F$。\n现在，由于角 $DCE$ 等于角 $ABC$，\n$BF$ 平行于 $CD$。[I. 28]\n再者，由于角 $ACB$ 等于角 $DEC$，\n$AC$ 平行于 $FE$。[I. 28]\n因此 $FACD$ 是平行四边形；因此 $FA$ 等于 $DC$，且 $AC$ 等于 $FD$。[I. 34]\n又，由于已作 $AC$ 平行于三角形 $FBE$ 的一边 $FE$，\n因此，$BA$ 比 $AF$ 如同 $BC$ 比 $CE$。[VI. 2]\n但 $AF$ 等于 $CD$；\n因此，$BA$ 比 $CD$ 如同 $BC$ 比 $CE$，且更比（alternando），$AB$ 比 $BC$ 如同 $DC$ 比 $CE$。[V. 16]\n再者，由于 $CD$ 平行于 $BF$，因此，$BC$ 比 $CE$ 如同 $FD$ 比 $DE$。[VI. 2]\n但 $FD$ 等于 $AC$；\n因此，$BC$ 比 $CE$ 如同 $AC$ 比 $DE$，且更比（alternando），$BC$ 比 $CA$ 如同 $CE$ 比 $ED$。[V. 16]\n\n那么，既然已证 $AB$ 比 $BC$ 如同 $DC$ 比 $CE$，且 $BC$ 比 $CA$ 如同 $CE$ 比 $ED$；因此按首末比（ex aequali），$BA$ 比 $AC$ 如同 $CD$ 比 $DE$。[V. 22]\n因此等等。\n\n证毕",
+ "translator": "agent-round1-batch-B04",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

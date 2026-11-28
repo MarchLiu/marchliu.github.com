@@ -1,0 +1,11 @@
+{
+ "id": "prop II.14",
+ "slug": "prop-II-14",
+ "book": "II",
+ "num": 14,
+ "title": "To construct a square equal to a given rectilineal figure.",
+ "body_md": "To construct a square equal to a given rectilineal figure.\n\nLet $A$ be the given rectilineal figure; thus it is required to construct a square equal to the rectilineal figure $A$ . \nFor let there be constructed the rectangular parallelogram $BD$ equal to the rectilineal figure $A$ . [1. 45] \nThen, if $BE$ is equal to $ED$ , that which was enjoined will have been done; for a square $BD$ has been constructed equal to the rectilineal figure $A$ . \nBut, if not, one of the straight lines $BE$ , $ED$ is greater. \nLet $BE$ be greater, and let it be produced to $F$ ; \nlet $EF$ be made equal to $ED$ , and let $BF$ be bisected at $G$ . \nWith centre $G$ and distance one of the straight lines $GB$ , $GF$ let the semicircle $BHF$ be described; let $DE$ be produced to $H$ , and let $GH$ be joined. \nThen, since the straight line $BF$ has been cut into equal segments at $G$ , and into unequal segments at $E$ , \nthe rectangle contained by $BE$ , $EF$ together with the square on $EG$ is equal to the square on $GF$ . [1. 5] \nBut $GF$ is equal to $GH$ ; \ntherefore the rectangle $BE$ , $EF$ together with the square on $GE$ is equal to the square on $GH$ . \nBut the squares on $HE$ , $EG$ are equal to the square on $GH$ ; [1. 47] \ntherefore the rectangle $BE$ , $EF$ together with the square on $GE$ is equal to the squares on $HE$ , $EG$ . \nLet the square on $GE$ be subtracted from each;\n\ntherefore the rectangle contained by $BE$ , $EF$ which remains is equal to the square on $EH$ . \nBut the rectangle $BE$ , $EF$ is $BD$ , for $EF$ is equal to $ED$ ; therefore the parallelogram $BD$ is equal to the square on $HE$ . \nAnd $BD$ is equal to the rectilineal figure $A$ . \nTherefore the rectilineal figure $A$ is also equal to the square which can be described on $EH$ . \nTherefore a square, namely that which can be described on $EH$ , has been constructed equal to the given rectilineal figure $A$ .\n\nQ. E. F.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

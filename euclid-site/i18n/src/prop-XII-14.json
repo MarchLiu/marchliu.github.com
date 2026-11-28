@@ -1,0 +1,11 @@
+{
+ "id": "prop XII.14",
+ "slug": "prop-XII-14",
+ "book": "XII",
+ "num": 14,
+ "title": "Cones and cylinders which are on equal bases are to one another as their heights.",
+ "body_md": "Cones and cylinders which are on equal bases are to one another as their heights.\n\nFor let EB, FD be cylinders on equal bases, the circles AB, CD;\n\nI say that, as the cylinder EB is to the cylinder FD, so is the axis GH to the axis KL.\n\nFor let the axis KL be produced to the point N,\n\nlet LN be made equal to the axis GH,\n\nand let the cylinder CM be conceived about LN as axis.\n\nSince then the cylinders EB, CM are of the same height, they are to one another as their bases. [XII. 11]\n\n\nAnd, since the cylinder FM has been cut by the plane CD which is parallel to its opposite planes, therefore, as the cylinder CM is to the cylinder FD, so is the axis LN to the axis KL. [XII. 13]\n\n\nBut, as the cylinder EB is to the cylinder FD, so is the cone ABG to the cone CDK. [XII. 10]\n\nTherefore also, as the axis GH is to the axis KL, so is the cone ABG to the cone CDK and the cylinder EB to the cylinder FD.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

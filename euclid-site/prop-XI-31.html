@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>prop XI.31 | Euclid’s Elements (Heath)</title>
+<style>
+  :root {
+    --paper: #fbfaf7; --ink: #182230; --muted: #5f6b7a; --line: #d8d0c0;
+    --accent: #76520f; --accent-soft: #f1e4c3; --link: #174ea6; --panel: #fffdf8;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--paper); color: var(--ink); }
+  body {
+    margin: 0; font-family: ui-serif, Georgia, "Times New Roman", serif;
+    line-height: 1.62; font-size: 17px;
+  }
+  a { color: var(--link); text-underline-offset: 0.16em; }
+  a:hover { color: #0b3d91; }
+  :where(a, button):focus-visible { outline: 3px solid #b7791f; outline-offset: 3px; }
+  .site-header {
+    position: sticky; top: 0; z-index: 5; background: rgba(251,250,247,.96);
+    border-bottom: 1px solid var(--line); backdrop-filter: blur(4px);
+  }
+  .nav-inner {
+    max-width: 1040px; margin: 0 auto; padding: .75rem 1rem;
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  }
+  .home-link { font-weight: 700; text-decoration: none; }
+  .home-link:hover { text-decoration: underline; }
+  .book-chip {
+    color: var(--muted); font-size: .88rem; white-space: nowrap;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main { max-width: 1040px; margin: 0 auto; padding: 2rem 1rem 3rem; }
+  article > header {
+    border-bottom: 2px solid var(--line); margin-bottom: 1.4rem; padding-bottom: 1rem;
+  }
+  .kicker {
+    margin: 0 0 .3rem; color: var(--accent); font-size: .86rem; letter-spacing: .08em;
+    text-transform: uppercase; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  h1 { margin: 0 0 .65rem; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.12; }
+  h2 { margin: 1.7rem 0 .65rem; font-size: 1.35rem; line-height: 1.25; }
+  .enunciation {
+    margin: 0; font-size: clamp(1.1rem, 2vw, 1.35rem); line-height: 1.48; color: #263446;
+  }
+  .figure-card {
+    margin: 1.5rem 0 1.8rem; border: 1px solid var(--line); border-radius: 12px;
+    overflow: hidden; background: #fff; box-shadow: 0 2px 12px rgba(40,32,15,.06);
+  }
+  .figure-canvas {
+    background: #f8f5ee; display: grid; place-items: center; padding: .8rem;
+  }
+  .figure-canvas img, .figure-canvas svg {
+    display: block; max-width: 100%; height: auto; object-fit: contain;
+  }
+  .figure-canvas img { max-height: 520px; }
+  figcaption {
+    padding: .7rem .95rem; color: var(--muted); font-size: .88rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    border-top: 1px solid var(--line);
+  }
+  .prose {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+    padding: clamp(1rem, 2.5vw, 1.6rem);
+  }
+  .prose p { margin: 0 0 1rem; }
+  .prose p:last-child { margin-bottom: 0; }
+  .math { font-family: Georgia, "Times New Roman", serif; font-style: italic; white-space: nowrap; }
+  .qed { text-align: right; font-weight: 700; letter-spacing: .08em; }
+  .missing { color: #8a3b12; }
+  .link-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem;
+  }
+  .link-card {
+    border: 1px solid var(--line); border-radius: 12px; background: var(--panel); padding: 1rem;
+  }
+  .link-card h2 { margin-top: 0; font-size: 1.12rem; }
+  .link-card ul { margin: 0; padding-left: 1.25rem; columns: 2; column-gap: 1.8rem; }
+  .link-card li { break-inside: avoid; margin: .18rem 0; }
+  .empty-note, .caveat, .source-note {
+    color: var(--muted); font-size: .92rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .source-note {
+    margin: 0 0 1rem; padding: .75rem .9rem; border: 1px solid #dfc98f;
+    border-radius: 8px; background: #fff8df;
+  }
+  .caveat {
+    margin-top: 1.5rem; padding: .85rem 1rem; background: #f6f1e5;
+    border-left: 4px solid var(--accent-soft); border-radius: 6px;
+  }
+  footer {
+    max-width: 1040px; margin: 0 auto; padding: 0 1rem 2rem; color: var(--muted);
+    font-size: .86rem; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .bottom-nav { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+  @media (max-width: 720px) {
+    .link-grid { grid-template-columns: 1fr; }
+    .link-card ul { columns: 1; }
+    main { padding-top: 1.25rem; }
+  }
+
+  .lang-toggle {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: .82rem; font-weight: 700; padding: .28rem .7rem; cursor: pointer;
+    border: 1.5px solid var(--accent); border-radius: 999px; background: #fffdf5;
+    color: var(--accent); white-space: nowrap; min-width: 3.2rem;
+  }
+  .lang-toggle:hover { background: var(--accent-soft); }
+  .nav-right { display: flex; align-items: center; gap: .8rem; }
+  .zh-fallback-sep { border: none; border-top: 1px dashed var(--line); margin: 1rem 0; }
+  .translation-credit {
+    color: var(--muted); font-size: .85rem; margin-top: 1.2rem !important;
+    border-top: 1px solid var(--line); padding-top: .6rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  [data-lang-el][hidden] { display: none !important; }
+  div.prose[data-lang-el] { margin-top: 0; }
+  div.prose[data-lang-el="zh"] { background: #fdfbf4; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav-inner" aria-label="Primary">
+    <a class="home-link" href="index.html"><span data-lang-el="en">← Back to dependency graph</span><span data-lang-el="zh" hidden>← 返回依赖关系图</span></a>
+    <span class="nav-right">
+      <span class="book-chip"><span data-lang-el="en">Book XI · Proposition 31</span><span data-lang-el="zh" hidden>卷 XI · 命题 31</span></span>
+      <button class="lang-toggle" type="button" aria-pressed="false">中文</button>
+    </span>
+  </nav>
+</header>
+<main>
+  <article>
+    <header>
+      <p class="kicker"><span data-lang-el="en">Euclid’s Elements · Heath edition data</span><span data-lang-el="zh" hidden>欧几里得《几何原本》· Heath 版本数据</span></p>
+      <h1>prop XI.31</h1>
+      <p class="enunciation"><span data-lang-el="en">Parallelepipedal solids which are on equal bases and of the same height are equal to one another.</span><span data-lang-el="zh" hidden>等底同高的平行六面体彼此相等。</span></p>
+    </header>
+
+    <figure class="figure-card">
+      <div class="figure-canvas"><img src="figures/Euclid.XI.31.fig.png" alt="Companion geometric diagram for prop XI.31" width="1267" height="1733"></div>
+      <figcaption><span data-lang-el="en">Companion diagram extracted from the local <code>euclid-fitzpatrick</code> archive and matched by book/number. It is not a scan of Heath’s printed figure, and lettering/edition details may differ.</span><span data-lang-el="zh" hidden>本配图提取自本地 <code>euclid-fitzpatrick</code> 档案，按卷号/命题号匹配。它并非 Heath 印刷版原图的扫描件，字母标注与版本细节可能有差异。</span></figcaption>
+    </figure>
+
+    <section aria-labelledby="full-text-heading">
+      <h2 id="full-text-heading"><span data-lang-el="en">Full text</span><span data-lang-el="zh" hidden>全文</span></h2>
+      
+      <div class="prose" data-lang-el="en">
+<p>Parallelepipedal solids which are on equal bases and of the same height are equal to one another.</p>
+<p>Let the parallelepipedal solids <span class="math">AE, CF</span>, of the same height, be on equal bases <span class="math">AB, CD</span>. I say that the solid <span class="math">AE</span> is equal to the solid <span class="math">CF</span>. on the straight line <span class="math">RT</span>, and at the point <span class="math">R</span> on it, let the angle <span class="math">TRU</span> be constructed equal to the angle <span class="math">ALB</span>, [1. 23] let <span class="math">RT</span> be made equal to <span class="math">AL</span>, and <span class="math">RU</span> equal to <span class="math">LB</span>, and let the base <span class="math">RW</span> and the solid <span class="math">XU</span> be completed. Now, since the two sides <span class="math">TR, RU</span> are equal to the two sides <span class="math">AL, LB</span>, and they contain equal angles, Since again <span class="math">AL</span> is equal to <span class="math">RT</span>, and <span class="math">LM</span> to <span class="math">RS</span>, and they contain right angles,</p>
+<p>For the same reason <span class="math">LE</span> is also equal and similar to <span class="math">SU</span>; therefore three parallelograms of the solid <span class="math">AE</span> are equal and similar to three parallelograms of the solid <span class="math">XU</span>. Let <span class="math">DR</span>, <span class="math">WU</span> be drawn through and meet one another at <span class="math">Y</span>, let <span class="math">aTb</span> be drawn through <span class="math">T</span> parallel to <span class="math">DY</span>, let <span class="math">PD</span> be produced to <span class="math">a</span>, and let the solids <span class="math">YX</span>, <span class="math">RI</span> be completed. And, since the parallelogram <span class="math">RUWT</span> is equal to the parallelogram <span class="math">YT</span>, for they are on the same base <span class="math">RT</span> and in the same parallels <span class="math">RT</span>, <span class="math">YW</span>, [i. 35] while <span class="math">RUWT</span> is equal to <span class="math">CD</span>, since it is also equal to <span class="math">AB</span>, therefore the parallelogram <span class="math">YT</span> is also equal to <span class="math">CD</span>. But <span class="math">DT</span> is another parallelogram; therefore, as the base <span class="math">CD</span> is to <span class="math">DT</span>, so is <span class="math">YT</span> to <span class="math">DT</span>. [v. 7] And, since the parallelepipedal solid <span class="math">CI</span> has been cut by the plane <span class="math">RF</span> which is parallel to opposite planes, as the base <span class="math">CD</span> is to the base <span class="math">DT</span>, so is the solid <span class="math">CF</span> to the solid <span class="math">RI</span>. [xi. 25]</p>
+<p>For the same reason, But, as the base <span class="math">CD</span> is to <span class="math">DT</span>, so is <span class="math">YT</span> to <span class="math">DT</span>; therefore also, as the solid <span class="math">CF</span> is to the solid <span class="math">RI</span>, so is the solid <span class="math">YX</span> to <span class="math">RI</span>. [v. 11] Therefore each of the solids <span class="math">CF</span>, <span class="math">YX</span> has to <span class="math">RI</span> the same ratio; But <span class="math">YX</span> was proved equal to <span class="math">AE</span>; therefore <span class="math">AE</span> is also equal to <span class="math">CF</span>. For from the points <span class="math">K</span>, <span class="math">E</span>, <span class="math">G</span>, <span class="math">M</span>, <span class="math">Q</span>, <span class="math">F</span>, <span class="math">N</span>, <span class="math">S</span> let <span class="math">KO</span>, <span class="math">ET</span>, <span class="math">GU</span>, <span class="math">MV</span>, <span class="math">QW</span>, <span class="math">FX</span>, <span class="math">NY</span>, <span class="math">SI</span> be drawn perpendicular to the plane of reference, and let them meet the plane at the points <span class="math">O</span>, <span class="math">T</span>, <span class="math">U</span>, <span class="math">V</span>, <span class="math">W</span>, <span class="math">X</span>, <span class="math">Y</span>, <span class="math">I</span>, and let <span class="math">OT</span>, <span class="math">OU</span>, <span class="math">UV</span>, <span class="math">TV</span>, <span class="math">WX</span>, <span class="math">WY</span>, <span class="math">YI</span>, <span class="math">IX</span> be joined. for they are on the equal bases <span class="math">KM</span>, <span class="math">QS</span> and of the same height, and their sides which stand up are at right angles to their bases. [First part of this Prop.] for they are on the same base and of the same height, while the extremities of their sides which stand up are not on the same straight lines. [xi. 30]</p>
+<p class="qed">Q. E. D.</p>
+      </div>
+      <div class="prose" data-lang-el="zh" hidden>
+<p>等底同高的平行六面体彼此相等。</p>
+<p>设平行六面体 <span class="math">AE</span>、<span class="math">CF</span> 同高，并在相等的底 <span class="math">AB</span>、<span class="math">CD</span> 上。 我说，立体 <span class="math">AE</span> 等于立体 <span class="math">CF</span>。 〔首先，设竖起的各边与底成直角。〕 在直线 <span class="math">RT</span> 上、并在其上的点 <span class="math">R</span> 处，作角 <span class="math">TRU</span> 等于角 <span class="math">ALB</span>，[I. 23] 取 <span class="math">RT</span> 等于 <span class="math">AL</span>，<span class="math">RU</span> 等于 <span class="math">LB</span>， 并补成底 <span class="math">RW</span> 与立体 <span class="math">XU</span>。 现在，由于两边 <span class="math">TR</span>、<span class="math">RU</span> 等于两边 <span class="math">AL</span>、<span class="math">LB</span>， 且它们夹等角， 〔所以平行四边形 <span class="math">RW</span> 等于且相似于平行四边形 <span class="math">HL</span>。 而 <span class="math">AB</span> 等于 <span class="math">CD</span>； 所以平行四边形 <span class="math">RW</span> 也等于 <span class="math">CD</span>。〕 再者，由于 <span class="math">AL</span> 等于 <span class="math">RT</span>，<span class="math">LM</span> 等于 <span class="math">RS</span>，且它们夹直角， 〔所以平行四边形 <span class="math">RX</span> 等于且相似于平行四边形 <span class="math">AM</span>。〕</p>
+<p>同理， <span class="math">LE</span> 也等于且相似于 <span class="math">SU</span>； 所以立体 <span class="math">AE</span> 的三个平行四边形面等于且相似于立体 <span class="math">XU</span> 的三个平行四边形面。 〔而相对的面对应相等；[XI. 24] 所以立体 <span class="math">AE</span> 等于立体 <span class="math">XU</span>。〕 延长 <span class="math">DR</span>、<span class="math">WU</span> 使它们相交于 <span class="math">Y</span>，过 <span class="math">T</span> 作 <span class="math">aTb</span> 平行于 <span class="math">DY</span>，延长 <span class="math">PD</span> 至 <span class="math">a</span>， 并补成立体 <span class="math">YX</span>、<span class="math">RI</span>。 又，由于平行四边形 <span class="math">RUWT</span> 等于平行四边形 <span class="math">YT</span>，因为它们同底 <span class="math">RT</span> 且在相同的平行线 <span class="math">RT</span>、<span class="math">YW</span> 之间，[I. 35] 而 <span class="math">RUWT</span> 等于 <span class="math">CD</span>，因为它也等于 <span class="math">AB</span>， 所以平行四边形 <span class="math">YT</span> 也等于 <span class="math">CD</span>。 但 <span class="math">DT</span> 是另一个平行四边形； 所以，底 <span class="math">CD</span> 比 <span class="math">DT</span> 如同 <span class="math">YT</span> 比 <span class="math">DT</span>。[V. 7] 又，由于平行六面体 <span class="math">CI</span> 被平行于相对两面的平面 <span class="math">RF</span> 所截， 所以底 <span class="math">CD</span> 比底 <span class="math">DT</span> 如同立体 <span class="math">CF</span> 比立体 <span class="math">RI</span>。[XI. 25]</p>
+<p>同理， 〔由于平行六面体 <span class="math">YI</span> 被平行于相对两面的平面 <span class="math">RX</span> 所截， 所以底 <span class="math">YT</span> 比底 <span class="math">TD</span> 如同立体 <span class="math">YX</span> 比立体 <span class="math">RI</span>。[XI. 25]〕 但，底 <span class="math">CD</span> 比 <span class="math">DT</span> 如同 <span class="math">YT</span> 比 <span class="math">DT</span>； 所以也有，立体 <span class="math">CF</span> 比立体 <span class="math">RI</span> 如同立体 <span class="math">YX</span> 比 <span class="math">RI</span>。[V. 11] 所以立体 <span class="math">CF</span>、<span class="math">YX</span> 中的每一个与 <span class="math">RI</span> 有相同的比； 〔所以立体 <span class="math">CF</span> 等于立体 <span class="math">YX</span>。[V. 9]〕 但已证 <span class="math">YX</span> 等于 <span class="math">AE</span>； 所以 <span class="math">AE</span> 也等于 <span class="math">CF</span>。 〔其次，设竖起的各边与底不成直角。〕 因为从点 <span class="math">K</span>、<span class="math">E</span>、<span class="math">G</span>、<span class="math">M</span>、<span class="math">Q</span>、<span class="math">F</span>、<span class="math">N</span>、<span class="math">S</span> 作 <span class="math">KO</span>、<span class="math">ET</span>、<span class="math">GU</span>、<span class="math">MV</span>、<span class="math">QW</span>、<span class="math">FX</span>、<span class="math">NY</span>、<span class="math">SI</span> 垂直于参考平面，并设它们与平面交于点 <span class="math">O</span>、<span class="math">T</span>、<span class="math">U</span>、<span class="math">V</span>、<span class="math">W</span>、<span class="math">X</span>、<span class="math">Y</span>、<span class="math">I</span>， 连接 <span class="math">OT</span>、<span class="math">OU</span>、<span class="math">UV</span>、<span class="math">TV</span>、<span class="math">WX</span>、<span class="math">WY</span>、<span class="math">YI</span>、<span class="math">IX</span>。 〔于是立体 <span class="math">KV</span> 等于立体 <span class="math">QI</span>；〕 因为它们在相等的底 <span class="math">KM</span>、<span class="math">QS</span> 上且同高，且竖起各边与底成直角。〔本命题第一部分〕 〔而立体 <span class="math">KV</span> 等于立体 <span class="math">AE</span>，立体 <span class="math">QI</span> 等于立体 <span class="math">CF</span>；〕 因为它们同底同高，而竖起各边的端点不在同一直线上。[XI. 30] 〔所以立体 <span class="math">AE</span> 也等于立体 <span class="math">CF</span>。〕</p>
+<p class="qed">证毕</p>
+<p class="translation-credit">中文译文为 AI 辅助翻译（依据 Heath/Fitzpatrick 英文文本），术语遵循全站统一术语表（i18n/glossary.md）。如有疑义请以英文原文为准。</p>
+      </div>
+    </section>
+
+    <div class="link-grid">
+      <section class="link-card" aria-labelledby="uses-heading">
+        <h2 id="uses-heading"><span data-lang-el="en">Uses / depends on</span><span data-lang-el="zh" hidden>使用 / 依赖于</span> (9)</h2>
+        <ul><li><a href="prop-I-23.html">prop I.23</a></li><li><a href="prop-I-35.html">prop I.35</a></li><li><a href="prop-V-7.html">prop V.7</a></li><li><a href="prop-V-9.html">prop V.9</a></li><li><a href="prop-V-11.html">prop V.11</a></li><li><a href="prop-XI-24.html">prop XI.24</a></li><li><a href="prop-XI-25.html">prop XI.25</a></li><li><a href="prop-XI-29.html">prop XI.29</a></li><li><a href="prop-XI-30.html">prop XI.30</a></li></ul>
+      </section>
+      <section class="link-card" aria-labelledby="usedby-heading">
+        <h2 id="usedby-heading"><span data-lang-el="en">Cited by</span><span data-lang-el="zh" hidden>被引用</span> (4)</h2>
+        <ul><li><a href="prop-XI-32.html">prop XI.32</a></li><li><a href="prop-XI-34.html">prop XI.34</a></li><li><a href="prop-XI-36.html">prop XI.36</a></li><li><a href="prop-XI-39.html">prop XI.39</a></li></ul>
+      </section>
+    </div>
+
+    <p class="caveat"><span data-lang-el="en">Static page generated from local hypatia shelf data; body source on this page: <strong>Heath shelf text</strong>. Known Heath-source imperfections are otherwise preserved, including the Book III numbering anomaly and the fact that X.60 is a lemma in the source entry.</span><span data-lang-el="zh" hidden>本静态页面由本地 hypatia 知识架数据生成；本页正文来源：<strong>Heath 知识架文本</strong>。已知的 Heath 源数据瑕疵均按原样保留，包括卷三编号错位问题，以及 X.60 在源数据中实为一条引理。</span></p>
+    <nav class="bottom-nav" aria-label="Secondary">
+      <a href="index.html"><span data-lang-el="en">← Back to dependency graph home</span><span data-lang-el="zh" hidden>← 返回依赖关系图首页</span></a>
+    </nav>
+  </article>
+</main>
+<footer>
+  <span data-lang-el="en">Figure type on this page: extracted companion figure. All links are relative and the site is intended to work directly from <code>file://</code>.</span><span data-lang-el="zh" hidden>本页附图类型：提取的配套插图。所有链接均为相对链接，本站设计为直接通过 <code>file://</code> 使用。</span>
+</footer>
+<script>
+(function () {
+  var KEY = 'euclid-lang';
+  function current() {
+    try { return localStorage.getItem(KEY) || 'en'; } catch (e) { return 'en'; }
+  }
+  function apply(lang) {
+    document.documentElement.setAttribute('data-lang', lang);
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    document.querySelectorAll('[data-lang-el]').forEach(function (el) {
+      el.hidden = el.getAttribute('data-lang-el') !== lang;
+    });
+    document.querySelectorAll('.lang-toggle').forEach(function (btn) {
+      btn.textContent = lang === 'zh' ? 'EN' : '中文';
+      btn.setAttribute('aria-pressed', lang === 'zh' ? 'true' : 'false');
+      btn.setAttribute('title', lang === 'zh' ? 'Switch to English' : '切换到中文');
+    });
+  }
+  window.euclidSetLang = function (lang) {
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+    apply(lang);
+  };
+  document.addEventListener('click', function (ev) {
+    var btn = ev.target.closest && ev.target.closest('.lang-toggle');
+    if (!btn) return;
+    ev.preventDefault();
+    window.euclidSetLang(current() === 'zh' ? 'en' : 'zh');
+  });
+  apply(current());
+})();
+</script>
+</body>
+</html>

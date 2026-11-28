@@ -1,0 +1,11 @@
+{
+ "id": "prop X.2",
+ "slug": "prop-X-2",
+ "book": "X",
+ "num": 2,
+ "title": "If, when the less of two unequal magnitudes is continually subtracted in turn from the greater, that which is left never measures the one before it, the magnitudes will be incommensurable.",
+ "body_md": "If the remainder of two unequal magnitudes (which are) [laid out] never measures the (magnitude) before it, (when) the lesser (magnitude is) continually subtracted in turn from the greater, then the (original) magnitudes will be incommensurable.\n\nFor, $AB$ and $CD$ being two unequal magnitudes, and $AB$ (being) the lesser, let the remainder\nnever measure the (magnitude) before it,\n(when) the lesser (magnitude is) continually subtracted in turn from the greater. I say that\nthe magnitudes $AB$ and $CD$ are incommensurable.\n\nFor if they are commensurable then some magnitude will measure them (both). If possible, let it\n(so) measure (them),  and let it be $E$. And let $AB$ leave $CF$\nless than itself (in) measuring $FD$, and let $CF$ leave $AG$ less than\nitself (in) measuring $BG$, and let this happen continually, until  some magnitude which is less than  $E$ is left. Let (this) have occurred, and\nlet $AG$, (which is) less than $E$, be left. Therefore, since\n$E$ measures $AB$, but $AB$ measures $DF$, $E$ will thus also measure $FD$. And it also measures the whole (of) $CD$. Thus, it will\nalso measure the remainder  $CF$. But, $CF$ measures $BG$. Thus,\n$E$ also measures $BG$. And it also measures the whole (of) $AB$. \nThus, it will also measure the remainder $AG$, the greater (measuring)\nthe lesser. The very thing is impossible. Thus, some magnitude cannot\nmeasure (both) the magnitudes $AB$ and $CD$. Thus, the\nmagnitudes $AB$ and $CD$ are incommensurable [Def.~10.1].\n\nThus, if  of two unequal magnitudes, and so on .",
+ "source": "fitzpatrick",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

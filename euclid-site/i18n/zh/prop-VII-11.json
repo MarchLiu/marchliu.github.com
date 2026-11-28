@@ -1,0 +1,8 @@
+{
+ "slug": "prop-VII-11",
+ "title_zh": "若整体比整体如同减数比减数，则余数比余数也如同整体比整体。",
+ "body_zh_md": "若整体比整体如同减数比减数，则余数比余数也如同整体比整体。\n\n设整体 $AB$ 比整体 $CD$ 如同减去的 $AE$ 比减去的 $CF$；\n我说，余数 $EB$ 比余数 $FD$ 也如同整体 $AB$ 比整体 $CD$。\n由于 $AB$ 比 $CD$ 如同 $AE$ 比 $CF$，所以无论 $AB$ 是 $CD$ 的怎样一部分或几部分，$AE$ 也将是 $CF$ 的同样一部分或同样几部分；[VII. 定义 20]\n所以余数 $EB$ 也是 $FD$ 的同样一部分或几部分，如同 $AB$ 之于 $CD$。[VII. 7, 8]\n\n所以，$EB$ 比 $FD$ 如同 $AB$ 比 $CD$。[VII. 定义 20]\n\n证毕",
+ "translator": "agent-round-1-batch-B05",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

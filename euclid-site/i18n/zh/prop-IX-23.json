@@ -1,0 +1,9 @@
+{
+ "slug": "prop-IX-23",
+ "title_zh": "若把任意多个奇数相加，且其个数为奇数，则其总和也是奇数。",
+ "body_zh_md": "若把任意多个奇数相加，且其个数为奇数，则其总和也是奇数。\n\n因为，设把任意多个奇数 $AB, BC, CD$（其个数为奇数）相加；\n我说，总和 $AD$ 也是奇数。\n设从 $CD$ 中减去单位 $DE$；所以余数 $CE$ 是偶数。[VII. 定义 7]\n但 $CA$ 也是偶数；所以总和 $AE$ 也是偶数。[IX. 22]\n而 $DE$ 是一个单位。\n所以 $AD$ 是奇数。[VII. 定义 7]\n\n证毕",
+ "translator": "agent-round-2-batch-B06",
+ "source": "heath-shelf",
+ "glossary_version": 2,
+ "notes": "OCR 校正：原文两处 “[vi. Def. 7]” 系 “[vii. Def. 7]” 之误，且重复两行，译文按数学上下文校正并只保留一次；原文 [ix. 22] 后又附 [ix. 21]，按上下文保留 [IX. 22]。"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "prop III.23",
+ "slug": "prop-III-23",
+ "book": "III",
+ "num": 23,
+ "title": "On the same straight line there cannot be constructed two similar and unequal segments of circles on the same side.",
+ "body_md": "Euclid's Elements, Book III, Proposition 23\n\n- \n\n\n\n\n\n\n\n\nProposition 23\n\nOn the same straight line there cannot be constructed two similar and unequal segments of circles on the same side.\n\n\nFor, if possible, on the same straight line *AB* let two similar and unequal segments of circles *ACB* and *ADB* be constructed on the same side. Draw *ACD* through, and join *CB* and *DB.*\n\n\n\n\nIII.Def.11\n\nI.16\n\nThen, since the segment *ACB* is similar to the segment *ADB,* and similar segments of circles are those which admit equal angles, the angle *ACB* equals the angle *ADB,* the exterior to the interior, which is impossible.\n\n\n\nTherefore *on the same straight line there cannot be constructed two similar and unequal segments of circles on the same side.*\n\nQ.E.D.\n\n\n\nGuide\n\nThis proposition is used in the next one.",
+ "source": "heath-shelf",
+ "book3_numbering_note": true,
+ "x60_lemma": false
+}

@@ -1,0 +1,11 @@
+{
+ "id": "prop VII.11",
+ "slug": "prop-VII-11",
+ "book": "VII",
+ "num": 11,
+ "title": "If, as whole is to whole, so is a number subtracted to a number subtracted, the remainder will also be to the remainder as whole to whole.",
+ "body_md": "If, as whole is to whole, so is a number subtracted to a number subtracted, the remainder will also be to the remainder as whole to whole. \nAs the whole $AB$ is to the whole $CD$ , so let $AE$ subtracted be to $CF$ subtracted; \nI say that the remainder $EB$ is also to the remainder $FD$ as the whole $AB$ to the whole $CD$ . \nSince, as $AB$ is to $CD$ , so is $AE$ to $CF$ , whatever part or parts $AB$ is of $CD$ , the same part or the same parts is $AE$ of $CF$ also; [vii. Def. 20] \nTherefore also the remainder $EB$ is the same part or parts of $FD$ that $AB$ is of $CD$ .\n\nTherefore, as $EB$ is to $FD$ , so is $AB$ to $CD$ . [vii. Def. 20] \n[VII. 7, 8] \n[VII. Def. 20]\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

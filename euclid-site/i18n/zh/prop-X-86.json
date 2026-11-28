@@ -1,0 +1,9 @@
+{
+ "slug": "prop-X-86",
+ "title_zh": "求作第二余线。",
+ "body_zh_md": "求作第二余线。\n\n设有理直线 $A$ 已作出，且 $GC$ 与 $A$ 长度可公度；\n所以 $GC$ 是有理的。\n\n设两个平方数 $DE$、$EF$ 已给出，且它们的差 $DF$ 不是平方数。\n设法使\n$ED$ 比 $DF$ 如同 $GB$ 上的正方形比 $GC$ 上的正方形。[X. 6，推论]\n所以 $GB$ 上的正方形与 $GC$ 上的正方形可公度，\n而 $GC$ 上的正方形是有理的；\n所以 $GB$ 上的正方形也是有理的，\n所以 $BG$ 是有理的。\n又，由于 $GC$ 上的正方形比 $GB$ 上的正方形不是一个平方数比一个平方数，\n所以 $CG$ 与 $GB$ 长度不可公度。[X. 9]\n而两者都是有理的；\n所以 $CG$、$GB$ 是仅平方可公度的有理直线；\n所以 $BC$ 是余线。[X. 73]\n\n我又说，它还是第二余线。\n\n因为，设 $H$ 上的正方形为 $BG$ 上的正方形大于 $GC$ 上的正方形的差。\n那么，由于 $BG$ 上的正方形比 $GC$ 上的正方形如同数 $ED$ 比数 $DF$，\n所以，换比（convertendo），[V. 19，推论]\n$BG$ 上的正方形比 $H$ 上的正方形如同 $DE$ 比 $EF$。\n而数 $DE$、$EF$ 每一个都是平方数；\n所以 $BG$ 上的正方形比 $H$ 上的正方形是一个平方数比一个平方数；\n所以 $BG$ 与 $H$ 长度可公度。[X. 9]\n\n而附加线 $CG$ 与所设的有理直线 $A$ 可公度。\n所以 $BC$ 是第二余线。[X. 定义 III. 2]\n\n证毕",
+ "translator": "agent-round-1-b09",
+ "source": "heath-shelf",
+ "glossary_version": 2,
+ "notes": "源为 Heath 扫描 OCR 恢复文本：命题陈述缺失（仅余 '}'），按 Heath 版补为「求作第二余线」。作图句「设法使 ED 比 DF 如同 GB 上的正方形比 GC 上的正方形」及「GB 上的正方形与 GC 上的正方形可公度……BG 是有理的」一段在源中缺失（仅余 [x. 6, Por.] 引用和 'therefore BG is rational'），按 X.85 的平行构造补足。'the square \\frac{1}{ten} GC' 系 'the square on GC' 之 OCR 误识。换比后的比例式 'as DE is to EF, so is the square on BG to the square on H' 在源中缺失，按标准论证补足。"
+}

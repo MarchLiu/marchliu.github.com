@@ -1,0 +1,11 @@
+{
+ "id": "prop XI.6",
+ "slug": "prop-XI-6",
+ "book": "XI",
+ "num": 6,
+ "title": "If two straight lines be at right angles to the same plane, the straight lines will be parallel.",
+ "body_md": "If two straight lines be at right angles to the same plane, the straight lines will be parallel.\n\nFor let the two straight lines $A B, C D$ be at right angles to the plane of reference;\nI say that $A B$ is parallel to $C D$.\nFor let them meet the plane of reference at the points $B, D$, let the straight line $B D$ be joined, let $D E$ be drawn, in the plane of reference, at right angles to $B D$, let $D E$ be made equal to $A B$, and let $B E, A E, A D$ be joined.\nNow, since $A B$ is at right angles to the plane of reference, it will also make right angles with all the straight lines which meet it and are in the plane of reference. $\\quad[\\mathrm{xi}$. Def. 3$]$\nBut each of the straight lines $B D, B E$ is in the plane of reference and meets $A B$;\ntherefore each of the angles $A B D, A B E$ is right.\nFor the same reason\nAnd, since $A B$ is equal to $D E$,\nand $B D$ is common,\nthe two sides $A B, B D$ are equal to the two sides $E D, D B$;\nand they include right angles;\nAnd, since $A B$ is equal to $D E$,\nwhile $A D$ is also equal to $B E$,\nthe two sides $A B, B E$ are equal to the two sides $E D, D A$;\nand $A E$ is their common base;\n\ntherefore $E D$ is at right angles to $D A$.\nBut it is also at right angles to each of the straight lines $B D, D C$;\ntherefore $E D$ is set up at right angles to the three straight lines $B D, D A, D C$ at their point of meeting;\nBut, in whatever plane $D B, D A$ are, in that plane is $A B$ also,\nfor every triangle is in one plane ;\n[xi. \nAnd each of the angles $A B D, B D C$ is right;\ntherefore $A B$ is parallel to $C D$.\nTherefore etc.\n$$[\\mathrm{I},$$\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

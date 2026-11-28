@@ -1,0 +1,8 @@
+{
+ "slug": "prop-III-30",
+ "title_zh": "平分一个已知的圆周。",
+ "body_zh_md": "平分一个已知的圆周。\n\n设 $ADB$ 为已知的圆周；\n于是要求平分圆周 $ADB$。\n连接 $AB$ 并在 $C$ 处将它平分；\n从点 $C$ 作 $CD$ 垂直于直线 $AB$，\n连接 $AD$、$DB$。\n那么，由于 $AC$ 等于 $CB$，且 $CD$ 公用，\n两边 $AC$、$CD$ 等于两边 $BC$、$CD$；\n而角 $ACD$ 等于角 $BCD$，因为各为直角；\n所以底边 $AD$ 等于底边 $DB$。[I. 4]\n但相等的直线截出相等的圆周，大圆周等于大圆周，小圆周等于小圆周；[III. 28]\n而圆周 $AD$、$DB$ 都小于半圆；\n所以圆周 $AD$ 等于圆周 $DB$。\n所以已知的圆周已在点 $D$ 处被平分。（这就是）所求作的。\n\n作毕",
+ "translator": "agent-round2-batch-B02",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

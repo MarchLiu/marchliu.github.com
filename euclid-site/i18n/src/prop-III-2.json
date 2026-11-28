@@ -1,0 +1,11 @@
+{
+ "id": "prop III.2",
+ "slug": "prop-III-2",
+ "book": "III",
+ "num": 2,
+ "title": "If two circles touch one another internally, and their centres be taken, the straight line joining their centres, if it be also produced, will fall on the point of contact of the circles.",
+ "body_md": "If two circles touch one another internally, and their centres be taken, the straight line joining their centres, if it be also produced, will fall on the point of contact of the circles.\n\nFor let the two circles $ABC, ADE$ touch one another internally at the point $A$ , and let \nthe centre $F$ of the circle $ABC$ , and the centre $G$ of $ADE$ , be taken; I say that the straight line joined from $G$ to $F$ and produced will fall on $A$ . \nFor suppose it does not, but, if possible, let it fall as $FGH$ , and let $AF, AG$ be joined. \nThen, since $AG, GF$ are greater than $FA$ , that is, than $FH$ , \nlet $FG$ be subtracted from each; therefore the remainder $AG$ is greater than the remainder $GH$ .\n\nBut $AG$ is equal to $GD$ ; \ntherefore $GD$ is also greater than $GH$ , \nthe less than the greater: which is impossible. \nTherefore the straight line joined from $F$ to $G$ will not fall outside; \ntherefore it will fall at $A$ on the point of contact. \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": true,
+ "x60_lemma": false
+}

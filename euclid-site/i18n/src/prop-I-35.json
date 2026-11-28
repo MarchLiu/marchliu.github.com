@@ -1,0 +1,11 @@
+{
+ "id": "prop I.35",
+ "slug": "prop-I-35",
+ "book": "I",
+ "num": 35,
+ "title": "Parallelograms which are on the same base and in the same parallels are equal to one another.",
+ "body_md": "Parallelograms which are on the same base and in the same parallels are equal to one another.\n\nLet $ABCD, EBCF$ be parallelograms on the same base $BC$ and in the same parallels $AF, BC$ ; \nI say that $ABCD$ is equal to the parallelogram $EBCF$ . \nFor, since $ABCD$ is a parallelogram, \n$AD$ is equal to $BC$ .\n\nFor the same reason also \n$EF$ is equal to $BC$ , \nso that $AD$ is also , equal to $EF$ ; [C. N. 1] and $DE$ is common; \ntherefore the whole $AE$ is equal to the whole $DF$ . \n[C. N. 2] \nBut $AB$ is also equal to $DC$ ; \n[1. 34] \ntherefore the two sides $EA$ , $AB$ are equal to the two sides $15$ $FD$ , $DC$ respectively, \nand the angle $FDC$ is equal to the angle $EAB$ , the exterior to the interior; [1. 29] \ntherefore the base $EB$ is equal to the base $FC$ , \nand the triangle $EAB$ will be equal to the triangle $FDC$ . \n[1. 4] \nLet $DGE$ be subtracted from each; \ntherefore the trapezium $ABGD$ which remains is equal to the trapezium $EGCF$ which remains. [C. N. 3] \nLet the triangle $GBC$ be added to each; \ntherefore the whole parallelogram $ABCD$ is equal to the whole parallelogram $EBCF$ . [C. N. 2] \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

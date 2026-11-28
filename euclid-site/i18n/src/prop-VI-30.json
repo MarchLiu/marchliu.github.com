@@ -1,0 +1,11 @@
+{
+ "id": "prop VI.30",
+ "slug": "prop-VI-30",
+ "book": "VI",
+ "num": 30,
+ "title": "To cut a given finite straight line in extreme and mean ratio.",
+ "body_md": "To cut a given finite straight line in extreme and mean ratio.\n\nLet $AB$ be the given finite straight line; \nthus it is required to cut $AB$ in extreme and mean ratio. \nOn $AB$ let the square $BC$ be described; \nand let there be applied to $AC$ the parallelogram $CD$ equal to $BC$ and exceeding by the figure $AD$ similar to $BC$ . [VI. 29] \nNow $BC$ is a square; \ntherefore $AD$ is also a square. \nAnd, since $BC$ is equal to $CD$ , let $CE$ be subtracted from each; \ntherefore the remainder $BF$ is equal to the remainder $AD$ .\n\nBut it is also equiangular with it; therefore in $BF$ , $AD$ the sides about the equal angles are reciprocally proportional; [VI. 14] \ntherefore, as $FE$ is to $ED$ , so is $AE$ to $EB$ . \nBut $FE$ is equal to $AB$ , and $ED$ to $AE$ . \nTherefore, as $BA$ is to $AE$ , so is $AE$ to $EB$ . \nAnd $AB$ is greater than $AE$ ; \ntherefore $AE$ is also greater than $EB$ . \nTherefore the straight line $AB$ has been cut in extreme and mean ratio at $E$ , and the greater segment of it is $AE$ .\n\nQ. E. F.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

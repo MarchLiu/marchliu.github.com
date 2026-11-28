@@ -1,0 +1,9 @@
+{
+ "slug": "prop-V-25",
+ "title_zh": "如果四个量成比例，那么最大者与最小者之和大于其余两量之和。",
+ "body_zh_md": "如果四个量成比例，那么最大者与最小者之和大于其余两量之和。\n\n设四个量 $AB$、$CD$、$E$、$F$ 成比例，使 $AB$ 比 $CD$ 如同 $E$ 比 $F$，并设 $AB$ 为其中最大者、$F$ 为最小者；\n我说，$AB$、$F$ 之和大于 $CD$、$E$ 之和。\n因为，取 $AG$ 等于 $E$，$CH$ 等于 $F$。\n由于 $AB$ 比 $CD$ 如同 $E$ 比 $F$，\n且 $E$ 等于 $AG$，$F$ 等于 $CH$，\n所以 $AB$ 比 $CD$ 如同 $AG$ 比 $CH$。\n又，由于整体 $AB$ 比整体 $CD$ 如同减去的部分 $AG$ 比减去的部分 $CH$，\n所以余量 $GB$ 比余量 $HD$ 也如同整体 $AB$ 比整体 $CD$。[V. 19]\n但 $AB$ 大于 $CD$；\n所以 $GB$ 也大于 $HD$。\n又，由于 $AG$ 等于 $E$，$CH$ 等于 $F$，所以 $AG$、$F$ 之和等于 $CH$、$E$ 之和。\n而如果 $GB$、$HD$ 不等且 $GB$ 较大，把 $AG$、$F$ 加到 $GB$ 上、把 $CH$、$E$ 加到 $HD$ 上，\n则得 $AB$、$F$ 之和大于 $CD$、$E$ 之和。\n因此等等。\n\n证毕",
+ "translator": "agent-round-3-batch-B03",
+ "source": "heath-shelf",
+ "glossary_version": 2,
+ "notes": "英文源首段 '$F$ and let $A B$ be the greatest of them and $F$ the least;' 重复出现（Heath 扫描 OCR 重行），已按数学上下文删去重复。enunciation 中 'the greatest and the least are greater than the remaining two' 依正文推理意译为'最大者与最小者之和大于其余两量之和'（和的意义由证明自明）。"
+}

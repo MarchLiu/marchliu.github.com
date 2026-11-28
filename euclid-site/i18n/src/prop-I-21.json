@@ -1,0 +1,11 @@
+{
+ "id": "prop I.21",
+ "slug": "prop-I-21",
+ "book": "I",
+ "num": 21,
+ "title": "If on one of the sides of a triangle, from its extremities, there be constructed two straight lines meeting within the triangle, the straight lines so constructed will be less than the remaining two sides of the triangle, but will contain a greater angle.",
+ "body_md": "If on one of the sides of a triangle, from its extremities, there be constructed two straight lines meeting within the triangle, the straight lines so constructed will be less than the remaining two sides of the triangle, but will contain a greater angle. \nOn $B C$ , one of the sides of the triangle $A B C$ , from its extremities $B$ , $C$ , let the two straight lines $B D$ , $D C$ be constructed meeting within the triangle; \nI say that $B D$ , $D C$ are less than the remaining two sides of the triangle $B A$ , $A C$ , but contain an angle $B D C$ greater than the angle $B A C$ .\n\nFor let $B D$ be drawn through to $E$ . \nThen, since in any triangle two sides are greater than the remaining one, [1. 20] \ntherefore, in the triangle $A B E$ , the two sides $A B$ , $A E$ are greater than $B E$ . \nLet $E C$ be added to each; \ntherefore $B A$ , $A C$ are greater than $B E$ , $E C$ . \nAgain, since, in the triangle $C E D$ , \nthe two sides $C E$ , $E D$ are greater than $C D$ , \nlet $D B$ be added to each; \ntherefore $C E$ , $E B$ are greater than $C D$ , $D B$ . \nBut $B A$ , $A C$ were proved greater than $B E$ , $E C$ ; \ntherefore $B A$ , $A C$ are much greater than $B D$ , $D C$ . \nAgain, since in any triangle the exterior angle is greater than the interior and opposite angle, [1. 16] therefore, in the triangle $C D E$ , \nthe exterior angle $B D C$ is greater than the angle $C E D$ . \nFor the same reason, moreover, in the triangle $A B E$ also, the exterior angle $C E B$ is greater than the angle $B A C$ . \nBut the angle $B D C$ was proved greater than the angle $C E B$ ; therefore the angle $B D C$ is much greater than the angle $B A C$ . \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

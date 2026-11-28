@@ -1,0 +1,11 @@
+{
+ "id": "prop V.6",
+ "slug": "prop-V-6",
+ "book": "V",
+ "num": 6,
+ "title": "If two magnitudes be equimultiples of two magnitudes, and any magnitudes subtracted from them be equimultiples of the same, the remainders also are either equal to the same or equimultiples of them.",
+ "body_md": "If two magnitudes be equimultiples of two magnitudes, and any magnitudes subtracted from them be equimultiples of the same, the remainders also are either equal to the same or equimultiples of them.\n\nFor let two magnitudes $A B, C D$ be equimultiples of two \nmagnitudes $E, F$ , and let $A G, C H$ subtracted from them be equimultiples of the same two $E, F$ ; I say that the remainders also, $G B, H D$ , are either equal to $E, F$ or equimultiples of them. \nFor, first, let $G B$ be equal to $E$ ; I say that $H D$ is also equal to $F$ . \nFor let $C K$ be made equal to $F$ . \nSince $A G$ is the same multiple of $E$ that $C H$ is of $F$ , while $G B$ is equal to $E$ and $K C$ to $F$ , therefore $A B$ is the same multiple of $E$ that $K H$ is of $F$ . \n[v. 2] \nBut, by hypothesis, $A B$ is the same multiple of $E$ that $C D$ is of $F$ ; \ntherefore $K H$ is the same multiple of $F$ that $C D$ is of $F$ . \nSince then each of the magnitudes $K H, C D$ is the same multiple of $F$ , \ntherefore $K H$ is equal to $C D$ .\n\nLet $CH$ be subtracted from each; therefore the remainder $KC$ is equal to the remainder $HD$. \nBut $F$ is equal to $KC$; therefore $HD$ is also equal to $F$. \nHence, if $GB$ is equal to $E$ , $HD$ is also equal to $F$. \nSimilarly we can prove that, even if $GB$ be a multiple of $E$ , $HD$ is also the same multiple of $F$. \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

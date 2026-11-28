@@ -1,0 +1,11 @@
+{
+ "id": "prop X.89",
+ "slug": "prop-X-89",
+ "book": "X",
+ "num": 89,
+ "title": "Let a rational straight line $A$ be set out, and let $C G$ be commensurable in length with $A$; therefore $C G$ is rational.",
+ "body_md": "Let a rational straight line $A$ be set out, and let $C G$ be commensurable in length with $A$;\ntherefore $C G$ is rational.\n\nLet two numbers $D F, F E$ be set out such that $D E$ again has not to either of the numbers $D F, F E$ the ratio which a square number has to a square number; and let it be contrived that, as $F E$ is to $E D$, so is the square on $C G$ to the square on $G B$.\ntherefore $B G$ is also rational.\nNow since, as $D E$ is to $E F$, so is the square on $B G$ to the square on $G C$,\nwhile $D E$ has not to $E F$ the ratio which a square number has to a square number, therefore neither has the square on $B G$ to the square on $G C$ the ratio which a square number has to a square number; therefore $B G$ is incommensurable in length with $G C$. [x. 9]\nAnd both are rational;\ntherefore $B G, G C$ are rational straight lines commensurable in square only;\ntherefore $B C$ is an apotome.\n\nI say next that it is also a fifth apotome.\nFor let the square on $H$ be that by which the square on $B G$ is greater than the square on $G C$.\nSince then, as the square on $B G$ is to the square on $G C$, so is $D E$ to $E F$,\ntherefore, convertendo, as $E D$ is to $D F$, so is the square on $B G$ to the square on $H$.\nBut $E D$ has not to $D F$ the ratio which a square number has to a square number;\ntherefore neither has the square on $B G$ to the square on $H$ the ratio which a square number has to a square number;\ntherefore $B G$ is incommensurable in length with $H$.\ntherefore $B C$ is a fifth apotome. [x. Diff. III.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

@@ -1,0 +1,8 @@
+{
+ "slug": "prop-VII-25",
+ "title_zh": "若两数互素，则其中一数自乘的乘积与另一数互素。",
+ "body_zh_md": "若两数互素，则其中一数自乘的乘积与另一数互素。\n\n设 $A$、$B$ 为互素的两数，又设 $A$ 自乘得 $C$；\n我说，$B$、$C$ 互素。\n因为，设取 $D$ 等于 $A$。\n由于 $A$、$B$ 互素，而 $A$ 等于 $D$，\n所以 $D$、$B$ 也互素。\n所以两数 $D$、$A$ 中的每一个都与 $B$ 互素；\n所以 $D$、$A$ 的乘积也将与 $B$ 互素。[VII. 24]\n\n但 $D$、$A$ 的乘积就是数 $C$。\n所以 $C$、$B$ 互素。\n\n证毕",
+ "translator": "agent-round-1-batch-B05",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

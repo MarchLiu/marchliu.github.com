@@ -1,0 +1,11 @@
+{
+ "id": "prop X.10",
+ "slug": "prop-X-10",
+ "book": "X",
+ "num": 10,
+ "title": "To find two straight lines incommensurable, the one in length only, and the other in square also, with an assigned straight line.",
+ "body_md": "Euclid's Elements, Book X, Proposition 10\n\n- \n\nProposition 10\n\nTo find two straight lines incommensurable, the one in length only, and the other in square also, with an assigned straight line.\n\nLet *A* be the assigned straight line.\n\nIt is required to find two straight lines incommensurable, the one in length only, and the other in square also, with *A*.\n\nX.6,Cor.\n\nSet out two numbers *B* and *C* which do not have to one another the ratio which a square number has to a square number, that is, which are not similar plane numbers, and let it be contrived that *B* is to *C* as the square on *A* is to the square on *D*, for we have learned how to do this.\n\nX.6\n\nTherefore the square on *A* is commensurable with the square on *D*.\n\nX.9\n\nAnd, since *B* does not have to *C* the ratio which a square number has to a square number, therefore neither has the square on *A* to the square on *D* the ratio which a square number has to a square number, therefore *A* is incommensurable in length with *D*.\n\nV.Def.9\n\nTake a mean proportional *E* between *A* and *D*. Then *A* is to *D* as the square on *A* is to the square on *E*.\n\nX.11\n\nBut *A* is incommensurable in length with *D*, therefore the square on *A* is also incommensurable with the square on *E*. Therefore *A* is incommensurable in square with *E*.\n\nTherefore two straight lines *D* and *E* have been found incommensurable, *D* in length only, and *E* in square and of course in length also, with the assigned straight line *A*.\n\nQ.E.D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

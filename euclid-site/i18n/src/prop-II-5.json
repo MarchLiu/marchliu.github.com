@@ -1,0 +1,11 @@
+{
+ "id": "prop II.5",
+ "slug": "prop-II-5",
+ "book": "II",
+ "num": 5,
+ "title": "If a straight line be cut into equal and unequal segments, the rectangle contained by the unequal segments of the whole together with the square on the straight line between the points of section is equal to the square on the half.",
+ "body_md": "If a straight line be cut into equal and unequal segments, the rectangle contained by the unequal segments of the whole together with the square on the straight line between the points of section is equal to the square on the half.\n\nFor let a straight line $AB$ be 'cut into equal segments at $C$ and into unequal segments at $D$ ; I say that the rectangle contained by $AD$ , $DB$ together with the square on $CD$ is equal to the square on $CB$ . \nFor let the square $CEFB$ be described on $CB$ , [1. 46] and let $BE$ be joined; \nthrough $D$ let $DG$ be drawn parallel to either $CE$ or $BF$ , through $H$ again let $KM$ be drawn parallel to either $AB$ or $EF$ , \nand again through $A$ let $AK$ be drawn parallel to either $CL$ or $BM$ . [1. 31] \nThen, since the complement $CH$ is equal to the complement $HF$ , [1. 43] \nlet $DM$ be added to each; \ntherefore the whole $CM$ is equal to the whole $DF$ . \nBut $CM$ is equal to $AL$ , \nsince $AC$ is also equal to $CB$ ; [1. 36] \ntherefore $AL$ is also equal to $DF$ . \nLet $CH$ be added to each; \ntherefore the whole $AH$ is equal to the gnomon $NOP$ .\n\nBut $AH$ is the rectangle $AD$ , $DB$ , for $DH$ is equal to $DB$ , \ntherefore the gnomon $NOP$ is also equal to the rectangle $AD$ , $DB$ . \nLet $LG$ , which is equal to the square on $CD$ , be added to each; \ntherefore the gnomon $NOP$ and $LG$ are equal to the rectangle contained by $AD$ , $DB$ and the square on $CD$ . \nBut the gnomon $NOP$ and $LG$ are the whole square $CEFB$ , which is described on $CB$ ; \ntherefore the rectangle contained by $AD$ , $DB$ together with the square on $CD$ is equal to the square on $CB$ . \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

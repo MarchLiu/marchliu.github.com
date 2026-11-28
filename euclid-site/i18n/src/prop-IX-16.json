@@ -1,0 +1,11 @@
+{
+ "id": "prop IX.16",
+ "slug": "prop-IX-16",
+ "book": "IX",
+ "num": 16,
+ "title": "If two numbers be prime to one another, the second will not be to any other number as the first is to the second.",
+ "body_md": "If two numbers be prime to one another, the second will not be to any other number as the first is to the second.\n\nFor let the two numbers $A$ , $B$ be prime to one another; I say that $B$ is not to any other number as $A$ is to $B$ . \nFor, if possible, as $A$ is to $B$ , so let $B$ be to $C$ . \nNow $A$ , $B$ are prime, \nprimes are also least, \nand the least numbers measure those which have the same ratio the same number of times, the antecedent the antecedent and the consequent the consequent; [VII. 20] \ntherefore $A$ measures $B$ as antecedent antecedent. \nBut it also measures itself; \ntherefore $A$ measures $A$ , $B$ which are prime to one another: which is absurd. \nTherefore $B$ will not be to $C$ , as $A$ is to $B$ .\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

@@ -1,0 +1,11 @@
+{
+ "id": "prop XI.24",
+ "slug": "prop-XI-24",
+ "book": "XI",
+ "num": 24,
+ "title": "If a solid be contained by parallel planes, the opposite planes in it are equal and parallelogramic.",
+ "body_md": "If a solid be contained by parallel planes, the opposite planes in it are equal and parallelogramic.\n\nFor let the solid CDHG be contained by the parallel planes AC, GF, AH, DF, BF, AE; \nI say that the opposite planes in it are equal and parallelogramic. \nFor, since the two parallel planes $BG, CE$ are cut by the plane $AC,$ \ntheir common sections are parallel. [XI. 16]\n\nTherefore $AB$ is parallel to $DC$ . \nAgain, since the two parallel planes $BF, AE$ are cut by the plane $AC$ , \ntheir common sections are parallel. [xi. 16] \nTherefore $BC$ is parallel to $AD$ . \nBut $AB$ was also proved parallel to $DC$ ; therefore $AC$ is a parallelogram. \nSimilarly we can prove that each of the planes $DF, FG, GB, BF, AE$ is a parallelogram. \nLet $AH, DF$ be joined. \nThen, since $AB$ is parallel to $DC$ , and $BH$ to $CF$ , the two straight lines $AB, BH$ which meet one another are parallel to the two straight lines $DC, CF$ which meet one another, not in the same plane; therefore they will contain equal angles; [xi. 10] therefore the angle $ABH$ is equal to the angle $DCF$ . \nAnd, since the two sides $AB, BH$ are equal to the two sides $DC, CF$ , [i. 34] \nSimilarly we can prove that $AC$ is also equal to $GF$ , and $AE$ to $BF$ . \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

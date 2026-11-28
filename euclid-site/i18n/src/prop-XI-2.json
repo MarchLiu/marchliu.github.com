@@ -1,0 +1,11 @@
+{
+ "id": "prop XI.2",
+ "slug": "prop-XI-2",
+ "book": "XI",
+ "num": 2,
+ "title": "If two straight lines cut one another, they are in one plane, and every triangle is in one plane.",
+ "body_md": "If two straight lines cut one another, they are in one plane, and every triangle is in one plane.\n\nFor let the two straight lines $A B, C D$ cut one another at the point $E$;\nI say that $A B, C D$ are in one plane, and every triangle is in one plane.\nFor let points $F, G$ be taken at random on $E C, E B$,\nlet $C B, F G$ be joined,\nand let $F H, G K$ be drawn across;\nI say first that the triangle $E C B$ is in one plane.\n\nFor, if part of the triangle $E C B$,\neither $F H C$ or $G B K$, is in the plane of reference, and the rest in another,\na part also of one of the straight lines $E C, E B$ will be in the plane of reference, and a part in another.\nBut, if the part $F C B G$ of the triangle $E C B$ be in the plane of reference, and the rest in another,\na part also of both the straight lines $E C, E B$ will be in the plane of reference and a part in another :\nwhich was proved absurd.\n\nBut, in whatever plane the triangle $E C B$ is, in that plane also is each of the straight lines $E C, E B$,\nand, in whatever plane each of the straight lines $E C, E B$ is, in that plane are $A B, C D$ also.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

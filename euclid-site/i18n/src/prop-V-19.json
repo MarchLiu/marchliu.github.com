@@ -1,0 +1,11 @@
+{
+ "id": "prop V.19",
+ "slug": "prop-V-19",
+ "book": "V",
+ "num": 19,
+ "title": "If, as a whole is to a whole, so is a part subtracted to a part subtracted, the remainder will also be to the remainder as whole to whole.",
+ "body_md": "If, as a whole is to a whole, so is a part subtracted to a part subtracted, the remainder will also be to the remainder as whole to whole. \nFor, as the whole $AB$ is to the whole $CD$ , so let the part $AE$ subtracted be to the part $CF$ subtracted; \nI say that the remainder $EB$ will also be to the remainder $FD$ as the whole $AB$ to the whole $CD$ .\n\nFor since, as $AB$ is to $CD$ , so is $AE$ to $CF$ , \nalternately also, as $BA$ is to $AE$ , so is $DC$ to $CF$ . [v. 16] \nAnd, since the magnitudes are proportional componendo, they will also be proportional separando, [v. 17] that is, as $BE$ is to $EA$ , so is $DF$ to $CF$ , and, alternately, \nas $BE$ is to $DF$ , so is $EA$ to $FC$ . [v. 16] \nBut, as $AE$ is to $CF$ , so by hypothesis is the whole $AB$ to the whole $CD$ . \nTherefore also the remainder $EB$ will be to the remainder $FD$ as the whole $AB$ is to the whole $CD$ . [v. 11] \nTherefore etc. \n[Porism. From this it is manifest that, if magnitudes be proportional componendo, they will also be proportional convertendo.]\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

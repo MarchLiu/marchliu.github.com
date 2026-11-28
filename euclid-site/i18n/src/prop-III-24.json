@@ -1,0 +1,11 @@
+{
+ "id": "prop III.24",
+ "slug": "prop-III-24",
+ "book": "III",
+ "num": 24,
+ "title": "Similar segments of circles on equal straight lines equal one another.",
+ "body_md": "Euclid's Elements, Book III, Proposition 24\n\n- \n\n\n\n\n\n\n\n\nProposition 24\n\nSimilar segments of circles on equal straight lines equal one another.\n\nLet *AEB* and *CFD* be similar segments of circles on equal straight lines *AB* and *CD.*\n\n\nI say that the segment *AEB* equals the segment *CFD.*\n\n\n\n\n\nFor, if the segment *AEB* is superposed on *CFD,* and if the point *A* is placed on *C* and the straight line *AB* on *CD,* then the point *B* coincides with the point *D,* because *AB* equals *CD,* and, *AB* coinciding with *CD,* the segment *AEB* also coincides with *CFD.*\n\nIII.23\n\nIII.10\n\nFor, if the straight line *AB* coincides with *CD* but the segment *AEB* does not coincide with *CFD,* then it either falls within it, or outside it, or it cuts across it, as *CGD,* and a circle cuts a circle at more points than two, which is impossible.\n\nC.N.4\n\nTherefore, if the straight line *AB* is superposed on *CD,* then the segment *AEB* does not fail to coincide with *CFD* also, therefore it coincides with it and equals it.\n\n\nTherefore *similar segments of circles on equal straight lines equal one another. *\n\nQ.E.D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": true,
+ "x60_lemma": false
+}

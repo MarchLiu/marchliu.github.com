@@ -1,0 +1,8 @@
+{
+ "slug": "prop-IV-9",
+ "title_zh": "在已知正方形外作一个外接圆。",
+ "body_zh_md": "在已知正方形外作一个外接圆。\n\n设 $ABCD$ 为已知正方形；于是要求在正方形 $ABCD$ 外作一个外接圆。\n连接 $AC$、$BD$，设它们相交于 $E$。\n那么，由于 $DA$ 等于 $AB$，且 $AC$ 公用，\n所以两边 $DA$、$AC$ 等于两边 $BA$、$AC$；\n所以角 $DAC$ 等于角 $BAC$。[I. 8]\n所以角 $DAB$ 被 $AC$ 二等分。\n同理可证角 $ABC$、$BCD$、$CDA$ 中的每一个都被直线 $AC$、$DB$ 二等分。\n现在，由于角 $DAB$ 等于角 $ABC$，且角 $EAB$ 是角 $DAB$ 的一半，\n角 $EBA$ 是角 $ABC$ 的一半，\n所以角 $EAB$ 也等于角 $EBA$；所以边 $EA$ 也等于 $EB$。[I. 6]\n同理可证直线 $EA$、$EB$ 中的每一条都等于直线 $EC$、$ED$ 中的每一条。\n所以四条直线 $EA$、$EB$、$EC$、$ED$ 彼此相等。\n所以以 $E$ 为圆心、以 $EA$、$EB$、$EC$、$ED$ 之一为距离所作的圆也经过其余各点；\n且它已外接于正方形 $ABCD$。\n设外接圆已作出，即 $ABCD$。\n\n所以已在已知正方形外作出了外接圆。\n\n作毕",
+ "translator": "agent-round-2-batch-B03",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

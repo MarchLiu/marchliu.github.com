@@ -1,0 +1,9 @@
+{
+ "slug": "prop-X-3",
+ "title_zh": "已知两个可公度的量，求它们的最大公度。",
+ "body_zh_md": "已知两个可公度的量，求它们的最大公度。\n\n设两个已知可公度的量为 AB、CD，其中 AB 较小；于是要求求出 AB、CD 的最大公度。\n\n那么，若 AB 量尽 CD——它也量尽它自身——则 AB 是 AB、CD 的一个公度。\n\n而且显然它也是最大的；因为大于量 AB 的量量不尽 AB。\n\n[图：两条水平直线，带有标记的点。]\n\n再者，若从较大的量中不断辗转减去较小的量，则余下的量总会在某时量尽它前面的量，因为 AB、CD 并非不可公度；[参 X. 2]\n\n设 AB 量尽 ED 后余下小于它自身的 EC，\n\n设 EC 量尽 FB 后余下小于它自身的 AF，\n\n并设 AF 量尽 CE。\n\n那么，由于 AF 量尽 CE，\n\n而 CE 量尽 FB，\n\n所以 AF 也量尽 FB。\n\n但它也量尽它自身；\n\n所以 AF 也量尽整个 AB。\n\n证毕",
+ "translator": "agent-29-batch-B07",
+ "source": "heath-shelf",
+ "glossary_version": 2,
+ "notes": "英文源文末残缺（heath-shelf 仅保留到\"therefore AF will also measure the whole AB\"为止），译文照原文译出，结尾按惯例补\"证毕\"。"
+}

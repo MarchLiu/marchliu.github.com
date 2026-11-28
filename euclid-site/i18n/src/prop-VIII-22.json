@@ -1,0 +1,11 @@
+{
+ "id": "prop VIII.22",
+ "slug": "prop-VIII-22",
+ "book": "VIII",
+ "num": 22,
+ "title": "If three numbers be in continued proportion, and the first be square, the third will also be square.",
+ "body_md": "If three numbers be in continued proportion, and the first be square, the third will also be square.\n\nLet $A,B,C$ be three numbers in continued proportion, and let $A$ the first be square; \nI say that $C$ the third is also square. \nFor, since between $A,C$ there is one mean proportional number, $B$ therefore $A,C$ are similar plane numbers. \nBut $A$ is square; therefore $C$ is also square. \n[VIII. 20]\n\nQ.E.D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

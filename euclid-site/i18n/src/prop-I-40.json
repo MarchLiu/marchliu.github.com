@@ -1,0 +1,11 @@
+{
+ "id": "prop I.40",
+ "slug": "prop-I-40",
+ "book": "I",
+ "num": 40,
+ "title": "Equal triangles which are on equal bases and on the same side are also in the same parallels.",
+ "body_md": "Euclid's Elements, Book I, Proposition 40\n- \n\n\n\n\n\n\n\n\nProposition 40\n\nEqual triangles which are on equal bases and on the same side are also in the same parallels.\n\nLet *ABC* and *CDE* be equal triangles on equal bases *BC* and *CE* and on the same side.\n\n\n\n\n\nI say that they are also in the same parallels.\n\n\nI.Post.1\n\nJoin *AD.* I say that *AD* is parallel to *BE.*\n\nI.31,\nI.Post.1\n\nIf not, draw *AF* through *A* parallel to *BE,* and join *FE.*\n\nI.38\n\nTherefore the triangle *ABC* equals the triangle *FCE,* for they are on equal bases *BC* and *CE* and in the same parallels *BE* and *AF.*\n\nC.N.1\n\nBut the triangle *ABC* equals the triangle *DCE,* therefore the triangle *DCE* also equals the triangle *FCE,* the greater equals the less, which is impossible. Therefore *AF* is not parallel to *BE.*\n\n\nSimilarly we can prove that neither is any other straight line except *AD,* therefore *AD* is parallel to *BE.*\n\n\nTherefore *equal triangles which are on equal bases and on the same side are also in the same parallels.*\n\nQ.E.D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

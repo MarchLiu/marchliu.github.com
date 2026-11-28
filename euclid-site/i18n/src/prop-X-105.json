@@ -1,0 +1,11 @@
+{
+ "id": "prop X.105",
+ "slug": "prop-X-105",
+ "book": "X",
+ "num": 105,
+ "title": "A straight line commensurable with a minor straight line is minor.",
+ "body_md": "A straight line commensurable with a minor straight line is minor.\n\nLet $A B$ be a minor straight line, and $C D$ commensurable with $A B$;\nI say that $C D$ is also minor.\nLet the same construction be made as before;\nthen, since $A E, E B$ are incommensurable in square, $[x .$\ntherefore $C F, F D$ are also incommensurable in square. $[x .$\nNow since, as $A E$ is to $E B$, so is $C F$ t $o$ FD, $[v .12, v .16]$ therefore also, as the square on $A E$ is to the square on $E B$, so is the square on $C F$ to the square on $F D$. $[v .22]$\nTherefore, componendo, as the squares on $A E, E B$ are to the square on $E B$, so are the squares on $C F, F D$ to the square on $F D$.\n[x. Def.\n\nAgain, since, as the square on $A E$ is to the rectangle $A E$, $E B$, so is the square on $\\bar{C} F$ to the rectangle $C F, F D$,\n[x. 76]\nTherefore $C D$ is minor.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

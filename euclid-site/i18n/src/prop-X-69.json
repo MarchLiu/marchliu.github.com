@@ -1,0 +1,11 @@
+{
+ "id": "prop X.69",
+ "slug": "prop-X-69",
+ "book": "X",
+ "num": 69,
+ "title": "A straight line commensurable with the side of a rational plus a medial area is itself also the side of a rational plus a medial area.",
+ "body_md": "A straight line commensurable with the side of a rational plus a medial area is itself also the side of a rational plus a medial area.\n\nLet $A B$ be the side of a rational plus a medial area, and let $C D$ be commensurable with $A B$;\nLet $A B$ be divided into its straight lines at $E$; therefore $A E, E B$ are straight lines incommensurable in square which make the sum of the squares on them medial, but the rectangle contained by them rational.\nLet the same construction be made as before.\n$C F, F D$ are incommensurable in square, and the sum of the squares on $A E, E B$ is commensurable with the sum of the squares on $C F, F D$,\nso that the sum of the squares on $C F, F D$ is also medial, and the rectangle $C F, F D$ rational.\nTherefore $C D$ is the side of a rational plus a medial area.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

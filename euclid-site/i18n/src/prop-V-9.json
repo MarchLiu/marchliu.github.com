@@ -1,0 +1,11 @@
+{
+ "id": "prop V.9",
+ "slug": "prop-V-9",
+ "book": "V",
+ "num": 9,
+ "title": "Magnitudes which have the same ratio to the same are equal to one another; and magnitudes to which the same has the same ratio are equal.",
+ "body_md": "Magnitudes which have the same ratio to the same are equal to one another; and magnitudes to which the same has the same ratio are equal.\n\nFor let each of the magnitudes $A, B$ have the same ratio to $C$ ; \nI say that $A$ is equal to $B$ . \nFor, otherwise, each of the magnitudes $A, B$ would not have had the same ratio to $C$ ; but it has; \n[v. 8] \ntherefore $A$ is equal to $B$ . \nAgain, let $C$ have the same ratio to each of the magnitudes $A, B$ ; \nI say that $A$ is equal to $B$ . \nFor, otherwise, $C$ would not have had the same ratio to each of the magnitudes $A, B$ ; [v. 8] \nbut it has; \ntherefore $A$ is equal to $B$ . \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

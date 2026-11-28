@@ -1,0 +1,11 @@
+{
+ "id": "prop X.34",
+ "slug": "prop-X-34",
+ "book": "X",
+ "num": 34,
+ "title": "Let there be set out two medial straight lines $ AB, BC $, commensurable in square only, such that the rectangle which they contain is rational, and the square on $ AB $ is greater than the square on $ BC $ by the square on a straight line incommensurable with $ AB $;",
+ "body_md": "To.find two straight lines incommensurable in square which make the sum of the squares on them medial but the rectangle contained by them rational. Let there be set out two medial straight lines AB, BC, commensurable in square only, such that the rectangle which they contain is rational, and the square on AB is greater than the square on BC by the square on a straight line incom-\n\no\n\nlet the semicircle ADB be described on AB, F-llB--~E----:C\n\nlet BC be bisected at E, let there be applied to AB a parallelogram equal to the square on BE and deficient by a square figure, namely the rectangle therefore AF is incommensurable in length with FB. [x. I8J Let FD be drawn from F at right angles to AB, and let AD, DB be joined.\n\nSince AF is incommensurable in length with FB, therefore the rectangle BA, AF is also incommensurable with But the rectangle BA, AF is equal to the square on AD, and the rectangle AB, BF to the square on DB; therefore the square on AD is also incommensurable with the square on DB. And, since the square on AB is medial, therefore the sum of the squares on AD, DB is also medial. [III. 31, I. 47] And, since BC is double of DF, therefore the rectangle AB, BCis also double of the rectangle But the rectangle AB, BC is rational; therefore the rectangle AB, FD is also rational.. [x. 6J But the rectangle AB, FD is equal to the rectangle AD, so that the rectangle AD, DB is also rational. Therefore two straight lines AD, DB incommensurable in square have been found which make the sum of the squares on them medial, but the rectangle contained by them rational. Q. E. D.",
+ "source": "heath-pdf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

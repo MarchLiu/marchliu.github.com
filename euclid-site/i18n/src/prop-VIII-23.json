@@ -1,0 +1,11 @@
+{
+ "id": "prop VIII.23",
+ "slug": "prop-VIII-23",
+ "book": "VIII",
+ "num": 23,
+ "title": "If four numbers be in continued proportion, and the first be cube, the fourth will also be cube.",
+ "body_md": "If four numbers be in continued proportion, and the first be cube, the fourth will also be cube.\n\nLet $A,B,C,D$ be four numbers in continued proportion, and let $A$ be cube; \nI say that $D$ is also cube. \nFor, since between $A,D$ there are two mean proportional numbers $B,C,$ \ntherefore $A,D$ are similar solid numbers.\n\nBut $\\mathcal{A}$ is cube; therefore $D$ is also cube.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

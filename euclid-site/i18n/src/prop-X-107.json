@@ -1,0 +1,11 @@
+{
+ "id": "prop X.107",
+ "slug": "prop-X-107",
+ "book": "X",
+ "num": 107,
+ "title": "A straight line commensurable with that which produces a medial area and a medial whole is itself also a straight line which produces with a medial area a medial whole.",
+ "body_md": "Euclid's Elements, Book X, Proposition 107\n\n- \n\nProposition 107\n\nA straight line commensurable with that which produces a medial area and a medial whole is itself also a straight line which produces with a medial area a medial whole.\n\nLet *AB* be a straight line which produces with a medial area a medial whole, and let *CD* be commensurable with *AB*.\n\nI say that *CD* is also a straight line which produces with a medial area a medial whole.\n\nLet *BE* be the annex to *AB*, and make the same construction.\n\nX.78\n\nThen *AE* and *EB* are straight lines incommensurable in square which make the sum of the squares on them medial, the rectangle contained by them medial, and further, the sum of the squares on them incommensurable with the rectangle contained by them.\n\nNow as was proved, *AE* and *EB* are commensurable with *CF* and *FD*, the sum of the squares on *AE* and *EB* with the sum of the squares on *CF* and *FD*, and the rectangle *AE* by *EB* with the rectangle *CF* by *FD*, therefore *CF* and *FD* are straight lines incommensurable in square which make the sum of the squares on them medial, the rectangle contained by them medial, and further, the sum of the squares on them incommensurable with the rectangle contained by them.\n\nX.78\n\nTherefore *CD* is a straight line which produces with a medial area a medial whole.\n\nTherefore, *a straight line commensurable with that which produces a medial area and a medial whole is itself also a straight line which produces with a medial area a medial whole.*\n\nQ.E.D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

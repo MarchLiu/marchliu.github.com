@@ -1,0 +1,11 @@
+{
+ "id": "prop III.17",
+ "slug": "prop-III-17",
+ "book": "III",
+ "num": 17,
+ "title": "From a given point to draw a straight line touching a given circle.",
+ "body_md": "From a given point to draw a straight line touching a given circle.\n\nLet $A$ be the given point, and $BCD$ the given circle; thus it is required to draw from the point $A$ a straight line touching the circle $BCD$ . \nFor let the centre $E$ of the circle be taken; [III. I] \nlet $AE$ be joined, and with centre $E$ and distance $EA$ let the circle $AFG$ be described; \nfrom $D$ let $DF$ be drawn at right angles to $EA$ , \nand let $EF$ , $AB$ be joined; \nI say that $AB$ has been drawn from the point $A$ touching the circle $BCD$ . \nFor, since $E$ is the centre of the circles $BCD$ , $AFG$ , \n$EA$ is equal to $EF$ , and $ED$ to $EB$ ; \ntherefore the two sides $AE$ , $EB$ are equal to the two sides $FE$ , $ED$ ; \nand they contain a common angle, the angle at $E$ ; \ntherefore the base $DF$ is equal to the base $AB$ , \nand the triangle $DEF$ is equal to the triangle $BEA$ , \nand the remaining angles to the remaining angles; [I. 4] \ntherefore the angle $EDF$ is equal to the angle $EBA$ . \nBut the angle $EDF$ is right; \ntherefore the angle $EBA$ is also right. \nNow $EB$ is a radius; \nand the straight line drawn at right angles to the diameter of a circle, from its extremity, touches the circle; [III. 16, Por.] \ntherefore $AB$ touches the circle $BCD$ . \nTherefore from the given point $A$ the straight line $AB$ has been drawn touching the circle $BCD$ .\n\nQ. E. F.",
+ "source": "heath-shelf",
+ "book3_numbering_note": true,
+ "x60_lemma": false
+}

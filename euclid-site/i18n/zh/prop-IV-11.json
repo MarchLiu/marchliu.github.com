@@ -1,0 +1,8 @@
+{
+ "slug": "prop-IV-11",
+ "title_zh": "在已知圆内作一个等边且等角的内接五边形。",
+ "body_zh_md": "在已知圆内作一个等边且等角的内接五边形。\n\n设 $ABCDE$ 为已知圆；于是要求在圆 $ABCDE$ 内作一个等边且等角的内接五边形。\n设已作出等腰三角形 $FGH$，其在 $G$、$H$ 处的角各为 $F$ 处角的二倍；[IV. 10]并在圆 $ABCDE$ 内作三角形 $ACD$ 与三角形 $FGH$ 等角，使角 $CAD$ 等于 $F$ 处的角，而 $G$、$H$ 处的角分别等于角 $ACD$、$CDA$；[IV. 2]所以角 $ACD$、$CDA$ 中的每一个也是角 $CAD$ 的二倍。\n现在设角 $ACD$、$CDA$ 分别被直线 $CE$、$DB$ 二等分，[I. 9]并连接 $AB$、$BC$、$DE$、$EA$。\n那么，由于角 $ACD$、$CDA$ 中的每一个是角 $CAD$ 的二倍，\n且它们已被直线 $CE$、$DB$ 二等分，\n\n所以五个角 $DAC$、$ACE$、$ECD$、$CDB$、$BDA$ 彼此相等。\n但等角立在等圆周上；[III. 26]所以五段圆周 $AB$、$BC$、$CD$、$DE$、$EA$ 彼此相等。\n但等圆周被等直线所对；[III. 29]\n所以五条直线 $AB$、$BC$、$CD$、$DE$、$EA$ 彼此相等；\n所以五边形 $ABCDE$ 是等边的。\n我接着说，它也是等角的。\n因为，由于圆周 $AB$ 等于圆周 $DE$，给两边各加上 $BCD$；\n所以整个圆周 $ABCD$ 等于整个圆周 $EDCB$。\n而角 $AED$ 立在圆周 $ABCD$ 上，角 $BAE$ 立在圆周 $EDCB$ 上；\n所以角 $BAE$ 也等于角 $AED$。[III. 27]\n同理，角 $ABC$、$BCD$、$CDE$ 中的每一个也等于角 $BAE$、$AED$ 中的每一个；\n所以五边形 $ABCDE$ 是等角的。\n但已证它也是等边的；\n\n所以已在已知圆内作出了等边且等角的内接五边形。\n\n作毕",
+ "translator": "agent-round-2-batch-B03",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

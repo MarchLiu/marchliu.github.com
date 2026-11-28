@@ -1,0 +1,9 @@
+{
+ "slug": "prop-X-19",
+ "title_zh": "由长度可公度的有理直线所夹的矩形是有理的。",
+ "body_zh_md": "由长度可公度的有理直线所夹的矩形是有理的。因为，设矩形 AC 由长度可公度的有理直线 AB、BC 所夹；\n\n我说，AC 是有理的。因为，在 AB 上作正方形 AD；所以 AD 是有理的。[X. 定义 4]又，由于 AB 与 BC 长度可公度，而 AB 等于 BD，所以 BD 与 BC 长度可公度。所以 DA 与 AC 可公度。[X. 11]但 DA 是有理的；\n\n因此等等。\n\n证毕",
+ "translator": "agent-29-batch-B07",
+ "source": "heath-pdf",
+ "glossary_version": 2,
+ "notes": "英文源为 Heath 扫描版 OCR 文本，有噪声（如 ill 实为 in、r r 实为 11、DeL 实为 Def、commensurable in 后缺 length），译文按数学上下文校正。"
+}

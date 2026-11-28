@@ -1,0 +1,11 @@
+{
+ "id": "prop I.2",
+ "slug": "prop-I-2",
+ "book": "I",
+ "num": 2,
+ "title": "To place at a given point (as an extremity) a straight line equal to a given straight line.",
+ "body_md": "To place at a given point (as an extremity) a straight line equal to a given straight line.\n\nLet $A$ be the given point, and $BC$ the given straight line. \nThus it is required to place at the point $A$ (as an extremity) 5 a straight line equal to the given straight line $BC$ . \nFrom the point $A$ to the point $B$ let the straight line $AB$ be joined; \n[Post. 1] \nand on it let the equilateral triangle $DAB$ be constructed. [1. 1] \nLet the straight lines $AE, BF$ be produced in a straight line with $DA, DB$ ; [Post. 2] \nwith centre $B$ and distance $BC$ let the circle $CGH$ be described; \n[Post. 3] \nand again, with centre $D$ and distance $DG$ let the circle $GKL$ be described. [Post. 3] \nThen, since the point $B$ is the centre of the circle $CGH$ , $BC$ is equal to $BG$ . \nAgain, since the point $D$ is the centre of the circle $GKL$ , $DL$ is equal to $DG$ . \nAnd in these $DA$ is equal to $DB$ ; \ntherefore the remainder $AL$ is equal to the remainder $BG$ . [C.N. 3] \nBut $BC$ was also proved equal to $BG$ ; \ntherefore each of the straight lines $AL$ , $BC$ is equal to $BG$ . \nAnd things which are equal to the same thing are also equal to one another; [C.N. 1] \ntherefore $AL$ is also equal to $BC$ . \nTherefore at the given point $A$ the straight line $AL$ is placed equal to the given straight line $BC$ . \n(Being) what it was required to do.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

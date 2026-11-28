@@ -1,0 +1,11 @@
+{
+ "id": "prop I.10",
+ "slug": "prop-I-10",
+ "book": "I",
+ "num": 10,
+ "title": "To bisect a given finite straight line.",
+ "body_md": "To bisect a given finite straight line.\n\nLet $AB$ be the given finite straight line. \nThus it is required to bisect the finite straight line $AB$ . \nLet the equilateral triangle $ABC$ be constructed on it, [1. i] \nand let the angle $ACB$ be bisected by the straight line $CD$ ; [1. 9] \nI say that the straight line $AB$ has been bisected at the point $D$ . \nFor, since $AC$ is equal to $CB$ , and $CD$ is common, \nthe two sides $AC$ , $CD$ are equal to the two sides $BC$ , $CD$ respectively; \nand the angle $ACD$ is equal to the angle $BCD$ ; \ntherefore the base $AD$ is equal to the base $BD$ . [1. 4] \nTherefore, the given finite straight line $AB$ has been bisected at $D$ .\n\nQ. E. F.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

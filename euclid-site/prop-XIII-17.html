@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>prop XIII.17 | Euclid’s Elements (Heath)</title>
+<style>
+  :root {
+    --paper: #fbfaf7; --ink: #182230; --muted: #5f6b7a; --line: #d8d0c0;
+    --accent: #76520f; --accent-soft: #f1e4c3; --link: #174ea6; --panel: #fffdf8;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--paper); color: var(--ink); }
+  body {
+    margin: 0; font-family: ui-serif, Georgia, "Times New Roman", serif;
+    line-height: 1.62; font-size: 17px;
+  }
+  a { color: var(--link); text-underline-offset: 0.16em; }
+  a:hover { color: #0b3d91; }
+  :where(a, button):focus-visible { outline: 3px solid #b7791f; outline-offset: 3px; }
+  .site-header {
+    position: sticky; top: 0; z-index: 5; background: rgba(251,250,247,.96);
+    border-bottom: 1px solid var(--line); backdrop-filter: blur(4px);
+  }
+  .nav-inner {
+    max-width: 1040px; margin: 0 auto; padding: .75rem 1rem;
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  }
+  .home-link { font-weight: 700; text-decoration: none; }
+  .home-link:hover { text-decoration: underline; }
+  .book-chip {
+    color: var(--muted); font-size: .88rem; white-space: nowrap;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main { max-width: 1040px; margin: 0 auto; padding: 2rem 1rem 3rem; }
+  article > header {
+    border-bottom: 2px solid var(--line); margin-bottom: 1.4rem; padding-bottom: 1rem;
+  }
+  .kicker {
+    margin: 0 0 .3rem; color: var(--accent); font-size: .86rem; letter-spacing: .08em;
+    text-transform: uppercase; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  h1 { margin: 0 0 .65rem; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.12; }
+  h2 { margin: 1.7rem 0 .65rem; font-size: 1.35rem; line-height: 1.25; }
+  .enunciation {
+    margin: 0; font-size: clamp(1.1rem, 2vw, 1.35rem); line-height: 1.48; color: #263446;
+  }
+  .figure-card {
+    margin: 1.5rem 0 1.8rem; border: 1px solid var(--line); border-radius: 12px;
+    overflow: hidden; background: #fff; box-shadow: 0 2px 12px rgba(40,32,15,.06);
+  }
+  .figure-canvas {
+    background: #f8f5ee; display: grid; place-items: center; padding: .8rem;
+  }
+  .figure-canvas img, .figure-canvas svg {
+    display: block; max-width: 100%; height: auto; object-fit: contain;
+  }
+  .figure-canvas img { max-height: 520px; }
+  figcaption {
+    padding: .7rem .95rem; color: var(--muted); font-size: .88rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    border-top: 1px solid var(--line);
+  }
+  .prose {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+    padding: clamp(1rem, 2.5vw, 1.6rem);
+  }
+  .prose p { margin: 0 0 1rem; }
+  .prose p:last-child { margin-bottom: 0; }
+  .math { font-family: Georgia, "Times New Roman", serif; font-style: italic; white-space: nowrap; }
+  .qed { text-align: right; font-weight: 700; letter-spacing: .08em; }
+  .missing { color: #8a3b12; }
+  .link-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem;
+  }
+  .link-card {
+    border: 1px solid var(--line); border-radius: 12px; background: var(--panel); padding: 1rem;
+  }
+  .link-card h2 { margin-top: 0; font-size: 1.12rem; }
+  .link-card ul { margin: 0; padding-left: 1.25rem; columns: 2; column-gap: 1.8rem; }
+  .link-card li { break-inside: avoid; margin: .18rem 0; }
+  .empty-note, .caveat, .source-note {
+    color: var(--muted); font-size: .92rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .source-note {
+    margin: 0 0 1rem; padding: .75rem .9rem; border: 1px solid #dfc98f;
+    border-radius: 8px; background: #fff8df;
+  }
+  .caveat {
+    margin-top: 1.5rem; padding: .85rem 1rem; background: #f6f1e5;
+    border-left: 4px solid var(--accent-soft); border-radius: 6px;
+  }
+  footer {
+    max-width: 1040px; margin: 0 auto; padding: 0 1rem 2rem; color: var(--muted);
+    font-size: .86rem; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .bottom-nav { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+  @media (max-width: 720px) {
+    .link-grid { grid-template-columns: 1fr; }
+    .link-card ul { columns: 1; }
+    main { padding-top: 1.25rem; }
+  }
+
+  .lang-toggle {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: .82rem; font-weight: 700; padding: .28rem .7rem; cursor: pointer;
+    border: 1.5px solid var(--accent); border-radius: 999px; background: #fffdf5;
+    color: var(--accent); white-space: nowrap; min-width: 3.2rem;
+  }
+  .lang-toggle:hover { background: var(--accent-soft); }
+  .nav-right { display: flex; align-items: center; gap: .8rem; }
+  .zh-fallback-sep { border: none; border-top: 1px dashed var(--line); margin: 1rem 0; }
+  .translation-credit {
+    color: var(--muted); font-size: .85rem; margin-top: 1.2rem !important;
+    border-top: 1px solid var(--line); padding-top: .6rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  [data-lang-el][hidden] { display: none !important; }
+  div.prose[data-lang-el] { margin-top: 0; }
+  div.prose[data-lang-el="zh"] { background: #fdfbf4; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav-inner" aria-label="Primary">
+    <a class="home-link" href="index.html"><span data-lang-el="en">← Back to dependency graph</span><span data-lang-el="zh" hidden>← 返回依赖关系图</span></a>
+    <span class="nav-right">
+      <span class="book-chip"><span data-lang-el="en">Book XIII · Proposition 17</span><span data-lang-el="zh" hidden>卷 XIII · 命题 17</span></span>
+      <button class="lang-toggle" type="button" aria-pressed="false">中文</button>
+    </span>
+  </nav>
+</header>
+<main>
+  <article>
+    <header>
+      <p class="kicker"><span data-lang-el="en">Euclid’s Elements · Heath edition data</span><span data-lang-el="zh" hidden>欧几里得《几何原本》· Heath 版本数据</span></p>
+      <h1>prop XIII.17</h1>
+      <p class="enunciation"><span data-lang-el="en">To construct a dodecahedron and comprehend it in a sphere, like the aforesaid figures, and to prove that the side of the dodecahedron is the irrational straight line called apotome.</span><span data-lang-el="zh" hidden>求作一个十二面体并把它包含在一个球内，如上述各图形那样，并证明十二面体的边是称为余线的无理直线。</span></p>
+    </header>
+
+    <figure class="figure-card">
+      <div class="figure-canvas"><img src="figures/Euclid.XIII.17.fig.png" alt="Companion geometric diagram for prop XIII.17" width="1338" height="1617"></div>
+      <figcaption><span data-lang-el="en">Companion diagram extracted from the local <code>euclid-fitzpatrick</code> archive and matched by book/number. It is not a scan of Heath’s printed figure, and lettering/edition details may differ.</span><span data-lang-el="zh" hidden>本配图提取自本地 <code>euclid-fitzpatrick</code> 档案，按卷号/命题号匹配。它并非 Heath 印刷版原图的扫描件，字母标注与版本细节可能有差异。</span></figcaption>
+    </figure>
+
+    <section aria-labelledby="full-text-heading">
+      <h2 id="full-text-heading"><span data-lang-el="en">Full text</span><span data-lang-el="zh" hidden>全文</span></h2>
+      
+      <div class="prose" data-lang-el="en">
+<p>To construct a dodecahedron and comprehend it in a sphere, like the aforesaid figures, and to prove that the side of the dodecahedron is the irrational straight line called apotome.</p>
+<p>Let ABCD, CBEF, two planes of the aforesaid cube at right angles to one another, be set out, let the sides AB, BC, CD, DA, EF, EB, FC be bisected at G, H, K, L, M, N, O respectively, let GK, HL, MH, NO be joined, let the straight lines NP, PO, HQ be cut in extreme and mean ratio at the points R, S, T respectively, and let RP, PS, TQ be their greater segments; from the points R, S, T let RU, SV, TW be set up at right angles to the planes of the cube towards the outside of the cube, let them be made equal to RP, PS, TQ, and let UB, BW, WC, CV, VU be joined. I say that the pentagon UBWCV is equilateral, and in one plane, and is further equiangular. For let RB, SB, VB be joined.</p>
+<p>Then, since the straight line <span class="math">NP</span> has been cut in extreme and mean ratio at <span class="math">R</span>, and <span class="math">RP</span> is the greater segment, But <span class="math">PN</span> is equal to <span class="math">NB</span>, and <span class="math">PR</span> to <span class="math">RU</span>; therefore the squares on <span class="math">BN</span>, <span class="math">NR</span> are triple of the square on <span class="math">RU</span>. But <span class="math">VU</span> is also double of <span class="math">UR</span>, inasmuch as <span class="math">SR</span> is also double of <span class="math">PR</span>, that is, of <span class="math">RU</span>; therefore <span class="math">BU</span> is equal to <span class="math">UV</span>. Similarly it can be proved that each of the straight lines <span class="math">BW</span>, <span class="math">WC</span>, <span class="math">CV</span> is also equal to each of the straight lines <span class="math">BU</span>, <span class="math">UV</span>. I say next that it is also in one plane. For let <span class="math">PX</span> be drawn from <span class="math">P</span> parallel to each of the straight lines <span class="math">RU</span>, <span class="math">SV</span> and towards the outside of the cube, and let <span class="math">XH</span>, <span class="math">HW</span> be joined; I say that <span class="math">XHW</span> is a straight line. For, since <span class="math">HQ</span> has been cut in extreme and mean ratio at <span class="math">T</span>, and <span class="math">QT</span> is its greater segment, therefore, as <span class="math">HQ</span> is to <span class="math">QT</span>, so is <span class="math">QT</span> to <span class="math">TH</span>. But <span class="math">HQ</span> is equal to <span class="math">HP</span>, and <span class="math">QT</span> to each of the straight lines <span class="math">TW</span>, <span class="math">PX</span>; therefore, as <span class="math">HP</span> is to <span class="math">PX</span>, so is <span class="math">WT</span> to <span class="math">TH</span>. And <span class="math">HP</span> is parallel to <span class="math">TW</span>, for each of them is at right angles to the plane <span class="math">BD</span>; [xi. 6] and <span class="math">TH</span> is parallel to <span class="math">PX</span>, for each of them is at right angles to the plane <span class="math">BF</span>. [id.]</p>
+<p>But if two triangles, as <span class="math">XPH, HTW</span>, which have two sides proportional to two sides be placed together at one angle so that their corresponding sides are also parallel, the remaining straight lines will be in a straight line; [vi. 32] therefore <span class="math">XH</span> is in a straight line with <span class="math">HW</span>. But every straight line is in one plane; [xi. 1] therefore the pentagon <span class="math">UBWC</span> is in one plane. I say next that it is also equiangular. For, since the straight line <span class="math">NP</span> has been cut in extreme and mean ratio at <span class="math">R</span>, and <span class="math">PR</span> is the greater segment, while <span class="math">PR</span> is equal to <span class="math">PS</span>, therefore <span class="math">NS</span> has also been cut in extreme and mean ratio at <span class="math">P</span>, and <span class="math">NP</span> is the greater segment; [xiii. 5] therefore the squares on <span class="math">NS</span>, <span class="math">SP</span> are triple of the square on <span class="math">NP</span>. [xiii. 4] But <span class="math">NP</span> is equal to <span class="math">NB</span>, and <span class="math">PS</span> to <span class="math">SV</span>; therefore the squares on <span class="math">NS</span>, <span class="math">SV</span> are triple of the square on <span class="math">NB</span>; hence the squares on <span class="math">VS</span>, <span class="math">SN</span>, <span class="math">NB</span> are quadruple of the square on <span class="math">NB</span>. But <span class="math">BC</span> is also double of <span class="math">BN</span>; therefore <span class="math">BV</span> is equal to <span class="math">BC</span>. And, since the two sides <span class="math">BU</span>, <span class="math">UV</span> are equal to the two sides <span class="math">BW</span>, <span class="math">WC</span>, and the base <span class="math">BV</span> is equal to the base <span class="math">BC</span>, therefore the angle <span class="math">BUV</span> is equal to the angle <span class="math">BWC</span>. [i. 8] Similarly we can prove that the angle <span class="math">UVC</span> is also equal to the angle <span class="math">BWC</span>; therefore the three angles <span class="math">BWC</span>, <span class="math">BUV</span>, <span class="math">UVC</span> are equal to one another.</p>
+<p>But if in an equilateral pentagon three angles are equal to one another, the pentagon will be equiangular, [xiii. 7] therefore the pentagon BUVCW is equiangular. And it was also proved equilateral; Therefore, if we make the same construction in the case of each of the twelve sides of the cube, a solid figure will have been constructed which is contained by twelve equilateral and equiangular pentagons, and which is called a dodecahedron. For let <span class="math">XP</span> be produced, and let the produced straight line be <span class="math">XZ</span>; therefore <span class="math">PZ</span> meets the diameter of the cube, and they bisect one another, for this has been proved in the last theorem but one of the eleventh book. [xi. 38] Let them cut at <span class="math">Z</span>; therefore <span class="math">Z</span> is the centre of the sphere which comprehends the cube, and <span class="math">ZP</span> is half of the side of the cube. Let <span class="math">UZ</span> be joined. Now, since the straight line <span class="math">NS</span> has been cut in extreme and mean ratio at <span class="math">P</span>, and <span class="math">NP</span> is its greater segment, therefore the squares on <span class="math">NS</span>, <span class="math">SP</span> are triple of the square on <span class="math">NP</span>. [xiii. 4] But <span class="math">NS</span> is equal to <span class="math">XZ</span>, inasmuch as <span class="math">NP</span> is also equal to <span class="math">PZ</span>, and <span class="math">XP</span> to <span class="math">PS</span>. But further <span class="math">PS</span> is also equal to <span class="math">XU</span>, since it is also equal to <span class="math">RP</span>; therefore the squares on <span class="math">ZX</span>, <span class="math">XU</span> are triple of the square on <span class="math">NP</span>.</p>
+<p>for it has previously been shown how to construct a cube and comprehend it in a sphere, and to prove that the square on the diameter of the sphere is triple of the square on the side of the cube. [xiii. 15] But, if whole is so related to whole, so is half to half also; and <span class="math">NP</span> is half of the side of the cube; therefore <span class="math">UZ</span> is equal to the radius of the sphere which comprehends the cube. And <span class="math">Z</span> is the centre of the sphere which comprehends the cube; therefore the point <span class="math">U</span> is on the surface of the sphere. Similarly we can prove that each of the remaining angles of the dodecahedron is also on the surface of the sphere; therefore the dodecahedron has been comprehended in the given sphere. I say next that the side of the dodecahedron is the irrational straight line called apotome. For since, when <span class="math">NP</span> has been cut in extreme and mean ratio, <span class="math">RP</span> is the greater segment, and, when <span class="math">PO</span> has been cut in extreme and mean ratio, <span class="math">PS</span> is the greater segment, therefore, when the whole <span class="math">NO</span> is cut in extreme and mean ratio, <span class="math">RS</span> is the greater segment. [Thus, since, as <span class="math">NP</span> is to <span class="math">PR</span>, so is <span class="math">PR</span> to <span class="math">RN</span>, the same is true of the doubles also, for parts have the same ratio as their equimultiples; [v. 15] therefore as <span class="math">NO</span> is to <span class="math">RS</span>, so is <span class="math">RS</span> to the sum of <span class="math">NR</span>, <span class="math">SO</span>. But <span class="math">NO</span> is greater than <span class="math">RS</span>; therefore <span class="math">RS</span> is also greater than the sum of <span class="math">NR</span>, <span class="math">SO</span>; therefore <span class="math">NO</span> has been cut in extreme and mean ratio, and <span class="math">RS</span> is its greater segment.] But <span class="math">RS</span> is equal to <span class="math">UV</span>; therefore, when <span class="math">NO</span> is cut in extreme and mean ratio, <span class="math">UV</span> is the greater segment.</p>
+<p>And, since the diameter of the sphere is rational, and the square on it is triple of the square on the side of the cube, therefore <span class="math">NO</span>, being a side of the cube, is rational. [But if a rational line be cut in extreme and mean ratio, each of the segments is an irrational apotome.] Therefore <span class="math">UV</span>, being a side of the dodecahedron, is an irrational apotome. [xiii. 6] PORISM. From this it is manifest that, when the side of the cube is cut in extreme and mean ratio, the greater segment is the side of the dodecahedron.</p>
+<p class="qed">Q. E. D.</p>
+      </div>
+      <div class="prose" data-lang-el="zh" hidden>
+<p>求作一个十二面体并把它包含在一个球内，如上述各图形那样，并证明十二面体的边是称为余线的无理直线。</p>
+<p>设前述立方体的两个彼此成直角的面 <span class="math">ABCD</span>、<span class="math">CBEF</span> 已给出，设边 <span class="math">AB</span>、<span class="math">BC</span>、<span class="math">CD</span>、<span class="math">DA</span>、<span class="math">EF</span>、<span class="math">EB</span>、<span class="math">FC</span> 分别在 <span class="math">G</span>、<span class="math">H</span>、<span class="math">K</span>、<span class="math">L</span>、<span class="math">M</span>、<span class="math">N</span>、<span class="math">O</span> 处被二等分，连接 <span class="math">GK</span>、<span class="math">HL</span>、<span class="math">MH</span>、<span class="math">NO</span>，设直线 <span class="math">NP</span>、<span class="math">PO</span>、<span class="math">HQ</span> 分别在点 <span class="math">R</span>、<span class="math">S</span>、<span class="math">T</span> 处被截成中外比，并设 <span class="math">RP</span>、<span class="math">PS</span>、<span class="math">TQ</span> 为它们的较大段；从点 <span class="math">R</span>、<span class="math">S</span>、<span class="math">T</span> 向立方体外侧立起 <span class="math">RU</span>、<span class="math">SV</span>、<span class="math">TW</span> 与立方体的面成直角，使它们等于 <span class="math">RP</span>、<span class="math">PS</span>、<span class="math">TQ</span>，并连接 <span class="math">UB</span>、<span class="math">BW</span>、<span class="math">WC</span>、<span class="math">CV</span>、<span class="math">VU</span>。 我说，五边形 <span class="math">UBWCV</span> 是等边的、在一个平面内的，而且还是等角的。 因为，连接 <span class="math">RB</span>、<span class="math">SB</span>、<span class="math">VB</span>。</p>
+<p>那么，由于直线 <span class="math">NP</span> 已在 <span class="math">R</span> 处被截成中外比， 且 <span class="math">RP</span> 是较大段， 但 <span class="math">PN</span> 等于 <span class="math">NB</span>，<span class="math">PR</span> 等于 <span class="math">RU</span>；所以 <span class="math">BN</span>、<span class="math">NR</span> 上的正方形（之和）是 <span class="math">RU</span> 上正方形的三倍。 但 <span class="math">VU</span> 也是 <span class="math">UR</span> 的二倍，因为 <span class="math">SR</span> 也是 <span class="math">PR</span>——即 <span class="math">RU</span>——的二倍；所以 <span class="math">BU</span> 等于 <span class="math">UV</span>。 类似地可以证明，直线 <span class="math">BW</span>、<span class="math">WC</span>、<span class="math">CV</span> 中的每一条也等于直线 <span class="math">BU</span>、<span class="math">UV</span> 中的每一条。 我说，它也在一个平面内。 因为，设从 <span class="math">P</span> 作 <span class="math">PX</span> 平行于直线 <span class="math">RU</span>、<span class="math">SV</span> 中的每一条并朝向立方体外侧，并连接 <span class="math">XH</span>、<span class="math">HW</span>； 我说，<span class="math">XHW</span> 是一条直线。 因为，由于 <span class="math">HQ</span> 已在 <span class="math">T</span> 处被截成中外比，且 <span class="math">QT</span> 是其较大段， 所以 <span class="math">HQ</span> 比 <span class="math">QT</span> 如同 <span class="math">QT</span> 比 <span class="math">TH</span>。 但 <span class="math">HQ</span> 等于 <span class="math">HP</span>，<span class="math">QT</span> 等于直线 <span class="math">TW</span>、<span class="math">PX</span> 中的每一条； 所以 <span class="math">HP</span> 比 <span class="math">PX</span> 如同 <span class="math">WT</span> 比 <span class="math">TH</span>。 而 <span class="math">HP</span> 平行于 <span class="math">TW</span>， 因为它们中的每一条都与平面 <span class="math">BD</span> 成直角；[XI. 6] 且 <span class="math">TH</span> 平行于 <span class="math">PX</span>， 因为它们中的每一条都与平面 <span class="math">BF</span> 成直角。[同前]</p>
+<p>但若两个三角形——如 <span class="math">XPH</span>、<span class="math">HTW</span>——的两边与两边成比例，并在一个角处拼合使它们的对应边也平行，则其余的直线将在一条直线上；[VI. 32] 所以 <span class="math">XH</span> 与 <span class="math">HW</span> 在一条直线上。 但每条直线都在一个平面内；[XI. 1] 所以五边形 <span class="math">UBWC</span> 在一个平面内。 我说，它也是等角的。 因为，由于直线 <span class="math">NP</span> 已在 <span class="math">R</span> 处被截成中外比，且 <span class="math">PR</span> 是较大段，而 <span class="math">PR</span> 等于 <span class="math">PS</span>，所以 <span class="math">NS</span> 也在 <span class="math">P</span> 处被截成中外比，且 <span class="math">NP</span> 是较大段；[XIII. 5] 所以 <span class="math">NS</span>、<span class="math">SP</span> 上的正方形（之和）是 <span class="math">NP</span> 上正方形的三倍。[XIII. 4] 但 <span class="math">NP</span> 等于 <span class="math">NB</span>，<span class="math">PS</span> 等于 <span class="math">SV</span>；所以 <span class="math">NS</span>、<span class="math">SV</span> 上的正方形（之和）是 <span class="math">NB</span> 上正方形的三倍；因此 <span class="math">VS</span>、<span class="math">SN</span>、<span class="math">NB</span> 上的正方形（之和）是 <span class="math">NB</span> 上正方形的四倍。 但 <span class="math">BC</span> 也是 <span class="math">BN</span> 的二倍；所以 <span class="math">BV</span> 等于 <span class="math">BC</span>。 又由于两边 <span class="math">BU</span>、<span class="math">UV</span> 等于两边 <span class="math">BW</span>、<span class="math">WC</span>，且底 <span class="math">BV</span> 等于底 <span class="math">BC</span>，所以角 <span class="math">BUV</span> 等于角 <span class="math">BWC</span>。[I. 8] 类似地可以证明，角 <span class="math">UVC</span> 也等于角 <span class="math">BWC</span>；所以三个角 <span class="math">BWC</span>、<span class="math">BUV</span>、<span class="math">UVC</span> 彼此相等。</p>
+<p>但若等边五边形的三个角彼此相等，则该五边形是等角的，[XIII. 7] 所以五边形 <span class="math">BUVCW</span> 是等角的。 且已证它也是等边的； 于是，若对立方体的十二条边中的每一条都作同样的作图，则将作成由十二个等边等角五边形围成的立体图形，称为十二面体。 因为，设延长 <span class="math">XP</span>，并设延长后的直线为 <span class="math">XZ</span>；所以 <span class="math">PZ</span> 与立方体的直径相交，且它们彼此二等分——因为这已在卷十一倒数第二个命题中证明。[XI. 38] 设它们截于 <span class="math">Z</span>；所以 <span class="math">Z</span> 是包含立方体的球的球心，且 <span class="math">ZP</span> 是立方体边长的一半。 连接 <span class="math">UZ</span>。 现在，由于直线 <span class="math">NS</span> 已在 <span class="math">P</span> 处被截成中外比，且 <span class="math">NP</span> 是其较大段，所以 <span class="math">NS</span>、<span class="math">SP</span> 上的正方形（之和）是 <span class="math">NP</span> 上正方形的三倍。[XIII. 4] 但 <span class="math">NS</span> 等于 <span class="math">XZ</span>，因为 <span class="math">NP</span> 也等于 <span class="math">PZ</span>，而 <span class="math">XP</span> 等于 <span class="math">PS</span>。 但再者 <span class="math">PS</span> 也等于 <span class="math">XU</span>——因为它也等于 <span class="math">RP</span>；所以 <span class="math">ZX</span>、<span class="math">XU</span> 上的正方形（之和）是 <span class="math">NP</span> 上正方形的三倍。</p>
+<p>因为前面已经证明如何作一个立方体并把它包含在一个球内，并证明球直径上的正方形是立方体一边上正方形的三倍。[XIII. 15] 但若整体比整体如此，则一半比一半也如此；而 <span class="math">NP</span> 是立方体边长的一半；所以 <span class="math">UZ</span> 等于包含立方体的球的半径。 而 <span class="math">Z</span> 是包含立方体的球的球心；所以点 <span class="math">U</span> 在球面上。 类似地可以证明，十二面体其余的每个角也在球面上；所以十二面体已被包含在已知的球内。 我说，十二面体的边是称为余线的无理直线。 因为，由于当 <span class="math">NP</span> 被截成中外比时 <span class="math">RP</span> 是较大段，且当 <span class="math">PO</span> 被截成中外比时 <span class="math">PS</span> 是较大段，所以当整个 <span class="math">NO</span> 被截成中外比时，<span class="math">RS</span> 是较大段。 ［于是，由于 <span class="math">NP</span> 比 <span class="math">PR</span> 如同 <span class="math">PR</span> 比 <span class="math">RN</span>，则其二倍也如此——因为部分之比如同其等倍量之比；[V. 15] 所以 <span class="math">NO</span> 比 <span class="math">RS</span> 如同 <span class="math">RS</span> 比 <span class="math">NR</span>、<span class="math">SO</span> 之和。 但 <span class="math">NO</span> 大于 <span class="math">RS</span>；所以 <span class="math">RS</span> 也大于 <span class="math">NR</span>、<span class="math">SO</span> 之和；所以 <span class="math">NO</span> 已被截成中外比，且 <span class="math">RS</span> 是其较大段。］ 但 <span class="math">RS</span> 等于 <span class="math">UV</span>；所以当 <span class="math">NO</span> 被截成中外比时，<span class="math">UV</span> 是较大段。</p>
+<p>又由于球的直径是有理的，且其上的正方形是立方体一边上正方形的三倍，所以作为立方体一边的 <span class="math">NO</span> 是有理的。 ［但若一条有理直线被截成中外比，则每一段都是无理的余线。］ 所以作为十二面体一边的 <span class="math">UV</span> 是无理的余线。[XIII. 6] 推论。由此显然，当立方体的边被截成中外比时，其较大段是十二面体的边。</p>
+<p class="qed">证毕</p>
+<p class="translation-credit">中文译文为 AI 辅助翻译（依据 Heath/Fitzpatrick 英文文本），术语遵循全站统一术语表（i18n/glossary.md）。如有疑义请以英文原文为准。</p>
+      </div>
+    </section>
+
+    <div class="link-grid">
+      <section class="link-card" aria-labelledby="uses-heading">
+        <h2 id="uses-heading"><span data-lang-el="en">Uses / depends on</span><span data-lang-el="zh" hidden>使用 / 依赖于</span> (12)</h2>
+        <ul><li><a href="prop-I-8.html">prop I.8</a></li><li><a href="prop-I-47.html">prop I.47</a></li><li><a href="prop-V-15.html">prop V.15</a></li><li><a href="prop-VI-32.html">prop VI.32</a></li><li><a href="prop-XI-1.html">prop XI.1</a></li><li><a href="prop-XI-6.html">prop XI.6</a></li><li><a href="prop-XI-38.html">prop XI.38</a></li><li><a href="prop-XIII-4.html">prop XIII.4</a></li><li><a href="prop-XIII-5.html">prop XIII.5</a></li><li><a href="prop-XIII-6.html">prop XIII.6</a></li><li><a href="prop-XIII-7.html">prop XIII.7</a></li><li><a href="prop-XIII-15.html">prop XIII.15</a></li></ul>
+      </section>
+      <section class="link-card" aria-labelledby="usedby-heading">
+        <h2 id="usedby-heading"><span data-lang-el="en">Cited by</span><span data-lang-el="zh" hidden>被引用</span> (1)</h2>
+        <ul><li><a href="prop-XIII-18.html">prop XIII.18</a></li></ul>
+      </section>
+    </div>
+
+    <p class="caveat"><span data-lang-el="en">Static page generated from local hypatia shelf data; body source on this page: <strong>Heath shelf text</strong>. Known Heath-source imperfections are otherwise preserved, including the Book III numbering anomaly and the fact that X.60 is a lemma in the source entry.</span><span data-lang-el="zh" hidden>本静态页面由本地 hypatia 知识架数据生成；本页正文来源：<strong>Heath 知识架文本</strong>。已知的 Heath 源数据瑕疵均按原样保留，包括卷三编号错位问题，以及 X.60 在源数据中实为一条引理。</span></p>
+    <nav class="bottom-nav" aria-label="Secondary">
+      <a href="index.html"><span data-lang-el="en">← Back to dependency graph home</span><span data-lang-el="zh" hidden>← 返回依赖关系图首页</span></a>
+    </nav>
+  </article>
+</main>
+<footer>
+  <span data-lang-el="en">Figure type on this page: extracted companion figure. All links are relative and the site is intended to work directly from <code>file://</code>.</span><span data-lang-el="zh" hidden>本页附图类型：提取的配套插图。所有链接均为相对链接，本站设计为直接通过 <code>file://</code> 使用。</span>
+</footer>
+<script>
+(function () {
+  var KEY = 'euclid-lang';
+  function current() {
+    try { return localStorage.getItem(KEY) || 'en'; } catch (e) { return 'en'; }
+  }
+  function apply(lang) {
+    document.documentElement.setAttribute('data-lang', lang);
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    document.querySelectorAll('[data-lang-el]').forEach(function (el) {
+      el.hidden = el.getAttribute('data-lang-el') !== lang;
+    });
+    document.querySelectorAll('.lang-toggle').forEach(function (btn) {
+      btn.textContent = lang === 'zh' ? 'EN' : '中文';
+      btn.setAttribute('aria-pressed', lang === 'zh' ? 'true' : 'false');
+      btn.setAttribute('title', lang === 'zh' ? 'Switch to English' : '切换到中文');
+    });
+  }
+  window.euclidSetLang = function (lang) {
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+    apply(lang);
+  };
+  document.addEventListener('click', function (ev) {
+    var btn = ev.target.closest && ev.target.closest('.lang-toggle');
+    if (!btn) return;
+    ev.preventDefault();
+    window.euclidSetLang(current() === 'zh' ? 'en' : 'zh');
+  });
+  apply(current());
+})();
+</script>
+</body>
+</html>

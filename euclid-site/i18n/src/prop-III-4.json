@@ -1,0 +1,11 @@
+{
+ "id": "prop III.4",
+ "slug": "prop-III-4",
+ "book": "III",
+ "num": 4,
+ "title": "If in a circle two straight lines cut one another which are not through the centre, they do not bisect one another.",
+ "body_md": "If in a circle two straight lines cut one another which are not through the centre, they do not bisect one another.\n\nLet $A B C D$ be a circle, and in it let the two straight lines $A C$ , $B D$ , which are not through the centre, cut one another at $E$ ; \nI say that they do not bisect one another. \nFor, if possible, let them bisect one another, so that $A E$ is equal to $E C$ , and $B E$ to $E D$ ; \nlet the centre of the circle $A B C D$ be taken [III. r], and let it be $F$ ; let $F E$ be joined. \nThen, since a straight line $F E$ through the centre bisects a straight line $A C$ not through the centre, \nit also cuts it at right angles; [III. 3] \ntherefore the angle $F E A$ is right. \nAgain, since a straight line $F E$ bisects a straight line $B D$ , it also cuts it at right angles; [III. 3] \ntherefore the angle $F E B$ is right.\n\nBut the angle FEA was also proved right; \ntherefore the angle FEA is equal to the angle FEB, the less to the greater: which is impossible. \nTherefore AC, BD do not bisect one another. \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": true,
+ "x60_lemma": false
+}

@@ -1,0 +1,11 @@
+{
+ "id": "prop VII.7",
+ "slug": "prop-VII-7",
+ "book": "VII",
+ "num": 7,
+ "title": "If a number be that part of a number, which a number subtracted is of a number subtracted, the remainder will also be the same part of the remainder that the whole is of the whole.",
+ "body_md": "If a number be that part of a number, which a number subtracted is of a number subtracted, the remainder will also be the same part of the remainder that the whole is of the whole.\n\nFor let the number $AB$ be that part of the number $CD$ which $AE$ subtracted is of $CF$ subtracted; \nI say that the remainder $EB$ is also the same part of the remainder $FD$ that the whole $AB$ is of the whole $CD$ . \nFor, whatever part $AE$ is of $CF$ , the same part also let $EB$ be of $CG$ . \nNow since, whatever part $AE$ is of $CF$ , the same part also is $EB$ of $CG$ , \ntherefore, whatever part $AE$ is of $CF$ , the same part also is $AB$ of $GF$ . [VII. 5] \nBut, whatever part $AE$ is of $CF$ , the same part also, by hypothesis, is $AB$ of $CD$ ; \ntherefore, whatever part $AB$ is of $GF$ , the same part is it of $CD$ also; \ntherefore $GF$ is equal to $CD$ . \nLet $CF$ be subtracted from each; therefore the remainder $GC$ is equal to the remainder $FD$ . \nNow since, whatever part $AE$ is of $CF$ , the same part also is $EB$ of $GC$ , \nwhile $GC$ is equal to $FD$ , \ntherefore, whatever part $AE$ is of $CF$ , the same part also is $EB$ of $FD$ . \nBut, whatever part $AE$ is of $CF$ , the same part also is $AB$ of $CD$ ;\n\ntherefore also the remainder $EB$ is the same part of the remainder $FD$ that the whole $AB$ is of the whole $CD$ .\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

@@ -1,0 +1,11 @@
+{
+ "id": "prop V.14",
+ "slug": "prop-V-14",
+ "book": "V",
+ "num": 14,
+ "title": "If a first magnitude have to a second the same ratio as a third has to a fourth, and the first be greater than the third, the second will also be greater than the fourth; if equal, equal; and if less, less.",
+ "body_md": "If a first magnitude have to a second the same ratio as a third has to a fourth, and the first be greater than the third, the second will also be greater than the fourth; if equal, equal; and if less, less.\n\nFor let a first magnitude $A$ have the same ratio to a second $B$ as a third $C$ has to a fourth $D$ ; and let $A$ be greater than $C$ ; \nI say that $B$ is also greater than $D$ . \nFor, since $A$ is greater than $C$ , and $B$ is another, chance, magnitude, therefore $A$ has to $B$ a greater ratio than $C$ has to $B$ . [v. 8] \nBut, as $A$ is to $B$ , so is $C$ to $D$ ; \ntherefore $C$ has also to $D$ a greater ratio than $C$ has to $B$ . \n[v. 13] \nBut that to which the same has a greater ratio is less ; \n[v. 10] \ntherefore $D$ is less than $B$ ; \nso that $B$ is greater than $D$ . \nSimilarly we can prove that, if $A$ be equal to $C$ , $B$ will also be equal to $D$ ; \nand, if $A$ be less than $C$ , $B$ will also be less than $D$ . \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

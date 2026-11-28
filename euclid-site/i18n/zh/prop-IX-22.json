@@ -1,0 +1,8 @@
+{
+ "slug": "prop-IX-22",
+ "title_zh": "若把任意多个奇数相加，且其个数为偶数，则其总和是偶数。",
+ "body_zh_md": "若把任意多个奇数相加，且其个数为偶数，则其总和是偶数。\n\n因为，设把任意多个奇数 $AB, BC, CD, DE$（其个数为偶数）相加；\n我说，总和 $AE$ 是偶数。\n\n因为，由于 $AB, BC, CD, DE$ 中的每一个都是奇数，若从每一个中减去一个单位，则每个余数都是偶数；[VII. 定义 7]\n因此它们之和是偶数。[IX. 21]\n但单位的个数也是偶数。\n所以总和 $AE$ 也是偶数。[IX. 21]\n\n证毕",
+ "translator": "agent-round-2-batch-B06",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

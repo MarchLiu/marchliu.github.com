@@ -1,0 +1,8 @@
+{
+ "slug": "prop-III-6",
+ "title_zh": "若两圆相切，则它们不会有同一个圆心。",
+ "body_zh_md": "若两圆相切，则它们不会有同一个圆心。\n\n设两圆 $ABC$、$CDE$ 在点 $C$ 处相切；\n我说，它们不会有同一个圆心。\n因为如果可能，设共同的圆心为 $F$；\n连接 $FC$，并任意作直线 $FEB$ 穿过两圆。\n那么，由于点 $F$ 是圆 $ABC$ 的圆心，\n$FC$ 等于 $FB$。\n再者，由于点 $F$ 是圆 $CDE$ 的圆心，\n$FC$ 等于 $FE$。\n但已证 $FC$ 等于 $FB$；\n所以 $FE$ 也等于 $FB$，小者等于大者：这是不可能的。\n所以 $F$ 不是圆 $ABC$、$CDE$ 的圆心。\n因此等等。\n\n证毕",
+ "translator": "agent-round2-batch-B02",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

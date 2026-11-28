@@ -1,0 +1,11 @@
+{
+ "id": "prop I.44",
+ "slug": "prop-I-44",
+ "book": "I",
+ "num": 44,
+ "title": "To a given straight line to apply, in a given rectilineal angle, a parallelogram equal to a given triangle.",
+ "body_md": "To a given straight line to apply, in a given rectilineal angle, a parallelogram equal to a given triangle.\n\nLet AB be the given straight line, C the given triangle and D the given rectilineal angle; \nthus it is required to apply to the given straight line AB, in an angle equal to the angle D, a parallelogram equal to the given triangle C. \nLet the parallelogram BEFG be constructed equal to the triangle C, in the angle EBG which is equal to D [1. 42]; to let it be placed so that BE is in a straight line with AB; let\n\nFG be drawn through to $H$ , and let $AH$ be drawn through $A$ parallel to either $BG$ or $EF$ . [1. 31] \nLet $HB$ be joined. \nThen, since the straight line $HF$ falls upon the parallels $15AH, EF$ , \nthe angles $AHF, HFE$ are equal to two right angles. \n[1. 29] \nTherefore the angles $BHG, GFE$ are less than two right angles; \nand straight lines produced indefinitely from angles less than two right angles meet; [Post. 5] \ntherefore $HB, FE$ , when produced, will meet. \nLet them be produced and meet at $K$ ; through the point $K$ let $KL$ be drawn parallel to either $EA$ or $FH$ , [1. 31] and let $HA, GB$ be produced to the points $L, M$ . \nThen $HLKF$ is a parallelogram, \n$HK$ is its diameter, and $AG, ME$ are parallelograms, and $LB, BF$ the so- called complements, about $HK$ ; \ntherefore $LB$ is equal to $BF$ . [1. 43] \nBut $BF$ is equal to the triangle $C$ ; \ntherefore $LB$ is also equal to $C$ . [C. N. 1] \nAnd, since the angle $GBE$ is equal to the angle $ABM$ , [1. 15] \nwhile the angle $GBE$ is equal to $D$ , \nthe angle $ABM$ is also equal to the angle $D$ . \nTherefore the parallelogram $LB$ equal to the given triangle $35C$ has been applied to the given straight line $AB$ , in the angle $ABM$ which is equal to $D$ .\n\nQ. E. F.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

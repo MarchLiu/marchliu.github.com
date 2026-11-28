@@ -1,0 +1,8 @@
+{
+ "slug": "prop-I-36",
+ "title_zh": "在等底上且在相同的平行线之间的平行四边形彼此相等。",
+ "body_zh_md": "在等底上且在相同的平行线之间的平行四边形彼此相等。\n\n设 $ABCD$、$EFGH$ 是在等底 $BC$、$FG$ 上且在相同的平行线 $AH$、$BG$ 之间的平行四边形；\n我说，平行四边形 $ABCD$ 等于 $EFGH$。\n因为，连接 $BE$、$CH$。\n那么，由于 $BC$ 等于 $FG$，\n而 $FG$ 等于 $EH$，\n$BC$ 也等于 $EH$。[公理 1]\n但它们也平行。\n而 $EB$、$HC$ 连接它们；\n但连接相等且平行的直线（在同侧各端点处）的直线相等且平行。[I. 33]\n所以 $EBCH$ 是平行四边形。[I. 34]\n且它等于 $ABCD$；\n因为它与 $ABCD$ 有同底 $BC$，且在相同的平行线 $BC$、$AH$ 之间。[I. 35]\n同理，$EFGH$ 也等于同一个 $EBCH$；[I. 35]\n所以平行四边形 $ABCD$ 也等于 $EFGH$。[公理 1]\n因此等等。\n\n证毕",
+ "translator": "agent-round3-batch-B01",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

@@ -1,0 +1,11 @@
+{
+ "id": "prop I.42",
+ "slug": "prop-I-42",
+ "book": "I",
+ "num": 42,
+ "title": "To construct, in a given rectilineal angle, a parallelogram equal to a given triangle.",
+ "body_md": "To construct, in a given rectilineal angle, a parallelogram equal to a given triangle.\n\nLet $ABC$ be the given triangle, and $D$ the given rectilineal angle; \nthus it is required to construct in the rectilineal angle $D$ a \nparallelogram equal to the triangle $ABC$ . \nLet $BC$ be bisected at $\\overline{E}$ , and let $AE$ be joined; \non the straight line $EC$ , and at the point $E$ on it, let the angle $CEF$ be constructed equal to the angle $D$ ; \n[1. 23] \nthrough $A$ let $AG$ be drawn parallel to $EC$ , and through $C$ let $CG$ be drawn parallel to $EF$ . \nThen $FECG$ is a parallelogram. \nAnd, since $BE$ is equal to $EC$ , \nthe triangle $ABE$ is also equal to the triangle $AEC$ , for they are on equal bases $BE, EC$ and in the same parallels $BC, AG$ ; [1. 38] \ntherefore the triangle $ABC$ is double of the triangle $AEC$ .\n\nBut the parallelogram $FECG$ is also double of the triangle $AEC$ , for it has the same base with it and is in the same parallels with it; [1.41] \ntherefore the parallelogram $FECG$ is equal to the triangle $ABC$ . \nAnd it has the angle $CEF$ equal to the given angle $D$ . \nTherefore the parallelogram $FECG$ has been constructed equal to the given triangle $ABC$ , in the angle $CEF$ which is equal to $D$ .\n\nQ. E. F.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

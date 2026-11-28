@@ -1,0 +1,11 @@
+{
+ "id": "prop XIII.2",
+ "slug": "prop-XIII-2",
+ "book": "XIII",
+ "num": 2,
+ "title": "If the square on a straight line be five times the square on a segment of it, then, when the double of the said segment is cut in extreme and mean ratio, the greater segment is the remaining part of the original straight line.",
+ "body_md": "If the square on a straight line be five times the square on a segment of it, then, when the double of the said segment is cut in extreme and mean ratio, the greater segment is the remaining part of the original straight line.\n\nFor let the square on the straight line $AB$ be five times the square on the segment $AC$ \nof it, \nand let $CD$ be double of $AC$ ; \nI say that, when $CD$ is cut in extreme and mean ratio, the greater segment is $CB$ . \nLet the squares $AF, CG$ be described on $AB, CD$ respectively, let the figure in $AF$ be drawn, and let $BE$ be drawn through. \nNow, since the square on $BA$ is five times the square on $AC$ , $AF$ is five times $AH$ . \nAnd, since $DC$ is double of $CA$ , \nAnd, since $DC$ is double of $CA$ , while $DC$ is equal to $CK$ , and $AC$ to $CH$ , therefore $KB$ is also double of $BH$ .\n\nBut $LH, HB$ are also double of $HB$ ; therefore $KB$ is equal to $LH, HB$ . \nAnd $BG$ is the rectangle $CD, DB$ , for $CD$ is equal to $DG$ ; and $HF$ is the square on $CB$ ; therefore the rectangle $CD, DB$ is equal to the square on $CB$ . \nTherefore, as $DC$ is to $CB$ , so is $CB$ to $BD$ . \nBut $DC$ is greater than $CB$ ; therefore $CB$ is also greater than $BD$ . \nTherefore, when the straight line $CD$ is cut in extreme and mean ratio, $CB$ is the greater segment. \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

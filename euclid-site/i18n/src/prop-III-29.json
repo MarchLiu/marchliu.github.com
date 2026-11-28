@@ -1,0 +1,11 @@
+{
+ "id": "prop III.29",
+ "slug": "prop-III-29",
+ "book": "III",
+ "num": 29,
+ "title": "In equal circles equal circumferences are subtended by equal straight lines.",
+ "body_md": "In equal circles equal circumferences are subtended by equal straight lines.\n\nLet $ABC$ , $DEF$ be equal circles, and in them let equal circumferences $BGC$ , $EHF$ be cut off; and let the straight lines $BC$ , $EF$ be joined; \nI say that $BC$ is equal to $EF$ . \nFor let the centres of the circles be taken, and let them be $K$ , $L$ ; let $BK$ , $KC$ , $EL$ , $LF$ be joined. \nNow, since the circumference $BGC$ is equal to the circumference $EHF$ , \nthe angle $BKC$ is also equal to the angle $ELF$ . [III. 27] \nAnd, since the circles $ABC$ , $DEF$ are equal, \nthe radii are also equal; \ntherefore the two sides $BK$ , $KC$ are equal to the two sides $EL$ , $LF$ ; and they contain equal angles; \ntherefore the base $BC$ is equal to the base $EF$ . [I. 4] \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": true,
+ "x60_lemma": false
+}

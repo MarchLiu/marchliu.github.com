@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>prop IX.36 | Euclid’s Elements (Heath)</title>
+<style>
+  :root {
+    --paper: #fbfaf7; --ink: #182230; --muted: #5f6b7a; --line: #d8d0c0;
+    --accent: #76520f; --accent-soft: #f1e4c3; --link: #174ea6; --panel: #fffdf8;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--paper); color: var(--ink); }
+  body {
+    margin: 0; font-family: ui-serif, Georgia, "Times New Roman", serif;
+    line-height: 1.62; font-size: 17px;
+  }
+  a { color: var(--link); text-underline-offset: 0.16em; }
+  a:hover { color: #0b3d91; }
+  :where(a, button):focus-visible { outline: 3px solid #b7791f; outline-offset: 3px; }
+  .site-header {
+    position: sticky; top: 0; z-index: 5; background: rgba(251,250,247,.96);
+    border-bottom: 1px solid var(--line); backdrop-filter: blur(4px);
+  }
+  .nav-inner {
+    max-width: 1040px; margin: 0 auto; padding: .75rem 1rem;
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  }
+  .home-link { font-weight: 700; text-decoration: none; }
+  .home-link:hover { text-decoration: underline; }
+  .book-chip {
+    color: var(--muted); font-size: .88rem; white-space: nowrap;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main { max-width: 1040px; margin: 0 auto; padding: 2rem 1rem 3rem; }
+  article > header {
+    border-bottom: 2px solid var(--line); margin-bottom: 1.4rem; padding-bottom: 1rem;
+  }
+  .kicker {
+    margin: 0 0 .3rem; color: var(--accent); font-size: .86rem; letter-spacing: .08em;
+    text-transform: uppercase; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  h1 { margin: 0 0 .65rem; font-size: clamp(2rem, 4vw, 3rem); line-height: 1.12; }
+  h2 { margin: 1.7rem 0 .65rem; font-size: 1.35rem; line-height: 1.25; }
+  .enunciation {
+    margin: 0; font-size: clamp(1.1rem, 2vw, 1.35rem); line-height: 1.48; color: #263446;
+  }
+  .figure-card {
+    margin: 1.5rem 0 1.8rem; border: 1px solid var(--line); border-radius: 12px;
+    overflow: hidden; background: #fff; box-shadow: 0 2px 12px rgba(40,32,15,.06);
+  }
+  .figure-canvas {
+    background: #f8f5ee; display: grid; place-items: center; padding: .8rem;
+  }
+  .figure-canvas img, .figure-canvas svg {
+    display: block; max-width: 100%; height: auto; object-fit: contain;
+  }
+  .figure-canvas img { max-height: 520px; }
+  figcaption {
+    padding: .7rem .95rem; color: var(--muted); font-size: .88rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    border-top: 1px solid var(--line);
+  }
+  .prose {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+    padding: clamp(1rem, 2.5vw, 1.6rem);
+  }
+  .prose p { margin: 0 0 1rem; }
+  .prose p:last-child { margin-bottom: 0; }
+  .math { font-family: Georgia, "Times New Roman", serif; font-style: italic; white-space: nowrap; }
+  .qed { text-align: right; font-weight: 700; letter-spacing: .08em; }
+  .missing { color: #8a3b12; }
+  .link-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.5rem;
+  }
+  .link-card {
+    border: 1px solid var(--line); border-radius: 12px; background: var(--panel); padding: 1rem;
+  }
+  .link-card h2 { margin-top: 0; font-size: 1.12rem; }
+  .link-card ul { margin: 0; padding-left: 1.25rem; columns: 2; column-gap: 1.8rem; }
+  .link-card li { break-inside: avoid; margin: .18rem 0; }
+  .empty-note, .caveat, .source-note {
+    color: var(--muted); font-size: .92rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .source-note {
+    margin: 0 0 1rem; padding: .75rem .9rem; border: 1px solid #dfc98f;
+    border-radius: 8px; background: #fff8df;
+  }
+  .caveat {
+    margin-top: 1.5rem; padding: .85rem 1rem; background: #f6f1e5;
+    border-left: 4px solid var(--accent-soft); border-radius: 6px;
+  }
+  footer {
+    max-width: 1040px; margin: 0 auto; padding: 0 1rem 2rem; color: var(--muted);
+    font-size: .86rem; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .bottom-nav { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+  @media (max-width: 720px) {
+    .link-grid { grid-template-columns: 1fr; }
+    .link-card ul { columns: 1; }
+    main { padding-top: 1.25rem; }
+  }
+
+  .lang-toggle {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: .82rem; font-weight: 700; padding: .28rem .7rem; cursor: pointer;
+    border: 1.5px solid var(--accent); border-radius: 999px; background: #fffdf5;
+    color: var(--accent); white-space: nowrap; min-width: 3.2rem;
+  }
+  .lang-toggle:hover { background: var(--accent-soft); }
+  .nav-right { display: flex; align-items: center; gap: .8rem; }
+  .zh-fallback-sep { border: none; border-top: 1px dashed var(--line); margin: 1rem 0; }
+  .translation-credit {
+    color: var(--muted); font-size: .85rem; margin-top: 1.2rem !important;
+    border-top: 1px solid var(--line); padding-top: .6rem;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  [data-lang-el][hidden] { display: none !important; }
+  div.prose[data-lang-el] { margin-top: 0; }
+  div.prose[data-lang-el="zh"] { background: #fdfbf4; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav-inner" aria-label="Primary">
+    <a class="home-link" href="index.html"><span data-lang-el="en">← Back to dependency graph</span><span data-lang-el="zh" hidden>← 返回依赖关系图</span></a>
+    <span class="nav-right">
+      <span class="book-chip"><span data-lang-el="en">Book IX · Proposition 36</span><span data-lang-el="zh" hidden>卷 IX · 命题 36</span></span>
+      <button class="lang-toggle" type="button" aria-pressed="false">中文</button>
+    </span>
+  </nav>
+</header>
+<main>
+  <article>
+    <header>
+      <p class="kicker"><span data-lang-el="en">Euclid’s Elements · Heath edition data</span><span data-lang-el="zh" hidden>欧几里得《几何原本》· Heath 版本数据</span></p>
+      <h1>prop IX.36</h1>
+      <p class="enunciation"><span data-lang-el="en">If as many numbers as we please beginning from an unit be set out continuously in double proportion, until the sum of all becomes prime, and if the sum multiplied into the last make some number, the product will be perfect.</span><span data-lang-el="zh" hidden>若从单位开始把任意多个数按二倍的比例连续设置，直到其总和成为素数，且若总和乘末数得到某个数，则其乘积是完全数。</span></p>
+    </header>
+
+    <figure class="figure-card">
+      <div class="figure-canvas"><img src="figures/Euclid.IX.36.fig.png" alt="Companion geometric diagram for prop IX.36" width="708" height="529"></div>
+      <figcaption><span data-lang-el="en">Companion diagram extracted from the local <code>euclid-fitzpatrick</code> archive and matched by book/number. It is not a scan of Heath’s printed figure, and lettering/edition details may differ.</span><span data-lang-el="zh" hidden>本配图提取自本地 <code>euclid-fitzpatrick</code> 档案，按卷号/命题号匹配。它并非 Heath 印刷版原图的扫描件，字母标注与版本细节可能有差异。</span></figcaption>
+    </figure>
+
+    <section aria-labelledby="full-text-heading">
+      <h2 id="full-text-heading"><span data-lang-el="en">Full text</span><span data-lang-el="zh" hidden>全文</span></h2>
+      
+      <div class="prose" data-lang-el="en">
+<p>If as many numbers as we please beginning from an unit be set out continuously in double proportion, until the sum of all becomes prime, and if the sum multiplied into the last make some number, the product will be perfect.</p>
+<p>For let as many numbers as we please, <span class="math">A, B, C, D</span>, beginning from an unit be set out in double proportion, until the sum of all becomes prime, let <span class="math">E</span> be equal to the sum, and let <span class="math">E</span> by multiplying <span class="math">D</span> make <span class="math">FG</span>; I say that <span class="math">FG</span> is perfect. For, however many <span class="math">A, B, C, D</span> are in multitude, let so many <span class="math">E, HK, L, M</span> be taken in double proportion beginning from <span class="math">E</span>; therefore, ex aequali, as <span class="math">A</span> is to <span class="math">D</span>, so is <span class="math">E</span> to <span class="math">M</span>. [VII. 14]</p>
+<p>Therefore the product of <span class="math">E, D</span> is equal to the product of <span class="math">A, M</span>. [VII. 19] And the product of <span class="math">E, D</span> is <span class="math">FG</span>; therefore the product of <span class="math">A, M</span> is also <span class="math">FG</span>. Therefore <span class="math">A</span> by multiplying <span class="math">M</span> has made <span class="math">FG</span>; therefore <span class="math">M</span> measures <span class="math">FG</span> according to the units in <span class="math">A</span>. And <span class="math">A</span> is a dyad; therefore <span class="math">FG</span> is double of <span class="math">M</span>. But <span class="math">M, L, HK, E</span> are continuously double of each other; therefore <span class="math">E, HK, L, M, FG</span> are continuously proportional in double proportion. Now let there be subtracted from the second <span class="math">HK</span> and the last <span class="math">FG</span> the numbers <span class="math">HN, FO</span>, each equal to the first <span class="math">E</span>; therefore, as the excess of the second is to the first, so is the excess of the last to all those before it. [IX. 35] Therefore, as <span class="math">NK</span> is to <span class="math">E</span>, so is <span class="math">OG</span> to <span class="math">M, L, KH, E</span>. And <span class="math">NK</span> is equal to <span class="math">E</span>; therefore <span class="math">OG</span> is also equal to <span class="math">M, L, HK, E</span>. But <span class="math">FO</span> is also equal to <span class="math">E</span>, and <span class="math">E</span> is equal to <span class="math">A, B, C, D</span> and the unit. Therefore the whole <span class="math">FG</span> is equal to <span class="math">E, HK, L, M</span> and <span class="math">A, B, C, D</span> and the unit; and it is measured by them. I say also that <span class="math">FG</span> will not be measured by any other number except <span class="math">A, B, C, D, E, HK, L, M</span> and the unit. For, if possible, let some number <span class="math">P</span> measure <span class="math">FG</span>, and let <span class="math">P</span> not be the same with any of the numbers <span class="math">A, B, C, D, E, HK, L, M</span>. And, as many times as <span class="math">P</span> measures <span class="math">FG</span>, so many units let there be in <span class="math">Q</span>; therefore <span class="math">Q</span> by multiplying <span class="math">P</span> has made <span class="math">FG</span>.</p>
+<p>But, further, <span class="math">E</span> has also by multiplying <span class="math">D</span> made <span class="math">FG</span>; therefore, as <span class="math">E</span> is to <span class="math">Q</span>, so is <span class="math">P</span> to <span class="math">D</span>. [VII. 19] And, since <span class="math">A</span>, <span class="math">B</span>, <span class="math">C</span>, <span class="math">D</span> are continuously proportional beginning from an unit, therefore <span class="math">D</span> will not be measured by any other number except <span class="math">A</span>, <span class="math">B</span>, <span class="math">C</span>. [IX. 13] And, by hypothesis, <span class="math">P</span> is not the same with any of the numbers <span class="math">A</span>, <span class="math">B</span>, <span class="math">C</span>; therefore <span class="math">P</span> will not measure <span class="math">D</span>. But, as <span class="math">P</span> is to <span class="math">D</span>, so is <span class="math">E</span> to <span class="math">Q</span>; therefore neither does <span class="math">E</span> measure <span class="math">Q</span>. [VII. Def. 20] And <span class="math">E</span> is prime; and any prime number is prime to any number which it does not measure. [VII. 29] Therefore <span class="math">E</span>, <span class="math">Q</span> are prime to one another. But primes are also least, [VII. 21] and the least numbers measure those which have the same ratio the same number of times, the antecedent the antecedent and the consequent the consequent; [VII. 20] and, as <span class="math">E</span> is to <span class="math">Q</span>, so is <span class="math">P</span> to <span class="math">D</span>; therefore <span class="math">E</span> measures <span class="math">P</span> the same number of times that <span class="math">Q</span> measures <span class="math">D</span>. But <span class="math">D</span> is not measured by any other number except <span class="math">A</span>, <span class="math">B</span>, <span class="math">C</span>; therefore <span class="math">Q</span> is the same with one of the numbers <span class="math">A</span>, <span class="math">B</span>, <span class="math">C</span>. Let it be the same with <span class="math">B</span>. And, however many <span class="math">B</span>, <span class="math">C</span>, <span class="math">D</span> are in multitude, let so many <span class="math">E</span>, <span class="math">HK</span>, <span class="math">L</span> be taken beginning from <span class="math">E</span>. Now <span class="math">E</span>, <span class="math">HK</span>, <span class="math">L</span> are in the same ratio with <span class="math">B</span>, <span class="math">C</span>, <span class="math">D</span>; therefore, ex aequali, as <span class="math">B</span> is to <span class="math">D</span>, so is <span class="math">E</span> to <span class="math">L</span>. [VII. 14] Therefore the product of <span class="math">B</span>, <span class="math">L</span> is equal to the product of <span class="math">D</span>, <span class="math">E</span>. [VII. 19] But the product of <span class="math">D</span>, <span class="math">E</span> is equal to the product of <span class="math">Q</span>, <span class="math">P</span>; therefore the product of <span class="math">Q</span>, <span class="math">P</span> is also equal to the product of <span class="math">B</span>, <span class="math">L</span>. Therefore, as <span class="math">Q</span> is to <span class="math">B</span>, so is <span class="math">L</span> to <span class="math">P</span>. And <span class="math">Q</span> is the same with <span class="math">B</span>; therefore <span class="math">L</span> is also the same with <span class="math">P</span>:</p>
+<p>which is impossible, for by hypothesis <span class="math">P</span> is not the same with any of the numbers set out. Therefore no number will measure <span class="math">FG</span> except <span class="math">A, B, C, D, E, HK, L, M</span> and the unit. And <span class="math">FG</span> was proved equal to <span class="math">A, B, C, D, E, HK, L, M</span> and the unit; and a perfect number is that which is equal to its own parts; [VII. Def. 22] therefore <span class="math">FG</span> is perfect.</p>
+<p class="qed">Q. E. D.</p>
+      </div>
+      <div class="prose" data-lang-el="zh" hidden>
+<p>若从单位开始把任意多个数按二倍的比例连续设置，直到其总和成为素数，且若总和乘末数得到某个数，则其乘积是完全数。</p>
+<p>因为，设从单位开始把任意多个数 <span class="math">A, B, C, D</span> 按二倍的比例设置，直到其总和成为素数， 设 <span class="math">E</span> 等于总和，且设 <span class="math">E</span> 乘 <span class="math">D</span> 得到 <span class="math">FG</span>； 我说，<span class="math">FG</span> 是完全数。 因为，<span class="math">A, B, C, D</span> 有多少个，就设从 <span class="math">E</span> 开始按二倍的比例取同样多个数 <span class="math">E, HK, L, M</span>； 所以由首末比，<span class="math">A</span> 比 <span class="math">D</span> 如同 <span class="math">E</span> 比 <span class="math">M</span>。[VII. 14]</p>
+<p>所以 <span class="math">E, D</span> 的乘积等于 <span class="math">A, M</span> 的乘积。[VII. 19] 而 <span class="math">E, D</span> 的乘积是 <span class="math">FG</span>；所以 <span class="math">A, M</span> 的乘积也是 <span class="math">FG</span>。 所以 <span class="math">A</span> 乘 <span class="math">M</span> 得到 <span class="math">FG</span>；所以 <span class="math">M</span> 依照 <span class="math">A</span> 中的单位量尽 <span class="math">FG</span>。 而 <span class="math">A</span> 是二；所以 <span class="math">FG</span> 是 <span class="math">M</span> 的二倍。 但 <span class="math">M, L, HK, E</span> 依次互为二倍；所以 <span class="math">E, HK, L, M, FG</span> 按二倍的比例成连比例。 现在，从第二个数 <span class="math">HK</span> 与末数 <span class="math">FG</span> 中减去各等于第一个数 <span class="math">E</span> 的数 <span class="math">HN, FO</span>； 所以第二个数的余数比第一个数，如同末数的余数比它之前的所有数之和。[IX. 35] 所以 <span class="math">NK</span> 比 <span class="math">E</span> 如同 <span class="math">OG</span> 比 <span class="math">M, L, KH, E</span> 之和。 而 <span class="math">NK</span> 等于 <span class="math">E</span>； 所以 <span class="math">OG</span> 也等于 <span class="math">M, L, HK, E</span> 之和。 但 <span class="math">FO</span> 也等于 <span class="math">E</span>，而 <span class="math">E</span> 等于 <span class="math">A, B, C, D</span> 与单位之和。 所以整个 <span class="math">FG</span> 等于 <span class="math">E, HK, L, M</span> 与 <span class="math">A, B, C, D</span> 与单位之和； 且它被它们量尽。 我还要说，<span class="math">FG</span> 不会被 <span class="math">A, B, C, D, E, HK, L, M</span> 与单位以外的任何其他数量尽。 因为，如果可能，设某个数 <span class="math">P</span> 量尽 <span class="math">FG</span>，且设 <span class="math">P</span> 与 <span class="math">A, B, C, D, E, HK, L, M</span> 中的任何一个都不相同。 且 <span class="math">P</span> 量尽 <span class="math">FG</span> 有多少次，就设 <span class="math">Q</span> 中有多少个单位； 所以 <span class="math">Q</span> 乘 <span class="math">P</span> 得到 <span class="math">FG</span>。</p>
+<p>但又有 <span class="math">E</span> 乘 <span class="math">D</span> 也得到 <span class="math">FG</span>；所以 <span class="math">E</span> 比 <span class="math">Q</span> 如同 <span class="math">P</span> 比 <span class="math">D</span>。[VII. 19] 而由于 <span class="math">A, B, C, D</span> 从单位开始成连比例， 所以 <span class="math">D</span> 不会被 <span class="math">A, B, C</span> 以外的任何其他数量尽。[IX. 13] 而按假设 <span class="math">P</span> 与 <span class="math">A, B, C</span> 中的任何一个都不相同； 所以 <span class="math">P</span> 不会量尽 <span class="math">D</span>。 但 <span class="math">P</span> 比 <span class="math">D</span> 如同 <span class="math">E</span> 比 <span class="math">Q</span>； 所以 <span class="math">E</span> 也不量尽 <span class="math">Q</span>。[VII. 定义 20] 而 <span class="math">E</span> 是素数； 且任何素数都与它所不量尽的任何数互素。[VII. 29] 所以 <span class="math">E, Q</span> 互素。 但互素的数也是最小数，[VII. 21] 而最小数量尽有相同比的数相同的次数，前项量尽前项、后项量尽后项；[VII. 20] 且 <span class="math">E</span> 比 <span class="math">Q</span> 如同 <span class="math">P</span> 比 <span class="math">D</span>； 所以 <span class="math">E</span> 量尽 <span class="math">P</span> 的次数与 <span class="math">Q</span> 量尽 <span class="math">D</span> 的次数相同。 但 <span class="math">D</span> 不被 <span class="math">A, B, C</span> 以外的任何其他数量尽； 所以 <span class="math">Q</span> 与 <span class="math">A, B, C</span> 中的某一个相同。 设它与 <span class="math">B</span> 相同。 且 <span class="math">B, C, D</span> 有多少个，就设从 <span class="math">E</span> 开始取同样多个数 <span class="math">E, HK, L</span>。 现在 <span class="math">E, HK, L</span> 与 <span class="math">B, C, D</span> 有相同的比；所以由首末比，<span class="math">B</span> 比 <span class="math">D</span> 如同 <span class="math">E</span> 比 <span class="math">L</span>。[VII. 14] 所以 <span class="math">B, L</span> 的乘积等于 <span class="math">D, E</span> 的乘积。[VII. 19] 但 <span class="math">D, E</span> 的乘积等于 <span class="math">Q, P</span> 的乘积；所以 <span class="math">Q, P</span> 的乘积也等于 <span class="math">B, L</span> 的乘积。 所以 <span class="math">Q</span> 比 <span class="math">B</span> 如同 <span class="math">L</span> 比 <span class="math">P</span>。 而 <span class="math">Q</span> 与 <span class="math">B</span> 相同；所以 <span class="math">L</span> 也与 <span class="math">P</span> 相同：</p>
+<p>这是不可能的，因为按假设 <span class="math">P</span> 与所设置的任何一个数都不相同。 所以除 <span class="math">A, B, C, D, E, HK, L, M</span> 与单位之外，没有任何数将量尽 <span class="math">FG</span>。 而 <span class="math">FG</span> 已证明等于 <span class="math">A, B, C, D, E, HK, L, M</span> 与单位之和； 且完全数就是等于其自身各部分之和的数；[VII. 定义 22] 所以 <span class="math">FG</span> 是完全数。</p>
+<p class="qed">证毕</p>
+<p class="translation-credit">中文译文为 AI 辅助翻译（依据 Heath/Fitzpatrick 英文文本），术语遵循全站统一术语表（i18n/glossary.md）。如有疑义请以英文原文为准。</p>
+      </div>
+    </section>
+
+    <div class="link-grid">
+      <section class="link-card" aria-labelledby="uses-heading">
+        <h2 id="uses-heading"><span data-lang-el="en">Uses / depends on</span><span data-lang-el="zh" hidden>使用 / 依赖于</span> (7)</h2>
+        <ul><li><a href="prop-VII-14.html">prop VII.14</a></li><li><a href="prop-VII-19.html">prop VII.19</a></li><li><a href="prop-VII-20.html">prop VII.20</a></li><li><a href="prop-VII-21.html">prop VII.21</a></li><li><a href="prop-VII-29.html">prop VII.29</a></li><li><a href="prop-IX-13.html">prop IX.13</a></li><li><a href="prop-IX-35.html">prop IX.35</a></li></ul>
+      </section>
+      <section class="link-card" aria-labelledby="usedby-heading">
+        <h2 id="usedby-heading"><span data-lang-el="en">Cited by</span><span data-lang-el="zh" hidden>被引用</span> (0)</h2>
+        <p class="empty-note"><span data-lang-el="en">None recorded in the extracted dependency graph.</span><span data-lang-el="zh" hidden>在已提取的依赖关系图中没有记录。</span></p>
+      </section>
+    </div>
+
+    <p class="caveat"><span data-lang-el="en">Static page generated from local hypatia shelf data; body source on this page: <strong>Heath shelf text</strong>. Known Heath-source imperfections are otherwise preserved, including the Book III numbering anomaly and the fact that X.60 is a lemma in the source entry.</span><span data-lang-el="zh" hidden>本静态页面由本地 hypatia 知识架数据生成；本页正文来源：<strong>Heath 知识架文本</strong>。已知的 Heath 源数据瑕疵均按原样保留，包括卷三编号错位问题，以及 X.60 在源数据中实为一条引理。</span></p>
+    <nav class="bottom-nav" aria-label="Secondary">
+      <a href="index.html"><span data-lang-el="en">← Back to dependency graph home</span><span data-lang-el="zh" hidden>← 返回依赖关系图首页</span></a>
+    </nav>
+  </article>
+</main>
+<footer>
+  <span data-lang-el="en">Figure type on this page: extracted companion figure. All links are relative and the site is intended to work directly from <code>file://</code>.</span><span data-lang-el="zh" hidden>本页附图类型：提取的配套插图。所有链接均为相对链接，本站设计为直接通过 <code>file://</code> 使用。</span>
+</footer>
+<script>
+(function () {
+  var KEY = 'euclid-lang';
+  function current() {
+    try { return localStorage.getItem(KEY) || 'en'; } catch (e) { return 'en'; }
+  }
+  function apply(lang) {
+    document.documentElement.setAttribute('data-lang', lang);
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    document.querySelectorAll('[data-lang-el]').forEach(function (el) {
+      el.hidden = el.getAttribute('data-lang-el') !== lang;
+    });
+    document.querySelectorAll('.lang-toggle').forEach(function (btn) {
+      btn.textContent = lang === 'zh' ? 'EN' : '中文';
+      btn.setAttribute('aria-pressed', lang === 'zh' ? 'true' : 'false');
+      btn.setAttribute('title', lang === 'zh' ? 'Switch to English' : '切换到中文');
+    });
+  }
+  window.euclidSetLang = function (lang) {
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+    apply(lang);
+  };
+  document.addEventListener('click', function (ev) {
+    var btn = ev.target.closest && ev.target.closest('.lang-toggle');
+    if (!btn) return;
+    ev.preventDefault();
+    window.euclidSetLang(current() === 'zh' ? 'en' : 'zh');
+  });
+  apply(current());
+})();
+</script>
+</body>
+</html>

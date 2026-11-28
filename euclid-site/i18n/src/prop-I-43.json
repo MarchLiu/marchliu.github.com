@@ -1,0 +1,11 @@
+{
+ "id": "prop I.43",
+ "slug": "prop-I-43",
+ "book": "I",
+ "num": 43,
+ "title": "In any parallelogram the complements of the parallelograms about the diameter equal one another.",
+ "body_md": "Euclid's Elements, Book I, Proposition 43\n- \n\n\n\n\n\n\n\n\nProposition 43\n\nIn any parallelogram the complements of the parallelograms about the diameter equal one another.\n\nLet *ABCD* be a parallelogram, and *AC* its diameter, and about *AC* let *EH* and *FG* be parallelograms, and *BK* and *KD* the so-called complements.\n\n\n\n\n\n\nI say that the complement *BK* equals the complement *KD.*\n\nI.34\n\nSince *ABCD* is a parallelogram, and *AC* its diameter, therefore the triangle *ABC* equals the triangle *ACD.*\n\nI.34\n\nAgain, since *EH* is a parallelogram, and *AK* is its diameter, therefore the triangle *AEK* equals the triangle *AHK.* For the same reason the triangle *KFC* also equals *KGC.*\n\nC.N.2\n\nNow, since the triangle *AEK* equals the triangle *AHK,* and *KFC* equals *KGC,* therefore the triangle *AEK* together with *KGC* equals the triangle *AHK* together with *KFC.*\n\nC.N.3\n\nAnd the whole triangle *ABC* also equals the whole *ADC,* therefore the remaining complement *BK* equals the remaining complement *KD.*\n\n\nTherefore *in any parallelogram the complements of the parallelograms about the diameter equal one another.*\n\nQ.E.D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

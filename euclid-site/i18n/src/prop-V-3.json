@@ -1,0 +1,11 @@
+{
+ "id": "prop V.3",
+ "slug": "prop-V-3",
+ "book": "V",
+ "num": 3,
+ "title": "If a first magnitude be the same multiple of a second that a third is of a fourth, and if equimultiples be taken of the first and third, then also ex aequali the magnitudes taken will be equimultiples respectively, the one of the second and the other of the fourth.",
+ "body_md": "If a first magnitude be the same multiple of a second that a third is of a fourth, and if equimultiples be taken of the first and third, then also ex aequali the magnitudes taken will be equimultiples respectively, the one of the second and the other of the fourth.\n\nLet a first magnitude $A$ be the same multiple of a second $B$ that a third $C$ is of a fourth $D$ , and let equimultiples $EF$ , $GH$ be taken of $A$ , $C$ ; \nI say that $EF$ is the same multiple of $B$ that $GH$ is of $D$ . \nFor, since $EF$ is the same multiple of $A$ that $GH$ is of $C$ , therefore, as many magnitudes as there are in $EF$ equal to $A$ , so many also are there in $GH$ equal to $C$ .\n\nLet $EF$ be divided into the magnitudes $EK$ , $KF$ equal to $A$ , and $GH$ into the magnitudes $GL$ , $LH$ equal to $C$ ; then the multitude of the magnitudes $EK$ , $KF$ will be equal to the multitude of the magnitudes $GL$ , $LH$ . \nAnd, since $A$ is the same multiple of $B$ that $C$ is of $D$ , while $EK$ is equal to $A$ , and $GL$ to $C$ , therefore $EK$ is the same multiple of $B$ that $GL$ is of $D$ . \nFor the same reason \n$KF$ is the same multiple of $B$ that $LH$ is of $D$ . \nSince, then, a first magnitude $EK$ is the same multiple of a second $B$ that a third $GL$ is of a fourth $D$ , and a fifth $KF$ is also the same multiple of the second $B$ that a sixth $LH$ is of the fourth $D$ , therefore the sum of the first and fifth, $EF$ , is also the same multiple of the second $B$ that the sum of the third and sixth, $GH$ , is of the fourth $D$ . \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

@@ -1,0 +1,11 @@
+{
+ "id": "prop I.24",
+ "slug": "prop-I-24",
+ "book": "I",
+ "num": 24,
+ "title": "If two triangles have the two sides equal to two sides respectively, but have the one of the angles contained by the equal straight lines greater than the other, they will also have the base greater than the base.",
+ "body_md": "If two triangles have the two sides equal to two sides respectively, but have the one of the angles contained by the equal straight lines greater than the other, they will also have the base greater than the base.\n\nLet $ABC$ , $DEF$ be two triangles having the two sides $AB$ , $AC$ equal to the two sides $DE$ , $DF$ respectively, namely $AB$ to $DE$ , and $AC$ to $DF$ , and let the angle at $A$ be greater than the angle at $D$ ; \nI say that the base $BC$ is also greater than the base $EF$ . \nFor, since the angle $BAC$ is greater than the angle $EDF$ , let there be constructed, on the straight line $DE$ , and at the point $D$ on it, the angle $EDG$ equal to the angle $BAC$ ; [1. 23] let $DG$ be made equal to either of the two straight lines $AC$ , $DF$ , and let $EG$ , $FG$ be joined.\n\nThen, since $AB$ is equal to $DE$ , and $AC$ to $DG$ , 20 the two sides $BA$ , $AC$ are equal to the two sides $ED$ , $DG$ , respectively ; \nand the angle $BAC$ is equal to the angle $EDG$ ; \ntherefore the base $BC$ is equal to the base $EG$ . [1.4] \nAgain, since $DF$ is equal to $DG$ , \nthe angle $DGF$ is also equal to the angle $DFG$ ; [1.5] therefore the angle $DFG$ is greater than the angle $EGF$ . \nTherefore the angle $EFG$ is much greater than the angle $EGF$ . \nAnd, since $EFG$ is a triangle having the angle $EFG$ 30 greater than the angle $EGF$ , \nand the greater angle is subtended by the greater side, [1.19] \nthe side $EG$ is also greater than $EF$ . \nBut $EG$ is equal to $BC$ . \nTherefore $BC$ is also greater than $EF$ . \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

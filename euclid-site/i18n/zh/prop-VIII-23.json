@@ -1,0 +1,8 @@
+{
+ "slug": "prop-VIII-23",
+ "title_zh": "若四个数成连比例，且第一个是立方数，则第四个也是立方数。",
+ "body_zh_md": "若四个数成连比例，且第一个是立方数，则第四个也是立方数。\n\n设 $A, B, C, D$ 是成连比例的四个数，且 $A$ 是立方数；\n我说，$D$ 也是立方数。\n因为，由于在 $A, D$ 之间有两个比例中项数 $B, C$，\n所以 $A, D$ 是相似立体数。\n\n但 $A$ 是立方数；所以 $D$ 也是立方数。\n\n证毕",
+ "translator": "agent-round-2-batch-B06",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

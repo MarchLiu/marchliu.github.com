@@ -1,0 +1,11 @@
+{
+ "id": "prop IV.4",
+ "slug": "prop-IV-4",
+ "book": "IV",
+ "num": 4,
+ "title": "In a given triangle to inscribe a circle.",
+ "body_md": "In a given triangle to inscribe a circle.\n\nLet ABC be the given triangle; thus it is required to inscribe a circle in the triangle ABC. \nLet the angles ABC, ACB be bisected by the straight lines BD, CD [1. 9], and let these meet one another at the point $D$ from $D$ let $DE$ , $DF$ , $DG$ be drawn perpendicular to the straight lines $AB$ , $BC$ , $CA$ . \nNow, since the angle ABD is equal to the angle CBD, \nand the right angle BED is also equal to the right angle BFD, \nEBD, FBD are two triangles having two angles equal to two angles and one side equal to one side, namely that subtending one of the equal angles, which is BD common to the triangles; \ntherefore they will also have the remaining sides equal to the remaining sides; [1. 26] \ntherefore $DE$ is equal to $DF$ . \nFor the same reason \n$DG$ is also equal to $DF$ . \nTherefore the three straight lines $DE$ , $DF$ , $DG$ are equal to one another; \ntherefore the circle described with centre $D$ and distance one of the straight lines $DE$ , $DF$ , $DG$ will pass also through the remaining points, and will touch the straight lines $AB$ , $BC$ , $CA$ , because the angles at the points $E$ , $F$ , $G$ 30 are right. \nFor, if it cuts them, the straight line drawn at right angles to the diameter of the circle from its extremity will be found to fall within the circle: which was proved absurd; [11. 16]\n\ntherefore the circle described with centre $D$ and distance one of the straight lines $DE$ , $DF$ , $DG$ will not cut the straight lines $AB$ , $BC$ , $CA$ ; \ntherefore it will touch them, and will be the circle inscribed in the triangle $ABC$ . [iv. Def. 5] \nLet it be inscribed, as $FGE$ . \nTherefore in the given triangle $ABC$ the circle $EFG$ has been inscribed.\n\nQ. E. F.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

@@ -1,0 +1,8 @@
+{
+ "slug": "prop-VI-11",
+ "title_zh": "求作两条已知直线的第三比例项。",
+ "body_zh_md": "求作两条已知直线的第三比例项。\n\n设 $AB$、$AC$ 为两条已知直线，并设它们如此放置，使其夹任意角。\n\n于是要求作 $AB$、$AC$ 的第三比例项。\n\n将它们延长至点 $D$、$E$，并使 $BD$ 等于 $AC$。[I. 3]\n连接 $BC$，并过 $D$ 作 $DE$ 平行于它。[I. 31]\n\n那么，由于 $BC$ 平行于三角形 $ADE$ 的一边 $DE$，因此成比例地，$AB$ 比 $BD$ 如同 $AC$ 比 $CE$。[VI. 2]\n\n但 $BD$ 等于 $AC$，因此 $AB$ 比 $AC$ 如同 $AC$ 比 $CE$。[V. 7]\n\n因此已求出两条已知直线 $AB$、$AC$ 的第三比例项 $CE$。\n\n作毕",
+ "translator": "agent-round1-batch-B04",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

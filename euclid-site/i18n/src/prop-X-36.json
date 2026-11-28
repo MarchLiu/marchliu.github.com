@@ -1,0 +1,11 @@
+{
+ "id": "prop X.36",
+ "slug": "prop-X-36",
+ "book": "X",
+ "num": 36,
+ "title": "If two rational straight lines commensurable in square only be added together, the whole is irrational; and let it be called binomial.",
+ "body_md": "If two rational straight lines commensurable in square only be added together, the whole is irrational; and let it be called binomial.\n\nFor let two rational straight lines AB, BC commensurable in square only be added together; I say that the whole AC is irrational.\n\nFor, since AB is incommensurable in length with BC—for they are commensurable in square only—and, as AB is to BC, so is the rectangle AB, BC to the square on BC, therefore the rectangle AB, BC is incommensurable with the square on BC. [x. 11]\n\nBut twice the rectangle AB, BC is commensurable with the rectangle AB, BC [x. 6], and the squares on AB, BC are commensurable with the square on BC—for AB, BC are rational straight lines commensurable in square only—[x. 15] therefore twice the rectangle AB, BC is incommensurable with the squares on AB, BC. [x. 13]\n\nAnd, compendendo, twice the rectangle AB, BC together with the squares on AB, BC, that is, the square on AC [ii. 4], is incommensurable with the sum of the squares on AB, BC. [x. 16]\n\n\nAnd let it be called binomial.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

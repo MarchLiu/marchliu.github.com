@@ -1,0 +1,8 @@
+{
+ "slug": "prop-I-16",
+ "title_zh": "在任意三角形中，若延长其一边，则外角大于任何一个内对角。",
+ "body_zh_md": "在任意三角形中，若延长其一边，则外角大于任何一个内对角。\n\n设 $ABC$ 为一个三角形，延长其一边 $BC$ 至 $D$；\n我说，外角 $ACD$ 大于内对角 $CBA$、$BAC$ 中的任何一个。\n在 $E$ 点平分 $AC$，[I. 10]\n连接 $BE$ 并沿直线延长到 $F$；\n作 $EF$ 等于 $BE$，[I. 3]\n连接 $FC$，[公设 1]\n并将 $AC$ 延长到 $G$。[公设 2]\n那么，由于 $AE$ 等于 $EC$，$BE$ 等于 $EF$，\n两边 $AE$、$EB$ 分别等于两边 $CE$、$EF$；\n且角 $AEB$ 等于角 $FEC$，\n因为它们是对顶角。[I. 15]\n所以底边 $AB$ 等于底边 $FC$，三角形 $ABE$ 等于三角形 $CFE$，其余的角分别等于其余的角，即等边所对的角；[I. 4]\n所以角 $BAE$ 等于角 $ECF$。\n但角 $ECD$ 大于角 $ECF$；[公理 5]\n所以角 $ACD$ 大于角 $BAE$。\n同样，若平分 $BC$，也可以证明角 $BCG$，即角 $ACD$，[I. 15]\n大于角 $ABC$。\n因此等等。\n\n证毕",
+ "translator": "agent-round2-batch-B01",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

@@ -1,0 +1,11 @@
+{
+ "id": "prop II.6",
+ "slug": "prop-II-6",
+ "book": "II",
+ "num": 6,
+ "title": "If a straight line be bisected and a straight line be added to it in a straight line, the rectangle contained by the whole with the added straight line and the added straight line together with the square on the half is equal to the square on the straight line made up of the half and the added straight line.",
+ "body_md": "If a straight line be bisected and a straight line be added to it in a straight line, the rectangle contained by the whole with the added straight line and the added straight line together with the square on the half is equal to the square on the straight line made up of the half and the added straight line.\n\nFor let a straight line $AB$ be bisected at the point $C$ , and let a straight line $BD$ be added to it in a straight line; \nI say that the rectangle contained by $AD$ , $DB$ together with the square on $CB$ is equal to the square on $CD$ . \nFor let the square $CEFD$ be described on $CD$ , [1. 46] and let $DE$ be joined; \nthrough the point $B$ let $BG$ be drawn parallel to either $EC$ or $DF$ ,\n\nthrough the point $H$ let $KM$ be drawn parallel to either $AB$ or $EF$ , \nand further through $A$ let $AK$ be drawn parallel to either $CL$ or $DM$ . [1. 31] \nThen, since $AC$ is equal to $CB$ , \n$AL$ is also equal to $CH$ . [1. 36] But $CH$ is equal to $HF$ . [1. 43] \nTherefore $AL$ is also equal to $HF$ . \nLet $CM$ be added to each; \ntherefore the whole $AM$ is equal to the gnomon $NOP$ . \nBut $AM$ is the rectangle $AD$ , $DB$ , \nfor $DM$ is equal to $DB$ ; \ntherefore the gnomon $NOP$ is also equal to the rectangle $AD$ , $DB$ . \nLet $LG$ , which is equal to the square on $BC$ , be added to each; \ntherefore the rectangle contained by $AD$ , $DB$ together with the square on $CB$ is equal to the gnomon $NOP$ and $LG$ . \nBut the gnomon $NOP$ and $LG$ are the whole square $CEFD$ , which is described on $CD$ ; \ntherefore the rectangle contained by $AD$ , $DB$ together with the square on $CB$ is equal to the square on $CD$ . \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

@@ -1,0 +1,11 @@
+{
+ "id": "prop X.43",
+ "slug": "prop-X-43",
+ "book": "X",
+ "num": 43,
+ "title": "A first bimedial straight line is divided at one point only.",
+ "body_md": "A first bimedial straight line is divided at one point only.\n\nLet $AB$ be a first bimedial straight line divided at $C$, so that $AC, CB$ are medial straight lines commensurable in square only and containing a rational rectangle;\n\nI say that $AB$ is not so divided at another point.\n\nFor, if possible, let it be divided at $D$ also, so that $AD, DB$ are also medial straight lines commensurable in square only and containing a rational rectangle.\n\nSince, then, that by which twice the rectangle $AD, DB$ differs from twice the rectangle $AC, CB$ is that by which the squares on $AC, CB$ differ from the squares on $AD, DB$,\nwhile twice the rectangle $AD, DB$ differs from twice the rectangle $AC, CB$ by a rational area—for both are rational—\n\nTherefore a first bimedial straight line is not divided into its terms at different points;\ntherefore it is so divided at one point only.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

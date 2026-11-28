@@ -1,0 +1,9 @@
+{
+ "slug": "prop-XII-6",
+ "title_zh": "同高且以多边形为底的棱锥彼此之比如同其底之比。",
+ "body_zh_md": "同高且以多边形为底的棱锥彼此之比如同其底之比。\n\n设有同高的棱锥，多边形 $ABCDE$、$FGHKL$ 为它们的底，点 $M$、$N$ 为顶点；\n我说，底 $ABCDE$ 比底 $FGHKL$ 如同棱锥 $ABCDEM$ 比棱锥 $FGHKLN$。\n连接 $AC$、$AD$、$FH$、$FK$。\n于是，由于 $ABCDM$、$ACDM$ 是两个以三角形为底且等高的棱锥，\n它们彼此之比如同其底之比；[XII. 5] 所以，底 $ABC$ 比底 $ACD$ 如同棱锥 $ABCDM$ 比棱锥 $ACDM$。\n又，合比地（componendo），底 $ABCD$ 比底 $ACD$ 如同棱锥 $ABCDM$ 比棱锥 $ACDM$。[V. 18]\n但也有，底 $ACD$ 比底 $ADE$ 如同棱锥 $ACDM$ 比棱锥 $ADEM$。[XII. 5]\n所以，按首末比（ex aequali），底 $ABCD$ 比底 $ADE$ 如同棱锥 $ABCDM$ 比棱锥 $ADEM$。[V. 22]\n又，再合比地，底 $ABCDE$ 比底 $ADE$ 如同棱锥 $ABCDEM$ 比棱锥 $ADEM$。[V. 18]\n同样可以证明，底 $FGHKL$ 比底 $FGH$ 如同棱锥 $FGHKLN$ 比棱锥 $FGHN$。\n\n又由于 $ADEM, FGHN$ 是两个以三角形为底且等高的棱锥，\n所以，底 $ADE$ 比底 $FGH$ 如同棱锥 $ADEM$ 比棱锥 $FGHN$。[XII. 5]\n但，底 $ADE$ 比底 $ABCDE$ 如同棱锥 $ADEM$ 比棱锥 $ABCDEM$。\n所以也有，按首末比，底 $ABCDE$ 比底 $FGH$ 如同棱锥 $ABCDEM$ 比棱锥 $FGHN$。[V. 22]\n但进而，底 $FGH$ 比底 $FGHKL$ 也如同棱锥 $FGHN$ 比棱锥 $FGHKLN$。\n所以也有，按首末比，底 $ABCDE$ 比底 $FGHKL$ 如同棱锥 $ABCDEM$ 比棱锥 $FGHKLN$。[V. 22]\n\n证毕",
+ "translator": "agent-batch-B11",
+ "source": "heath-shelf",
+ "glossary_version": 2,
+ "notes": "源文小写罗马数字引用已规范为大写；拉丁比例术语 componendo、ex aequali 按术语表译出并保留拉丁文括注。"
+}

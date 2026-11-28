@@ -1,0 +1,8 @@
+{
+ "slug": "prop-I-32",
+ "title_zh": "在任意三角形中，若延长其一边，则外角等于两个内对角之和，且三角形的三个内角之和等于两个直角。",
+ "body_zh_md": "在任意三角形中，若延长其一边，则外角等于两个内对角之和，且三角形的三个内角之和等于两个直角。\n\n设 $ABC$ 为一个三角形，延长其一边 $BC$ 至 $D$；\n我说，外角 $ACD$ 等于两个内对角 $CAB$、$ABC$ 之和，且三角形的三个内角 $ABC$、$BCA$、$CAB$ 之和等于两个直角。\n\n因为，过点 $C$ 作 $CE$ 平行于直线 $AB$。[I. 31]\n那么，由于 $AB$ 平行于 $CE$，\n且 $AC$ 落在它们上，内错角 $BAC$、$ACE$ 彼此相等。[I. 29]\n再者，由于 $AB$ 平行于 $CE$，\n且直线 $BD$ 落在它们上，外角 $ECD$ 等于内对角 $ABC$。[I. 29]\n但已证角 $ACE$ 也等于角 $BAC$；\n所以整个角 $ACD$ 等于两个内对角 $BAC$、$ABC$ 之和。\n在两边各加上角 $ACB$；\n所以角 $ACD$、$ACB$ 等于三个角 $ABC$、$BCA$、$CAB$ 之和。\n但角 $ACD$、$ACB$ 等于两个直角；[I. 13]\n所以角 $ABC$、$BCA$、$CAB$ 也等于两个直角。\n因此等等。\n\n证毕",
+ "translator": "agent-round2-batch-B01",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

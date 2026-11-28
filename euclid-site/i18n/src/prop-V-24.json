@@ -1,0 +1,11 @@
+{
+ "id": "prop V.24",
+ "slug": "prop-V-24",
+ "book": "V",
+ "num": 24,
+ "title": "If a first magnitude have to a second the same ratio as a third has to a fourth, and also a fifth have to the second the same ratio as a sixth to the fourth, the first and fifth added together will have to the second the same ratio as the third and sixth have to the fourth.",
+ "body_md": "If a first magnitude have to a second the same ratio as a third has to a fourth, and also a fifth have to the second the same ratio as a sixth to the fourth, the first and fifth added together will have to the second the same ratio as the third and sixth have to the fourth.\n\nLet a first magnitude $AB$ have to a second $C$ the same ratio as a third $DE$ has to a fourth $F$ ; \nfourth $F$ ; \nand let also a fifth $BG$ have to the second $C$ the same ratio as a sixth $EH$ has to the fourth $F$ ; \nI say that the first and fifth added together, $AG$ , will have to the second $C$ the same ratio as the third and sixth, $DH$ , has to the fourth $F$ .\n\nFor since, as $B G$ is to $C$ , so is $E H$ to $F$ , inversely, as $C$ is to $B G$ , so is $F$ to $E H$ . \nSince, then, as $A B$ is to $C$ , so is $D E$ to $F$ , \nand, as $C$ is to $B G$ , so is $F$ to $E H$ , \ntherefore, ex aequali, as $A B$ is to $B G$ , so is $D E$ to $E H$ . [v. 22] \nAnd, since the magnitudes are proportional separando, they will also be proportional componendo; [v. 18] \ntherefore, as $A G$ is to $G B$ , so is $D H$ to $H E$ . \nBut also, as $B G$ is to $C$ , so is $E H$ to $F$ ; therefore, ex aequali, as $A G$ is to $C$ , so is $D H$ to $F$ . [v. 22] \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

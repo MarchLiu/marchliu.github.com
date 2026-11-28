@@ -1,0 +1,11 @@
+{
+ "id": "prop XI.13",
+ "slug": "prop-XI-13",
+ "book": "XI",
+ "num": 13,
+ "title": "From the same point two straight lines cannot be set up at right angles to the same plane on the same side.",
+ "body_md": "From the same point two straight lines cannot be set up at right angles to the same plane on the same side.\nFor, if possible, from the same point $A$ let the two straight lines $A B, A C$ be set up at right angles to the plane of reference and on the same side,\nand let a plane be drawn through $B A$, $A C$;\nit will then make, as section through $A$ in the plane of reference, a straight line.\n\nLet it make $D A E$;\nAnd, since $C A$ is at right angles to the plane of reference, it will also make right angles with all the straight lines which meet it and are in the plane of reference.\nBut $D A E$ meets it and is in the plane of reference; therefore the angle $C A E$ is right.\nFor the same reason\nthe angle $B A E$ is also right;\nAnd they are in one plane:\nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

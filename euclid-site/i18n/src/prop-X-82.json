@@ -1,0 +1,11 @@
+{
+ "id": "prop X.82",
+ "slug": "prop-X-82",
+ "book": "X",
+ "num": 82,
+ "title": "To a minor straight line only one straight line can be annexed which is incommensurable in square with the whole and which makes, with the whole, the sum of the squares on them rational but twice the rectangle contained by them medial.",
+ "body_md": "To a minor straight line only one straight line can be annexed which is incommensurable in square with the whole and which makes, with the whole, the sum of the squares on them rational but twice the rectangle contained by them medial.\n\nLet $A B$ be the minor straight line, and let $B C$ be an annex to $A B$;\ntherefore $A C, C B$ are straight $\\mathrm{A} \\quad \\mathrm{B} \\quad \\mathrm{C} \\quad \\mathrm{D}$\nlines incommensurable in square\n\nwhich make the sum of the squares on them rational, but twice the rectangle contained by them medial. [x. 76]\nI say that no other straight line can be annexed to $A B$ fulfilling the same conditions.\nFor, if possible, let $B D$ be so annexed;\ntherefore $A D, D B$ are also straight lines incommensurable in square which fulfil the aforesaid conditions. [x. 76]\nNow, since the excess of the squares on $A D, D B$ over the squares on $A C, C B$ is also the excess of twice the rectangle $A D, D B$ over twice the rectangle $A C, C B$,\nfor both are rational,\ntherefore twice the rectangle $A D, D B$ also exceeds twice the rectangle $A C, C B$ by a rational area:\nTherefore to a minor straight line only one straight line can be annexed which is incommensurable in square with the whole and which makes the squares on them added together rational, but twice the rectangle contained by them medial.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

@@ -1,0 +1,8 @@
+{
+ "slug": "prop-I-31",
+ "title_zh": "过一已知点作一条与已知直线平行的直线。",
+ "body_zh_md": "过一已知点作一条与已知直线平行的直线。\n\n设 $A$ 为已知点，$BC$ 为已知直线；\n于是要求过点 $A$ 作一条平行于直线 $BC$ 的直线。\n\n在 $BC$ 上任取一点 $D$，连接 $AD$；在直线 $DA$ 及其上一点 $A$ 作角 $DAE$ 等于角 $ADC$；[I. 23]\n并沿 $EA$ 的方向延长直线 $AF$。\n那么，由于直线 $AD$ 落在两条直线 $BC$、$EF$ 上，作成的内错角 $EAD$、$ADC$ 彼此相等，\n所以 $EAF$ 平行于 $BC$。\n[I. 27]\n\n所以已过已知点 $A$ 作出了平行于已知直线 $BC$ 的直线 $EAF$。\n\n作毕",
+ "translator": "agent-round2-batch-B01",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

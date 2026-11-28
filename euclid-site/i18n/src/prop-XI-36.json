@@ -1,0 +1,11 @@
+{
+ "id": "prop XI.36",
+ "slug": "prop-XI-36",
+ "book": "XI",
+ "num": 36,
+ "title": "If three straight lines be proportional, the parallelepipedal solid formed out of the three is equal to the parallelepipedal solid on the mean which is equilateral, but equiangular with the aforesaid solid.",
+ "body_md": "If three straight lines be proportional, the parallelepipedal solid formed out of the three is equal to the parallelepipedal solid on the mean which is equilateral, but equiangular with the aforesaid solid.\n\nLet $A$ , $B$ , $C$ be three straight lines in proportion, so that, as $A$ is to $B$ , so is $B$ to $C$ ; \nI say that the solid formed out of $A$ , $B$ , $C$ is equal to the solid on $B$ which is equilateral, but equiangular with the aforesaid solid. \nLet there be set out the solid angle at $E$ contained by the angles $DEG$ , $GEF$ , $FED$ ,\n\nlet each of the straight lines $DE$ , $GE$ , $EF$ be made equal to $B$ , and let the parallelepipedal solid $EK$ be completed, \nlet $LM$ be made equal to $A$ , \nand on the straight line $LM$ , and at the point $L$ on it, let there be constructed a solid angle equal to the solid angle at $E$ , namely that contained by $NLO$ , $OLM$ , $MLN$ ; \nlet $LO$ be made equal to $B$ , and $LN$ equal to $C$ . \nNow, since, as $A$ is to $B$ , so is $B$ to $C$ , while $A$ is equal to $LM$ , $B$ to each of the straight lines $LO$ , $ED$ , and $C$ to $LN$ , therefore, as $LM$ is to $EF$ , so is $DE$ to $LN$ . \nThus the sides about the equal angles $NLM$ , $DEF$ are reciprocally proportional; \nAnd, since the angles $DEF$ , $NLM$ are two plane rectilinear angles, and on them the elevated straight lines $LO$ , $EG$ are set up which are equal to one another and contain equal angles with the original straight lines respectively, therefore the perpendiculars drawn from the points $G$ , $O$ to the planes through $NL$ , $LM$ and $DE$ , $EF$ are equal to one another; [xi. 35, Por.] \nhence the solids $LH$ , $EK$ are of the same height. \nBut parallelepipedal solids on equal bases and of the same height are equal to one another; [xi. 31] \nAnd $LH$ is the solid formed out of $A$ , $B$ , $C$ , and $EK$ the solid on $B$ ;\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

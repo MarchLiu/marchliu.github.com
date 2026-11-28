@@ -1,0 +1,11 @@
+{
+ "id": "prop I.27",
+ "slug": "prop-I-27",
+ "book": "I",
+ "num": 27,
+ "title": "If a straight line falling on two straight lines make the alternate angles equal to one another, the straight lines will be parallel to one another.",
+ "body_md": "If a straight line falling on two straight lines make the alternate angles equal to one another, the straight lines will be parallel to one another.\n\nFor let the straight line $\\overline{E F}$ falling on the two straight lines $A B$ , $C D$ make the alternate angles $A E F$ , $E F D$ equal to one another; \nI say that $A B$ is parallel to $C D$ . \nFor, if not, $A B$ , $C D$ when produced will meet either in the direction of $B$ , $D$ or towards $A$ , $C$ . \nLet them be produced and meet, in the direction of $B$ , $D$ , at $G$ . \nThen, in the triangle $G E F$ , \nthe exterior angle $A E F$ is equal to the interior and opposite angle $E F G$ : \nwhich is impossible. \n[1. 16] \nTherefore $A B$ , $C D$ when produced will not meet in the direction of $B$ , $D$ . \nSimilarly it can be proved that neither will they meet towards $A$ , $C$ .\n\nBut straight lines which do not meet in either direction are parallel; [Def. 23] \ntherefore $AB$ is parallel to $CD$. \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

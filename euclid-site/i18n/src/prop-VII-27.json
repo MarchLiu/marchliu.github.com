@@ -1,0 +1,11 @@
+{
+ "id": "prop VII.27",
+ "slug": "prop-VII-27",
+ "book": "VII",
+ "num": 27,
+ "title": "If two numbers be prime to one another, and each by multiplying itself make a certain number, the products will be prime to one another; and, if the original numbers by multiplying the products make certain numbers, the latter will also be prime to one another [and this is always the case with the extremes].",
+ "body_md": "If two numbers be prime to one another, and each by multiplying itself make a certain number, the products will be prime to one another; and, if the original numbers by multiplying the products make certain numbers, the latter will also be prime to one another [and this is always the case with the extremes].\n\nLet $A$ , $B$ be two numbers prime to one another, let $A$ by multiplying itself make $C$ , and by multiplying $C$ make $D$ , and let $B$ by multiplying itself make $E$ , and by multiplying $E$ make $F$ ; I say that both $C$ , $E$ and $D$ , $F$ are prime to one another. \nFor, since $A$ , $B$ are prime to one another, and $A$ by multiplying itself has made $C$ , therefore $C$ , $B$ are prime to one another. \nSince then $C$ , $B$ are prime to one another, and $B$ by multiplying itself has made $E$ , therefore $C$ , $E$ are prime to one another. \nAgain, since $A$ , $B$ are prime to one another, and $B$ by multiplying itself has made $E$ , therefore $A$ , $E$ are prime to one another. \nSince then the two numbers $A$ , $C$ are prime to the two numbers $B$ , $E$ , both to each, therefore also the product of $A$ , $C$ is prime to the product of $B$ , $E$ . \nAnd the product of $A$ , $C$ is $D$ , and the product of $B$ , $E$ is $F$ . \nTherefore $D$ , $F$ are prime to one another.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

@@ -1,0 +1,8 @@
+{
+ "slug": "prop-I-13",
+ "title_zh": "若一条直线立于一条直线上并作成角，则它作成的是两个直角，或等于两个直角的角。",
+ "body_zh_md": "若一条直线立于一条直线上并作成角，则它作成的是两个直角，或等于两个直角的角。\n\n因为，设任意直线 $AB$ 立于直线 $CD$ 上并作成角 $CBA$、$ABD$；\n我说，角 $CBA$、$ABD$ 或者是两个直角，或者等于两个直角。\n现在，若角 $CBA$ 等于角 $ABD$，\n则它们是两个直角。[定义 10]\n但若不然，从点 $B$ 作 $BE$ 与 $CD$ 成直角；[I. 11]\n所以角 $CBE$、$EBD$ 是两个直角。\n那么，由于角 $CBE$ 等于两角 $CBA$、$ABE$ 之和，\n在两边各加上角 $EBD$；\n所以角 $CBE$、$EBD$ 等于三个角 $CBA$、$ABE$、$EBD$ 之和。[公理 2]\n再者，由于角 $DBA$ 等于两角 $DBE$、$EBA$ 之和，\n在两边各加上角 $ABC$；\n所以角 $DBA$、$ABC$ 等于三个角 $DBE$、$EBA$、$ABC$ 之和。[公理 2]\n但已证角 $CBE$、$EBD$ 也等于同样这三个角；\n而等于同量的量彼此相等；[公理 1]\n所以角 $CBE$、$EBD$ 也等于角 $DBA$、$ABC$。\n\n但角 $CBE$、$EBD$ 是两个直角；\n所以角 $DBA$、$ABC$ 也等于两个直角。\n因此等等。\n\n证毕",
+ "translator": "agent-round2-batch-B01",
+ "source": "heath-shelf",
+ "glossary_version": 2
+}

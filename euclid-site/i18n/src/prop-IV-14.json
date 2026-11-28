@@ -1,0 +1,11 @@
+{
+ "id": "prop IV.14",
+ "slug": "prop-IV-14",
+ "book": "IV",
+ "num": 14,
+ "title": "About a given pentagon, which is equilateral and equiangular, to circumscribe a circle.",
+ "body_md": "About a given pentagon, which is equilateral and equiangular, to circumscribe a circle.\n\nLet $ABCDE$ be the given pentagon, which is equilateral and equiangular; \nthus it is required to circumscribe a circle about the pentagon $ABCDE$ . \nLet the angles $BCD, CDE$ be bisected by the straight lines $CF, DF$ respectively, and from the point $F$ , at which the straight lines meet, let the straight lines $FB, FA, FE$ be joined to the points $B, A, E$ . \nThen in manner similar to the preceding it can be proved that the angles $CBA, BAE, AED$ have also been bisected by the straight lines $FB, FA, FE$ respectively.\n\nNow, since the angle $BCD$ is equal to the angle $CDE$ , and the angle $FCD$ is half of the angle $BCD$ , and the angle $CDF$ half of the angle $CDE$ , therefore the angle $FCD$ is also equal to the angle $CDF$ , \nso that the side $FC$ is also equal to the side $FD$ . [1. 6] \nSimilarly it can be proved that \neach of the straight lines $FB, FA, FE$ is also equal to each of the straight lines $FC, FD$ ; \ntherefore the five straight lines $FA, FB, FC, FD, FE$ are equal to one another. \nTherefore the circle described with centre $F$ and distance one of the straight lines $FA, FB, FC, FD, FE$ will pass also through the remaining points, and will have been circumscribed. \nLet it be circumscribed, and let it be $ABCDE$ . \nTherefore about the given pentagon, which is equilateral and equiangular, a circle has been circumscribed.\n\nQ. E. F.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}

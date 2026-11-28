@@ -1,0 +1,11 @@
+{
+ "id": "prop VII.4",
+ "slug": "prop-VII-4",
+ "book": "VII",
+ "num": 4,
+ "title": "Any number is either a part or parts of any number, the less of the greater.",
+ "body_md": "Any number is either a part or parts of any number, the less of the greater.\n\nLet $A$ , $BC$ be two numbers, and let $BC$ be the less; I say that $BC$ is either a part, or parts, of $A$ . \nFor $A$ , $BC$ are either prime to one another or not. \nFirst, let $A$ , $BC$ be prime to one another. \nThen, if $BC$ be divided into the units in it, each unit of those in $BC$ will be some part of $A$ ; so that $BC$ is parts of $A$ . \nNext let $A$ , $BC$ not be prime to one another; then $BC$ either measures, or does not measure, $A$ . \nIf now $BC$ measures $A$ , $BC$ is a part of $A$ . \nBut, if not, let the greatest common measure $D$ of $A$ , $BC$ be taken; [VII. 2] \nand let $BC$ be divided into the numbers equal to $D$ , namely $BE$ , $EF$ , $FC$ . \nNow, since $D$ measures $A$ , $D$ is a part of $A$ . \nBut $D$ is equal to each of the numbers $BE$ , $EF$ , $FC$ ; therefore each of the numbers $BE$ , $EF$ , $FC$ is also a part of $A$ ; so that $BC$ is parts of $A$ . \nTherefore etc.\n\nQ. E. D.",
+ "source": "heath-shelf",
+ "book3_numbering_note": false,
+ "x60_lemma": false
+}
