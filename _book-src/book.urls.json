@@ -1,0 +1,124 @@
+{
+  "sections": [
+    {
+      "title": "第1章 问题与作业",
+      "slug": "chapters/01-the-exercise",
+      "legacySlug": "chapters/the-exercise",
+      "description": "抢座作业的规则与度量方式：从 300 学生 300 座位出发，逐级放大到工作机无法完成为止。"
+    },
+    {
+      "title": "第2章 从朴素实现开始",
+      "slug": "chapters/02-naive-implementation",
+      "legacySlug": "chapters/naive-implementation",
+      "description": "fastapi + sqlite 朴素实现在 30 万用户规模撞墙：list 全量加载带来 O(m*n) 的读取压力。"
+    },
+    {
+      "title": "第3章 动静分离与缓存",
+      "slug": "chapters/03-static-separation-and-cache",
+      "legacySlug": "chapters/static-separation-and-cache",
+      "description": "不改业务规则前提下的一切：动静分离、网关缓存、gzip 压缩，以及它们为什么都不够。"
+    },
+    {
+      "title": "第4章 变通和妥协",
+      "slug": "chapters/04-workarounds-and-compromises",
+      "legacySlug": "chapters/workarounds-and-compromises",
+      "description": "放弃全表 list、改用 bitmap 仲裁的业务妥协：281 秒跑完 30 万用户，以及范飞龙博士 5.23 万 QPS 的基准。"
+    },
+    {
+      "title": "第5章 并发、并行与操作系统的限制",
+      "slug": "chapters/05-concurrency-and-os-limits",
+      "legacySlug": "chapters/concurrency-and-os-limits",
+      "description": "并行度、gzip 的实证争论与 macOS 的 ulimit、somaxconn、socket buffer 等操作系统限制。"
+    },
+    {
+      "title": "第6章 时间魔法",
+      "slug": "chapters/06-time-magic",
+      "legacySlug": "chapters/time-magic",
+      "description": "TTL 宽限期把 kv 存活压缩到 1 秒：6 个数量级的安全边际，以及客户端并发与连接数的真相。"
+    },
+    {
+      "title": "第7章 预计算",
+      "slug": "chapters/07-precompute",
+      "legacySlug": "chapters/precompute",
+      "description": "tcmalloc 式票沓预计算：每次锁定批量领取 100 个座位，两千七百万规模保持六万 QPS。"
+    },
+    {
+      "title": "第8章 数值魔法",
+      "slug": "chapters/08-numerical-magic",
+      "legacySlug": "chapters/numerical-magic",
+      "description": "用 LCG 全周期排列把库存压缩为几个整数：七万八 QPS，58 分钟完成 3 亿用户 2.7 亿座位分配。"
+    },
+    {
+      "title": "第9章 Speed is not free",
+      "slug": "chapters/09-speed-is-not-free",
+      "legacySlug": "chapters/speed-is-not-free",
+      "description": "对账时间：bitmap、ttl、tcm、lcg 每个方案的代价清单，msync 1000 与超售风险。"
+    },
+    {
+      "title": "第10章 Cost and Rewards",
+      "slug": "chapters/10-cost-and-rewards",
+      "legacySlug": "chapters/cost-and-rewards",
+      "description": "能用钱解决的问题：消息队列、CDN、云平台日志服务，以及与 AI 协作的性能工程。"
+    },
+    {
+      "title": "第11章 性能调优的目标和基本策略",
+      "slug": "chapters/11-tuning-methodology",
+      "legacySlug": "chapters/tuning-methodology",
+      "description": "从个案回到方法论：影响性能的因素、优化软件性能的基本策略与分布式系统的调优。"
+    },
+    {
+      "title": "第12章 本书的起源",
+      "slug": "chapters/12-origin",
+      "legacySlug": null,
+      "description": "从一次「性能问题讨论」课的作业，到一份超长的实验记录，再到这本书：主线、附录与叙事各自的来处。"
+    },
+    {
+      "title": "附录A Web 框架裸性能（权威合并版）",
+      "slug": "appendix/a-web-framework-bare-performance",
+      "legacySlug": "appendix/web-framework-bare-performance",
+      "description": "主流 Web 服务器与后端框架裸性能对比的唯一权威版本：TechEmpower 梯队表、各硬件规格 QPS 与选型注意事项。"
+    },
+    {
+      "title": "附录B 什么是网关服务器",
+      "slug": "appendix/b-gateway-server",
+      "legacySlug": "appendix/gateway-server",
+      "description": "从 apache httpd 到 nginx/openresty/envoy：网关服务器的生态位与现代用法。"
+    },
+    {
+      "title": "附录C 算术编码和信息压缩",
+      "slug": "appendix/c-arithmetic-coding",
+      "legacySlug": "appendix/arithmetic-coding",
+      "description": "枚举即压缩：信息的物理形式决定操作成本，从数据库行到位图、队列再到 LCG 状态。"
+    },
+    {
+      "title": "附录D 什么是背推（pushback）",
+      "slug": "appendix/d-backpressure",
+      "legacySlug": "appendix/backpressure",
+      "description": "背推/背压机制：下游把压力反向传递给上游，以及 51 万条积压导致系统性死亡的实验现场。"
+    },
+    {
+      "title": "附录E 什么是 lua",
+      "slug": "appendix/e-lua",
+      "legacySlug": "appendix/lua",
+      "description": "轻量级嵌入式脚本语言 lua：kb 级虚拟机，游戏业与 openresty 的核心。"
+    },
+    {
+      "title": "附录F 什么是 CDN",
+      "slug": "appendix/f-cdn",
+      "legacySlug": "appendix/cdn",
+      "description": "内容分发网络：用空间换时间，把动静分离从机房内部推到整个互联网。"
+    },
+    {
+      "title": "附录G 常见的 HTTP 状态码",
+      "slug": "appendix/g-http-status-codes",
+      "legacySlug": "appendix/http-status-codes",
+      "description": "200/301/302/304/401/403/404/409/429/500/502/504：并发系统里状态码的语义解读。"
+    },
+    {
+      "title": "附录H 飞龙的返场时间",
+      "slug": "appendix/h-fan-feilong-zig",
+      "legacySlug": "appendix/fan-feilong-zig",
+      "description": "范飞龙博士的 go 基准与 zig 返场作品：新兴系统编程语言的性能极限观察。"
+    }
+  ]
+}

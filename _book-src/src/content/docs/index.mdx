@@ -6,11 +6,11 @@ hero:
   tagline: 从 300 个学生、300 个座位的工位分配系统出发，一路把并发规模推到 3 亿用户、2.7 亿座位。每一步提速都付出了具体的代价——Speed is not free。
   actions:
     - text: 开始阅读
-      link: /chapters/the-exercise/
+      link: /chapters/01-the-exercise/
       icon: right-arrow
       variant: primary
     - text: 查看附录
-      link: /appendix/web-framework-bare-performance/
+      link: /appendix/a-web-framework-bare-performance/
       icon: document
 ---
 
@@ -45,6 +45,6 @@ import { Card, CardGrid } from '@astrojs/starlight/components';
 
 正文共十一章，按探索的时间顺序组织，建议顺序阅读——因为每一章的方案都是为了解决上一章暴露的瓶颈。
 
-**附录**是独立可读的知识点小文，正文在涉及相应概念时以「详见附录」的方式引用。附录不求顺序阅读，按需查阅即可。其中 [附录 A：Web 框架裸性能](/appendix/web-framework-bare-performance/) 是合并了完整基准报告的唯一权威版本，选型时值得常备。
+**附录**是独立可读的知识点小文，正文在涉及相应概念时以「详见附录」的方式引用。附录不求顺序阅读，按需查阅即可。其中 [附录 A：Web 框架裸性能](/appendix/a-web-framework-bare-performance/) 是合并了完整基准报告的唯一权威版本，选型时值得常备。
 
 各章中提到的实现代码（`openresty`、`openresty-bitmap`、`openresty-bitmap-ttl`、`openresty-bitmap-tcm`、`openresty-lcg*` 等）都在 [exercise/](https://github.com/MarchLiu/seat-distribution/tree/main/exercise) 目录下，可以对照运行；作业的原始要求与运行说明见 [exercise/readme.md](https://github.com/MarchLiu/seat-distribution/tree/main/exercise/readme.md)。

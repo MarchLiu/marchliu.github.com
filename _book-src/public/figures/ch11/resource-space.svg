@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1560 1180" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif">
+<rect width="1560" height="1180" fill="#fdfcf8"/>
+<g>
+<line x1="690.717967697245" y1="680" x2="690.717967697245" y2="360" stroke="#b8c6d6" stroke-width="1" opacity="0.55"/>
+<line x1="829.282032302755" y1="680" x2="829.282032302755" y2="360" stroke="#b8c6d6" stroke-width="1" opacity="0.55"/>
+<line x1="760" y1="576" x2="413.5898384862245" y2="776" stroke="#b8c6d6" stroke-width="1" opacity="0.55"/>
+<line x1="760" y1="576" x2="1106.4101615137756" y2="776" stroke="#b8c6d6" stroke-width="1" opacity="0.55"/>
+<line x1="621.4359353944898" y1="720" x2="621.4359353944898" y2="400" stroke="#b8c6d6" stroke-width="1" opacity="0.55"/>
+<line x1="898.5640646055102" y1="720" x2="898.5640646055102" y2="400" stroke="#b8c6d6" stroke-width="1" opacity="0.55"/>
+<line x1="760" y1="512" x2="413.5898384862245" y2="712" stroke="#b8c6d6" stroke-width="1" opacity="0.55"/>
+<line x1="760" y1="512" x2="1106.4101615137756" y2="712" stroke="#b8c6d6" stroke-width="1" opacity="0.55"/>
+<line x1="552.1539030917347" y1="760" x2="552.1539030917347" y2="440" stroke="#b8c6d6" stroke-width="1" opacity="0.55"/>
+<line x1="967.8460969082653" y1="760" x2="967.8460969082653" y2="440" stroke="#b8c6d6" stroke-width="1" opacity="0.55"/>
+<line x1="760" y1="448" x2="413.5898384862245" y2="648" stroke="#b8c6d6" stroke-width="1" opacity="0.55"/>
+<line x1="760" y1="448" x2="1106.4101615137756" y2="648" stroke="#b8c6d6" stroke-width="1" opacity="0.55"/>
+<line x1="482.8718707889796" y1="800" x2="482.8718707889796" y2="480" stroke="#b8c6d6" stroke-width="1" opacity="0.55"/>
+<line x1="1037.1281292110205" y1="800" x2="1037.1281292110205" y2="480" stroke="#b8c6d6" stroke-width="1" opacity="0.55"/>
+<line x1="760" y1="384" x2="413.5898384862245" y2="584" stroke="#b8c6d6" stroke-width="1" opacity="0.55"/>
+<line x1="760" y1="384" x2="1106.4101615137756" y2="584" stroke="#b8c6d6" stroke-width="1" opacity="0.55"/>
+
+  <polygon points="760.0,320.0 1106.4,520.0 760.0,720.0 413.6,520.0" fill="rgba(219,228,238,0.30)" stroke="#7d93ac" fill-opacity="1"/>
+  <polygon points="1106.4,840.0 760.0,1040.0 760.0,720.0 1106.4,520.0" fill="rgba(201,214,228,0.30)" stroke="#7d93ac" fill-opacity="1"/>
+  <polygon points="413.6,840.0 760.0,1040.0 760.0,720.0 413.6,520.0" fill="rgba(221,230,239,0.30)" stroke="#7d93ac" fill-opacity="1"/>
+</g>
+<g stroke="#39424e" stroke-width="3">
+<line x1="760" y1="640" x2="1161.8357873559796" y2="872"/>
+<line x1="760" y1="640" x2="358.16421264402044" y2="872"/>
+<line x1="760" y1="640" x2="760" y2="256"/>
+</g>
+<polygon points="1173.9601430089617,879 1159.9793295223976,878.2672966125988 1166.3351965187514,867.258612048764" fill="#39424e"/>
+<polygon points="346.0398569910383,879 353.66480348124867,867.258612048764 360.0206704776023,878.2672966125988" fill="#39424e"/>
+<polygon points="760,242 766.3558669963537,254.47409133863715 753.6441330036463,254.47409133863715" fill="#39424e"/>
+<text x="1227.0127018922194" y="916" font-size="26" text-anchor="middle" font-weight="600" fill="#1a1a2e">CPU 核数</text>
+<text x="1227.0127018922194" y="944" font-size="17" text-anchor="middle" font-weight="400" fill="#7a8699">0 – 16 核</text>
+<text x="292.9872981077806" y="916" font-size="26" text-anchor="middle" font-weight="600" fill="#1a1a2e">内存大小</text>
+<text x="292.9872981077806" y="944" font-size="17" text-anchor="middle" font-weight="400" fill="#7a8699">0 – 64 GB</text>
+<text x="746" y="210" font-size="26" text-anchor="end" font-weight="600" fill="#1a1a2e">网络带宽</text>
+<text x="746" y="236" font-size="17" text-anchor="end" font-weight="400" fill="#7a8699">0 – 800 Mb/s</text>
+<polygon points="967.8,760.0 621.4,960.0 621.4,640.0 967.8,440.0" fill="#e8a13c" fill-opacity="0.13" stroke="#e8a13c" stroke-width="2.5" stroke-dasharray="10 7"/>
+
+  <polygon points="760.0,456.0 898.6,536.0 725.4,636.0 586.8,556.0" fill="rgba(74,144,217,0.88)" stroke="#2d5f95" fill-opacity="1"/>
+  <polygon points="898.6,720.0 725.4,820.0 725.4,636.0 898.6,536.0" fill="rgba(52,110,175,0.88)" stroke="#2d5f95" fill-opacity="1"/>
+  <polygon points="586.8,740.0 725.4,820.0 725.4,636.0 586.8,556.0" fill="rgba(94,160,225,0.88)" stroke="#2d5f95" fill-opacity="1"/>
+
+  <polygon points="586.8,596.0 708.0,666.0 569.5,746.0 448.2,676.0" fill="rgba(64,168,138,0.85)" stroke="#2c846a" fill-opacity="1"/>
+  <polygon points="708.0,810.0 569.5,890.0 569.5,746.0 708.0,666.0" fill="rgba(44,132,106,0.85)" stroke="#2c846a" fill-opacity="1"/>
+  <polygon points="448.2,820.0 569.5,890.0 569.5,746.0 448.2,676.0" fill="rgba(84,188,158,0.85)" stroke="#2c846a" fill-opacity="1"/>
+
+  <polygon points="760.0,360.0 850.1,412.0 739.2,476.0 649.1,424.0" fill="rgba(129,110,199,0.85)" stroke="#6554a8" fill-opacity="1"/>
+  <polygon points="850.1,508.0 739.2,572.0 739.2,476.0 850.1,412.0" fill="rgba(101,84,168,0.85)" stroke="#6554a8" fill-opacity="1"/>
+  <polygon points="649.1,520.0 739.2,572.0 739.2,476.0 649.1,424.0" fill="rgba(149,130,219,0.85)" stroke="#6554a8" fill-opacity="1"/>
+
+  <polygon points="981.7,600.0 1092.6,664.0 902.0,774.0 791.2,710.0" fill="rgba(226,106,106,0.16)" stroke="#d9534f" stroke-dasharray="11 7" fill-opacity="1"/>
+  <polygon points="1092.6,832.0 902.0,942.0 902.0,774.0 1092.6,664.0" fill="rgba(226,106,106,0.13)" stroke="#d9534f" stroke-dasharray="11 7" fill-opacity="1"/>
+  <polygon points="791.2,878.0 902.0,942.0 902.0,774.0 791.2,710.0" fill="rgba(226,106,106,0.18)" stroke="#d9534f" stroke-dasharray="11 7" fill-opacity="1"/>
+<circle cx="940.1332839871633" cy="680" r="5" fill="#c0392b"/>
+<path d="M 940.1332839871633 680 L 1188 470" stroke="#c0392b" stroke-width="2" fill="none"/>
+<text x="1200" y="478" font-size="22" text-anchor="start" font-weight="600" fill="#c0392b" >无价值消耗：没有用户进入时</text>
+<text x="1200" y="511" font-size="22" text-anchor="start" font-weight="600" fill="#c0392b" >仍保持的闲置数据库连接、</text>
+<text x="1200" y="544" font-size="22" text-anchor="start" font-weight="600" fill="#c0392b" >多余的工作进程 ——</text>
+<text x="1200" y="577" font-size="22" text-anchor="start" font-weight="600" fill="#c0392b" >空占内存、带宽与文件句柄</text>
+<circle cx="940.1332839871633" cy="520" r="5" fill="#b07514"/>
+<path d="M 940.1332839871633 520 L 1170 700" stroke="#b07514" stroke-width="2" fill="none"/>
+<text x="1182" y="708" font-size="22" text-anchor="start" font-weight="600" fill="#b07514" >合理上限：如应用层工作进程</text>
+<text x="1182" y="741" font-size="22" text-anchor="start" font-weight="600" fill="#b07514" >不超过 CPU 核数的两倍；</text>
+<text x="1182" y="774" font-size="22" text-anchor="start" font-weight="600" fill="#b07514" >连接池维持最低活跃连接，</text>
+<text x="1182" y="807" font-size="22" text-anchor="start" font-weight="600" fill="#b07514" >负载升高时有限度地增加</text>
+<circle cx="746.143593539449" cy="540" r="5" fill="#2d5f95"/>
+<path d="M 746.143593539449 540 L 118 330" stroke="#2d5f95" stroke-width="2" fill="none"/>
+<text x="130" y="338" font-size="22" text-anchor="start" font-weight="600" fill="#2d5f95" >有效功能：API 服务</text>
+<text x="130" y="371" font-size="22" text-anchor="start" font-weight="600" fill="#2d5f95" >消耗 CPU、内存与带宽</text>
+<circle cx="572.9385127825612" cy="660" r="5" fill="#2c846a"/>
+<path d="M 572.9385127825612 660 L 105 545" stroke="#2c846a" stroke-width="2" fill="none"/>
+<text x="117" y="553" font-size="22" text-anchor="start" font-weight="600" fill="#2c846a" >有效功能：缓存 / 预计算</text>
+<text x="117" y="586" font-size="22" text-anchor="start" font-weight="600" fill="#2c846a" >用内存换 CPU 与磁盘 IO</text>
+<circle cx="749.6076951545867" cy="410" r="5" fill="#6554a8"/>
+<path d="M 749.6076951545867 410 L 905 350" stroke="#6554a8" stroke-width="2" fill="none"/>
+<text x="917" y="358" font-size="22" text-anchor="start" font-weight="600" fill="#6554a8" >连接池：</text>
+<text x="917" y="391" font-size="22" text-anchor="start" font-weight="600" fill="#6554a8" >保持最低活跃连接数</text>
+<text x="950.1332839871633" y="508" font-size="20" text-anchor="middle" font-weight="400" fill="#1a1a2e" ></text>
+<text x="780" y="66" font-size="34" text-anchor="middle" font-weight="700" fill="#1a1a2e" >资源空间与有效功能</text>
+<text x="780" y="106" font-size="23" text-anchor="middle" font-weight="400" fill="#4a5568" >性能调优的目标：在有限的资源空间中，容纳尽可能多的有效功能组合</text>
+<rect x="150" y="1100" width="34" height="26" fill="rgba(74,144,217,0.85)" stroke="#2d5f95"/><text x="196" y="1120" font-size="21" text-anchor="start" font-weight="500" fill="#1a1a2e" >有效功能</text>
+<rect x="320" y="1100" width="34" height="26" fill="rgba(226,106,106,0.16)" stroke="#d9534f" stroke-dasharray="7 5"/><text x="366" y="1120" font-size="21" text-anchor="start" font-weight="500" fill="#1a1a2e" >浪费的消耗</text>
+<rect x="530" y="1100" width="34" height="26" fill="rgba(232,161,60,0.30)" stroke="#e8a13c"/><text x="576" y="1120" font-size="21" text-anchor="start" font-weight="500" fill="#1a1a2e" >合理上限（平面）</text>
+<text x="1410" y="1120" font-size="20" text-anchor="end" font-weight="400" fill="#7a8699" >维度可扩展：磁盘 IO、文件描述符（FD）等同样占据资源空间</text>
+</svg>
