@@ -12,3 +12,7 @@ Thumbs.db
 .rvmrc
 .jekyll-cache/**
 .Ulysses-*
+.bundle/
+vendor/
+.cybernetics/
+.build/

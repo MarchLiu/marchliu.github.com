@@ -57,7 +57,7 @@ production_url : http://marchliu.github.io
 ###############################################
 
 navbar-links:
-  Book: "performance-book/"
+  Speed: "performance-book/"
   Euclid: "euclid-site/"
   About Me: "aboutme"
   Resources:
