@@ -5,7 +5,8 @@
  *
  * Pipeline (fully repeatable; safe to re-run after editing the source book):
  *
- *   1. Validate the source book project (BOOK_SRC, read-only — never written).
+ *   1. Validate the source book project (BOOK_SRC, read-only — never written;
+ *      defaults to the in-repo _book-src/ copy).
  *   2. Clone-copy its node_modules into .build/node_modules once (APFS copy-on-write;
  *      afterwards every run clone-copies it into the scratch project — cp -Rc
  *      is copy-on-write on APFS, so this costs ~2s and no extra disk).
@@ -24,7 +25,8 @@
  * Configuration (environment variables, all optional):
  *
  *   BOOK_SRC     source Astro/Starlight project (read-only)
- *                default: /Users/mars/jobs/zgci.ac.cn/seat-distribution/exercise/book
+ *                default: <repo>/_book-src (the in-repo copy of the book source;
+ *                override with BOOK_SRC to point at a checkout elsewhere)
  *   BASE         URL base path the book is served under (no trailing slash)
  *                default: /performance-book
  *   SITE         site origin used for canonical URLs/sitemap
@@ -56,7 +58,7 @@ import { fileURLToPath } from 'node:url';
 const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 const config = {
-  bookSrc: process.env.BOOK_SRC || '/Users/mars/jobs/zgci.ac.cn/seat-distribution/exercise/book',
+  bookSrc: process.env.BOOK_SRC || path.join(REPO_ROOT, '_book-src'),
   base: process.env.BASE || '/performance-book',
   site: process.env.SITE || 'https://marchliu.github.io',
   out: process.env.OUT || 'performance-book',
@@ -71,7 +73,9 @@ USAGE
 
 ENVIRONMENT
   BOOK_SRC     source Astro/Starlight project, read-only (never modified)
-               default: /Users/mars/jobs/zgci.ac.cn/seat-distribution/exercise/book
+               default: <repo>/_book-src (override with BOOK_SRC to use a
+               checkout elsewhere; if it has no node_modules, the cached
+               .build/node_modules is reused — otherwise run npm install there)
   BASE         base URL path of the section, no trailing slash
                default: /performance-book
   SITE         site origin for canonical links/sitemap
@@ -81,8 +85,9 @@ ENVIRONMENT
   SKIP_VERIFY  set to 1 to skip the self-checks (default: checks run)
 
 WHAT IT DOES
-  1. validates BOOK_SRC (astro.config.mjs, package.json, src/content/docs, node_modules/astro)
-  2. clone-copies BOOK_SRC/node_modules into .build/node_modules once (cp -Rc, cp -R fallback)
+  1. validates BOOK_SRC (astro.config.mjs, package.json, src/content/docs) and locates
+     node_modules (in BOOK_SRC, or the cached .build/node_modules)
+  2. clone-copies node_modules into .build/node_modules once (cp -Rc, cp -R fallback)
   3. assembles .build/book/ and clone-copies node_modules into it (must be a real
      directory inside the project root, or astro's scoped-style hashes change)
   4. builds with astro using site/base/build.assets overrides (assets dir = "astro",
@@ -149,8 +154,28 @@ step(`Validating source project: ${config.bookSrc}`);
 assertFileExists(path.join(config.bookSrc, 'astro.config.mjs'), 'source astro.config.mjs');
 assertFileExists(path.join(config.bookSrc, 'package.json'), 'source package.json');
 assertDirExists(path.join(config.bookSrc, 'src/content/docs'), 'source src/content/docs');
-assertDirExists(path.join(config.bookSrc, 'node_modules/astro'), 'source node_modules/astro (run npm install in the source project first)');
-console.log('source project OK (read-only, never written)');
+
+// node_modules may live either inside BOOK_SRC (the default in-repo layout keeps a
+// git-ignored clone copy in _book-src/node_modules) or — when the source has no
+// node_modules of its own — in the shared .build/node_modules cache from a previous run.
+const buildRootEarly = path.join(REPO_ROOT, '.build');
+const sharedModulesEarly = path.join(buildRootEarly, 'node_modules');
+const srcModulesEarly = path.join(config.bookSrc, 'node_modules');
+let modulesOrigin; // where step 2 should copy node_modules from (if a copy is needed)
+if (fs.existsSync(path.join(srcModulesEarly, 'astro'))) {
+  modulesOrigin = srcModulesEarly;
+  console.log('source project OK (read-only, never written; node_modules found in BOOK_SRC)');
+} else if (fs.existsSync(path.join(sharedModulesEarly, 'astro'))) {
+  modulesOrigin = null; // nothing to copy — the shared cache is already populated
+  console.log('source project OK (read-only, never written)');
+  console.log('BOOK_SRC has no node_modules — reusing the cached .build/node_modules');
+} else {
+  fail(
+    'node_modules/astro not found in the source project or in .build/node_modules',
+    `Run:\n  cd ${path.relative(process.cwd(), config.bookSrc) || config.bookSrc} && npm install\n` +
+    'then re-run this script. (BOOK_SRC=' + config.bookSrc + ')'
+  );
+}
 
 // ---------------------------------------------------------------------------
 // Step 2 — reuse node_modules via a one-time APFS clone copy into .build/
@@ -162,7 +187,7 @@ const sharedModules = path.join(buildRoot, 'node_modules');
 step('Preparing shared .build/node_modules (one-time clone copy)');
 if (!fs.existsSync(sharedModules)) {
   fs.mkdirSync(buildRoot, { recursive: true });
-  const srcModules = path.join(config.bookSrc, 'node_modules');
+  const srcModules = modulesOrigin || path.join(config.bookSrc, 'node_modules');
   try {
     execSync(`cp -Rc ${JSON.stringify(srcModules)} ${JSON.stringify(sharedModules)}`, { stdio: 'pipe' });
     console.log('clone-copied node_modules with cp -Rc (APFS copy-on-write)');

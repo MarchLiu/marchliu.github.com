@@ -1,0 +1,50 @@
+---
+title: 性能与代价
+description: 一次抢座系统的性能调优实践——从 300 个座位到 3 亿用户，每一步提速都付出了具体的代价。
+template: splash
+hero:
+  tagline: 从 300 个学生、300 个座位的工位分配系统出发，一路把并发规模推到 3 亿用户、2.7 亿座位。每一步提速都付出了具体的代价——Speed is not free。
+  actions:
+    - text: 开始阅读
+      link: /chapters/the-exercise/
+      icon: right-arrow
+      variant: primary
+    - text: 查看附录
+      link: /appendix/web-framework-bare-performance/
+      icon: document
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+## 背景
+
+本书的主体内容来自课程作业文档 [exercise/speed-is-not-free.md](https://github.com/MarchLiu/seat-distribution/tree/main/exercise/speed-is-not-free.md)，是老师们在「性能问题讨论」课程之后，对同一个抢座练习所做的完整探索记录。书中保留了原文的叙事、实测数据与日志，只做了结构化的章节拆分与交叉引用。
+
+## 读者对象
+
+- 修读这门课程、正在完成抢座作业的同学；
+- 对高并发服务、性能调优感兴趣的软件工程师；
+- 想观察「人与 AI 协作做性能工程」真实过程的读者。
+
+## 如何阅读
+
+<CardGrid>
+	<Card title="第 1–2 章" icon="document">
+		作业的规则与度量方式，以及朴素实现（fastapi + sqlite）在哪里撞墙。
+	</Card>
+	<Card title="第 3–5 章" icon="document">
+		不修改业务规则的前提下能做的一切——动静分离、缓存、压缩、并发与操作系统参数——以及它们为什么都不够。
+	</Card>
+	<Card title="第 6–8 章" icon="document">
+		三个层层递进的提速方案：TTL 宽限期、票沓预计算、LCG 数值魔法。
+	</Card>
+	<Card title="第 9–11 章" icon="document">
+		对账时间——每个方案的代价清单、能用钱解决的问题，以及从个案回到方法论。
+	</Card>
+</CardGrid>
+
+正文共十一章，按探索的时间顺序组织，建议顺序阅读——因为每一章的方案都是为了解决上一章暴露的瓶颈。
+
+**附录**是独立可读的知识点小文，正文在涉及相应概念时以「详见附录」的方式引用。附录不求顺序阅读，按需查阅即可。其中 [附录 A：Web 框架裸性能](/appendix/web-framework-bare-performance/) 是合并了完整基准报告的唯一权威版本，选型时值得常备。
+
+各章中提到的实现代码（`openresty`、`openresty-bitmap`、`openresty-bitmap-ttl`、`openresty-bitmap-tcm`、`openresty-lcg*` 等）都在 [exercise/](https://github.com/MarchLiu/seat-distribution/tree/main/exercise) 目录下，可以对照运行；作业的原始要求与运行说明见 [exercise/readme.md](https://github.com/MarchLiu/seat-distribution/tree/main/exercise/readme.md)。
