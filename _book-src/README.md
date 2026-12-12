@@ -45,6 +45,10 @@ npm run split     # 从 book.md 生成页面（等价于仓库根的 node script
 npm run dev       # 启动开发服务；改完 book.md 再跑一次 split 即可热更新
 ```
 
+预览地址是 <http://localhost:4321/performance-book/>（注意带 `/performance-book`
+前缀——源配置里 `base` 与生产一致，book.md / index.mdx 里的根绝对链接
+dev 和线上通用，插图同理）。
+
 也可以在仓库根目录直接 `node scripts/split-book.mjs`，效果相同。
 
 ## 发布

@@ -23,6 +23,10 @@ const appendixItems = urlsTable.sections
 
 // https://astro.build/config
 export default defineConfig({
+	// 与生产部署一致：本地 dev 也挂在 /performance-book/ 下，
+	// 这样 book.md / index.mdx 里的根绝对链接在 dev 和线上都成立。
+	site: 'https://marchliu.github.io',
+	base: '/performance-book',
 	integrations: [
 		starlight({
 			title: '性能与代价',

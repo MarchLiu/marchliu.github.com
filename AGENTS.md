@@ -27,7 +27,9 @@ Astro/Starlight 电子书子站。本文写给未来在这个仓库里工作的�
 - 封面不在 book.md 里：它是 `_book-src/src/content/docs/index.mdx`（splash 模板 +
   Card 组件，唯一保留的 mdx）。
 - 插图放 `_book-src/public/figures/`（建议按章分目录，如 `figures/ch01/`），
-  正文用根路径引用：`![说明](/figures/ch01/fig-01.png)`。构建时自动补 base 前缀。
+  正文引用**一律写带前缀的完整路径**：`![说明](/performance-book/figures/ch01/fig-01.png)`。
+  原因：`site`/`base` 已写进 `_book-src/astro.config.mjs`，dev 与线上都把站点挂在
+  `/performance-book/` 下，book.md / index.mdx 里的根绝对链接两端通用。
 
 ### URL 与 slug 表
 
