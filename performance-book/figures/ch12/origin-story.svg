@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 960" font-family="PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif">
+<rect width="1600" height="960" fill="#fdfcf8"/>
+<text x="800" y="62" font-size="34" text-anchor="middle" font-weight="700" fill="#1a1a2e">背景故事：从一次崩溃，到一道练习题</text>
+<text x="800" y="102" font-size="21" text-anchor="middle" font-weight="400" fill="#4a5568">学校上线的订位系统在开放瞬间崩溃；事后我们简化了系统，才得到今天这个可以反复实验的模拟场景</text>
+<rect x="40" y="140" width="470" height="650" rx="16" fill="#ffffff" stroke="#c9d3df" stroke-width="2"/>
+<path d="M 40 200 L 40 156 A 16 16 0 0 1 56 140 L 494 140 A 16 16 0 0 1 510 156 L 510 200 Z" fill="#e6f0fa"/>
+<line x1="40" y1="200" x2="510" y2="200" stroke="#4a90d9" stroke-opacity="0.4" stroke-width="2"/>
+<circle cx="82" cy="170" r="19" fill="#4a90d9"/>
+<text x="82" y="178.5" font-size="22" text-anchor="middle" font-weight="700" fill="#ffffff">1</text>
+<text x="114" y="179" font-size="24" text-anchor="start" font-weight="600" fill="#2d5f95">起因：系统上线</text>
+<line x1="68" y1="648" x2="482" y2="648" stroke="#c9d3df" stroke-width="1.5" stroke-dasharray="4 5"/>
+<text x="275" y="236" font-size="18" text-anchor="middle" font-weight="400" fill="#7a8699">学生</text>
+<g fill="#4a90d9" stroke="none" stroke-width="0"><circle cx="195" cy="266.52" r="9.36"/><path d="M 179.92000000000002 292 A 15.079999999999998 15.079999999999998 0 0 1 210.07999999999998 292 Z"/></g>
+<g fill="#6aa6e2" stroke="none" stroke-width="0"><circle cx="235" cy="266.52" r="9.36"/><path d="M 219.92000000000002 292 A 15.079999999999998 15.079999999999998 0 0 1 250.07999999999998 292 Z"/></g>
+<g fill="#4a90d9" stroke="none" stroke-width="0"><circle cx="275" cy="266.52" r="9.36"/><path d="M 259.92 292 A 15.079999999999998 15.079999999999998 0 0 1 290.08 292 Z"/></g>
+<g fill="#6aa6e2" stroke="none" stroke-width="0"><circle cx="315" cy="266.52" r="9.36"/><path d="M 299.92 292 A 15.079999999999998 15.079999999999998 0 0 1 330.08 292 Z"/></g>
+<g fill="#4a90d9" stroke="none" stroke-width="0"><circle cx="355" cy="266.52" r="9.36"/><path d="M 339.92 292 A 15.079999999999998 15.079999999999998 0 0 1 370.08 292 Z"/></g>
+<line x1="275" y1="304" x2="275" y2="340.3" stroke="#2d5f95" stroke-width="3" stroke-linecap="round"/><polygon points="275,352 268.7372022366777,340.6080131594298 281.2627977633223,340.6080131594298" fill="#2d5f95"/>
+<text x="289" y="335" font-size="17" text-anchor="start" font-weight="400" fill="#2d5f95">订位请求</text>
+<rect x="185" y="356" width="180" height="68" rx="12" fill="#e6f0fa" stroke="#2d5f95" stroke-width="2.5"/>
+<text x="275" y="399" font-size="23" text-anchor="middle" font-weight="600" fill="#2d5f95">订位系统</text>
+<line x1="275" y1="428" x2="275" y2="462.3" stroke="#2d5f95" stroke-width="3" stroke-linecap="round"/><polygon points="275,474 268.7372022366777,462.6080131594298 281.2627977633223,462.6080131594298" fill="#2d5f95"/>
+<text x="289" y="458" font-size="17" text-anchor="start" font-weight="400" fill="#2d5f95">请求流转</text>
+<rect x="145" y="478" width="260" height="112" rx="12" fill="#e3f4ef" stroke="#2c846a" stroke-width="2.5"/>
+<polygon points="187.0,508.0 192.1,508.5 194.2,516.7 197.4,518.4 205.4,515.6 208.6,519.6 204.3,526.8 205.4,530.3 213.0,534.0 212.5,539.1 204.3,541.2 202.6,544.4 205.4,552.4 201.4,555.6 194.2,551.3 190.7,552.4 187.0,560.0 181.9,559.5 179.8,551.3 176.6,549.6 168.6,552.4 165.4,548.4 169.7,541.2 168.6,537.7 161.0,534.0 161.5,528.9 169.7,526.8 171.4,523.6 168.6,515.6 172.6,512.4 179.8,516.7 183.3,515.6" fill="#2c846a"/><circle cx="187" cy="534" r="8.32" fill="#ffffff"/>
+<text x="227" y="528" font-size="23" text-anchor="start" font-weight="600" fill="#2c846a">内部办公系统</text>
+<text x="227" y="562" font-size="17" text-anchor="start" font-weight="400" fill="#4a5568">相关资源自动化管理</text>
+<text x="68" y="686" font-size="20" text-anchor="start" font-weight="400" fill="#1a1a2e">学校上线了一个系统，希望把学生们的</text>
+<text x="68" y="718" font-size="20" text-anchor="start" font-weight="400" fill="#1a1a2e">订位请求流转到内部办公系统，实现</text>
+<text x="68" y="750" font-size="20" text-anchor="start" font-weight="400" fill="#1a1a2e">相关资源的自动化管理。</text>
+<rect x="565" y="140" width="470" height="650" rx="16" fill="#ffffff" stroke="#c9d3df" stroke-width="2"/>
+<path d="M 565 200 L 565 156 A 16 16 0 0 1 581 140 L 1019 140 A 16 16 0 0 1 1035 156 L 1035 200 Z" fill="#fbeae9"/>
+<line x1="565" y1="200" x2="1035" y2="200" stroke="#e26a6a" stroke-opacity="0.4" stroke-width="2"/>
+<circle cx="607" cy="170" r="19" fill="#e26a6a"/>
+<text x="607" y="178.5" font-size="22" text-anchor="middle" font-weight="700" fill="#ffffff">2</text>
+<text x="639" y="179" font-size="24" text-anchor="start" font-weight="600" fill="#c0392b">开放瞬间：系统崩溃</text>
+<line x1="593" y1="648" x2="1007" y2="648" stroke="#c9d3df" stroke-width="1.5" stroke-dasharray="4 5"/>
+<g fill="#4a90d9" stroke="none" stroke-width="0"><circle cx="617" cy="230.44" r="7.92"/><path d="M 604.24 252 A 12.76 12.76 0 0 1 629.76 252 Z"/></g>
+<g fill="#6aa6e2" stroke="none" stroke-width="0"><circle cx="664" cy="230.44" r="7.92"/><path d="M 651.24 252 A 12.76 12.76 0 0 1 676.76 252 Z"/></g>
+<g fill="#3f7fc4" stroke="none" stroke-width="0"><circle cx="692" cy="230.44" r="7.92"/><path d="M 679.24 252 A 12.76 12.76 0 0 1 704.76 252 Z"/></g>
+<g fill="#7fb4e8" stroke="none" stroke-width="0"><circle cx="737" cy="230.44" r="7.92"/><path d="M 724.24 252 A 12.76 12.76 0 0 1 749.76 252 Z"/></g>
+<g fill="#4a90d9" stroke="none" stroke-width="0"><circle cx="784" cy="230.44" r="7.92"/><path d="M 771.24 252 A 12.76 12.76 0 0 1 796.76 252 Z"/></g>
+<g fill="#6aa6e2" stroke="none" stroke-width="0"><circle cx="812" cy="230.44" r="7.92"/><path d="M 799.24 252 A 12.76 12.76 0 0 1 824.76 252 Z"/></g>
+<g fill="#3f7fc4" stroke="none" stroke-width="0"><circle cx="857" cy="230.44" r="7.92"/><path d="M 844.24 252 A 12.76 12.76 0 0 1 869.76 252 Z"/></g>
+<g fill="#7fb4e8" stroke="none" stroke-width="0"><circle cx="904" cy="230.44" r="7.92"/><path d="M 891.24 252 A 12.76 12.76 0 0 1 916.76 252 Z"/></g>
+<g fill="#4a90d9" stroke="none" stroke-width="0"><circle cx="932" cy="230.44" r="7.92"/><path d="M 919.24 252 A 12.76 12.76 0 0 1 944.76 252 Z"/></g>
+<g fill="#6aa6e2" stroke="none" stroke-width="0"><circle cx="977" cy="230.44" r="7.92"/><path d="M 964.24 252 A 12.76 12.76 0 0 1 989.76 252 Z"/></g>
+<g fill="#3f7fc4" stroke="none" stroke-width="0"><circle cx="624" cy="272.44" r="7.92"/><path d="M 611.24 294 A 12.76 12.76 0 0 1 636.76 294 Z"/></g>
+<g fill="#7fb4e8" stroke="none" stroke-width="0"><circle cx="652" cy="272.44" r="7.92"/><path d="M 639.24 294 A 12.76 12.76 0 0 1 664.76 294 Z"/></g>
+<g fill="#4a90d9" stroke="none" stroke-width="0"><circle cx="697" cy="272.44" r="7.92"/><path d="M 684.24 294 A 12.76 12.76 0 0 1 709.76 294 Z"/></g>
+<g fill="#6aa6e2" stroke="none" stroke-width="0"><circle cx="744" cy="272.44" r="7.92"/><path d="M 731.24 294 A 12.76 12.76 0 0 1 756.76 294 Z"/></g>
+<g fill="#3f7fc4" stroke="none" stroke-width="0"><circle cx="772" cy="272.44" r="7.92"/><path d="M 759.24 294 A 12.76 12.76 0 0 1 784.76 294 Z"/></g>
+<g fill="#7fb4e8" stroke="none" stroke-width="0"><circle cx="817" cy="272.44" r="7.92"/><path d="M 804.24 294 A 12.76 12.76 0 0 1 829.76 294 Z"/></g>
+<g fill="#4a90d9" stroke="none" stroke-width="0"><circle cx="864" cy="272.44" r="7.92"/><path d="M 851.24 294 A 12.76 12.76 0 0 1 876.76 294 Z"/></g>
+<g fill="#6aa6e2" stroke="none" stroke-width="0"><circle cx="892" cy="272.44" r="7.92"/><path d="M 879.24 294 A 12.76 12.76 0 0 1 904.76 294 Z"/></g>
+<g fill="#3f7fc4" stroke="none" stroke-width="0"><circle cx="937" cy="272.44" r="7.92"/><path d="M 924.24 294 A 12.76 12.76 0 0 1 949.76 294 Z"/></g>
+<g fill="#7fb4e8" stroke="none" stroke-width="0"><circle cx="984" cy="272.44" r="7.92"/><path d="M 971.24 294 A 12.76 12.76 0 0 1 996.76 294 Z"/></g>
+<g fill="#4a90d9" stroke="none" stroke-width="0"><circle cx="612" cy="314.44" r="7.92"/><path d="M 599.24 336 A 12.76 12.76 0 0 1 624.76 336 Z"/></g>
+<g fill="#6aa6e2" stroke="none" stroke-width="0"><circle cx="657" cy="314.44" r="7.92"/><path d="M 644.24 336 A 12.76 12.76 0 0 1 669.76 336 Z"/></g>
+<g fill="#3f7fc4" stroke="none" stroke-width="0"><circle cx="704" cy="314.44" r="7.92"/><path d="M 691.24 336 A 12.76 12.76 0 0 1 716.76 336 Z"/></g>
+<g fill="#7fb4e8" stroke="none" stroke-width="0"><circle cx="732" cy="314.44" r="7.92"/><path d="M 719.24 336 A 12.76 12.76 0 0 1 744.76 336 Z"/></g>
+<g fill="#4a90d9" stroke="none" stroke-width="0"><circle cx="777" cy="314.44" r="7.92"/><path d="M 764.24 336 A 12.76 12.76 0 0 1 789.76 336 Z"/></g>
+<g fill="#6aa6e2" stroke="none" stroke-width="0"><circle cx="824" cy="314.44" r="7.92"/><path d="M 811.24 336 A 12.76 12.76 0 0 1 836.76 336 Z"/></g>
+<g fill="#3f7fc4" stroke="none" stroke-width="0"><circle cx="852" cy="314.44" r="7.92"/><path d="M 839.24 336 A 12.76 12.76 0 0 1 864.76 336 Z"/></g>
+<g fill="#7fb4e8" stroke="none" stroke-width="0"><circle cx="897" cy="314.44" r="7.92"/><path d="M 884.24 336 A 12.76 12.76 0 0 1 909.76 336 Z"/></g>
+<g fill="#4a90d9" stroke="none" stroke-width="0"><circle cx="944" cy="314.44" r="7.92"/><path d="M 931.24 336 A 12.76 12.76 0 0 1 956.76 336 Z"/></g>
+<g fill="#6aa6e2" stroke="none" stroke-width="0"><circle cx="972" cy="314.44" r="7.92"/><path d="M 959.24 336 A 12.76 12.76 0 0 1 984.76 336 Z"/></g>
+<line x1="660" y1="356" x2="722.64" y2="402.98" stroke="#c0392b" stroke-width="3" stroke-linecap="round"/><polygon points="732,410 719.1287318695504,408.17504610631573 726.6440891855372,398.154569685" fill="#c0392b"/>
+<line x1="730" y1="356" x2="759.5100077041648" y2="400.2650115562472" stroke="#c0392b" stroke-width="3" stroke-linecap="round"/><polygon points="766,410 754.4698999417898,403.99526914444453 764.8918253864912,397.0473188479769" fill="#c0392b"/>
+<line x1="800" y1="356" x2="800" y2="398.3" stroke="#c0392b" stroke-width="3" stroke-linecap="round"/><polygon points="800,410 793.7372022366777,398.6080131594298 806.2627977633223,398.6080131594298" fill="#c0392b"/>
+<line x1="870" y1="356" x2="840.4899922958352" y2="400.2650115562472" stroke="#c0392b" stroke-width="3" stroke-linecap="round"/><polygon points="834,410 835.1081746135088,397.0473188479769 845.5301000582102,403.99526914444453" fill="#c0392b"/>
+<line x1="940" y1="356" x2="877.36" y2="402.98" stroke="#c0392b" stroke-width="3" stroke-linecap="round"/><polygon points="868,410 873.3559108144628,398.154569685 880.8712681304496,408.17504610631573" fill="#c0392b"/>
+<rect x="695" y="416" width="210" height="104" rx="12" fill="#fbeae9" stroke="#c0392b" stroke-width="3" stroke-dasharray="9 6"/>
+<text x="800" y="458" font-size="23" text-anchor="middle" font-weight="600" fill="#c0392b">订位系统</text>
+<path d="M 750 480 A 10 10 0 1 1 740.1231165940486 491.5643446504023" fill="none" stroke="#c0392b" stroke-width="3" stroke-linecap="round"/><circle cx="740.1231165940486" cy="491.5643446504023" r="3.4" fill="#c0392b"/>
+<text x="808" y="498" font-size="21" text-anchor="middle" font-weight="700" fill="#c0392b">无法响应</text>
+<polygon points="962.0,418.0 971.3,436.3 989.0,425.9 986.9,446.4 1007.5,447.2 994.7,463.3 1011.5,475.1 992.0,481.7 999.8,500.7 979.8,495.8 976.1,516.0 962.0,501.0 947.9,516.0 944.2,495.8 924.2,500.7 932.0,481.7 912.5,475.1 929.3,463.3 916.5,447.2 937.1,446.4 935.0,425.9 952.7,436.3" fill="#e26a6a"/>
+<text x="962" y="476" font-size="21" text-anchor="middle" font-weight="700" fill="#ffffff">崩溃</text>
+<line x1="738" y1="524" x2="703.1831051781246" y2="568.764579056697" stroke="#7a8699" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 5"/><polygon points="696,578 698.0504500885957,565.16272402594 707.9375566915115,572.852695828208" fill="#7a8699"/>
+<line x1="862" y1="524" x2="896.8168948218754" y2="568.764579056697" stroke="#7a8699" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 5"/><polygon points="904,578 892.0624433084885,572.852695828208 901.9495499114043,565.16272402594" fill="#7a8699"/>
+<text x="688" y="604" font-size="17" text-anchor="middle" font-weight="400" fill="#4a5568">请求超时</text>
+<text x="912" y="604" font-size="17" text-anchor="middle" font-weight="400" fill="#4a5568">连接被拒绝</text>
+<text x="800" y="636" font-size="18" text-anchor="middle" font-weight="600" fill="#c0392b">开放的一瞬间，所有学生同时涌入</text>
+<text x="593" y="686" font-size="20" text-anchor="start" font-weight="400" fill="#1a1a2e">实际开放订座的一瞬间，系统迅速崩溃，</text>
+<text x="593" y="718" font-size="20" text-anchor="start" font-weight="400" fill="#1a1a2e">然后陷入无法响应的状态。</text>
+<rect x="1090" y="140" width="470" height="650" rx="16" fill="#ffffff" stroke="#c9d3df" stroke-width="2"/>
+<path d="M 1090 200 L 1090 156 A 16 16 0 0 1 1106 140 L 1544 140 A 16 16 0 0 1 1560 156 L 1560 200 Z" fill="#fdf2e0"/>
+<line x1="1090" y1="200" x2="1560" y2="200" stroke="#e8a13c" stroke-opacity="0.4" stroke-width="2"/>
+<circle cx="1132" cy="170" r="19" fill="#e8a13c"/>
+<text x="1132" y="178.5" font-size="22" text-anchor="middle" font-weight="700" fill="#ffffff">3</text>
+<text x="1164" y="179" font-size="24" text-anchor="start" font-weight="600" fill="#b07514">事后：简化成模拟场景</text>
+<line x1="1118" y1="648" x2="1532" y2="648" stroke="#c9d3df" stroke-width="1.5" stroke-dasharray="4 5"/>
+<rect x="1110" y="218" width="430" height="140" rx="12" fill="#f2f4f7" stroke="#c9d3df" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="1124" y="243" font-size="17" text-anchor="start" font-weight="400" fill="#4a5568">真实系统：流程复杂，问题难以复现</text>
+<line x1="1189" y1="271" x2="1325" y2="271" stroke="#a3b0be" stroke-width="2.4"/>
+<line x1="1325" y1="271" x2="1461" y2="271" stroke="#a3b0be" stroke-width="2.4"/>
+<line x1="1189" y1="271" x2="1257" y2="329" stroke="#a3b0be" stroke-width="2.4"/>
+<line x1="1325" y1="271" x2="1257" y2="329" stroke="#a3b0be" stroke-width="2.4"/>
+<line x1="1325" y1="271" x2="1393" y2="329" stroke="#a3b0be" stroke-width="2.4"/>
+<line x1="1461" y1="271" x2="1393" y2="329" stroke="#a3b0be" stroke-width="2.4"/>
+<line x1="1257" y1="329" x2="1393" y2="329" stroke="#a3b0be" stroke-width="2.4"/>
+<line x1="1189" y1="271" x2="1393" y2="329" stroke="#a3b0be" stroke-width="2.4"/>
+<line x1="1461" y1="271" x2="1257" y2="329" stroke="#a3b0be" stroke-width="2.4"/>
+<rect x="1124" y="254" width="130" height="34" rx="8" fill="#ffffff" stroke="#9aa7b6" stroke-width="1.8"/>
+<text x="1189" y="277" font-size="16" text-anchor="middle" font-weight="400" fill="#4a5568">审批流</text>
+<rect x="1260" y="254" width="130" height="34" rx="8" fill="#ffffff" stroke="#9aa7b6" stroke-width="1.8"/>
+<text x="1325" y="277" font-size="16" text-anchor="middle" font-weight="400" fill="#4a5568">权限校验</text>
+<rect x="1396" y="254" width="130" height="34" rx="8" fill="#ffffff" stroke="#9aa7b6" stroke-width="1.8"/>
+<text x="1461" y="277" font-size="16" text-anchor="middle" font-weight="400" fill="#4a5568">消息通知</text>
+<rect x="1192" y="312" width="130" height="34" rx="8" fill="#ffffff" stroke="#9aa7b6" stroke-width="1.8"/>
+<text x="1257" y="335" font-size="16" text-anchor="middle" font-weight="400" fill="#4a5568">数据同步</text>
+<rect x="1328" y="312" width="130" height="34" rx="8" fill="#ffffff" stroke="#9aa7b6" stroke-width="1.8"/>
+<text x="1393" y="335" font-size="16" text-anchor="middle" font-weight="400" fill="#4a5568">外部依赖</text>
+<line x1="1325" y1="364" x2="1325" y2="392.3" stroke="#b07514" stroke-width="3" stroke-linecap="round"/><polygon points="1325,404 1318.7372022366776,392.6080131594298 1331.2627977633224,392.6080131594298" fill="#b07514"/>
+<text x="1341" y="391" font-size="18" text-anchor="start" font-weight="600" fill="#b07514">去掉</text>
+<rect x="1110" y="410" width="116" height="34" rx="8" fill="#ffffff" stroke="#b9a48a" stroke-width="1.8"/>
+<text x="1168" y="433" font-size="16" text-anchor="middle" font-weight="400" fill="#8d7b66">复杂业务规则</text>
+<line x1="1118" y1="427" x2="1218" y2="427" stroke="#c0392b" stroke-width="1.6" stroke-opacity="0.7"/>
+<rect x="1238" y="410" width="116" height="34" rx="8" fill="#ffffff" stroke="#b9a48a" stroke-width="1.8"/>
+<text x="1296" y="433" font-size="16" text-anchor="middle" font-weight="400" fill="#8d7b66">外部系统依赖</text>
+<line x1="1246" y1="427" x2="1346" y2="427" stroke="#c0392b" stroke-width="1.6" stroke-opacity="0.7"/>
+<rect x="1366" y="410" width="164" height="34" rx="8" fill="#ffffff" stroke="#b9a48a" stroke-width="1.8"/>
+<text x="1448" y="433" font-size="16" text-anchor="middle" font-weight="400" fill="#8d7b66">难以复现的现场因素</text>
+<line x1="1374" y1="427" x2="1522" y2="427" stroke="#c0392b" stroke-width="1.6" stroke-opacity="0.7"/>
+<text x="1325" y="484" font-size="19" text-anchor="middle" font-weight="600" fill="#2c846a">模拟场景：只保留四件事</text>
+<rect x="1110" y="500" width="92" height="96" rx="10" fill="#e3f4ef" stroke="#2c846a" stroke-width="2.2"/>
+<g fill="#6cc0a6" stroke="none" stroke-width="0"><circle cx="1138" cy="531.26" r="4.68"/><path d="M 1130.46 544 A 7.539999999999999 7.539999999999999 0 0 1 1145.54 544 Z"/></g>
+<g fill="#40a88a" stroke="none" stroke-width="0"><circle cx="1156" cy="531.26" r="4.68"/><path d="M 1148.46 544 A 7.539999999999999 7.539999999999999 0 0 1 1163.54 544 Z"/></g>
+<g fill="#6cc0a6" stroke="none" stroke-width="0"><circle cx="1174" cy="531.26" r="4.68"/><path d="M 1166.46 544 A 7.539999999999999 7.539999999999999 0 0 1 1181.54 544 Z"/></g>
+<text x="1156" y="574" font-size="17" text-anchor="middle" font-weight="600" fill="#1a1a2e">一起涌入</text>
+<line x1="1204" y1="548" x2="1206.3" y2="548" stroke="#2c846a" stroke-width="2.5" stroke-linecap="round"/><polygon points="1218,548 1206.6080131594297,554.2627977633223 1206.6080131594297,541.7372022366777" fill="#2c846a"/>
+<rect x="1220" y="500" width="92" height="96" rx="10" fill="#e3f4ef" stroke="#2c846a" stroke-width="2.2"/>
+<rect x="1240" y="516" width="11" height="11" rx="2.5" fill="#ffffff" stroke="#2d5f95" stroke-width="1.4"/><rect x="1254" y="516" width="11" height="11" rx="2.5" fill="#ffffff" stroke="#2d5f95" stroke-width="1.4"/><rect x="1268" y="516" width="11" height="11" rx="2.5" fill="#f3b7b4" stroke="#c0392b" stroke-width="1.4"/><rect x="1282" y="516" width="11" height="11" rx="2.5" fill="#ffffff" stroke="#2d5f95" stroke-width="1.4"/><rect x="1240" y="530" width="11" height="11" rx="2.5" fill="#ffffff" stroke="#2d5f95" stroke-width="1.4"/><rect x="1254" y="530" width="11" height="11" rx="2.5" fill="#f3b7b4" stroke="#c0392b" stroke-width="1.4"/><rect x="1268" y="530" width="11" height="11" rx="2.5" fill="#ffffff" stroke="#2d5f95" stroke-width="1.4"/><rect x="1282" y="530" width="11" height="11" rx="2.5" fill="#ffffff" stroke="#2d5f95" stroke-width="1.4"/>
+<text x="1266" y="565" font-size="16" text-anchor="middle" font-weight="600" fill="#1a1a2e">访问</text>
+<text x="1266" y="585" font-size="16" text-anchor="middle" font-weight="600" fill="#1a1a2e">座位分布</text>
+<line x1="1314" y1="548" x2="1316.3" y2="548" stroke="#2c846a" stroke-width="2.5" stroke-linecap="round"/><polygon points="1328,548 1316.6080131594297,554.2627977633223 1316.6080131594297,541.7372022366777" fill="#2c846a"/>
+<rect x="1330" y="500" width="92" height="96" rx="10" fill="#e3f4ef" stroke="#2c846a" stroke-width="2.2"/>
+<rect x="1350" y="516" width="11" height="11" rx="2.5" fill="#ffffff" stroke="#2d5f95" stroke-width="1.4"/><rect x="1364" y="516" width="11" height="11" rx="2.5" fill="#ffffff" stroke="#2d5f95" stroke-width="1.4"/><rect x="1378" y="516" width="11" height="11" rx="2.5" fill="#ffffff" stroke="#2d5f95" stroke-width="1.4"/><rect x="1392" y="516" width="11" height="11" rx="2.5" fill="#ffffff" stroke="#2d5f95" stroke-width="1.4"/><rect x="1350" y="530" width="11" height="11" rx="2.5" fill="#ffffff" stroke="#2d5f95" stroke-width="1.4"/><rect x="1364" y="530" width="11" height="11" rx="2.5" fill="#ffffff" stroke="#2d5f95" stroke-width="1.4"/><rect x="1378" y="530" width="11" height="11" rx="2.5" fill="#ffffff" stroke="#2d5f95" stroke-width="1.4"/><rect x="1392" y="530" width="11" height="11" rx="2.5" fill="#ffffff" stroke="#2d5f95" stroke-width="1.4"/>
+<rect x="1364" y="516" width="11" height="11" rx="2.5" fill="#e8a13c" stroke="#b07514" stroke-width="1.4"/>
+<circle cx="1369.5" cy="521.5" r="8.6" fill="none" stroke="#b07514" stroke-width="2"/>
+<text x="1376" y="574" font-size="17" text-anchor="middle" font-weight="600" fill="#1a1a2e">选择座位</text>
+<line x1="1424" y1="548" x2="1426.3" y2="548" stroke="#2c846a" stroke-width="2.5" stroke-linecap="round"/><polygon points="1438,548 1426.6080131594297,554.2627977633223 1426.6080131594297,541.7372022366777" fill="#2c846a"/>
+<rect x="1440" y="500" width="92" height="96" rx="10" fill="#e3f4ef" stroke="#2c846a" stroke-width="2.2"/>
+<path d="M 1477 528 L 1477 521 A 9 9 0 0 1 1495 521 L 1495 528" fill="none" stroke="#2c846a" stroke-width="3.2" stroke-linecap="round"/>
+<rect x="1472" y="527" width="28" height="21" rx="5" fill="#2c846a" stroke="#2c846a" stroke-width="1"/>
+<text x="1486" y="574" font-size="17" text-anchor="middle" font-weight="600" fill="#1a1a2e">锁定</text>
+<text x="1325" y="628" font-size="17" text-anchor="middle" font-weight="400" fill="#4a5568">这就是今天用来做性能实验的现场</text>
+<text x="1118" y="686" font-size="20" text-anchor="start" font-weight="400" fill="#1a1a2e">我们事后根据了解到的情况，简化了系统，</text>
+<text x="1118" y="718" font-size="20" text-anchor="start" font-weight="400" fill="#1a1a2e">去掉了那些因为复杂度引发问题的因素，</text>
+<text x="1118" y="750" font-size="20" text-anchor="start" font-weight="400" fill="#1a1a2e">设计了这个模拟场景。</text>
+<circle cx="537.5" cy="430" r="21" fill="#ffffff" stroke="#c9d3df" stroke-width="2"/>
+<line x1="527.5" y1="430" x2="537.8" y2="430" stroke="#4a5568" stroke-width="3" stroke-linecap="round"/><polygon points="549.5,430 538.1080131594298,436.2627977633223 538.1080131594298,423.7372022366777" fill="#4a5568"/>
+<circle cx="1062.5" cy="430" r="21" fill="#ffffff" stroke="#c9d3df" stroke-width="2"/>
+<line x1="1052.5" y1="430" x2="1062.8" y2="430" stroke="#4a5568" stroke-width="3" stroke-linecap="round"/><polygon points="1074.5,430 1063.1080131594297,436.2627977633223 1063.1080131594297,423.7372022366777" fill="#4a5568"/>
+<rect x="40" y="818" width="1520" height="102" rx="14" fill="#f2f6fb" stroke="#d5e0ec" stroke-width="2"/>
+<rect x="58" y="836" width="6" height="66" rx="3" fill="#4a90d9"/>
+<text x="84" y="861" font-size="22" text-anchor="start" font-weight="600" fill="#1a1a2e">简化后的现场非常简单：只保留「学生们一起涌入系统、访问座位分布、选择座位、锁定」</text>
+<text x="84" y="897" font-size="20" text-anchor="start" font-weight="400" fill="#4a5568">忽略真实场景中难以复现的部分 —— 这样才能在课堂和作业里反复重现、逐级放大。</text>
+</svg>
