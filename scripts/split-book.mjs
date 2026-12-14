@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 /**
- * split-book.mjs — split the single-authoring-source _book-src/book.md into the
+ * split-book.mjs — split the single-authoring-source _speed-is-not-free-src/book.md into the
  * per-page markdown files Astro/Starlight expects, while keeping page URLs stable
- * through the automatically maintained mapping table _book-src/book.urls.json.
+ * through the automatically maintained mapping table _speed-is-not-free-src/book.urls.json.
  *
  * Writing contract (see the HTML comment at the top of book.md):
  *
@@ -34,16 +34,16 @@ import { fileURLToPath } from 'node:url';
 // ---------------------------------------------------------------------------
 
 function printHelp() {
-  console.log(`split-book.mjs — split _book-src/book.md into per-page Starlight markdown
+  console.log(`split-book.mjs — split _speed-is-not-free-src/book.md into per-page Starlight markdown
 
 USAGE
   node scripts/split-book.mjs [--src FILE] [--table FILE] [--out DIR] [--dry-run] [--help]
 
 OPTIONS
-  --src FILE     single-source manuscript (default: _book-src/book.md)
-  --table FILE   slug mapping table, auto-maintained (default: _book-src/book.urls.json)
+  --src FILE     single-source manuscript (default: _speed-is-not-free-src/book.md)
+  --table FILE   slug mapping table, auto-maintained (default: _speed-is-not-free-src/book.urls.json)
   --out DIR      output directory for generated pages
-                 (default: _book-src/src/content/docs — ready for npm run dev)
+                 (default: _speed-is-not-free-src/src/content/docs — ready for npm run dev)
   --dry-run      print what would happen without writing anything
   --help         show this text
 
@@ -79,9 +79,9 @@ function optValue(name) {
 }
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const srcPath = path.resolve(repoRoot, optValue('--src') || '_book-src/book.md');
-const tablePath = path.resolve(repoRoot, optValue('--table') || '_book-src/book.urls.json');
-const outDir = path.resolve(repoRoot, optValue('--out') || '_book-src/src/content/docs');
+const srcPath = path.resolve(repoRoot, optValue('--src') || '_speed-is-not-free-src/book.md');
+const tablePath = path.resolve(repoRoot, optValue('--table') || '_speed-is-not-free-src/book.urls.json');
+const outDir = path.resolve(repoRoot, optValue('--out') || '_speed-is-not-free-src/src/content/docs');
 const dryRun = args.includes('--dry-run');
 
 function fail(message) {

@@ -8,7 +8,7 @@
 - 标题与 URL 的对应关系由 book.urls.json 维护：改标题不会改 URL——切分器按出现顺序
   把页面与表内条目配对继承 slug；新增章节会自动分配 slug 并写入表（可手动修改）。
 - 封面不在这份文件里：封面仍是独立的 src/content/docs/index.mdx。
-- 本地预览：在仓库根目录跑 `node scripts/split-book.mjs` 生成页面后，在 _book-src 里 `npm run dev`。
+- 本地预览：在仓库根目录跑 `node scripts/split-book.mjs` 生成页面后，在 _speed-is-not-free-src 里 `npm run dev`。
 - 发布：在仓库根目录跑 `node scripts/build-performance-book.mjs`。
 -->
 

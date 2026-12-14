@@ -40,7 +40,7 @@ markdown 里，不需要碰任何其它文件：
 ## 本地预览
 
 ```bash
-# 在本目录（_book-src/）内：
+# 在本目录（_speed-is-not-free-src/）内：
 npm run split     # 从 book.md 生成页面（等价于仓库根的 node scripts/split-book.mjs）
 npm run dev       # 启动开发服务；改完 book.md 再跑一次 split 即可热更新
 ```

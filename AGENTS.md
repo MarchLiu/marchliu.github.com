@@ -10,30 +10,34 @@ Astro/Starlight 电子书子站。本文写给未来在这个仓库里工作的�
 |---|---|---|
 | `_config.yml`、`_posts/`、`_layouts/` 等 | Jekyll 博客本体 | 手工/常规博客流程 |
 | `euclid-site/` | 《几何原本》命题图静态站（纯静态文件，无构建） | 独立维护 |
-| `_book-src/` | 《性能与代价》书稿**源工程**（Astro 5 + Starlight） | 见下文「书稿流水线」 |
+| `_speed-is-not-free-src/` | 《性能与代价》书稿**源工程**（Astro 5 + Starlight） | 见下文「书稿流水线」 |
 | `performance-book/` | 书稿**构建产物**，线上 `/performance-book/` | **只由构建脚本生成，禁止手改** |
 | `scripts/split-book.mjs` | 把 `book.md` 切分成 Starlight 页面 | — |
 | `scripts/build-performance-book.mjs` | 一键构建书稿并发布到 `performance-book/` | — |
 | `.build/` | 构建脚手架（node_modules 克隆、scratch 工程），已 gitignore | 不要提交、不要手改 |
 | `vendor/`、`.bundle/` | Jekyll 本地构建依赖，已 gitignore | 不要提交 |
 
-## 书稿流水线（核心）
+## 《性能与代价》书稿流水线（核心）
 
-**写作的唯一入口是 `_book-src/book.md`**。约定：
+命名约定：每本电子书的源工程目录为 `_<书名 slug>-src`。本目录是
+`_speed-is-not-free-src`（《性能与代价》，即 Speed is Not Free）；未来新增电子书时
+按此约定另建源目录，不要复用泛化的目录名。
+
+**写作的唯一入口是 `_speed-is-not-free-src/book.md`**。约定：
 
 - `# `（一级标题）开始一个新页面（章或附录）；`##` 及更深是页内小节。
 - 页面顺序 = 在 book.md 中出现的顺序；侧边栏由 `book.urls.json` 自动生成，无需改配置。
 - 代码围栏（```）内的 `#` 行不会被判为分页。
-- 封面不在 book.md 里：它是 `_book-src/src/content/docs/index.mdx`（splash 模板 +
+- 封面不在 book.md 里：它是 `_speed-is-not-free-src/src/content/docs/index.mdx`（splash 模板 +
   Card 组件，唯一保留的 mdx）。
-- 插图放 `_book-src/public/figures/`（建议按章分目录，如 `figures/ch01/`），
+- 插图放 `_speed-is-not-free-src/public/figures/`（建议按章分目录，如 `figures/ch01/`），
   正文引用**一律写带前缀的完整路径**：`![说明](/performance-book/figures/ch01/fig-01.png)`。
-  原因：`site`/`base` 已写进 `_book-src/astro.config.mjs`，dev 与线上都把站点挂在
+  原因：`site`/`base` 已写进 `_speed-is-not-free-src/astro.config.mjs`，dev 与线上都把站点挂在
   `/performance-book/` 下，book.md / index.mdx 里的根绝对链接两端通用。
 
 ### URL 与 slug 表
 
-`_book-src/book.urls.json` 是「标题 → URL」的唯一映射，每条含
+`_speed-is-not-free-src/book.urls.json` 是「标题 → URL」的唯一映射，每条含
 `title` / `slug` / `description` / `legacySlug`（可为 null）。
 
 - 章节 slug 形如 `chapters/01-the-exercise`，附录形如 `appendix/a-gateway-server`。
@@ -47,7 +51,7 @@ Astro/Starlight 电子书子站。本文写给未来在这个仓库里工作的�
 ### 常用命令（均在仓库根执行）
 
 ```bash
-node scripts/split-book.mjs                    # 可选：只切分，配合 _book-src 里 npm run dev 本地预览
+node scripts/split-book.mjs                    # 可选：只切分，配合 _speed-is-not-free-src 里 npm run dev 本地预览
 node scripts/build-performance-book.mjs        # 完整构建 + 发布 + 自检（约 10s）
 TMPDIR=$PWD/.jekyll-tmp bundle exec jekyll build   # 验证 Jekyll 全站构建（跑完删 .jekyll-tmp）
 ```
@@ -60,8 +64,8 @@ TMPDIR=$PWD/.jekyll-tmp bundle exec jekyll build   # 验证 Jekyll 全站构建�
 修复：
 
 ```bash
-rm -rf _book-src/.astro _book-src/src/content/docs/chapters _book-src/src/content/docs/appendix
-node scripts/split-book.mjs --out _book-src/src/content/docs
+rm -rf _speed-is-not-free-src/.astro _speed-is-not-free-src/src/content/docs/chapters _speed-is-not-free-src/src/content/docs/appendix
+node scripts/split-book.mjs --out _speed-is-not-free-src/src/content/docs
 node scripts/build-performance-book.mjs   # 完整构建（它内部会自己切分到 .build）
 ```
 
@@ -81,11 +85,11 @@ node scripts/build-performance-book.mjs   # 完整构建（它内部会自己切
 1. **不要手改 `performance-book/` 里任何文件**——它是产物；改动只能来自
    `scripts/build-performance-book.mjs` 的输出。改完 book.md 后跑构建，
    让 diff 说话。
-2. **不要编辑 `_book-src/src/content/docs/chapters|appendix/` 下的生成文件**
+2. **不要编辑 `_speed-is-not-free-src/src/content/docs/chapters|appendix/` 下的生成文件**
    （已被 gitignore），要改内容去 `book.md`。
-3. **`_book-src/node_modules`、`.build/`、`vendor/`、`.bundle/`、`.cybernetics/`
+3. **`_speed-is-not-free-src/node_modules`、`.build/`、`vendor/`、`.bundle/`、`.cybernetics/`
    永远不入库**（已 gitignore）。源项目依赖升级后需
-   `rm -rf .build/node_modules .build/book/node_modules _book-src/node_modules`
+   `rm -rf .build/node_modules .build/book/node_modules _speed-is-not-free-src/node_modules`
    并重新安装/克隆。
 4. **不要动 `euclid-site/`**，它与书稿流水线无关。
 5. 提交书稿改动时同时提交 `performance-book/`（源与产物同一个 commit），
@@ -105,11 +109,11 @@ node scripts/build-performance-book.mjs   # 完整构建（它内部会自己切
 - 线上核对点：`https://marchliu.github.io/performance-book/`（书首页）、
   任一章节页、任一 `legacySlug` 跳转页、`https://marchliu.github.io/`（博客
   导航应含 `Speed` 与 `Euclid`）、`https://marchliu.github.io/euclid-site/`。
-- `/_book-src/` 一定得是 404（下划线目录 Jekyll 不发布）；若能访问说明出了问题。
+- `/_speed-is-not-free-src/` 一定得是 404（下划线目录 Jekyll 不发布）；若能访问说明出了问题。
 
 ## 已知事项
 
-- `_book-src/package-lock.json` 入库会触发 Dependabot 告警（历史遗留，待单独处理）。
+- `_speed-is-not-free-src/package-lock.json` 入库会触发 Dependabot 告警（历史遗留，待单独处理）。
 - 书稿的"上游副本"曾经住在 `MarchLiu/seat-distribution` 的 `exercise/book/`，
   已迁移删除；`speed-is-not-free.md` 与两个 README 里的链接指向线上书站，
   若改 URL 结构需同步检查那边（尤其是 `legacySlug` 跳转是否覆盖）。
