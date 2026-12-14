@@ -206,7 +206,7 @@ footer-hover-col: "#0085A1"
 #google_analytics: ""
 
 # Fill in your Cloudflare Analytics beacon token to track your website using Cloudflare Analytics
-#cloudflare_analytics: ""
+cloudflare_analytics: "ad84d226d5b649978f070bb5ef7e1b70"
 
 # Google Tag Manager ID
 #gtm: ""

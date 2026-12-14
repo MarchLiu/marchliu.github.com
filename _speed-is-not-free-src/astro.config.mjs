@@ -40,6 +40,16 @@ export default defineConfig({
 			social: {
 				github: 'https://github.com/MarchLiu/seat-distribution',
 			},
+			head: [
+				{
+					tag: 'script',
+					attrs: {
+						type: 'module',
+						src: 'https://static.cloudflareinsights.com/beacon.min.js',
+						'data-cf-beacon': '{"token": "ad84d226d5b649978f070bb5ef7e1b70"}',
+					},
+				},
+			],
 			sidebar: [
 				{
 					label: '章节',
