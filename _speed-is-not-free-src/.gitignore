@@ -2,5 +2,3 @@ node_modules/
 dist/
 .astro/
 .vite-cache/
-src/content/docs/chapters/
-src/content/docs/appendix/

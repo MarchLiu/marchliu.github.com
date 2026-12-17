@@ -5,7 +5,6 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
-    "split": "node ../scripts/split-book.mjs --out _speed-is-not-free-src/src/content/docs",
     "build:site": "node ../scripts/build-performance-book.mjs",
     "build": "astro build",
     "preview": "astro preview",
